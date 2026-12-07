@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-07T14:03:35.775701+00:00",
+  "updatedAt": "2026-12-07T14:09:57.572087+00:00",
   "videos": [
+    {
+      "id": "Sof42S1icXg",
+      "title": "Trader Joe’s: Hawaiian shirts and counter positioning (Audio)",
+      "channel": "Acquired",
+      "duration": 12501,
+      "hasEn": true,
+      "cueCount": 3180,
+      "addedAt": "2026-12-07T14:09:50.554990+00:00"
+    },
     {
       "id": "tuB3_fJyC5Q",
       "title": "TSMC",
