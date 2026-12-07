@@ -1,0 +1,9 @@
+{
+  "name": "雙語字幕播放器",
+  "short_name": "雙語字幕",
+  "description": "YouTube 中英雙語字幕通勤播放器（Antigravity）",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120"
+}

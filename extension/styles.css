@@ -1,0 +1,222 @@
+/* YouTube 自訂字幕覆蓋層樣式 */
+#ag-sub-container {
+  position: absolute;
+  left: 50%;
+  bottom: 64px;
+  transform: translateX(-50%);
+  z-index: 60;
+  pointer-events: none;
+  width: 90%;
+  max-width: 1100px;
+  text-align: center;
+  transition: bottom 0.2s ease, opacity 0.15s ease;
+}
+
+/* 當 YouTube 底部控制列顯示時，稍微上移避免被遮擋 */
+.html5-video-player:not(.ytp-autohide) #ag-sub-container {
+  bottom: 84px;
+}
+
+#ag-sub-text {
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 7px 16px;
+  border-radius: 7px;
+  background: rgba(12, 12, 14, 0.8);
+  color: #ffffff;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  text-shadow: 0 2px 4px rgba(0, 0, 0, 0.88);
+  white-space: pre-wrap;
+  word-break: break-word;
+  backdrop-filter: blur(2px);
+}
+
+#ag-sub-text:empty {
+  display: none;
+}
+
+.ag-sub-zh {
+  font-size: var(--ag-sub-font-size, 24px);
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.ag-sub-en {
+  font-size: calc(var(--ag-sub-font-size, 24px) * 0.74);
+  font-weight: 400;
+  color: #dbeafe;
+  letter-spacing: 0.01em;
+  line-height: 1.32;
+}
+
+/* 拖曳檔案提示覆蓋層 */
+#ag-drop-hint {
+  position: absolute;
+  inset: 0;
+  z-index: 80;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(15, 23, 42, 0.72);
+  border: 3px dashed #38bdf8;
+  color: #f8fafc;
+  font-size: 22px;
+  font-weight: 600;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+  pointer-events: none;
+}
+
+#ag-drop-hint.active {
+  display: flex;
+}
+
+/* 狀態提示 Toast */
+#ag-sub-toast {
+  position: absolute;
+  top: 18px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 75;
+  padding: 8px 16px;
+  border-radius: 8px;
+  background: rgba(15, 23, 42, 0.88);
+  color: #e2e8f0;
+  font-size: 14px;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.25s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+}
+
+#ag-sub-toast.show {
+  opacity: 1;
+}
+
+/* YouTube 控制列按鈕 */
+.ag-ytp-btn {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 44px !important;
+  height: 100%;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  opacity: 0.9;
+  cursor: pointer;
+  position: relative;
+}
+
+.ag-ytp-btn:hover {
+  opacity: 1;
+}
+
+.ag-ytp-btn.ag-active::after {
+  content: "";
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 18px;
+  height: 3px;
+  border-radius: 2px;
+  background: #38bdf8;
+}
+
+/* 設定小面板 */
+#ag-sub-panel {
+  position: absolute;
+  right: 16px;
+  bottom: 62px;
+  z-index: 85;
+  width: 260px;
+  padding: 14px;
+  border-radius: 10px;
+  background: rgba(20, 22, 28, 0.94);
+  color: #f1f5f9;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", sans-serif;
+  font-size: 13px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.55);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  display: none;
+  backdrop-filter: blur(8px);
+}
+
+#ag-sub-panel.open {
+  display: block;
+}
+
+.ag-panel-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.ag-panel-status {
+  font-size: 12px;
+  color: #94a3b8;
+  margin-bottom: 10px;
+  word-break: break-all;
+}
+
+.ag-panel-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+  gap: 8px;
+}
+
+.ag-btn-group {
+  display: flex;
+  gap: 4px;
+}
+
+.ag-mini-btn {
+  padding: 4px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 5px;
+  background: rgba(255, 255, 255, 0.08);
+  color: #f8fafc;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.ag-mini-btn:hover {
+  background: rgba(56, 189, 248, 0.28);
+  border-color: #38bdf8;
+}
+
+.ag-mini-btn.ag-selected {
+  background: #0284c7;
+  border-color: #38bdf8;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.ag-primary-btn {
+  width: 100%;
+  padding: 7px 10px;
+  border: none;
+  border-radius: 6px;
+  background: #0284c7;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ag-primary-btn:hover {
+  background: #0369a1;
+}
