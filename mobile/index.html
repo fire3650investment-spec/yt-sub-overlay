@@ -226,11 +226,17 @@
       background: #000;
       flex-shrink: 0;
       position: relative;
+      overflow: hidden;
     }
 
-    #yt-player {
+    #yt-player,
+    .video-stage iframe {
+      position: absolute;
+      inset: 0;
       width: 100%;
       height: 100%;
+      border: 0;
+      display: block;
     }
 
     /* 即時大字幕區（固定在影片正下方） */
@@ -412,7 +418,6 @@
     <div class="transcript-wrap" id="transcript-wrap"></div>
   </div>
 
-  <script src="https://www.youtube.com/iframe_api"></script>
   <script>
     (() => {
       "use strict";
@@ -434,6 +439,7 @@
 
       const libraryView = document.getElementById("library-view");
       const playerView = document.getElementById("player-view");
+      const videoStage = document.querySelector(".video-stage");
       const videoListEl = document.getElementById("video-list");
       const videoCountEl = document.getElementById("video-count");
       const searchInput = document.getElementById("search-input");
@@ -662,36 +668,54 @@
       }
 
       function mountYouTubePlayer(videoId, startSec) {
-        if (state.player && state.player.loadVideoById) {
-          state.player.loadVideoById({ videoId, startSeconds: startSec });
-          state.player.setPlaybackRate?.(RATES[state.rateIdx]);
-          return;
+        if (state.player?.destroy) {
+          try {
+            state.player.destroy();
+          } catch (_) {}
+          state.player = null;
         }
-        const create = () => {
+
+        videoStage.innerHTML = "";
+        const iframe = document.createElement("iframe");
+        iframe.id = "yt-player";
+        const params = new URLSearchParams({
+          enablejsapi: "1",
+          playsinline: "1",
+          rel: "0",
+          modestbranding: "1",
+          origin: window.location.origin,
+          start: String(Math.floor(startSec || 0)),
+        });
+        iframe.src = `https://www.youtube.com/embed/${videoId}?${params.toString()}`;
+        iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+        iframe.referrerPolicy = "strict-origin-when-cross-origin";
+        iframe.allowFullscreen = true;
+        iframe.setAttribute("playsinline", "1");
+        videoStage.appendChild(iframe);
+
+        const attachApi = () => {
+          if (!document.getElementById("yt-player")) return;
           state.player = new YT.Player("yt-player", {
-            videoId,
-            playerVars: {
-              playsinline: 1,
-              rel: 0,
-              modestbranding: 1,
-              start: Math.floor(startSec),
-            },
             events: {
               onReady: (e) => {
                 e.target.setPlaybackRate?.(RATES[state.rateIdx]);
                 startPolling();
               },
+              onError: (e) => {
+                liveSubBox.innerHTML = `<div class="live-empty">YouTube 播放器回傳錯誤（代碼 ${e.data}），請重新整理或改用 Safari 開啟</div>`;
+              },
             },
           });
         };
+
         if (state.ytReady && window.YT?.Player) {
-          create();
+          attachApi();
         } else {
           const wait = setInterval(() => {
             if (window.YT?.Player) {
               clearInterval(wait);
               state.ytReady = true;
-              create();
+              attachApi();
             }
           }, 150);
         }
@@ -804,6 +828,11 @@
       window.onYouTubeIframeAPIReady = () => {
         state.ytReady = true;
       };
+
+      // 在 callback 註冊完成後再載入 YouTube IFrame API，避免競態條件
+      const ytScript = document.createElement("script");
+      ytScript.src = "https://www.youtube.com/iframe_api";
+      document.head.appendChild(ytScript);
 
       async function init() {
         applyFontSize();
