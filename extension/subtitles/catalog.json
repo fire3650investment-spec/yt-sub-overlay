@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-07T13:31:51.087655+00:00",
+  "updatedAt": "2026-12-07T13:54:37.573185+00:00",
   "videos": [
+    {
+      "id": "y6NfxiemvHg",
+      "title": "NVIDIA CEO Jensen Huang",
+      "channel": "Acquired",
+      "duration": 5400,
+      "hasEn": true,
+      "cueCount": 1236,
+      "addedAt": "2026-12-07T13:54:25.686965+00:00"
+    },
+    {
+      "id": "QciJ9ubeLQk",
+      "title": "The Mark Zuckerberg Interview",
+      "channel": "Acquired",
+      "duration": 5224,
+      "hasEn": true,
+      "cueCount": 1221,
+      "addedAt": "2026-12-07T13:53:52.637548+00:00"
+    },
     {
       "id": "UrsUGnhQNik",
       "title": "LeBron Breaks Down Knicks vs. Spurs in the 2026 NBA Finals | MIND THE GAME",

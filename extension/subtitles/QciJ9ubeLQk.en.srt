@@ -1,0 +1,4883 @@
+1
+00:00:00,320 --> 00:00:05,110
+so how many interviews with Mark do you think you watched before tonight oh to
+
+2
+00:00:05,120 --> 00:00:06,670
+prepare
+
+3
+00:00:06,680 --> 00:00:11,830
+yeah uh 30 to 40 I the the best ones are
+
+4
+00:00:11,840 --> 00:00:16,750
+the 04 to 06 vintage but they're all different it's almost like every 3 to
+
+5
+00:00:16,760 --> 00:00:21,550
+four years is a new era that is markedly different from all the previous eras
+
+6
+00:00:21,560 --> 00:00:25,750
+totally and uh I think we might have witness the beginning of a new era right
+
+7
+00:00:25,760 --> 00:00:31,429
+in front of us on stage oh yes absolutely all right should we do this
+
+8
+00:00:31,439 --> 00:00:34,310
+let's do it who got the
+
+9
+00:00:34,320 --> 00:00:39,430
+truth is it you is it you is it you who got the truth
+
+10
+00:00:39,440 --> 00:00:43,229
+now is it you is it you is it you sit it
+
+11
+00:00:43,239 --> 00:00:48,189
+down say it straight another story on
+
+12
+00:00:48,199 --> 00:00:53,950
+the welcome to the fall 2024 season of acquired the podcast about great
+
+13
+00:00:53,960 --> 00:00:58,189
+companies and the stories and playbooks behind them I'm Ben Gilbert I'm David
+
+14
+00:00:58,199 --> 00:01:02,910
+renthal and we are your host hosts listeners we have something very special
+
+15
+00:01:02,920 --> 00:01:07,270
+for you today our interview with Mark Zuckerberg from acquired live at Chase
+
+16
+00:01:07,280 --> 00:01:11,390
+Center W Mark is the iconic founder CEO
+
+17
+00:01:11,400 --> 00:01:15,710
+of our time and this conversation was just too good to hold on to any longer
+
+18
+00:01:15,720 --> 00:01:19,789
+so we are getting it out quickly before we release the full video of the entire
+
+19
+00:01:19,799 --> 00:01:24,149
+show which Speaking of the full show was
+
+20
+00:01:24,159 --> 00:01:28,950
+utterly amazing we had surprise appearances from Jensen hang Daniel e
+
+21
+00:01:28,960 --> 00:01:33,310
+Emily Chang and of course we had the one and only Mike Taylor the artist who
+
+22
+00:01:33,320 --> 00:01:36,149
+sings who got the truth performing live
+
+23
+00:01:36,159 --> 00:01:40,910
+it was incredible we've got basically a whole Film Production that's now
+
+24
+00:01:40,920 --> 00:01:44,830
+happening behind the scenes with another 90 minutes of content Beyond just this
+
+25
+00:01:44,840 --> 00:01:48,350
+Mark interview we should have that out in the next couple weeks so stay tuned
+
+26
+00:01:48,360 --> 00:01:53,069
+for that first though a huge thank you to our partners this season you know our
+
+27
+00:01:53,079 --> 00:01:58,270
+presenting partner JP Morgan payments and we are also pumped to have two more
+
+28
+00:01:58,280 --> 00:02:02,350
+great returning sponsors this season stat Sig the world's first product
+
+29
+00:02:02,360 --> 00:02:06,550
+acceleration platform that thousands of companies from open AI to series a
+
+30
+00:02:06,560 --> 00:02:10,790
+startups rely on to ship fast learn more and make smart decisions you can find
+
+31
+00:02:10,800 --> 00:02:16,110
+out more about them at stats.com acquired sounds a lot like meta and
+
+32
+00:02:16,120 --> 00:02:20,990
+cruso which is the world's best climate aligned AI cloud and data center
+
+33
+00:02:21,000 --> 00:02:25,670
+operator that is leading the industrial buildout of AI find out more about them
+
+34
+00:02:25,680 --> 00:02:31,430
+at cruso a/ acquired as always come to discuss this afterwards with us in the
+
+35
+00:02:31,440 --> 00:02:36,110
+slack acquired. fm/ slack and if you want to be notified when every new
+
+36
+00:02:36,120 --> 00:02:39,550
+episode drops sign up at acquired.
+
+37
+00:02:39,560 --> 00:02:42,430
+fmil all right one more thing before the
+
+38
+00:02:42,440 --> 00:02:46,949
+interview we need to say a huge huge
+
+39
+00:02:46,959 --> 00:02:50,990
+thank you to the entire JP Morgan payments team for securing the chase
+
+40
+00:02:51,000 --> 00:02:56,550
+Center for this for orchestrating the entire evening our partnership this year
+
+41
+00:02:56,560 --> 00:03:00,670
+has been absolutely incredible and gone I think Way Beyond what either of us
+
+42
+00:03:00,680 --> 00:03:04,190
+ever could have imagined yeah for those who don't know about JP Morgan payments
+
+43
+00:03:04,200 --> 00:03:08,430
+they Empower businesses to accept Money Hold money send money protect money from
+
+44
+00:03:08,440 --> 00:03:13,030
+fraud and gain unique insights from money flows to help your company grow
+
+45
+00:03:13,040 --> 00:03:16,149
+yep and the payments business specifically like most things at JP
+
+46
+00:03:16,159 --> 00:03:20,630
+Morgan is the largest and most trusted payments provider in the entire world
+
+47
+00:03:20,640 --> 00:03:26,309
+they move $1 trillion doar a day that's almost 25% of all US dollar payment
+
+48
+00:03:26,319 --> 00:03:30,350
+flows in the global economy pretty much every single company that we cover on
+
+49
+00:03:30,360 --> 00:03:34,990
+acquired works with JP Morgan payments in some way you can never outgrow them
+
+50
+00:03:35,000 --> 00:03:38,670
+they partner with startups and small companies like us like you would be been
+
+51
+00:03:38,680 --> 00:03:42,030
+all the way up to the largest Enterprises in the Fortune 500 yeah
+
+52
+00:03:42,040 --> 00:03:45,270
+we've got more to share about their new payments products and Technology this
+
+53
+00:03:45,280 --> 00:03:48,990
+season like the pay by face biometric payments that we saw live at Chase
+
+54
+00:03:49,000 --> 00:03:53,350
+Center yeah that was super cool yep so that you can learn which may be the
+
+55
+00:03:53,360 --> 00:03:57,309
+right fit to solve your payments challenges and grow your business the
+
+56
+00:03:57,319 --> 00:04:01,429
+other thing we got to say is like Ben and I really worked side by side all
+
+57
+00:04:01,439 --> 00:04:05,550
+year with their incredible team to make this evening happen and we really got to
+
+58
+00:04:05,560 --> 00:04:11,069
+know them Max Umar Dustin Hannah Vinnie Nick Amy Carly and so many others it's
+
+59
+00:04:11,079 --> 00:04:15,949
+like we were one team you guys rock yeah for the first time we actually got to
+
+60
+00:04:15,959 --> 00:04:19,349
+experience what it would be like if acquired was a large world-class
+
+61
+00:04:19,359 --> 00:04:23,510
+organization and not just you know our little team and uh what happened at
+
+62
+00:04:23,520 --> 00:04:27,270
+Chase Center is really the physical embodiment of that thank you guys for
+
+63
+00:04:27,280 --> 00:04:31,189
+being the best Partners we could ever imagine and a very special shout out to
+
+64
+00:04:31,199 --> 00:04:36,070
+Dustin Sedwick JP Morgan payments CMO who's a longtime listener of the show
+
+65
+00:04:36,080 --> 00:04:40,150
+and a good friend of ours and he's just been the driving force behind all of
+
+66
+00:04:40,160 --> 00:04:44,590
+this without him Chase Center wouldn't happened we're so grateful for our
+
+67
+00:04:44,600 --> 00:04:50,350
+incredible relationship with you and all of JP Morgan yep so please enjoy our
+
+68
+00:04:50,360 --> 00:04:55,189
+conversation with Mark Zuckerberg and to take us in the chairman and CEO of JP
+
+69
+00:04:55,199 --> 00:05:00,350
+Morgan Chase Jamie Diamond hello acquired listeners welcome to the chase
+
+70
+00:05:00,360 --> 00:05:04,950
+Center and to acquired live I'm Jamie Diamond chairman and CEO of JP Morgan
+
+71
+00:05:04,960 --> 00:05:08,629
+Chase and I'm happy to kick off the show tonight and welcome all of you to one of
+
+72
+00:05:08,639 --> 00:05:13,350
+my favorite Arenas it's been a great partnership all year between JP Morgan
+
+73
+00:05:13,360 --> 00:05:16,950
+payments and acquired storytelling and educating about some of the greatest
+
+74
+00:05:16,960 --> 00:05:21,710
+companies in the world for many of them just like many of you in the crowd we're
+
+75
+00:05:21,720 --> 00:05:25,390
+thrilled to call you friends and partners of the firm sorry I couldn't be
+
+76
+00:05:25,400 --> 00:05:30,150
+there in person tonight but I hope everyone enjoys the show Ben and David over
+
+77
+00:05:30,160 --> 00:05:34,790
+you mark he it's great to have you here
+
+78
+00:05:34,800 --> 00:05:39,150
+it's great to be here you know I was watching I was watching Jensen's video
+
+79
+00:05:39,160 --> 00:05:42,710
+correcting the record and I was thinking to myself we might need to book the next
+
+80
+00:05:42,720 --> 00:05:46,749
+one of these for all the things I'm going to have to apologize for I'm going to say
+
+81
+00:05:46,759 --> 00:05:52,469
+tonight n just kidding well uh I don't apologize
+
+82
+00:05:52,479 --> 00:05:56,350
+anymore we've noticed well okay wait wait here's the
+
+83
+00:05:56,360 --> 00:06:00,430
+question if you knew what you knew today what's up if you knew what you know
+
+84
+00:06:00,440 --> 00:06:06,150
+today would you have started Facebook oh god um I mean look I I think
+
+85
+00:06:06,160 --> 00:06:11,670
+coming out hot David I mean wait he started it literally I I think there's
+
+86
+00:06:11,680 --> 00:06:16,990
+something to Jensen's original sentiment which is that the entrepreneurial
+
+87
+00:06:17,000 --> 00:06:22,029
+journey is very challenging especially the early days when you're running a
+
+88
+00:06:22,039 --> 00:06:26,350
+startup and you know there's the sense that what you're doing could just die at
+
+89
+00:06:26,360 --> 00:06:31,629
+any moment and the volatility everything is just going to thrashed so much and
+
+90
+00:06:31,639 --> 00:06:35,950
+it's it's not you obviously you look back you have all these spond memories
+
+91
+00:06:35,960 --> 00:06:41,909
+but it was not the most fun part of the journey or you know the part of my life
+
+92
+00:06:41,919 --> 00:06:45,350
+that I like wish I could go back and relive so I mean I I do think that
+
+93
+00:06:45,360 --> 00:06:49,710
+there's something too what Jensen was saying that I thought was very honest
+
+94
+00:06:49,720 --> 00:06:55,189
+and that when I heard him say it the first time I was like yeah I get that
+
+95
+00:06:55,199 --> 00:06:59,070
+right it's like I think I I think there were like a lot of people for whom you
+
+96
+00:06:59,080 --> 00:07:04,909
+know if you knew how painful uh it would be along the way you
+
+97
+00:07:04,919 --> 00:07:07,909
+wouldn't get started but then you know I think that that's one of the things
+
+98
+00:07:07,919 --> 00:07:12,230
+that's good about human nature is you can underestimate how painful things are
+
+99
+00:07:12,240 --> 00:07:14,830
+going to be so that way you can go and do good
+
+100
+00:07:14,840 --> 00:07:19,670
+things well um on that topic we have a
+
+101
+00:07:19,680 --> 00:07:24,790
+lot to talk about yeah I think this is actually very appropriate first we have
+
+102
+00:07:24,800 --> 00:07:30,550
+to ask you about your shirt and what you're wearing yeah you know
+
+103
+00:07:30,560 --> 00:07:35,270
+I um I started
+
+104
+00:07:35,280 --> 00:07:38,830
+uh working with people to design some my
+
+105
+00:07:38,840 --> 00:07:43,950
+own clothes and um so I figure you know look we're going to design eyewear we're
+
+106
+00:07:43,960 --> 00:07:47,629
+going to design other stuff that people wear let's get let's get good at this
+
+107
+00:07:47,639 --> 00:07:51,070
+and um so so this one I actually I
+
+108
+00:07:51,080 --> 00:07:54,469
+worked with this great fashion designer Mike
+
+109
+00:07:54,479 --> 00:07:58,830
+Amir and um he's got a great story so I I wouldn't be surprised if you're
+
+110
+00:07:58,840 --> 00:08:01,790
+doing one of these with him one day um
+
+111
+00:08:01,800 --> 00:08:05,070
+and this one is so i' I've I've kind of
+
+112
+00:08:05,080 --> 00:08:10,869
+started working on this series of shirts with my some of my favorite
+
+113
+00:08:10,879 --> 00:08:13,550
+classical sayings on them so this one is
+
+114
+00:08:13,560 --> 00:08:18,749
+path Matos uh learning through
+
+115
+00:08:18,759 --> 00:08:22,710
+suffering it's a little family saying
+
+116
+00:08:22,720 --> 00:08:27,790
+and also escalus was uh was that your family
+
+117
+00:08:27,800 --> 00:08:32,870
+saying growing up or is that your family just my
+
+118
+00:08:32,880 --> 00:08:37,110
+sister uh well no let's let's pull that thread
+
+119
+00:08:37,120 --> 00:08:41,110
+uh no pun intended I promise uh what
+
+120
+00:08:41,120 --> 00:08:44,190
+does learning through suffering mean to
+
+121
+00:08:44,200 --> 00:08:48,030
+you um well I think you learn what
+
+122
+00:08:48,040 --> 00:08:51,910
+matters to you and what's important and kind of your place in the world through
+
+123
+00:08:51,920 --> 00:08:56,350
+repeatedly hitting your head against different challenges and I mean I think
+
+124
+00:08:56,360 --> 00:08:58,870
+that that is sort of that's the journey right I mean that's the the
+
+125
+00:08:58,880 --> 00:09:03,110
+entrepreneurial Journey it's also I think part of the beauty of building
+
+126
+00:09:03,120 --> 00:09:09,030
+things and um but this something that Jensen talks
+
+127
+00:09:09,040 --> 00:09:14,949
+a lot about too right it's like I I I feel like you you know when you go to start a
+
+128
+00:09:14,959 --> 00:09:19,150
+company you you everyone kind of writes down what they would like their values
+
+129
+00:09:19,160 --> 00:09:23,310
+to be but values are not what you write down on the wall it's like your lived
+
+130
+00:09:23,320 --> 00:09:28,870
+behaviors and you only really learn what you care about when you have to make
+
+131
+00:09:28,880 --> 00:09:34,790
+hard tra offs and face challenges so yeah you learn the most
+
+132
+00:09:34,800 --> 00:09:38,110
+important things through facing
+
+133
+00:09:38,120 --> 00:09:43,790
+challenges well um speaking of facing challenges we want to talk about a
+
+134
+00:09:43,800 --> 00:09:48,829
+number of those because I we counted by our count I think you have faced more
+
+135
+00:09:48,839 --> 00:09:53,590
+existential challenges than any meaningful company in history through
+
+136
+00:09:53,600 --> 00:09:59,550
+your first 20 years first though it's a dubious distinction we we will make
+
+137
+00:09:59,560 --> 00:10:04,910
+our case to you of why and enumerate them you're still um but first I kind I
+
+138
+00:10:04,920 --> 00:10:08,750
+kind of think my you know like that old Nike Michael Jordan ad where he's
+
+139
+00:10:08,760 --> 00:10:11,829
+talking about how he's failed over and over again and that's how he
+
+140
+00:10:11,839 --> 00:10:13,829
+succeeds that one really resonates with
+
+141
+00:10:13,839 --> 00:10:17,910
+me too so um what thanks to you guys I
+
+142
+00:10:17,920 --> 00:10:22,069
+got a pair of these this summer um and I
+
+143
+00:10:22,079 --> 00:10:27,670
+genuinely love them tell us the story of how these came to
+
+144
+00:10:27,680 --> 00:10:31,949
+be yeah so
+
+145
+00:10:31,959 --> 00:10:34,629
+thanks I'm I'm I'm excited about them
+
+146
+00:10:34,639 --> 00:10:39,470
+too so you know we at mea we've been
+
+147
+00:10:39,480 --> 00:10:42,829
+building social experiences for 20 years
+
+148
+00:10:42,839 --> 00:10:48,350
+now and originally it took the form of a website then mobile apps but the thing
+
+149
+00:10:48,360 --> 00:10:52,710
+is I I I never thought about us as a social media company right we're not a
+
+150
+00:10:52,720 --> 00:10:58,430
+social app company we are a a social connection company right I mean I I we
+
+151
+00:10:58,440 --> 00:11:03,750
+talk about what we're doing as building the future of human connection
+
+152
+00:11:03,760 --> 00:11:07,910
+and that's not only going to be constrained over time to what you can do
+
+153
+00:11:07,920 --> 00:11:12,389
+on a phone right on a small screen so when you think about you know we got
+
+154
+00:11:12,399 --> 00:11:17,190
+started okay we're like a handful of kids you know we weren't able we didn't
+
+155
+00:11:17,200 --> 00:11:20,629
+have the resources the time to go Define whatever the next Computing platform is
+
+156
+00:11:20,639 --> 00:11:24,949
+and also you know Facebook originally got started around the same time as you
+
+157
+00:11:24,959 --> 00:11:28,069
+know a bunch of the early smartphones and those platforms got started so we
+
+158
+00:11:28,079 --> 00:11:30,550
+didn't really get to play any role in developing that
+
+159
+00:11:30,560 --> 00:11:34,470
+platform and one of the big themes I
+
+160
+00:11:34,480 --> 00:11:39,069
+think for the next chapter of what we do is I I want
+
+161
+00:11:39,079 --> 00:11:44,310
+to be able to build what I what I think are sort of the ideal experiences not
+
+162
+00:11:44,320 --> 00:11:49,150
+just what you're allowed to build on some platform that someone else built
+
+163
+00:11:49,160 --> 00:11:52,750
+but like what is actually if you can think from first principles what is the
+
+164
+00:11:52,760 --> 00:11:57,389
+ideal social experience so I I think what you'd like to have is not a phone
+
+165
+00:11:57,399 --> 00:12:01,430
+that you look down at um that kind of takes your attention away from the
+
+166
+00:12:01,440 --> 00:12:05,870
+things and the people around you you know not just a small screen I think
+
+167
+00:12:05,880 --> 00:12:09,470
+what you ideally have is glasses
+
+168
+00:12:09,480 --> 00:12:15,030
+and through the glasses um there's one part of it where the glasses you can
+
+169
+00:12:15,040 --> 00:12:18,230
+they can see what you see and they can hear what you hear and in doing so they
+
+170
+00:12:18,240 --> 00:12:21,430
+can be kind of the perfect AI assistant for you because they have context on
+
+171
+00:12:21,440 --> 00:12:24,189
+what you're doing but then part of that
+
+172
+00:12:24,199 --> 00:12:30,069
+is also that the glasses can project images basically like Holograms out into
+
+173
+00:12:30,079 --> 00:12:35,430
+the world and that way your social experiences with other people aren't
+
+174
+00:12:35,440 --> 00:12:38,629
+constrained to these little interactions you can have on a phone screen you know
+
+175
+00:12:38,639 --> 00:12:44,389
+in the in the Noto distant future you can imagine um because you guys have
+
+176
+00:12:44,399 --> 00:12:47,949
+demoed some of the stuff that that that we've done a like a a version of this
+
+177
+00:12:47,959 --> 00:12:51,350
+where we're having a conversation like this but you know maybe like one of us
+
+178
+00:12:51,360 --> 00:12:54,629
+isn't even here they're just like a hologram and we have glasses and it
+
+179
+00:12:54,639 --> 00:12:58,790
+really there's the question of delivering a realistic sense of presence
+
+180
+00:12:58,800 --> 00:13:02,949
+there's something magical in the realm of building social experiences around
+
+181
+00:13:02,959 --> 00:13:08,030
+the feeling of human presence and like being there with another person and this
+
+182
+00:13:08,040 --> 00:13:12,230
+physical perception right where we're very physical beings right people like
+
+183
+00:13:12,240 --> 00:13:15,710
+to intellectualize everything but a lot of our experience is very physical and
+
+184
+00:13:15,720 --> 00:13:20,389
+this physical sense of presence that you with another person doing things in the
+
+185
+00:13:20,399 --> 00:13:23,790
+physical world is something that you're going to be able to do through
+
+186
+00:13:23,800 --> 00:13:29,110
+Holograms through glasses um without being taken away from you whatever else
+
+187
+00:13:29,120 --> 00:13:33,990
+you're doing just kind of have that mixed in with the rest of the world um
+
+188
+00:13:34,000 --> 00:13:39,870
+it's going to be I think the ultimate Digital social experience and I
+
+189
+00:13:39,880 --> 00:13:44,710
+think it's also going to be the ultimate incarnation of AI because you're going
+
+190
+00:13:44,720 --> 00:13:47,430
+to have conversations where it's like all right there's some people it's like
+
+191
+00:13:47,440 --> 00:13:50,910
+maybe like I'm physically here there's like a person you're like a hologram
+
+192
+00:13:50,920 --> 00:13:55,710
+there there's an AI that is kind of embod as someone is there and the
+
+193
+00:13:55,720 --> 00:13:58,710
+glasses will enable this so okay so how are we going after this building this
+
+194
+00:13:58,720 --> 00:14:00,430
+is like some some huge project
+
+195
+00:14:00,440 --> 00:14:05,150
+we've been working on it for 10 years um
+
+196
+00:14:05,160 --> 00:14:09,110
+and there are a lot of different challenges to solve to get there there's
+
+197
+00:14:09,120 --> 00:14:12,590
+like you have to build a novel display stack right it's not these aren't just
+
+198
+00:14:12,600 --> 00:14:17,310
+screens like the kind that are in phones there's this long lineage they they
+
+199
+00:14:17,320 --> 00:14:20,790
+they're connected to the screens that have been in TVs and monitors and things
+
+200
+00:14:20,800 --> 00:14:23,710
+for a long time there's been this massive optimization of the supply chain
+
+201
+00:14:23,720 --> 00:14:28,269
+there's like brand new display stacker on holographic displays that basically
+
+202
+00:14:28,279 --> 00:14:32,430
+need to get created and then they need to be put into glasses they need to be
+
+203
+00:14:32,440 --> 00:14:37,949
+miniaturized and you also in the glasses need to fit chips
+
+204
+00:14:37,959 --> 00:14:41,749
+microphones um you know speakers cameras
+
+205
+00:14:41,759 --> 00:14:47,310
+eye tracking to be able to understand what you're doing batteries to make it last all
+
+206
+00:14:47,320 --> 00:14:51,949
+day new novel RF protocols yeah it's like okay it's a pretty big
+
+207
+00:14:51,959 --> 00:14:56,829
+challenge so we're like all right let's go try to go for the big thing right and
+
+208
+00:14:56,839 --> 00:15:01,389
+we we've been working on that for a while and we're pretty close to being
+
+209
+00:15:01,399 --> 00:15:05,110
+able to show off um kind of the first prototype that we have of that and I'm
+
+210
+00:15:05,120 --> 00:15:08,949
+really excited about that at the same time we also came at it from this lens
+
+211
+00:15:08,959 --> 00:15:13,269
+of all right so that's like a lot of new technology that needs to get developed
+
+212
+00:15:13,279 --> 00:15:16,470
+um a lot to pack into a form factor because the glasses have to be
+
+213
+00:15:16,480 --> 00:15:21,189
+good-looking too so what if we just constrain ourselves to like we're going
+
+214
+00:15:21,199 --> 00:15:26,069
+to work with a great partner esor luoda they make Rayband they make a lot of the
+
+215
+00:15:26,079 --> 00:15:31,590
+iconic glasses let's see what we can fit into glasses today and make them as
+
+216
+00:15:31,600 --> 00:15:37,550
+useful as possible and you know I I actually I kind of thought when we were
+
+217
+00:15:37,560 --> 00:15:40,269
+getting started with those that it was
+
+218
+00:15:40,279 --> 00:15:46,269
+almost like a practice project for like for the the ultimate which let's be
+
+219
+00:15:46,279 --> 00:15:50,670
+clear that's what you thought Facebook was that's true that's true yeah I did
+
+220
+00:15:50,680 --> 00:15:53,269
+like for your real startup somay that's true yeah no this is let's go on the
+
+221
+00:15:53,279 --> 00:15:58,230
+tangent there for a second when when so started Facebook in school came out to
+
+222
+00:15:58,240 --> 00:16:02,670
+Silicon valy with Dustin and and a handful of people working on it at the
+
+223
+00:16:02,680 --> 00:16:06,710
+time and we did that because Silicon Valley is where all the startups came
+
+224
+00:16:06,720 --> 00:16:10,430
+from and I remember we got off the plane we were driving down 101 we're like wow
+
+225
+00:16:10,440 --> 00:16:15,550
+eBay Yahoo like this is amazing all these great companies one day we're
+
+226
+00:16:15,560 --> 00:16:19,430
+maybe we'll build a company like this and I'd already started Facebook and I
+
+227
+00:16:19,440 --> 00:16:22,590
+was like surely the project that we're working on now is not a company and
+
+228
+00:16:22,600 --> 00:16:26,629
+Facebook had like some scale at this point oh no no it was a great project I
+
+229
+00:16:26,639 --> 00:16:29,350
+just didn't have the ambition to turn it into a company at the time time that
+
+230
+00:16:29,360 --> 00:16:33,389
+just kind of happened um but anyway
+
+231
+00:16:33,399 --> 00:16:37,189
+um uh yeah I
+
+232
+00:16:37,199 --> 00:16:41,150
+mean a lot of hard work obviously but it's but I I just at the time I was
+
+233
+00:16:41,160 --> 00:16:45,269
+kind of like yeah no I I don't I don't think this is it um well that's your
+
+234
+00:16:45,279 --> 00:16:49,230
+answer of would you have started you actually didn't try to start Facebook I
+
+235
+00:16:49,240 --> 00:16:53,710
+didn't know um so yeah so I mean the the glasses though you know we thought that
+
+236
+00:16:53,720 --> 00:16:56,790
+this was like all right we we want to get working with esor luoda so we can
+
+237
+00:16:56,800 --> 00:17:00,470
+start building more and more advanced glasses and then you know they're really
+
+238
+00:17:00,480 --> 00:17:05,350
+good they look good and then AI like the massive transformation in
+
+239
+00:17:05,360 --> 00:17:09,829
+AI remember for listeners let's just be really clear you guys shipped this
+
+240
+00:17:09,839 --> 00:17:15,630
+product that I'm holding before llms or at least before
+
+241
+00:17:15,640 --> 00:17:20,470
+the public Consciousness was aware of you know the chat GPT moment and these
+
+242
+00:17:20,480 --> 00:17:25,069
+were not manufactured and shipped as an AI device that came later when they were
+
+243
+00:17:25,079 --> 00:17:30,710
+already in Market yeah a few years ago I would have predicted that AR Holograms
+
+244
+00:17:30,720 --> 00:17:36,390
+would have been available before kind of like full scale Ai and now I think it's
+
+245
+00:17:36,400 --> 00:17:39,630
+probably going to be the other order so now it's like all right great well this
+
+246
+00:17:39,640 --> 00:17:42,909
+is actually a great product because it's got It's got the cameras so it can see
+
+247
+00:17:42,919 --> 00:17:46,870
+what you see it's got the microphone it's got the speakers you can talk to it
+
+248
+00:17:46,880 --> 00:17:50,750
+I I remember calling Alex Himel the the guy who runs the product group running
+
+249
+00:17:50,760 --> 00:17:54,470
+it and I'm like hey you know I I think we should probably pivot this and make
+
+250
+00:17:54,480 --> 00:17:59,149
+it that um that meta AI is the primary feature of it and then like I remember I
+
+251
+00:17:59,159 --> 00:18:02,149
+came in the next week and they built a prototype of it on Tuesday and it was
+
+252
+00:18:02,159 --> 00:18:05,350
+like all right good yeah no this is good this is going to be a very successful
+
+253
+00:18:05,360 --> 00:18:09,630
+product he told us a much more high stakes version of that story he like so
+
+254
+00:18:09,640 --> 00:18:13,470
+I was I was on the highway with my kids and I get this call on a Saturday from
+
+255
+00:18:13,480 --> 00:18:18,990
+Mark and he's like those glasses could we put meta AI in them
+
+256
+00:18:19,000 --> 00:18:23,510
+running on device and like ship that soon so we can see if that's a good idea
+
+257
+00:18:23,520 --> 00:18:25,590
+or not yeah that's that tracks that's
+
+258
+00:18:25,600 --> 00:18:31,590
+what I just said
+
+259
+00:18:31,600 --> 00:18:32,110
+sounds
+
+260
+00:18:34,000 --> 00:18:37,070
+right okay
+
+261
+00:18:37,080 --> 00:18:42,669
+so thank you for opening up with a story the question that I would like to try to
+
+262
+00:18:42,679 --> 00:18:47,270
+answer tonight is why has meta worked as
+
+263
+00:18:47,280 --> 00:18:52,070
+spectacularly well as it has I mean one of the most valuable companies in the
+
+264
+00:18:52,080 --> 00:18:56,710
+world through multiple iterations multiple technology waves fighting off
+
+265
+00:18:56,720 --> 00:19:02,149
+you know maybe let's name all the waves in which people said oh Facebook and
+
+266
+00:19:02,159 --> 00:19:06,470
+meta are so screwed and yet that is not the way it
+
+267
+00:19:06,480 --> 00:19:08,830
+looks today uh
+
+268
+00:19:08,840 --> 00:19:14,710
+Myspace Twitter gen one yep um Instagram
+
+269
+00:19:14,720 --> 00:19:19,430
+Snapchat WhatsApp Tik Tock Apple app
+
+270
+00:19:19,440 --> 00:19:21,990
+track transparency put in its own whole
+
+271
+00:19:22,000 --> 00:19:26,230
+category um and now chat GPT that's nine
+
+272
+00:19:26,240 --> 00:19:29,990
+like there is a widely held public narrative every every single time
+
+273
+00:19:30,000 --> 00:19:34,950
+Snapchat discovers stories or there's something where people are like oh the
+
+274
+00:19:34,960 --> 00:19:39,430
+cool thing that Facebook the company did is just obsolete now and they're going
+
+275
+00:19:39,440 --> 00:19:43,590
+to go away you very much haven't gone away what do you think is the through
+
+276
+00:19:43,600 --> 00:19:48,390
+line of the DNA of the company that allows you to keep
+
+277
+00:19:48,400 --> 00:19:54,029
+winning um I think it's that we're a technology
+
+278
+00:19:54,039 --> 00:19:59,909
+company that is focused on human connection
+
+279
+00:19:59,919 --> 00:20:03,669
+not a specific type of app so like we
+
+280
+00:20:03,679 --> 00:20:08,470
+never thought about ourselves as a website or a social network or anything
+
+281
+00:20:08,480 --> 00:20:10,789
+like that for for me building this kind
+
+282
+00:20:10,799 --> 00:20:16,510
+of glasses to enable the future of people being able to feel present with
+
+283
+00:20:16,520 --> 00:20:21,430
+another person no matter where they actually physically are is the natural
+
+284
+00:20:21,440 --> 00:20:25,470
+continuation of the kind of apps that we build today but it depends on how you
+
+285
+00:20:25,480 --> 00:20:30,669
+define what you are and then you need to figure out well how do you build how do you give
+
+286
+00:20:30,679 --> 00:20:34,430
+yourself the competence to actually go do that and that's where I think being a
+
+287
+00:20:34,440 --> 00:20:38,510
+strong technology company comes in because you know a lot of companies I
+
+288
+00:20:38,520 --> 00:20:43,990
+think think about themselves too narrowly in terms of okay well we're this kind of one
+
+289
+00:20:44,000 --> 00:20:47,310
+thing and the reason why we can build
+
+290
+00:20:47,320 --> 00:20:52,909
+all these things is because we are have a really strong technology foundation
+
+291
+00:20:52,919 --> 00:20:58,149
+and some of that is just me and how I think about stuff and I I was an
+
+292
+00:20:58,159 --> 00:21:02,830
+engineer before I got started I mean I like mostly took like systems
+
+293
+00:21:02,840 --> 00:21:06,669
+engineering type classes when I was in college so you you talk about like
+
+294
+00:21:06,679 --> 00:21:10,110
+friend dur in Myspace and all the scaling challenges they had doing the
+
+295
+00:21:10,120 --> 00:21:13,269
+graph calculations of like all right do you know this person should you show
+
+296
+00:21:13,279 --> 00:21:16,750
+them their P yeah yeah actually can you take us back and like we want to ask you
+
+297
+00:21:16,760 --> 00:21:22,710
+the story of that time I mean um it seems quaint now Friendster Myspace but
+
+298
+00:21:22,720 --> 00:21:26,149
+you study computer science graph
+
+299
+00:21:26,159 --> 00:21:31,870
+networking social graphs that is a very difficult computation a combination
+
+300
+00:21:31,880 --> 00:21:36,669
+of of a a product question and a technology question I think you can
+
+301
+00:21:36,679 --> 00:21:40,630
+Define the product in a such a general way that the technology becomes
+
+302
+00:21:40,640 --> 00:21:45,549
+basically impossible to solve um so you want to have a smart product definition
+
+303
+00:21:45,559 --> 00:21:49,149
+but then you want to be competent and better than everyone else at the
+
+304
+00:21:49,159 --> 00:21:52,590
+technology and I I think that that's something that we've held ourselves to
+
+305
+00:21:52,600 --> 00:21:57,110
+and build a good organization around and it's it's one of the things that I
+
+306
+00:21:57,120 --> 00:22:01,669
+observe as soon as I came out to the valley that all these companies that
+
+307
+00:22:01,679 --> 00:22:06,390
+called themselves technology companies were not really set up that
+
+308
+00:22:06,400 --> 00:22:11,269
+way right it's like the companies I was talking about it's like they you know
+
+309
+00:22:11,279 --> 00:22:16,149
+they the CEO wasn't technical the board of directors had no one technical on it
+
+310
+00:22:16,159 --> 00:22:19,909
+they had like one dude on the management team who was the head of engineering who
+
+311
+00:22:19,919 --> 00:22:23,110
+was Technical and like everyone else wasn't it's like all right if that's
+
+312
+00:22:23,120 --> 00:22:28,029
+your team then you're not a technology company so I I think one of the things
+
+313
+00:22:28,039 --> 00:22:33,789
+that I've always always been pretty careful about is I I actually like want
+
+314
+00:22:33,799 --> 00:22:36,990
+like the a lot of the people on our on our management team it's like you know
+
+315
+00:22:37,000 --> 00:22:41,149
+split it's mostly people running um either these big product groups who come
+
+316
+00:22:41,159 --> 00:22:44,310
+up through different technical Pathways at the company and I think that there's
+
+317
+00:22:44,320 --> 00:22:46,789
+like a balance right it's like you don't want everyone to be an engineer because
+
+318
+00:22:46,799 --> 00:22:51,070
+there's other things that matter too but if you don't have enough of your kind of
+
+319
+00:22:51,080 --> 00:22:55,830
+share of the company as engineers then you're not a technology company and I
+
+320
+00:22:55,840 --> 00:23:01,710
+think that that also is important the board and and I think just like in terms
+
+321
+00:23:01,720 --> 00:23:05,269
+of how you weigh decisions and culturally things inside the company
+
+322
+00:23:05,279 --> 00:23:09,750
+matters a lot but but I think that that's one of the things that has been
+
+323
+00:23:09,760 --> 00:23:14,149
+really fundamental right is like we're able to kind of go from platform to
+
+324
+00:23:14,159 --> 00:23:17,909
+platform and do these different things because we've invested and cared about
+
+325
+00:23:17,919 --> 00:23:21,909
+the underlying technology the product experiences that we build on top of that
+
+326
+00:23:21,919 --> 00:23:26,149
+are an implementation and they matter and for that I think we also I think are
+
+327
+00:23:26,159 --> 00:23:28,110
+a pretty curious and learning focused
+
+328
+00:23:28,120 --> 00:23:33,510
+organiz ation um where you know I view
+
+329
+00:23:33,520 --> 00:23:38,909
+the product strategy less as any one specific thing
+
+330
+00:23:38,919 --> 00:23:42,510
+and more as how do we iterate and learn
+
+331
+00:23:42,520 --> 00:23:47,310
+as quickly as possible how to make each thing better for for the people we're
+
+332
+00:23:47,320 --> 00:23:51,630
+trying to serve right so if like I Define our strategies we can learn
+
+333
+00:23:51,640 --> 00:23:54,750
+faster than every other company we're going to win we're going to build a
+
+334
+00:23:54,760 --> 00:23:57,590
+better product than everyone else because we're going to get it out first
+
+335
+00:23:57,600 --> 00:24:01,750
+or early we're going to uh have a good feedback loop we're going to get get a
+
+336
+00:24:01,760 --> 00:24:04,470
+bunch of feedback we're going to learn what people like better than other
+
+337
+00:24:04,480 --> 00:24:08,110
+people and then over time by the time you get to you know whether it's version
+
+338
+00:24:08,120 --> 00:24:11,190
+three or four or five I mean they're not even discreet versions because we you
+
+339
+00:24:11,200 --> 00:24:17,190
+ship so frequently it's um you just uh you learn faster so I think that's
+
+340
+00:24:17,200 --> 00:24:22,870
+basically the formula be a technology company build good foundation like learn
+
+341
+00:24:22,880 --> 00:24:26,789
+from what what people are are kind of focused on in the world and and just
+
+342
+00:24:26,799 --> 00:24:30,630
+iterate as quickly as you can you one of my research calls to prep for this
+
+343
+00:24:30,640 --> 00:24:35,990
+someone uh uh described you as a master strategist which like it's we we all
+
+344
+00:24:36,000 --> 00:24:39,149
+sort of acknowledge that at this point but that the I mean except for like all
+
+345
+00:24:39,159 --> 00:24:42,269
+the stuff that I just thought was not going to be that important that ended up
+
+346
+00:24:42,279 --> 00:24:47,430
+actually being the most important it's but but that's the thing is part of it
+
+347
+00:24:47,440 --> 00:24:51,230
+is like okay you want to set up the game so that way you optimize you create your
+
+348
+00:24:51,240 --> 00:24:54,990
+luck this is what Jenson told us like the Apple's going to fall from the tree
+
+349
+00:24:55,000 --> 00:24:59,070
+in some direction and if you just set up the game
+
+350
+00:24:59,080 --> 00:25:04,950
+that you have a hand close enough to catch it the comment that someone made to me
+
+351
+00:25:04,960 --> 00:25:10,590
+was the reason Mark is such a good strategist is because he he plays the
+
+352
+00:25:10,600 --> 00:25:14,630
+company as if it's a turn-based strategy game and he just makes sure he gets more
+
+353
+00:25:14,640 --> 00:25:19,789
+turns than anybody else and he makes sure that he learns more from each turn
+
+354
+00:25:19,799 --> 00:25:21,909
+than the next player does do you feel
+
+355
+00:25:21,919 --> 00:25:26,070
+like that encapsulates like
+
+356
+00:25:26,080 --> 00:25:30,750
+Str but it does kind of feel like the way way that you make bets is like I uh
+
+357
+00:25:30,760 --> 00:25:34,269
+well if we have great engineering then that can kind of take care of the speed
+
+358
+00:25:34,279 --> 00:25:38,830
+part that's like you know many iterations or multiple at bats and then
+
+359
+00:25:38,840 --> 00:25:43,070
+the the well gr engineering and speed and iteration are actually two different
+
+360
+00:25:43,080 --> 00:25:47,149
+values they're not necessarily at odds but I think like there are a lot of
+
+361
+00:25:47,159 --> 00:25:51,630
+great engineering organizations that try to build things that are super high
+
+362
+00:25:51,640 --> 00:25:56,470
+quality and have good competence around that but I know there's there's a
+
+363
+00:25:56,480 --> 00:26:01,990
+certain personality that goes with kind of taking your stuff and putting it out
+
+364
+00:26:02,000 --> 00:26:07,029
+there before it's fully polished and look I'm not saying that our strategy or
+
+365
+00:26:07,039 --> 00:26:09,950
+approach on this is the only one that works I think in a lot of ways we're
+
+366
+00:26:09,960 --> 00:26:13,909
+like the opposite of apple and clearly their stuff has worked really well too
+
+367
+00:26:13,919 --> 00:26:16,669
+right but I mean they take this approach it's like we're going to take a like a
+
+368
+00:26:16,679 --> 00:26:22,590
+long time we're going to polish it we're going to put it out um and maybe for the
+
+369
+00:26:22,600 --> 00:26:25,389
+stuff that they're doing that works maybe that just fits with their culture
+
+370
+00:26:25,399 --> 00:26:31,310
+but for us I I think that there are a lot of conversations that we have internally
+
+371
+00:26:31,320 --> 00:26:37,149
+where you're almost at the line of being embarrassed about what you put out um
+
+372
+00:26:37,159 --> 00:26:40,430
+because you it's you know obviously not
+
+373
+00:26:40,440 --> 00:26:44,389
+in the sense that it's like you know
+
+374
+00:26:44,399 --> 00:26:48,510
+you want to you want to put stuff out early enough so you can get good
+
+375
+00:26:48,520 --> 00:26:52,470
+feedback you obviously want to test things that are reasonable hypotheses so
+
+376
+00:26:52,480 --> 00:26:56,149
+if it's like so ineffective then you're not testing a good hypothesis that
+
+377
+00:26:56,159 --> 00:27:00,830
+doesn't work but I I do think a lot of the conversations that we have are are
+
+378
+00:27:00,840 --> 00:27:04,269
+like okay well we can get this to be a lot better if we work on it for like
+
+379
+00:27:04,279 --> 00:27:08,669
+another couple of months or whatever and I I I do just think that like you
+
+380
+00:27:08,679 --> 00:27:13,269
+want to really have a culture that values shipping and and getting things
+
+381
+00:27:13,279 --> 00:27:18,590
+out and getting feedback um more than needing always to get great positive
+
+382
+00:27:18,600 --> 00:27:23,029
+accolades from people when you put stuff out because I think like if you want to
+
+383
+00:27:23,039 --> 00:27:27,750
+wait until you get praised all the time you're missing a bunch of the time when
+
+384
+00:27:27,760 --> 00:27:30,870
+you you could have learned a bunch of useful stuff and then Incorporated that
+
+385
+00:27:30,880 --> 00:27:34,070
+into the next version you were going to ship and it's just about making sure
+
+386
+00:27:34,080 --> 00:27:37,470
+that the what the thing that the company's known for or its brand can
+
+387
+00:27:37,480 --> 00:27:41,630
+withstand all the little damage that you do to it by shipping stuff that's not
+
+388
+00:27:41,640 --> 00:27:46,350
+quite ready well I I would like to hope that it's not damaging to the brand um
+
+389
+00:27:46,360 --> 00:27:51,310
+but um well but it uh innately it is like when you're like oh I feel bad
+
+390
+00:27:51,320 --> 00:27:55,029
+because I I shipped a product that wasn't good enough you're you're sort of
+
+391
+00:27:55,039 --> 00:27:57,750
+yeah no I I don't want to overstate it I mean we don't ship things that we think
+
+392
+00:27:57,760 --> 00:28:03,190
+are bad but we also don't take we want to make sure that we're shipping things
+
+393
+00:28:03,200 --> 00:28:07,070
+that that are kind of early enough that we can get good feedback to see what
+
+394
+00:28:07,080 --> 00:28:09,909
+they're going to be most used for like I think a lot of the AI stuff that we're
+
+395
+00:28:09,919 --> 00:28:14,870
+building now for example it actually you know it's it's pretty clear that AI is
+
+396
+00:28:14,880 --> 00:28:18,870
+going to be transformative for a lot of different things it is actually less
+
+397
+00:28:18,880 --> 00:28:22,350
+clear what are going to be the initial use cases for for a lot of these things
+
+398
+00:28:22,360 --> 00:28:26,029
+that that are that are super valuable and so okay part of it is like okay you
+
+399
+00:28:26,039 --> 00:28:29,909
+put something out you want to kind of feedback and and what people are
+
+400
+00:28:29,919 --> 00:28:34,070
+actually what what it's um you know where it's resonating now if if what you
+
+401
+00:28:34,080 --> 00:28:37,549
+put out is bad then you're not going to collect good data because people aren't
+
+402
+00:28:37,559 --> 00:28:41,750
+going to use it for anything because it sucks so but but I do think that you you
+
+403
+00:28:41,760 --> 00:28:45,350
+have hypotheses for what people might really want to use it for and they're
+
+404
+00:28:45,360 --> 00:28:48,549
+not all going to be right and you want to kind of go early enough on that as as
+
+405
+00:28:48,559 --> 00:28:50,630
+more yeah so I'm building to this
+
+406
+00:28:50,640 --> 00:28:56,070
+question of uh uh to you is product
+
+407
+00:28:56,080 --> 00:28:58,149
+creation
+
+408
+00:28:58,159 --> 00:29:02,149
+an act of invention or Discovery like is
+
+409
+00:29:02,159 --> 00:29:07,430
+David always inside that marble and you just need the very best tooling and
+
+410
+00:29:07,440 --> 00:29:12,070
+ability to get things in market and get feedback to discover the statue of David
+
+411
+00:29:12,080 --> 00:29:15,470
+or do you conceive of David in your head and I like I'm going to make this and
+
+412
+00:29:15,480 --> 00:29:19,389
+put it in the world does it have to be one or the other I mean I think it's a
+
+413
+00:29:19,399 --> 00:29:23,909
+combination I think you're basically taking some kind of
+
+414
+00:29:23,919 --> 00:29:28,870
+values either kind of like values that you have or value for something that you
+
+415
+00:29:28,880 --> 00:29:32,590
+believe should exist in the world and trying to build something that's aligned
+
+416
+00:29:32,600 --> 00:29:35,909
+with that while trying to match it up
+
+417
+00:29:35,919 --> 00:29:39,310
+with what is is going to resonate the
+
+418
+00:29:39,320 --> 00:29:44,909
+most with people right I think if you if you just do the latter then I think you
+
+419
+00:29:44,919 --> 00:29:49,110
+just don't have enough conviction to see through hard things and if you just do
+
+420
+00:29:49,120 --> 00:29:52,909
+the former then you probably don't get to product Market fit or optimize what
+
+421
+00:29:52,919 --> 00:29:58,029
+you do because you're not focused enough on your customers so um I think I think
+
+422
+00:29:58,039 --> 00:30:01,750
+both probably matter
+
+423
+00:30:01,760 --> 00:30:07,310
+yeah uh the I'm like as I pour through all these historical examples there's uh
+
+424
+00:30:07,320 --> 00:30:11,190
+like the market discovers some other participant in the Markus discovers the
+
+425
+00:30:11,200 --> 00:30:16,430
+stories format and suddenly the whole world is like oh my God that is the way
+
+426
+00:30:16,440 --> 00:30:19,389
+that we all that's the social interaction mechanism and that's like a
+
+427
+00:30:19,399 --> 00:30:23,669
+pretty pure Discovery where you have
+
+428
+00:30:23,679 --> 00:30:28,070
+products that have stories they perform very well uh that's been discovered but
+
+429
+00:30:28,080 --> 00:30:30,230
+there's other times it feels like everything you're trying to do in
+
+430
+00:30:30,240 --> 00:30:34,430
+reality Labs all you know 50 plus billion dollars that you've put into it
+
+431
+00:30:34,440 --> 00:30:37,990
+is like we're going to freaking will this thing into existence because I have
+
+432
+00:30:38,000 --> 00:30:42,070
+an idea of the way that I want the world to be I'm not really like asking for
+
+433
+00:30:42,080 --> 00:30:46,710
+that much feedback I'm putting it in the world well it's a combination I I mean I
+
+434
+00:30:46,720 --> 00:30:50,669
+think that there's there's certainly a lot of things that we've invented or
+
+435
+00:30:50,679 --> 00:30:53,990
+created for the first time I mean like in 2006 when we built the first version
+
+436
+00:30:54,000 --> 00:30:58,710
+of Newsfeed right the like before that social networks were basically profile
+
+437
+00:30:58,720 --> 00:31:00,990
+and then we're like hey like people actually kind of want to get the updates
+
+438
+00:31:01,000 --> 00:31:03,590
+and let's like show them that and if we rank them then we can you know there's
+
+439
+00:31:03,600 --> 00:31:06,549
+so many updates that this can help people parse through that quickly and
+
+440
+00:31:06,559 --> 00:31:11,669
+today it's like hard to imagine any social product without a feed so I think
+
+441
+00:31:11,679 --> 00:31:16,750
+that that's obviously there some of these things are sort of seminal I don't want to call it an
+
+442
+00:31:16,760 --> 00:31:21,470
+invention but like patterns that we that we basically established first and then
+
+443
+00:31:21,480 --> 00:31:27,029
+some of them are ones that other people did where we take pride in learning from
+
+444
+00:31:27,039 --> 00:31:31,950
+what is working in in in the in the world um you know you know we're not
+
+445
+00:31:31,960 --> 00:31:36,269
+embarrassed about learning from things that other people like discovered that
+
+446
+00:31:36,279 --> 00:31:41,430
+we're good first and and then we build the better version of it and
+
+447
+00:31:41,440 --> 00:31:47,350
+um I mean bam I think that that's you know no
+
+448
+00:31:47,360 --> 00:31:50,590
+one company is going to invent everything right I think if you don't
+
+449
+00:31:50,600 --> 00:31:55,470
+invent anything then it's hard to to kind of be a successful company but um
+
+450
+00:31:55,480 --> 00:31:58,509
+but I I do think that there's a mix of this there are more smart people outside
+
+451
+00:31:58,519 --> 00:32:01,590
+of your company than inside your company if you're not learning from what's going
+
+452
+00:32:01,600 --> 00:32:05,470
+on in the market then you're missing a lot of opportunities to get valuable
+
+453
+00:32:05,480 --> 00:32:08,909
+signal from from people in the community and customers about what they want you
+
+454
+00:32:08,919 --> 00:32:12,430
+to be doing which speaks to the thesis
+
+455
+00:32:12,440 --> 00:32:18,389
+of Facebook is a technology company um Meta Meta is a technology company uh
+
+456
+00:32:18,399 --> 00:32:24,029
+we'll get to that later um Ben and I have been uh having a
+
+457
+00:32:24,039 --> 00:32:28,509
+conversation I want to take this uh to open source um
+
+458
+00:32:28,519 --> 00:32:32,789
+and open source technology and its importance to you and Ben posited first
+
+459
+00:32:32,799 --> 00:32:36,350
+to me and then to many other people in our calls over the last couple weeks
+
+460
+00:32:36,360 --> 00:32:40,750
+that meta has been the
+
+461
+00:32:40,760 --> 00:32:46,549
+largest beneficiary of Open Source technology in the modern world and I'm
+
+462
+00:32:46,559 --> 00:32:52,509
+curious if you would agree with that and if you would comment on your relationship to open
+
+463
+00:32:52,519 --> 00:32:57,430
+source I think almost all of the major technology companies at this point are
+
+464
+00:32:57,440 --> 00:33:02,269
+primar using open source Stacks so yeah I mean I don't we wouldn't have been
+
+465
+00:33:02,279 --> 00:33:07,629
+able to get built without open source I think probably that's true for any new
+
+466
+00:33:07,639 --> 00:33:13,190
+company that's been created since like I don't know 19 the late 1990s or
+
+467
+00:33:13,200 --> 00:33:16,990
+something um for US Open Source has been
+
+468
+00:33:17,000 --> 00:33:22,350
+important and valuable um I mean you were the first big company built on the
+
+469
+00:33:22,360 --> 00:33:26,669
+lamp stack yeah yeah no and it's it's great makes it super easy to develop
+
+470
+00:33:26,679 --> 00:33:29,909
+stuff quickly and iterate quick but we've also had an interesting
+
+471
+00:33:29,919 --> 00:33:33,230
+relationship this with this because sequentially as a company we came after
+
+472
+00:33:33,240 --> 00:33:38,629
+Google so Google was the first of the great companies that built this
+
+473
+00:33:38,639 --> 00:33:41,509
+distributed computing infrastructure so they came first so they were like all
+
+474
+00:33:41,519 --> 00:33:44,990
+right let's keep this proprietary because it's a big Advantage for us and
+
+475
+00:33:45,000 --> 00:33:48,470
+then we're like all right we need that too but we built it and then we're like
+
+476
+00:33:48,480 --> 00:33:52,710
+okay not an advantage for us because Google already has that so uh we might
+
+477
+00:33:52,720 --> 00:33:57,470
+as well just make it open and by making it open then you basically get this
+
+478
+00:33:57,480 --> 00:34:00,430
+whole community of people building around it so you know it wasn't going to
+
+479
+00:34:00,440 --> 00:34:04,669
+help us compete with Google for any of the stuff that we were doing to have
+
+480
+00:34:04,679 --> 00:34:09,389
+that technology but what we were able to do with things like open compute were um
+
+481
+00:34:09,399 --> 00:34:13,069
+get it to become the industry standard so now you have like all these other you
+
+482
+00:34:13,079 --> 00:34:17,750
+know cloud service platforms that you know basically use open compute and
+
+483
+00:34:17,760 --> 00:34:21,230
+because of that the supply chain is standard around standardized around our
+
+484
+00:34:21,240 --> 00:34:25,869
+designs which means that it's like way more Supply way cheaper to produce we've
+
+485
+00:34:25,879 --> 00:34:28,990
+saved billions of dollars and the quality of the stuff that we get to use
+
+486
+00:34:29,000 --> 00:34:34,230
+goes up so all right that's like a win-win but I I think in order for this
+
+487
+00:34:34,240 --> 00:34:39,270
+to work we do a lot of Open Source stuff we do a lot of closed Source stuff I'm not
+
+488
+00:34:39,280 --> 00:34:43,869
+like a zealot on this um I think open source is is very valuable but I also
+
+489
+00:34:43,879 --> 00:34:46,909
+think it sort of makes sense for us because of our position in the market
+
+490
+00:34:46,919 --> 00:34:51,270
+and the same for AI I mean around L okay this is where we were going with this
+
+491
+00:34:51,280 --> 00:34:57,030
+yeah it's um you know s similar deal um you know we want to make sure that we
+
+492
+00:34:57,040 --> 00:35:02,790
+have access to a leading AI model right I think just like we want to build the
+
+493
+00:35:02,800 --> 00:35:07,230
+hardware so that we can build the best social experiences for the next 20 years
+
+494
+00:35:07,240 --> 00:35:11,310
+I don't think that you know for for us it's like we've just been we've been
+
+495
+00:35:11,320 --> 00:35:15,550
+through too much stuff with the other platforms to to fully depend on on
+
+496
+00:35:15,560 --> 00:35:18,430
+anyone else and we're a big enough company at this point that like we don't
+
+497
+00:35:18,440 --> 00:35:23,270
+have to right we can build our own core technology platforms whether that's
+
+498
+00:35:23,280 --> 00:35:28,510
+going to be ar glasses or mixed reality or AI so I think that's somewhat of an
+
+499
+00:35:28,520 --> 00:35:32,829
+imperative for us to to go do that but you know these things are not like
+
+500
+00:35:32,839 --> 00:35:36,069
+pieces of software that are monolithic they're ecosystems they get better when
+
+501
+00:35:36,079 --> 00:35:39,870
+other people use them so for us there's
+
+502
+00:35:39,880 --> 00:35:43,790
+a huge amount of good and it philosophically lines up with where we
+
+503
+00:35:43,800 --> 00:35:47,790
+are we're like I mean look I I I definitely you know firsthand have a lot
+
+504
+00:35:47,800 --> 00:35:51,390
+of experiences we are like trying to build stuff on mobile platforms the
+
+505
+00:35:51,400 --> 00:35:55,710
+platforms are just like nah you can't build that okay uh that's frustrating
+
+506
+00:35:55,720 --> 00:35:58,510
+can we take a real quick detour what's up I really want to ask you something we
+
+507
+00:35:58,520 --> 00:36:02,750
+can we can take a detour okay you took a detour we're going to take a detour um
+
+508
+00:36:02,760 --> 00:36:08,589
+help us with our research here uh the eve of the IPO okay this is a quite a
+
+509
+00:36:08,599 --> 00:36:12,950
+detour wait quite a detour really grabbing the wheel here is
+
+510
+00:36:12,960 --> 00:36:16,910
+this connected or did you just decide that it was your turn to
+
+511
+00:36:16,920 --> 00:36:21,069
+talk I'm sorry I was like really like wound
+
+512
+00:36:21,079 --> 00:36:26,910
+up a get back it's to get back to I think it's related I do I really
+
+513
+00:36:26,920 --> 00:36:29,790
+genuinely do
+
+514
+00:36:29,800 --> 00:36:33,589
+Facebook on mobile is HTML 5 uhhuh in
+
+515
+00:36:33,599 --> 00:36:37,870
+201 12 2012 yeah
+
+516
+00:36:37,880 --> 00:36:42,390
+I want to ask you what you were thinking going into the IPO with
+
+517
+00:36:42,400 --> 00:36:47,829
+Facebook on mobile being HTML 5 and what happened you IPO at a100 billion doll
+
+518
+00:36:47,839 --> 00:36:52,630
+market cap over the next three months you have a 50% draw down probably
+
+519
+00:36:52,640 --> 00:36:58,109
+because of that um but I I guess the related question to what we're talking
+
+520
+00:36:58,119 --> 00:37:01,870
+about now is how much is that informing
+
+521
+00:37:01,880 --> 00:37:06,710
+your approach here with as it was a pretty different different technical
+
+522
+00:37:06,720 --> 00:37:12,589
+issue so I mean our Legacy was building on web for websites and we were very
+
+523
+00:37:12,599 --> 00:37:16,510
+used to building one thing and being able to continuously deploy it and it
+
+524
+00:37:16,520 --> 00:37:19,990
+fits with our iteration style and all that so now all of a sudden this like
+
+525
+00:37:20,000 --> 00:37:24,550
+app model comes along and it's like we have to build like different ones for
+
+526
+00:37:24,560 --> 00:37:28,390
+each phone and like you have to go through approve approval to get it
+
+527
+00:37:28,400 --> 00:37:32,069
+shipped and we have to wait like weeks before it can ship it's like this sucks
+
+528
+00:37:32,079 --> 00:37:36,230
+so we're like all right we have an idea let's build this platform where we can
+
+529
+00:37:36,240 --> 00:37:40,710
+get a web-based platform so you basically build a native shell and you
+
+530
+00:37:40,720 --> 00:37:45,750
+build this web- based platform in it and we'll be able to just update our apps
+
+531
+00:37:45,760 --> 00:37:50,030
+every day and we'll ship One Thing Once and we'll update our apps across Android
+
+532
+00:37:50,040 --> 00:37:54,510
+and iPhone and blackberry and Windows mobile and all the stuff that existed at
+
+533
+00:37:54,520 --> 00:37:59,270
+the time because it it hadn't gotten Consolidated yet and um like that's
+
+534
+00:37:59,280 --> 00:38:04,150
+going to be that's we're like basically whatever downside we are going to have
+
+535
+00:38:04,160 --> 00:38:07,710
+from not having the most native thing we're going to make up forign velocity
+
+536
+00:38:07,720 --> 00:38:12,349
+and by having like way more of our energy focused on one platform well we
+
+537
+00:38:12,359 --> 00:38:17,309
+were wrong it turned out that you know having the native integration was
+
+538
+00:38:17,319 --> 00:38:22,750
+actually critical for having the interactions feel good
+
+539
+00:38:22,760 --> 00:38:26,349
+and and that so we basically went through this period where we had to go
+
+540
+00:38:26,359 --> 00:38:29,870
+rewrite our apps scratch and that
+
+541
+00:38:29,880 --> 00:38:35,390
+coincided with mobile growing dramatically and mobile we didn't have
+
+542
+00:38:35,400 --> 00:38:39,829
+any Revenue um because it may seem like it's pretty similar but there's a very
+
+543
+00:38:39,839 --> 00:38:43,790
+big difference on on desktop you basically have the app and you have the
+
+544
+00:38:43,800 --> 00:38:47,950
+column on the side that we could put ads and on mobile we needed to figure out
+
+545
+00:38:47,960 --> 00:38:53,309
+what does it mean to put ads into the experience like let's be clear the feed
+
+546
+00:38:53,319 --> 00:38:57,870
+ad had not been invented yet like the ad the team did yeah and it's and like
+
+547
+00:38:57,880 --> 00:39:01,550
+advertisers have like specific formats that they like working with and the idea
+
+548
+00:39:01,560 --> 00:39:03,710
+that we were just going to be like all right now your ad is going to look like
+
+549
+00:39:03,720 --> 00:39:09,270
+a feed story was a big challenge for advertisers and the idea that now for
+
+550
+00:39:09,280 --> 00:39:12,829
+people you were going to have this organic feed that was the most important
+
+551
+00:39:12,839 --> 00:39:16,030
+part of the product and now we're just going to start putting ads in it was a
+
+552
+00:39:16,040 --> 00:39:21,390
+challenge for for for the people who using the product so we needed to figure
+
+553
+00:39:21,400 --> 00:39:26,309
+that out and we need to get the apps to be better and we basically took I think
+
+554
+00:39:26,319 --> 00:39:29,150
+it must have been like a year or something we're just like look we're
+
+555
+00:39:29,160 --> 00:39:33,589
+going to pause feature development of the company because it's hard enough to do a
+
+556
+00:39:33,599 --> 00:39:36,710
+rewrite right it's if you you look at like the history of the tech industry
+
+557
+00:39:36,720 --> 00:39:40,950
+there all these examples like Netscape and you know these things that like they
+
+558
+00:39:40,960 --> 00:39:44,630
+tried to do a rewrite they needed to reestablish their technical platform and
+
+559
+00:39:44,640 --> 00:39:47,950
+they also tried to add features they basically just like never terminated so
+
+560
+00:39:47,960 --> 00:39:50,990
+that's a real risk right when you're like like completely changing your
+
+561
+00:39:51,000 --> 00:39:55,430
+underlying platform that there you're going to miss it um it's like all
+
+562
+00:39:55,440 --> 00:39:58,589
+right we got to minimize the chance that happens so we're not going to ship
+
+563
+00:39:58,599 --> 00:40:04,470
+any new features we're just going to rewrite it make it faster um but while
+
+564
+00:40:04,480 --> 00:40:09,069
+we're doing this like basically Mobile's growing so
+
+565
+00:40:09,079 --> 00:40:14,069
+the percent of our traffic that is monetizable is shrinking because web is
+
+566
+00:40:14,079 --> 00:40:17,630
+basically shrinking and and Mobile's and that's your only business model yeah and
+
+567
+00:40:17,640 --> 00:40:20,750
+I was like all right like and you're now recently you the thing is it was
+
+568
+00:40:20,760 --> 00:40:26,069
+actually pretty clear what we needed to do yeah I think strategically a lot of the time it's
+
+569
+00:40:26,079 --> 00:40:30,349
+um it's some much harder to know what to do when you're winning like when stuff
+
+570
+00:40:30,359 --> 00:40:34,589
+is going well it's like what is the next move to like go from winning to winning
+
+571
+00:40:34,599 --> 00:40:39,870
+more um but when you're losing it's usually pretty clear what you have to do
+
+572
+00:40:39,880 --> 00:40:43,670
+and and I think a lot of it is like is just do you have the pain tolerance
+
+573
+00:40:43,680 --> 00:40:49,109
+to go do it so a lot of this was like all right the team was like okay
+
+574
+00:40:49,119 --> 00:40:53,190
+um well we're going public and you know it's investors really aren't going to
+
+575
+00:40:53,200 --> 00:40:58,349
+like this if we are like not making money for a year and a half and it's
+
+576
+00:40:58,359 --> 00:41:03,309
+like well a year and a half is short in the grand scheme of things let's do this
+
+577
+00:41:03,319 --> 00:41:07,589
+and we did it and it was a painful year and a half and then we came out of that
+
+578
+00:41:07,599 --> 00:41:12,309
+and we were in great shape so I I I think like people inside the company had
+
+579
+00:41:12,319 --> 00:41:15,990
+felt a lot better sooner because it was pretty clear to people that we were
+
+580
+00:41:16,000 --> 00:41:20,390
+doing the right thing um and they they knew that we were executing it in a
+
+581
+00:41:20,400 --> 00:41:25,190
+responsible way um and and basically focused and we're doing the right thing
+
+582
+00:41:25,200 --> 00:41:30,190
+but I I think it's actually when you have something that's working well and
+
+583
+00:41:30,200 --> 00:41:34,670
+you're on one local Hill and you need to jump to another Hill that's the stuff
+
+584
+00:41:34,680 --> 00:41:39,589
+that's really culturally hard um but this one I think was it was it was not
+
+585
+00:41:39,599 --> 00:41:42,990
+fun there have been a period a series of periods throughout the company that were
+
+586
+00:41:43,000 --> 00:41:48,470
+not I don't know not not the not the most fun periods but um although that
+
+587
+00:41:48,480 --> 00:41:52,510
+one in retrospect is you know looks pretty good in retrospect it's like not
+
+588
+00:41:52,520 --> 00:41:56,230
+that bad it's like your market cap only got cut in half for a year and a half
+
+589
+00:41:56,240 --> 00:42:00,270
+like
+
+590
+00:42:00,280 --> 00:42:04,790
+great great yeah I'll take that um
+
+591
+00:42:04,800 --> 00:42:09,750
+anyway where were we well maybe can I so can I connect so so David asked hey can
+
+592
+00:42:09,760 --> 00:42:13,270
+you help us with with our research can I follow that thread that you just said
+
+593
+00:42:13,280 --> 00:42:19,270
+hey that that one wasn't so bad um there's been a lot of amazing things the
+
+594
+00:42:19,280 --> 00:42:22,710
+company has done there's also been like a lot of criticism if you were to be
+
+595
+00:42:22,720 --> 00:42:27,190
+self-critical of your own company of your own creation of all the criticisms
+
+596
+00:42:27,200 --> 00:42:30,270
+that have happened over the years which do you believe is the most legitimate
+
+597
+00:42:30,280 --> 00:42:36,030
+and why I mean there's so many things that we've messed up um that there are
+
+598
+00:42:36,040 --> 00:42:41,670
+many criticisms that are legitimate
+
+599
+00:42:41,680 --> 00:42:47,230
+um but if that was a year and a half mistake uh I think you know one of the
+
+600
+00:42:47,240 --> 00:42:51,030
+things I reflect on over the last like 10 years or so was you know the the
+
+601
+00:42:51,040 --> 00:42:54,510
+political environment just changed dramatically right it's like before 2016
+
+602
+00:42:54,520 --> 00:42:57,990
+there was like not a month that went by except for maybe this IPO period where
+
+603
+00:42:58,000 --> 00:43:02,990
+the sentiment about the company was anything but positive and then after
+
+604
+00:43:03,000 --> 00:43:06,549
+2016 after the election basically there was not a month for a while where the
+
+605
+00:43:06,559 --> 00:43:12,390
+sentiment about the company was positive and we I I think so much of this stuff
+
+606
+00:43:12,400 --> 00:43:18,230
+is correctly understanding your place in the world and in history and you know so
+
+607
+00:43:18,240 --> 00:43:24,109
+I think you know we talked about before how it's like I I think we understood that we are
+
+608
+00:43:24,119 --> 00:43:28,470
+a technology company and that you have to be a technology company to build this
+
+609
+00:43:28,480 --> 00:43:31,750
+kind of thing um I think we understood that we're not a social network company
+
+610
+00:43:31,760 --> 00:43:36,589
+we're a human connection company and that will take different forms that time
+
+611
+00:43:36,599 --> 00:43:42,030
+um the political environment I think I I didn't have much sophistication around
+
+612
+00:43:42,040 --> 00:43:46,390
+and I think I just fundamentally misdiagnose the problem so I I I I think
+
+613
+00:43:46,400 --> 00:43:50,069
+that there was this basic Challenge and there were a lot of things I don't want
+
+614
+00:43:50,079 --> 00:43:53,630
+to simplify this too much I there there were a lot of things that we did wrong
+
+615
+00:43:53,640 --> 00:43:56,190
+there some things that we did right but I think one of the things that I I look
+
+616
+00:43:56,200 --> 00:43:59,829
+back on and regret is
+
+617
+00:43:59,839 --> 00:44:03,349
+um I think we
+
+618
+00:44:03,359 --> 00:44:08,870
+accepted other people's view of some of the things that you know they were
+
+619
+00:44:08,880 --> 00:44:12,510
+asserting that we were doing wrong or were responsible for that I don't
+
+620
+00:44:12,520 --> 00:44:17,950
+actually think we were and now that's it's
+
+621
+00:44:17,960 --> 00:44:23,309
+um there were a lot of things we did mess up and we needed to fix but I I
+
+622
+00:44:23,319 --> 00:44:28,349
+think that there's this view where when you're
+
+623
+00:44:28,359 --> 00:44:31,910
+and someone says that there's an issue I think the right instinct is to like take
+
+624
+00:44:31,920 --> 00:44:36,750
+ownership for it right say like okay like maybe maybe it's not like maybe
+
+625
+00:44:36,760 --> 00:44:40,230
+it's not all our thing but we're going to fully own this problem we're going to
+
+626
+00:44:40,240 --> 00:44:43,670
+take responsibility for it we're going to fix it but when it's a political
+
+627
+00:44:43,680 --> 00:44:48,630
+problem I actually think a lot of the time sometimes there are people who are
+
+628
+00:44:48,640 --> 00:44:51,109
+operating in good faith who who are identifying a problem that want
+
+629
+00:44:51,119 --> 00:44:53,670
+something to be fixed and there are people who are just looking for someone
+
+630
+00:44:53,680 --> 00:44:58,549
+to blame and I I think to some degree if
+
+631
+00:44:58,559 --> 00:45:03,190
+you if if you take responsibility for things because you think it's a
+
+632
+00:45:03,200 --> 00:45:08,270
+corporate crisis not a political crisis um and your view is like okay I'm like
+
+633
+00:45:08,280 --> 00:45:11,670
+I'm going to take responsibility for all this stuff like people are basically
+
+634
+00:45:11,680 --> 00:45:14,790
+like like blaming social media in the tech industry for like all these
+
+635
+00:45:14,800 --> 00:45:18,030
+different things in society and if we're saying okay we're going to really like
+
+636
+00:45:18,040 --> 00:45:21,950
+do our part to go fixes like this stuff I know there were a bunch of people who
+
+637
+00:45:21,960 --> 00:45:24,870
+just took that and were like oh you're taking responsibility for that let me
+
+638
+00:45:24,880 --> 00:45:29,270
+like kick you for more stuff and honestly I think we should have been
+
+639
+00:45:29,280 --> 00:45:34,510
+firmer about and and clearer about which of the things we actually felt like we
+
+640
+00:45:34,520 --> 00:45:39,710
+had a part in and which ones we didn't and my guess is if the
+
+641
+00:45:39,720 --> 00:45:45,069
+IPO was a year and a half mistake I think that the political miscalculation
+
+642
+00:45:45,079 --> 00:45:47,589
+was a 20-year mistake and I so it
+
+643
+00:45:47,599 --> 00:45:53,589
+started in 2016 and I think that we have been working super hard to fix a lot of
+
+644
+00:45:53,599 --> 00:45:58,150
+issues and to figure out kind of what the right tone is for navigating what is
+
+645
+00:45:58,160 --> 00:46:02,790
+a very kind of fraught political Dynamic across both the country and multiplied
+
+646
+00:46:02,800 --> 00:46:06,190
+across all these places around the world and I think we've sort of found our
+
+647
+00:46:06,200 --> 00:46:10,349
+footing on and like like what what what the principles are like where we think
+
+648
+00:46:10,359 --> 00:46:15,349
+we need to improve stuff but where um you know where people make allegations
+
+649
+00:46:15,359 --> 00:46:18,670
+about the impact of the tech industry or our company which are just not founded
+
+650
+00:46:18,680 --> 00:46:24,230
+in any fact that I think we should push back on harder and I think it's going to
+
+651
+00:46:24,240 --> 00:46:28,910
+take another 10 years or so for us to kind of fully work through that cycle
+
+652
+00:46:28,920 --> 00:46:34,069
+before our brand and all of that is back to kind of the place that it maybe could
+
+653
+00:46:34,079 --> 00:46:38,670
+have been if I hadn't messed that up in the first place so but look in the grand
+
+654
+00:46:38,680 --> 00:46:43,950
+scheme of things 20 years isn't that bad either and we'll get through it um and
+
+655
+00:46:43,960 --> 00:46:49,750
+I think we'll come out stronger um but I do think that is one of the kind
+
+656
+00:46:49,760 --> 00:46:53,030
+of more interesting critiques that I think people get I we get critiques on
+
+657
+00:46:53,040 --> 00:46:55,309
+both sides on that there are people who don't think we've taken enough
+
+658
+00:46:55,319 --> 00:46:59,430
+responsibility but um but I I think certainly there's one line of critique
+
+659
+00:46:59,440 --> 00:47:03,270
+which is you know you you kind of bought into too much of the stuff that you
+
+660
+00:47:03,280 --> 00:47:08,230
+shouldn't have and um yeah I think it's going to take us a
+
+661
+00:47:08,240 --> 00:47:11,710
+long time to dig out of that do do you have a reasonable framework at this
+
+662
+00:47:11,720 --> 00:47:14,670
+point for like okay here's the stuff where I feel like we actually do want to
+
+663
+00:47:14,680 --> 00:47:18,470
+take responsibility for it and here's the stuff where we're like no that's not our
+
+664
+00:47:18,480 --> 00:47:22,109
+fault yeah I mean at this point I think a lot of the stuff has been
+
+665
+00:47:22,119 --> 00:47:27,430
+studied so I mean I don't want to go rehash all the different things but um
+
+666
+00:47:27,440 --> 00:47:31,030
+but I I think at this point there's been like years of academic research on a lot
+
+667
+00:47:31,040 --> 00:47:34,069
+of these things and you know part of the thing that's challenging is and one of
+
+668
+00:47:34,079 --> 00:47:36,670
+the things that we've learned is we actually should be trying to support
+
+669
+00:47:36,680 --> 00:47:39,270
+more academics and doing more of this research ahead of time because like when
+
+670
+00:47:39,280 --> 00:47:42,870
+you get to a point where you're being kind of accused of something you're not
+
+671
+00:47:42,880 --> 00:47:46,109
+super credible just standing up yourself and being like I don't think we did this
+
+672
+00:47:46,119 --> 00:47:51,109
+one um you know it's like so but what has worked over time is like you know
+
+673
+00:47:51,119 --> 00:47:55,790
+you do the research in advance and and you get kind of third party academics
+
+674
+00:47:55,800 --> 00:47:59,309
+respected folks who get get to debate all these different issues and then it's
+
+675
+00:47:59,319 --> 00:48:02,589
+like oh no actually like the evidence just does not show that social media is
+
+676
+00:48:02,599 --> 00:48:07,750
+correlated with this kind of harm at all so I I I think that like or or it's you
+
+677
+00:48:07,760 --> 00:48:11,510
+know so I think that that's um I think that that's it's it kind of cuts it cuts
+
+678
+00:48:11,520 --> 00:48:17,069
+both ways to me this brings up another topic we wanted to talk about with you
+
+679
+00:48:17,079 --> 00:48:22,630
+and you just you know you said that's 20 years isn't that long um I'm young
+
+680
+00:48:22,640 --> 00:48:26,270
+you're you're young uh we all are this is the advantage of being a College
+
+681
+00:48:26,280 --> 00:48:29,870
+Dropout yeah no it is when you start when you're 19 it's like hopefully we
+
+682
+00:48:29,880 --> 00:48:32,829
+have more than 20 years left and hopefully you have like Buffet duration
+
+683
+00:48:32,839 --> 00:48:36,270
+yeah I you know hopefully you set up the
+
+684
+00:48:36,280 --> 00:48:39,510
+company in a especially at the time
+
+685
+00:48:39,520 --> 00:48:42,510
+truly unique way uh where you can
+
+686
+00:48:42,520 --> 00:48:48,230
+operate the company and take that you know take that approach um do you mean
+
+687
+00:48:48,240 --> 00:48:52,030
+Super voting shares super voting shares is like you know the technical aspect
+
+688
+00:48:52,040 --> 00:48:54,950
+there I think there are a bunch of technical aspects to it that we're not
+
+689
+00:48:54,960 --> 00:48:59,829
+going to get into in this conversation but L you can take that perspective in a
+
+690
+00:48:59,839 --> 00:49:05,349
+way that if you are a CEO non-founder you know without a structure that you've
+
+691
+00:49:05,359 --> 00:49:09,910
+set up you just can't and I think you know in doing all the research for this
+
+692
+00:49:09,920 --> 00:49:14,470
+a thesis we've developed is that like that is just one of the core fundamental
+
+693
+00:49:14,480 --> 00:49:18,950
+advantages that meta has um so as you were setting up the company you know
+
+694
+00:49:18,960 --> 00:49:22,670
+when you were so young even when you went public you were so young like why
+
+695
+00:49:22,680 --> 00:49:27,750
+was that so important to you well
+
+696
+00:49:27,760 --> 00:49:32,430
+in 2006 Yahoo wanted to buy the company for a billion dollars and everyone on
+
+697
+00:49:32,440 --> 00:49:37,270
+our management team wanted to sell it and the board tried to fire me and
+
+698
+00:49:37,280 --> 00:49:40,710
+everyone and basically in the next year everyone else on the management team
+
+699
+00:49:40,720 --> 00:49:43,670
+left because they I hadn't done a good job communic I mean I don't want to
+
+700
+00:49:43,680 --> 00:49:46,630
+blame them I I like I hadn't done a good job communicating the long-term Vision
+
+701
+00:49:46,640 --> 00:49:49,710
+because I didn't I wasn't thinking about that at the time I like wasn't thinking
+
+702
+00:49:49,720 --> 00:49:52,990
+in terms of this as a company I was like this is a great project it's awesome
+
+703
+00:49:53,000 --> 00:49:55,990
+like a lot of people like what we're doing I think this will probably
+
+704
+00:49:56,000 --> 00:49:59,470
+continue for a while I think it's going to be pretty important in the world um
+
+705
+00:49:59,480 --> 00:50:03,109
+but I didn't I didn't like know how to think in terms of you know like
+
+706
+00:50:03,119 --> 00:50:06,549
+long-term Financial plans or
+
+707
+00:50:06,559 --> 00:50:11,230
+um Cas to them why it would be worth yeah yeah or or just like look we're
+
+708
+00:50:11,240 --> 00:50:13,789
+doing this for the long term we're not planning on selling the company so it's
+
+709
+00:50:13,799 --> 00:50:17,510
+like without having made that case it was understandable that basically Yahoo
+
+710
+00:50:17,520 --> 00:50:20,789
+comes around a lot of people it's like this is like all their startup dreams
+
+711
+00:50:20,799 --> 00:50:25,109
+come true you got to take this offer um because I I like I just wasn't in a
+
+712
+00:50:25,119 --> 00:50:29,549
+place where I had the sophistication to basically articulate a lot of the stuff
+
+713
+00:50:29,559 --> 00:50:35,030
+around where we were going longer term it probably wasn't super confidence
+
+714
+00:50:35,040 --> 00:50:38,230
+inspiring to them when I was like hey I think we should turn this down because
+
+715
+00:50:38,240 --> 00:50:42,270
+um we're going to do this so um so after
+
+716
+00:50:42,280 --> 00:50:46,510
+that I like all right well I don't want to get
+
+717
+00:50:46,520 --> 00:50:49,270
+fired from my own company for wanting to
+
+718
+00:50:49,280 --> 00:50:54,270
+build it so let's uh try to set up a governance structure that makes it
+
+719
+00:50:54,280 --> 00:50:57,190
+somewhat harder to do that um
+
+720
+00:50:57,200 --> 00:51:03,069
+so wow learning through
+
+721
+00:51:03,079 --> 00:51:08,630
+suffering wow and being very cash generative very early such that you had
+
+722
+00:51:08,640 --> 00:51:12,750
+a very real goinging concern on your hands and you just didn't didn't need to
+
+723
+00:51:12,760 --> 00:51:17,470
+cut off your arm and sell it to someone in order to yeah build your business
+
+724
+00:51:17,480 --> 00:51:22,030
+yeah like I I think this is a fundamentally misunderstood thing about
+
+725
+00:51:22,040 --> 00:51:24,710
+oh yeah Facebook the
+
+726
+00:51:24,720 --> 00:51:30,230
+startup it is the prototyp startup you are the ICONic startup
+
+727
+00:51:30,240 --> 00:51:34,190
+founder of this century and there's a lot of people that want to start a
+
+728
+00:51:34,200 --> 00:51:38,430
+startup for a lot of the Glamorous reasons of starting a startup
+
+729
+00:51:38,440 --> 00:51:44,309
+you hated being a startup and wanted to stop being a startup as fast as possible
+
+730
+00:51:44,319 --> 00:51:47,390
+and be a like going concern yeah I mean
+
+731
+00:51:47,400 --> 00:51:50,829
+I think we're having a lot more fun
+
+732
+00:51:50,839 --> 00:51:55,549
+now I get to work on all this stuff it's awesome what is your advice to all these
+
+733
+00:51:55,559 --> 00:52:00,309
+Founders who sort of ROM ize the idea of starting a company and kind of I
+
+734
+00:52:00,319 --> 00:52:03,750
+don't know obviously starting a compan is not bad right I mean I think that
+
+735
+00:52:03,760 --> 00:52:06,829
+there's different schools of thought on how to do it I think some people think
+
+736
+00:52:06,839 --> 00:52:11,549
+okay I want to go start a company so I'm going to like go dive into this idea and
+
+737
+00:52:11,559 --> 00:52:15,589
+I just think that that's a little bit dangerous because there's this issue
+
+738
+00:52:15,599 --> 00:52:19,030
+which is you have to be able to be nimble and pivot around until you can
+
+739
+00:52:19,040 --> 00:52:22,270
+like figure out what works right it's I mean part of the reason why I didn't
+
+740
+00:52:22,280 --> 00:52:25,390
+think Facebook was going to be the company early on was cuz when I was in
+
+741
+00:52:25,400 --> 00:52:29,109
+school I built like 12 different things right that I were just things that I
+
+742
+00:52:29,119 --> 00:52:32,630
+wanted to exist and it's like all right this is fun okay let's build another
+
+743
+00:52:32,640 --> 00:52:34,910
+thing it's like okay this one's fun people are still using that I'll like
+
+744
+00:52:34,920 --> 00:52:37,990
+help upkeep this one but I had like a bunch of other ideas for stuff I was
+
+745
+00:52:38,000 --> 00:52:41,150
+going to build too so I just like I didn't I didn't like know how to think
+
+746
+00:52:41,160 --> 00:52:46,390
+about what a company was going to be and it was so um I think there's
+
+747
+00:52:46,400 --> 00:52:51,270
+something about maintaining flexibility that's that's helpful um you know once
+
+748
+00:52:51,280 --> 00:52:54,829
+you hire a bunch of people you know it's a lot easier when you can just have
+
+749
+00:52:54,839 --> 00:52:59,030
+meetings in your own head about what direction you want to go in um and it's
+
+750
+00:52:59,040 --> 00:53:02,910
+like and there's a lot less pride and like people dug in when you're just like
+
+751
+00:53:02,920 --> 00:53:05,230
+okay I'm going to change direction it's like you know people haven't like
+
+752
+00:53:05,240 --> 00:53:09,109
+invested their ego in like no we were going in this direction and like now I
+
+753
+00:53:09,119 --> 00:53:13,150
+must be convinced it's like n just so I I do think that that's a thing where
+
+754
+00:53:13,160 --> 00:53:15,829
+you want to like keep things lean and and be able to do that and that's
+
+755
+00:53:15,839 --> 00:53:18,829
+one of the reasons why we tried to get the company back to being you know
+
+756
+00:53:18,839 --> 00:53:21,510
+whatever the leanest version of a large
+
+757
+00:53:21,520 --> 00:53:26,270
+company is that we can we can be but um but I do think that there's something to
+
+758
+00:53:26,280 --> 00:53:31,349
+that where it's like it's obviously it's not it's not super fun not having the
+
+759
+00:53:31,359 --> 00:53:34,270
+resources to do what you want to do but
+
+760
+00:53:34,280 --> 00:53:37,910
+I think it also is problematic to have
+
+761
+00:53:37,920 --> 00:53:43,270
+more people working on something than you should have for the stage that it's
+
+762
+00:53:43,280 --> 00:53:46,309
+at because then the people who are working on it don't have the agency to
+
+763
+00:53:46,319 --> 00:53:49,470
+actually like make the changes and do the things that they need to Which is
+
+764
+00:53:49,480 --> 00:53:52,950
+less fun and then you can attract the best people to go work on those things
+
+765
+00:53:52,960 --> 00:53:57,190
+because it's less fun and so I do think you got to you just have to dial it right
+
+766
+00:53:57,200 --> 00:54:00,030
+you're spending a gajillion dollars on reality
+
+767
+00:54:00,040 --> 00:54:04,990
+labs and it's a technical term it's not making that much money so I'm going to
+
+768
+00:54:05,000 --> 00:54:09,470
+play mark back to you of it's not appropriate to have all these
+
+769
+00:54:09,480 --> 00:54:12,750
+people and resources working on things for more than the stage warrants I'm
+
+770
+00:54:12,760 --> 00:54:16,069
+being a little factious here but I'm curious how you why you categorize it
+
+771
+00:54:16,079 --> 00:54:20,870
+differently I mean well I think some of the stuff by the time you're the scale
+
+772
+00:54:20,880 --> 00:54:25,109
+that we're at is also just about like what do you want to do over the next 10
+
+773
+00:54:25,119 --> 00:54:28,150
+to 20 years and what do you think are going to be important and you know we
+
+774
+00:54:28,160 --> 00:54:31,150
+were talking about like making your own luck and all that and how you know it's
+
+775
+00:54:31,160 --> 00:54:34,349
+like I think there are some broad Strokes that we can have a sense of
+
+776
+00:54:34,359 --> 00:54:38,109
+where things are going I'm pretty sure glasses and kind of like holographic
+
+777
+00:54:38,119 --> 00:54:43,270
+presence and AR is going to be a completely ubiquitous product right it's
+
+778
+00:54:43,280 --> 00:54:46,309
+just like everyone who had a phone before replaced it with a smartphone and
+
+779
+00:54:46,319 --> 00:54:49,870
+then a lot of more people got smartphones if all we get is all the
+
+780
+00:54:49,880 --> 00:54:52,910
+people in the world who already have glasses upgrading to glasses that have
+
+781
+00:54:52,920 --> 00:54:57,430
+ai in them then like this is already going to be one of the most successful
+
+782
+00:54:57,440 --> 00:55:00,430
+products in the history of the world so um and I think it's going to go a lot
+
+783
+00:55:00,440 --> 00:55:04,230
+further than that so another there's that there is the thing about
+
+784
+00:55:04,240 --> 00:55:08,870
+controlling our own destiny um it's strategically valuable you know we did
+
+785
+00:55:08,880 --> 00:55:12,630
+this calculation or estimate at some point where it's like how much money do
+
+786
+00:55:12,640 --> 00:55:18,390
+we lose from our CORE family of apps to the various like taxes that the
+
+787
+00:55:18,400 --> 00:55:22,870
+platforms have to like when they tell us we can't run the ad business the way
+
+788
+00:55:22,880 --> 00:55:25,910
+that we think we should be able to when they tell us we can't ship certain
+
+789
+00:55:25,920 --> 00:55:31,309
+products so that way like people use the things less or like them less and um I I
+
+790
+00:55:31,319 --> 00:55:35,430
+it's hard to exactly estimate it but I think we might be like twice as
+
+791
+00:55:35,440 --> 00:55:38,750
+profitable if we own the platform or something so I think from that
+
+792
+00:55:38,760 --> 00:55:43,470
+perspective that's worth a lot just from like a pure like dollars perspective
+
+793
+00:55:43,480 --> 00:55:47,510
+which is not primarily how I come at this stuff but even like now I've
+
+794
+00:55:47,520 --> 00:55:51,109
+learned a thing or two since the Yahoo days and now I at least am able to like
+
+795
+00:55:51,119 --> 00:55:54,430
+um I might not be able to convince the all the investors that we should be
+
+796
+00:55:54,440 --> 00:55:57,109
+investing to the extent that we are in reality lab if I didn't control the
+
+797
+00:55:57,119 --> 00:56:01,150
+company but at least I can sort of articulate a case for why I am confident
+
+798
+00:56:01,160 --> 00:56:06,589
+that it's going to be good over time but for me it's always been way more about
+
+799
+00:56:06,599 --> 00:56:11,670
+the product experience and what you can enable and
+
+800
+00:56:11,680 --> 00:56:17,190
+build and you know one of the shifts and this is sort of like a values shift
+
+801
+00:56:17,200 --> 00:56:19,670
+um over time is you know one of the
+
+802
+00:56:19,680 --> 00:56:23,870
+things that um one some of the early
+
+803
+00:56:23,880 --> 00:56:29,589
+Oculus guys used to say to me that 's a difference between building good things
+
+804
+00:56:29,599 --> 00:56:35,430
+and awesome things and and like good is good right
+
+805
+00:56:35,440 --> 00:56:39,789
+it's helpful it's useful it's things that people use on a day-to-day basis
+
+806
+00:56:39,799 --> 00:56:42,190
+because it adds something to their lives
+
+807
+00:56:42,200 --> 00:56:48,029
+but awesome is different awesome is uplifting and
+
+808
+00:56:48,039 --> 00:56:53,510
+inspiring and just like leads you to just be way
+
+809
+00:56:53,520 --> 00:56:58,190
+more optimistic about the future and and is is just like this uplifting thing
+
+810
+00:56:58,200 --> 00:57:02,670
+about humanity and so I I think a lot of what we've done with social media so far
+
+811
+00:57:02,680 --> 00:57:07,029
+is is very good right we've got we've built these
+
+812
+00:57:07,039 --> 00:57:09,349
+products more than three billion people
+
+813
+00:57:09,359 --> 00:57:13,630
+use them on a you know near daily basis
+
+814
+00:57:13,640 --> 00:57:19,549
+right it's like it's like 3.3 billion on a daily yeah yeah so yeah and so that's
+
+815
+00:57:19,559 --> 00:57:24,109
+and they use it because it is useful in their life right and in in all these
+
+816
+00:57:24,119 --> 00:57:29,150
+different ways I mean obviously people use it for different things but
+
+817
+00:57:29,160 --> 00:57:33,430
+it's useful and it helps people and it helps people stay connected helps people
+
+818
+00:57:33,440 --> 00:57:37,710
+build businesses it helps people form communities it's good there aren't that
+
+819
+00:57:37,720 --> 00:57:41,190
+many people on a day-to-day basis who get out of bed and are like yeah
+
+820
+00:57:41,200 --> 00:57:46,990
+social media like that's right I mean that's not like um
+
+821
+00:57:47,000 --> 00:57:51,349
+so I I kind of think for the next for my next stage right for the next stage of
+
+822
+00:57:51,359 --> 00:57:56,670
+the company the next like 15 years I want us to build more
+
+823
+00:57:56,680 --> 00:58:01,549
+things that are awesome in addition to things that are good and I think that
+
+824
+00:58:01,559 --> 00:58:04,710
+they both matter um
+
+825
+00:58:04,720 --> 00:58:09,270
+but to me this is like a little bit of a kind of the next stage of what I want
+
+826
+00:58:09,280 --> 00:58:13,990
+our company to stand for and be and so I
+
+827
+00:58:14,000 --> 00:58:18,309
+think a lot of the reality lab stuff that we're doing is going to be in that
+
+828
+00:58:18,319 --> 00:58:22,670
+bucket um a lot of the AI stuff that we're doing I think is going to be in
+
+829
+00:58:22,680 --> 00:58:24,910
+that bucket there are a bunch of things in the apps that are going to be in that
+
+830
+00:58:24,920 --> 00:58:29,349
+bucket too um um new apps too but
+
+831
+00:58:29,359 --> 00:58:32,510
+um but I don't know I think that there's just something that's like
+
+832
+00:58:32,520 --> 00:58:35,910
+fundamentally pretty good about that and that's maybe it's also just like where I
+
+833
+00:58:35,920 --> 00:58:40,549
+am in my life right I'm I'm like like to think I'm young I'm a little older right
+
+834
+00:58:40,559 --> 00:58:44,349
+but it's but it's like I I I do think that at this
+
+835
+00:58:44,359 --> 00:58:47,589
+point know it's not just a meta thing
+
+836
+00:58:47,599 --> 00:58:53,150
+also you know in my like personal life a lot of what I personally value is doing
+
+837
+00:58:53,160 --> 00:58:58,230
+things that are inspiring with people who I find inspiring all right and now so there's the
+
+838
+00:58:58,240 --> 00:59:02,870
+personal version of this it's like I get to work on you know interesting science
+
+839
+00:59:02,880 --> 00:59:08,670
+problems with like Priscilla and my wife and like and a bunch of awesome people
+
+840
+00:59:08,680 --> 00:59:13,349
+you know I get to you know design shirts with like some of the best fashion
+
+841
+00:59:13,359 --> 00:59:19,109
+designers in the world right it's like I um statues the sculpture of of my wife
+
+842
+00:59:19,119 --> 00:59:24,390
+bring back the Roman tradition of Designing sculptures of people you love
+
+843
+00:59:24,400 --> 00:59:29,589
+um I'm not at all being like no but I mean I think Daniel Aram
+
+844
+00:59:29,599 --> 00:59:32,750
+is like a really talented guy and I was like that's a person who I'd love to
+
+845
+00:59:32,760 --> 00:59:37,470
+work with on something let's go find a project you know building you I have one
+
+846
+00:59:37,480 --> 00:59:41,750
+of my side projects is you know we have this cattle ranch in Kawaii and I'm
+
+847
+00:59:41,760 --> 00:59:46,670
+trying to see if we can raise the highest quality beef in the world and
+
+848
+00:59:46,680 --> 00:59:52,670
+there's like all this stuff it's like starts with like it's it's awesome we got we got this
+
+849
+00:59:52,680 --> 00:59:57,069
+steer Chun he's like he's he's just the
+
+850
+00:59:57,079 --> 00:59:59,710
+man he's the man we're having a hard
+
+851
+00:59:59,720 --> 01:00:05,510
+time keeping him on the ranch because we every time we put him in a steel
+
+852
+01:00:05,520 --> 01:00:09,390
+enclosure and he sees a female cow he busts through the steel
+
+853
+01:00:09,400 --> 01:00:13,069
+enclosure but I feel like that's the kind of bull that you want to make the
+
+854
+01:00:13,079 --> 01:00:18,190
+highest quality beef in the
+
+855
+01:00:18,200 --> 01:00:22,750
+world and we're just working with you know trying to do really high quality
+
+856
+01:00:22,760 --> 01:00:25,710
+awesome things with awesome people that's like if if that's what I get to
+
+857
+01:00:25,720 --> 01:00:30,309
+do for the next 15 or 20 years then like
+
+858
+01:00:30,319 --> 01:00:35,390
+it's going to be a good 15 or 20 years was was there a moment like what changed
+
+859
+01:00:35,400 --> 01:00:39,430
+like when did this become your priority and why I can't it feels so radical that
+
+860
+01:00:39,440 --> 01:00:43,430
+it how could it have possibly been gradual or was this just like Mark all
+
+861
+01:00:43,440 --> 01:00:48,990
+the time and we just couldn't see the real Mark I don't know I I think that
+
+862
+01:00:49,000 --> 01:00:53,829
+there might have been something around the way the company shifted in operations around
+
+863
+01:00:53,839 --> 01:00:59,150
+Co I mean it's like the Co like all these tech companies went
+
+864
+01:00:59,160 --> 01:01:03,190
+remote temporarily and it was an interesting period to just
+
+865
+01:01:03,200 --> 01:01:07,829
+like get some more time like a step back I'm a pretty introverted person and I do
+
+866
+01:01:07,839 --> 01:01:13,109
+think it's I need to be careful where like I
+
+867
+01:01:13,119 --> 01:01:17,430
+get a lot of value and energy and ideas from being around other people but I
+
+868
+01:01:17,440 --> 01:01:23,390
+also need time with myself and with Co I kind of got that and I it was a time
+
+869
+01:01:23,400 --> 01:01:26,910
+of reflection um where I I was able to think about this stuff and we were
+
+870
+01:01:26,920 --> 01:01:32,069
+also going through this very difficult political time in the country
+
+871
+01:01:32,079 --> 01:01:35,109
+and and our company was at the center of a lot of those things I think that that
+
+872
+01:01:35,119 --> 01:01:38,069
+was a cause of a bunch of reflection and then I think that a bunch
+
+873
+01:01:38,079 --> 01:01:41,470
+of the things that we'd spun up earlier
+
+874
+01:01:41,480 --> 01:01:46,870
+but it's smaller scale right so the reality lab stuff that we started in
+
+875
+01:01:46,880 --> 01:01:51,990
+2014 really um the fair stuff around you
+
+876
+01:01:52,000 --> 01:01:56,190
+know fundamental AI research um that
+
+877
+01:01:56,200 --> 01:02:02,109
+yeah 2012 13 2012 2013 sometime around then these things they they kind of got
+
+878
+01:02:02,119 --> 01:02:06,710
+started and they were growing and it was it kind of reached this moment which is
+
+879
+01:02:06,720 --> 01:02:10,710
+like are we going to double down on this and do this or are we going to kind of
+
+880
+01:02:10,720 --> 01:02:15,789
+like do this as a hobby I was like no I think we should do this right I mean
+
+881
+01:02:15,799 --> 01:02:19,390
+this is I think this like this is going to be a really important part of what we
+
+882
+01:02:19,400 --> 01:02:22,390
+do and we had to make a really important set of decisions where we knew was going
+
+883
+01:02:22,400 --> 01:02:26,069
+to be really painful you know to
+
+884
+01:02:26,079 --> 01:02:30,309
+go double down on those things and build out the AI infrastructure that we needed
+
+885
+01:02:30,319 --> 01:02:34,109
+to and scale up some of the reality lab stuff and I knew that a lot of the
+
+886
+01:02:34,119 --> 01:02:38,990
+investors would hate it at least in the short term before it's clearly the right
+
+887
+01:02:39,000 --> 01:02:41,549
+thing to do
+
+888
+01:02:41,559 --> 01:02:46,789
+um the what I didn't know was that at the time I thought they were going to
+
+889
+01:02:46,799 --> 01:02:50,309
+not like it but I thought it was going to be okay because I didn't think there
+
+890
+01:02:50,319 --> 01:02:54,750
+was also going to be a recession at the same time um so that like really it's
+
+891
+01:02:54,760 --> 01:02:58,470
+like I mean look like like you learn who you are through challenges right it's
+
+892
+01:02:58,480 --> 01:03:02,230
+like we we had like a really you know it's like okay like losing half of your
+
+893
+01:03:02,240 --> 01:03:07,910
+market cap is is quaint compared to losing 80% of your market cap or
+
+894
+01:03:07,920 --> 01:03:12,589
+whatever it was right it's um you know so
+
+895
+01:03:12,599 --> 01:03:16,430
+um but so I mean these are all intentional decisions right it's like I
+
+896
+01:03:16,440 --> 01:03:21,230
+mean there are a lot of conversations that we had which are like should we go forward with this
+
+897
+01:03:21,240 --> 01:03:26,430
+and the answer that I came out with is yes I this is what I believe I think
+
+898
+01:03:26,440 --> 01:03:30,069
+this is going to be important for the world I think it's going to work over
+
+899
+01:03:30,079 --> 01:03:34,910
+time we're no stranger to going through painful periods in some ways it makes
+
+900
+01:03:34,920 --> 01:03:39,309
+the company better let's do
+
+901
+01:03:39,319 --> 01:03:45,349
+it
+
+902
+01:03:45,359 --> 01:03:48,549
+well we're we're start we're starting to
+
+903
+01:03:48,559 --> 01:03:54,549
+enter uh looking at the clock like conclusion lightning round territory
+
+904
+01:03:54,559 --> 01:03:59,150
+I've had one like lurking in the back of my head it makes sense to me that you
+
+905
+01:03:59,160 --> 01:04:03,109
+would Rebrand the company something that is not Facebook given how broad the
+
+906
+01:04:03,119 --> 01:04:07,670
+family of apps was that you've got let's imagine you were going to Rebrand it
+
+907
+01:04:07,680 --> 01:04:13,190
+today you've got AI going on you've got AR going on you've got VR going on
+
+908
+01:04:13,200 --> 01:04:17,990
+um would you pick the name meta if you were going to rename the company today I
+
+909
+01:04:18,000 --> 01:04:23,190
+like meta it's a good name you know Finding
+
+910
+01:04:23,200 --> 01:04:28,069
+good short names I this actually was a thing that we talked about for a while because it
+
+911
+01:04:28,079 --> 01:04:32,630
+was pretty clear that if Facebook is continuing to grow in importance in the
+
+912
+01:04:32,640 --> 01:04:35,789
+world which I think a lot of people don't appreciate and it's kind of
+
+913
+01:04:35,799 --> 01:04:39,630
+mindboggling at the scale that it's at but the the others I mean when you know
+
+914
+01:04:39,640 --> 01:04:42,150
+we went through a period where it's like we had Facebook and a handful of small
+
+915
+01:04:42,160 --> 01:04:46,789
+apps and now we have like you know four apps that have a billion people or more
+
+916
+01:04:46,799 --> 01:04:50,430
+using them you know hopefully in the next few years five with threads if that
+
+917
+01:04:50,440 --> 01:04:54,390
+continues scaling and
+
+918
+01:04:54,400 --> 01:04:58,190
+um this was was a conversation that we had a bunch where it's like does it make
+
+919
+01:04:58,200 --> 01:05:02,710
+sense for the name of the company to be one of the apps as the other apps as
+
+920
+01:05:02,720 --> 01:05:07,750
+it's really becoming a family of apps
+
+921
+01:05:07,760 --> 01:05:10,349
+and it was important to
+
+922
+01:05:10,359 --> 01:05:14,269
+me this was also coinciding with a lot
+
+923
+01:05:14,279 --> 01:05:18,190
+of a lot of the challenges that we were having right the political brand
+
+924
+01:05:18,200 --> 01:05:22,029
+challenges different things and a lot of people were proposing that from the
+
+925
+01:05:22,039 --> 01:05:26,150
+perspective of running away from the Facebook brand right there were like oh
+
+926
+01:05:26,160 --> 01:05:29,549
+well like is the does the Facebook brand have issues do we need a new brand and I
+
+927
+01:05:29,559 --> 01:05:33,990
+was like we don't run away from that right it's like like it might make sense
+
+928
+01:05:34,000 --> 01:05:38,630
+one day to not have Facebook be the lead brand for the company because we do so
+
+929
+01:05:38,640 --> 01:05:43,750
+many different things but I'm only going to do this when we come up with a brand
+
+930
+01:05:43,760 --> 01:05:46,630
+that is going to be a vocative of the future that we're trying to build
+
+931
+01:05:46,640 --> 01:05:49,870
+because we run towards something we don't run away from
+
+932
+01:05:49,880 --> 01:05:55,109
+things and when we got to meta then I was like all right we're here and it was
+
+933
+01:05:55,119 --> 01:05:58,750
+around the time time when we were doubling down on the investment and
+
+934
+01:05:58,760 --> 01:06:02,269
+where there was all the controversy and it's like look like if we're doing this
+
+935
+01:06:02,279 --> 01:06:06,430
+we're going to lean into this and we're going to do it so let's do it and if I
+
+936
+01:06:06,440 --> 01:06:12,190
+were to make the case to you I feel the core competency of
+
+937
+01:06:12,200 --> 01:06:17,910
+meta is you are able to discover products in the world you have great
+
+938
+01:06:17,920 --> 01:06:21,670
+ideas you work on them you discover interesting products and you mark are
+
+939
+01:06:21,680 --> 01:06:27,269
+not someone who wants to Define Yourself by anything you you want to have like
+
+940
+01:06:27,279 --> 01:06:31,230
+your hands on a bunch of great controls and maximize your degrees of freedom see
+
+941
+01:06:31,240 --> 01:06:34,309
+where the world's going and then have the best freaking spaceship possible to
+
+942
+01:06:34,319 --> 01:06:38,190
+go maneuver your way over there yeah it seems like I would pick a brand that
+
+943
+01:06:38,200 --> 01:06:43,430
+Almost Doesn't pigeon hole me into a specific future I might be looking for
+
+944
+01:06:43,440 --> 01:06:48,390
+something that's more like look I I want to maximize my
+
+945
+01:06:48,400 --> 01:06:50,670
+maneuverability
+
+946
+01:06:50,680 --> 01:06:56,470
+yeah I get it um but
+
+947
+01:06:56,480 --> 01:07:01,470
+I don't know that's just I we align around a vision and a mission
+
+948
+01:07:01,480 --> 01:07:04,430
+of what we're trying to do and we run towards it that's always been how we've
+
+949
+01:07:04,440 --> 01:07:08,269
+operated yeah and in many ways doing what I just suggested would kind of be
+
+950
+01:07:08,279 --> 01:07:11,589
+running it's like well we don't believe in it that much and you're like no yeah
+
+951
+01:07:11,599 --> 01:07:15,069
+no I I mean we're a company that like puts a flag down around what we're doing
+
+952
+01:07:15,079 --> 01:07:18,710
+and we're going to go do it it's like put a wall in front of us there's going
+
+953
+01:07:18,720 --> 01:07:24,190
+to be a mark- shaped hole in the
+
+954
+01:07:24,200 --> 01:07:29,710
+wall uh speaking of lightning rounds and Mark shaped holes
+
+955
+01:07:29,720 --> 01:07:35,589
+um you are accelerating what used to be your annual challenges I always I mean
+
+956
+01:07:35,599 --> 01:07:40,269
+when when we were all kids uh and we didn't know each other I mean I was so
+
+957
+01:07:40,279 --> 01:07:44,269
+inspired you would do your annual challenges you would post about them and
+
+958
+01:07:44,279 --> 01:07:49,349
+I was like wow that's like pretty damn cool and then we all get a little older
+
+959
+01:07:49,359 --> 01:07:55,029
+and we all have kids on the stage now and we all have companies on the stage
+
+960
+01:07:55,039 --> 01:08:00,470
+now and there's some large some small the demands on your time like it for me
+
+961
+01:08:00,480 --> 01:08:06,430
+especially I think lots of people that's like that space gets sucked and you have
+
+962
+01:08:06,440 --> 01:08:10,630
+expanded it
+
+963
+01:08:10,640 --> 01:08:14,430
+how what do you mean well you used to do annual challenges and I feel like you're
+
+964
+01:08:14,440 --> 01:08:18,990
+now doing weekly chall you're designing t-shirts you're making sculptures you're
+
+965
+01:08:19,000 --> 01:08:23,309
+I just like I'm trying to trying to do inspiring things I mean it's yeah I
+
+966
+01:08:23,319 --> 01:08:27,910
+don't know um
+
+967
+01:08:27,920 --> 01:08:33,189
+I'm also really competitive who's your competition for
+
+968
+01:08:33,199 --> 01:08:36,870
+this what do you mean oh I was just thinking about Pro about other things
+
+969
+01:08:36,880 --> 01:08:40,189
+that I'm doing I'm like what have I what have I started doing I like got into all
+
+970
+01:08:40,199 --> 01:08:45,030
+these like more extreme sports and fighting and stuff and like I don't know
+
+971
+01:08:45,040 --> 01:08:49,189
+I mean there's there's we Face a lot of competition and a lot of different
+
+972
+01:08:49,199 --> 01:08:53,470
+aspects of what we do um so I mean there's the social media competitors
+
+973
+01:08:53,480 --> 01:08:56,709
+there's the platform competitors I think apple is a bigger competitor Than People
+
+974
+01:08:56,719 --> 01:09:01,590
+realize they kind of think hey they're doing a different type of thing but I
+
+975
+01:09:01,600 --> 01:09:07,430
+don't know I think over the next 10 15 years I I think that kind of like battle
+
+976
+01:09:07,440 --> 01:09:12,709
+over ideological battle over what should the architecture be of the next set of
+
+977
+01:09:12,719 --> 01:09:16,990
+platforms are they going to be the closed integrated Apple model that Apple
+
+978
+01:09:17,000 --> 01:09:21,789
+has always done which again I mean like there's
+
+979
+01:09:21,799 --> 01:09:26,470
+multiple there are multiple good ways to build things right so I think if you
+
+980
+01:09:26,480 --> 01:09:30,470
+look at the different generations of computing
+
+981
+01:09:30,480 --> 01:09:33,829
+um PCS mobile they've all had sort of a
+
+982
+01:09:33,839 --> 01:09:37,430
+closed integrated version and an open
+
+983
+01:09:37,440 --> 01:09:41,749
+version and the thing that I think there's just a ton of recency bias
+
+984
+01:09:41,759 --> 01:09:47,470
+around is because iPhone basically W you know I know that there are more
+
+985
+01:09:47,480 --> 01:09:50,950
+Android phones out there but I mean but iPhone is sort of like the intellectual
+
+986
+01:09:50,960 --> 01:09:56,030
+leader and by far like has all the let's take it as a conce yeah um
+
+987
+01:09:56,040 --> 01:09:58,470
+I think that there's the recency bias and probably like almost everyone here
+
+988
+01:09:58,480 --> 01:10:03,110
+has an iPhone and right I think because of the recency bias there's sort of this
+
+989
+01:10:03,120 --> 01:10:07,270
+view that's like oh no this is just the superior way to do things but I I I
+
+990
+01:10:07,280 --> 01:10:11,149
+don't actually think that's a given right in the PC era windows with the
+
+991
+01:10:11,159 --> 01:10:15,390
+open ecosystem was the leader and part
+
+992
+01:10:15,400 --> 01:10:19,189
+of my goal for the next 10 15 years the
+
+993
+01:10:19,199 --> 01:10:23,270
+next generation of platforms is to build the next generation of open platforms
+
+994
+01:10:23,280 --> 01:10:27,550
+and have the open platforms win and I think that that's going to lead to
+
+995
+01:10:27,560 --> 01:10:33,270
+a much more vibrant tech industry now there are advantages of of doing a Clos
+
+996
+01:10:33,280 --> 01:10:37,390
+an integrated model I think Apple will have a place for sure I expect them to
+
+997
+01:10:37,400 --> 01:10:43,229
+be our primary competitor and I think it will not be just a product competition I think
+
+998
+01:10:43,239 --> 01:10:47,590
+it's like a in some ways very deeply values driven and ideological
+
+999
+01:10:47,600 --> 01:10:51,550
+competition around what the future of the tech industry should be and you know
+
+1000
+01:10:51,560 --> 01:10:57,229
+how open these platforms whether it's things like llama and AI ey or um the
+
+1001
+01:10:57,239 --> 01:11:01,189
+glasses or different things should be for developers like an individual
+
+1002
+01:11:01,199 --> 01:11:04,709
+someone getting started in their dorm room like me to not have to ask for
+
+1003
+01:11:04,719 --> 01:11:08,870
+permission to go build the next set of awesome
+
+1004
+01:11:08,880 --> 01:11:14,830
+things I've got a closing question here please thank
+
+1005
+01:11:14,840 --> 01:11:19,709
+you so so we have a lot of builders in the audience tonight a lot of
+
+1006
+01:11:19,719 --> 01:11:25,430
+Founders uh were in probably the most interesting technology environments
+
+1007
+01:11:25,440 --> 01:11:29,669
+since the early mobile days in terms of
+
+1008
+01:11:29,679 --> 01:11:33,630
+opportunity it's been 20 years you might have to go back a little bit but what
+
+1009
+01:11:33,640 --> 01:11:37,669
+advice do you have for Founders today on something that's different than trying
+
+1010
+01:11:37,679 --> 01:11:40,189
+to pattern match Mark Zuckerberg from
+
+1011
+01:11:40,199 --> 01:11:43,870
+2004 given we live in a different world
+
+1012
+01:11:43,880 --> 01:11:49,030
+today yeah I don't know I mean just do something that you care about
+
+1013
+01:11:49,040 --> 01:11:53,870
+and and I mean if you're trying to run our strategy try to learn as quickly as
+
+1014
+01:11:53,880 --> 01:11:58,390
+you can but but I mean if there's like I think part of what I'm trying to say
+
+1015
+01:11:58,400 --> 01:12:03,629
+is I think there are different ways to build stuff right it's like our way worked for
+
+1016
+01:12:03,639 --> 01:12:07,229
+me an art team you know it's different
+
+1017
+01:12:07,239 --> 01:12:11,510
+things have clearly worked for other
+
+1018
+01:12:11,520 --> 01:12:16,870
+companies I don't know one one day my daughter went to we went to took her to
+
+1019
+01:12:16,880 --> 01:12:22,149
+a Taylor Swift concert and she she was like you know Dad I kind
+
+1020
+01:12:22,159 --> 01:12:26,510
+of want to be like Taylor Swift when I grew up h yeah I was like you you but
+
+1021
+01:12:26,520 --> 01:12:30,070
+you can't that's not available to
+
+1022
+01:12:30,080 --> 01:12:34,430
+you I was like but and she and she thought about it and she's like all
+
+1023
+01:12:34,440 --> 01:12:40,430
+right when I grow up I want people to want to be like August Chan
+
+1024
+01:12:40,440 --> 01:12:44,950
+Zuckerberg and I was like hell yeah hell
+
+1025
+01:12:44,960 --> 01:12:48,350
+yeah so I I think that that's
+
+1026
+01:12:48,360 --> 01:12:52,790
+um yeah I don't know I think it's like look learn from other
+
+1027
+01:12:52,800 --> 01:12:56,709
+people's successes and failures but Do Your Own
+
+1028
+01:12:56,719 --> 01:13:01,310
+Thing love that love that well
+
+1029
+01:13:01,320 --> 01:13:04,030
+that is the perfect place to leave
+
+1030
+01:13:04,040 --> 01:13:09,070
+things um we made you something that you
+
+1031
+01:13:09,080 --> 01:13:14,189
+already have a very amazing well-designed shirt uh I hope you have
+
+1032
+01:13:14,199 --> 01:13:18,790
+room in your life for more than one I I do you know I used to only wear one type
+
+1033
+01:13:18,800 --> 01:13:22,790
+of shirt now I've moved
+
+1034
+01:13:22,800 --> 01:13:26,030
+on so David and I made you a cust one of
+
+1035
+01:13:26,040 --> 01:13:33,189
+one shirt that represents tonight thank
+
+1036
+01:13:33,199 --> 01:13:39,149
+you it is size Zuck so no one else can you know there's
+
+1037
+01:13:39,159 --> 01:13:43,030
+they can never be made again and we've got these coordinates on the back the
+
+1038
+01:13:43,040 --> 01:13:46,709
+first one GPS coordinates GPS coordinates the first one represents
+
+1039
+01:13:46,719 --> 01:13:51,030
+Kirkland house where you wrote the first line of code for Facebook and the second
+
+1040
+01:13:51,040 --> 01:13:54,669
+one is Chase Center awesome so thank you for joining us here tonight for joining
+
+1041
+01:13:54,679 --> 01:13:57,310
+us
+
+1042
+01:13:57,320 --> 01:14:01,030
+wow what a night absolutely crazy I mean
+
+1043
+01:14:01,040 --> 01:14:05,629
+Mark has done many interviews this year both with other podcasts and in in
+
+1044
+01:14:05,639 --> 01:14:09,750
+traditional press but that felt different if for no other reason than it
+
+1045
+01:14:09,760 --> 01:14:13,590
+happened live in front of a 6,000 person audience in an arena but I wasn't
+
+1046
+01:14:13,600 --> 01:14:19,189
+expecting it to feel that different yeah I mean it was I think the wildest
+
+1047
+01:14:19,199 --> 01:14:23,110
+experience of my life being up there I I don't even know what else
+
+1048
+01:14:23,120 --> 01:14:27,709
+could compare pretty insane well listeners as you may have noticed
+
+1049
+01:14:27,719 --> 01:14:33,189
+thanks to our sponsors this conversation was uninterrupted and we do want to
+
+1050
+01:14:33,199 --> 01:14:37,229
+reflect a little bit and share some of our thoughts and our you know how we're
+
+1051
+01:14:37,239 --> 01:14:40,709
+feeling looking back on this conversation with you but first we do
+
+1052
+01:14:40,719 --> 01:14:43,070
+want to share a word on stat Sig and
+
+1053
+01:14:43,080 --> 01:14:49,030
+cruso so stat Sig so Mark's most famous catchphrase is probably move fast and
+
+1054
+01:14:49,040 --> 01:14:52,950
+break things but like we talked about with him despite instilling this in
+
+1055
+01:14:52,960 --> 01:14:58,550
+Facebook's engineering culture Facebook doesn't actually break very often how
+
+1056
+01:14:58,560 --> 01:15:01,550
+certainly not anymore and really relative to its peers not even
+
+1057
+01:15:01,560 --> 01:15:06,430
+throughout its past y Facebook invested hundreds of thousands of engineering
+
+1058
+01:15:06,440 --> 01:15:11,550
+hours in a set of internal tools these tools let any engineer set up new
+
+1059
+01:15:11,560 --> 01:15:16,030
+metrics ship new features and measure performance in real time that means
+
+1060
+01:15:16,040 --> 01:15:21,030
+anyone could just ship a new feature but they always had metrics to use as guard
+
+1061
+01:15:21,040 --> 01:15:25,110
+rails and they could always roll back a feature if anything broke oh man there
+
+1062
+01:15:25,120 --> 01:15:29,430
+are legendary stories of Engineers shipping features like in their first
+
+1063
+01:15:29,440 --> 01:15:33,870
+week at boot camp as interns or new hires at Facebook and meta over the
+
+1064
+01:15:33,880 --> 01:15:38,470
+years and you might wish that you could do the same on your team and build
+
+1065
+01:15:38,480 --> 01:15:41,830
+products like they build products at Facebook ship fast make database
+
+1066
+01:15:41,840 --> 01:15:46,310
+decisions iterate rapidly but you need the right tools so you're stuck right
+
+1067
+01:15:46,320 --> 01:15:51,350
+well enter stat Sig stat Sig has built the world's first product acceleration
+
+1068
+01:15:51,360 --> 01:15:55,990
+platform combining tools like feature Flags product Analytics experimentation
+
+1069
+01:15:56,000 --> 01:15:59,910
+and observability all in one place helping you move faster and make smarter
+
+1070
+01:15:59,920 --> 01:16:05,070
+decisions even better stat Sig was literally founded by an xmeta team who
+
+1071
+01:16:05,080 --> 01:16:08,390
+wanted to help everyone build like the best and bring these same tools to the
+
+1072
+01:16:08,400 --> 01:16:12,350
+market today many of the world's leading tech companies rely on stats Sig
+
+1073
+01:16:12,360 --> 01:16:17,229
+including open AI Microsoft notion anthropic figma plus thousands of early
+
+1074
+01:16:17,239 --> 01:16:20,950
+stage startups David every time we work with stat Sig this list gets more and
+
+1075
+01:16:20,960 --> 01:16:26,070
+more impressive like now it is purely you know A-list companies it's awesome
+
+1076
+01:16:26,080 --> 01:16:29,390
+so if you're ready to accelerate your growth and democratize product building
+
+1077
+01:16:29,400 --> 01:16:33,430
+at your company go to stats.com Acquired and when you get in touch just tell them
+
+1078
+01:16:33,440 --> 01:16:38,510
+that Ben and David sent you thanks St and now for cruso cruso is a climate
+
+1079
+01:16:38,520 --> 01:16:42,470
+aligned Cloud platform built specifically for AI workloads and
+
+1080
+01:16:42,480 --> 01:16:46,709
+powered by Clean energy they build and operate GPU data centers powered by
+
+1081
+01:16:46,719 --> 01:16:51,229
+lowcost stranded energy that otherwise goes to waste or Worse gets emitted as
+
+1082
+01:16:51,239 --> 01:16:54,390
+greenhouse gases it's crazy when acquired first started working with
+
+1083
+01:16:54,400 --> 01:16:58,750
+cruso this was a cool idea now they're like one of the most important companies
+
+1084
+01:16:58,760 --> 01:17:02,629
+in the world with an AI Cloud that's superior to the hyperscalers and a whole
+
+1085
+01:17:02,639 --> 01:17:06,390
+bunch of the largest companies in the world trusting their AI infrastructure
+
+1086
+01:17:06,400 --> 01:17:10,870
+to them yeah it's easy to think about AI as like oh that's a bunch of phds at
+
+1087
+01:17:10,880 --> 01:17:14,470
+meta or open AI or anthropic or whatever you know tinkering with model weights in
+
+1088
+01:17:14,480 --> 01:17:19,229
+their office and hitting compute but there's this whole other industrial side
+
+1089
+01:17:19,239 --> 01:17:23,830
+of AI That's everything that happens after you press go on the model training
+
+1090
+01:17:23,840 --> 01:17:27,590
+and that's energy cooling construction all the physical infrastructure behind
+
+1091
+01:17:27,600 --> 01:17:32,149
+Ai and cruso is powering that by producing or repurposing huge amounts of
+
+1092
+01:17:32,159 --> 01:17:36,270
+power we are talking gigawatts in their development pipeline which is nuclear
+
+1093
+01:17:36,280 --> 01:17:41,669
+reactor amounts of power for less cost than other providers and with zero or in
+
+1094
+01:17:41,679 --> 01:17:45,310
+some cases actually negative emissions it's super important if you listen to
+
+1095
+01:17:45,320 --> 01:17:49,350
+Zuck and others talk about what the bottleneck to AI progress is it's
+
+1096
+01:17:49,360 --> 01:17:54,310
+actually not compute but energy and cruso is solving that problem it's just
+
+1097
+01:17:54,320 --> 01:17:57,790
+an awesome aome company we are super proud to work with them and to be
+
+1098
+01:17:57,800 --> 01:18:01,510
+investors in the company you can work with cruso either through their managed
+
+1099
+01:18:01,520 --> 01:18:05,470
+AI Cloud which is great for startups and Enterprises who want a complete end to
+
+1100
+01:18:05,480 --> 01:18:10,110
+end platform for AI or directly as a data center customer which several of
+
+1101
+01:18:10,120 --> 01:18:14,350
+the largest companies in the world are now doing so just going over to cruso
+
+1102
+01:18:14,360 --> 01:18:19,070
+doai acquired that's C
+
+1103
+01:18:19,080 --> 01:18:23,149
+o./ acquired or click the link in the show notes and tell them that Ben and
+
+1104
+01:18:23,159 --> 01:18:26,669
+David sent you okay so David Reflections
+
+1105
+01:18:26,679 --> 01:18:31,990
+on this conversation the biggest thing that I kept thinking going into the
+
+1106
+01:18:32,000 --> 01:18:35,750
+night as we're talking with Mark as we're talking with his team you know
+
+1107
+01:18:35,760 --> 01:18:39,149
+people kept saying we don't really do this Mark doesn't really do this and I
+
+1108
+01:18:39,159 --> 01:18:41,790
+kept thinking yeah he kind of does because he's done all these podcasts
+
+1109
+01:18:41,800 --> 01:18:45,510
+this year and he does Facebook meta connect like he's done big events before
+
+1110
+01:18:45,520 --> 01:18:49,669
+of course right and he does a good number of in-person press interviews too
+
+1111
+01:18:49,679 --> 01:18:52,870
+it's not like he doesn't talk to the traditional press even though that has
+
+1112
+01:18:52,880 --> 01:18:55,590
+kind of become a narrative it's not really true
+
+1113
+01:18:55,600 --> 01:19:00,030
+however Mark has not done an external several
+
+1114
+01:19:00,040 --> 01:19:03,510
+thousanders live thing like this this is
+
+1115
+01:19:03,520 --> 01:19:08,189
+a very unusual format and kind of an uncomfortable one even for you and I
+
+1116
+01:19:08,199 --> 01:19:11,910
+like we're so used to stopping starting being thoughtful in our answers and like
+
+1117
+01:19:11,920 --> 01:19:16,550
+this is a show you're performing there are no breaks there's no retakes yeah
+
+1118
+01:19:16,560 --> 01:19:21,070
+right but Mark and like all the meta exex really embraced it a bunch of the
+
+1119
+01:19:21,080 --> 01:19:25,189
+executive team came like they took off this whole day and actually some stuff
+
+1120
+01:19:25,199 --> 01:19:28,470
+we did the night before too a bunch of the board members were there a lot of
+
+1121
+01:19:28,480 --> 01:19:33,310
+people important to Mark were there his family came they made it an event right
+
+1122
+01:19:33,320 --> 01:19:36,270
+I thought this was a big deal for us I was kind of shocked to the degree that
+
+1123
+01:19:36,280 --> 01:19:40,990
+Mark also thought it was a big deal for him which is super cool totally agree
+
+1124
+01:19:41,000 --> 01:19:46,070
+that's one I was also surprised and delighted that he was willing to dive
+
+1125
+01:19:46,080 --> 01:19:51,470
+into history with us yes we totally did not expect that he's so like usually so
+
+1126
+01:19:51,480 --> 01:19:56,270
+maniacally focused on the future and in our conversations to prep with him
+
+1127
+01:19:56,280 --> 01:20:01,189
+before the event he was like I think of you guys as a History Podcast you know
+
+1128
+01:20:01,199 --> 01:20:04,070
+let's talk about the future I'm like okay okay but we want to grounded in
+
+1129
+01:20:04,080 --> 01:20:07,669
+history and he showed up and was totally ready to go back and I think that made
+
+1130
+01:20:07,679 --> 01:20:11,270
+the talking about the present and the future even better totally because you
+
+1131
+01:20:11,280 --> 01:20:14,430
+could create these through lines I mean as funny as your interjection on let's
+
+1132
+01:20:14,440 --> 01:20:18,750
+go back to the IPO moment was it opened up the door to have like these
+
+1133
+01:20:18,760 --> 01:20:21,149
+comparative moments to is what meta
+
+1134
+01:20:21,159 --> 01:20:26,110
+doing today is that similar to something you've done over and over should we be
+
+1135
+01:20:26,120 --> 01:20:29,750
+watching for a pattern here or are you very different today than you were
+
+1136
+01:20:29,760 --> 01:20:35,590
+historically the way that he was talking about that stuff on stage felt very
+
+1137
+01:20:35,600 --> 01:20:40,310
+authentic and uh I just haven't heard him speak in that way before at least
+
+1138
+01:20:40,320 --> 01:20:45,550
+publicly I think it was also a great way to let us all get a window into his
+
+1139
+01:20:45,560 --> 01:20:50,910
+psyche which kind of brings us to another point which is like he is still
+
+1140
+01:20:50,920 --> 01:20:54,709
+in it oh what other founders of
+
+1141
+01:20:54,719 --> 01:20:59,270
+companies like that I mean there's Jensen who else you know it's the two of
+
+1142
+01:20:59,280 --> 01:21:04,750
+them yeah I think the Casual Observer to meow might observe like you know Mark's
+
+1143
+01:21:04,760 --> 01:21:07,709
+been running it for 20 years and most of the time these Founders kind of like go
+
+1144
+01:21:07,719 --> 01:21:10,910
+and do something else they become executive chairman or they like stepped
+
+1145
+01:21:10,920 --> 01:21:16,110
+into a board roll or they own 4% of the companies there's some pattern there and
+
+1146
+01:21:16,120 --> 01:21:21,950
+for Mark I think it was plain as day on stage uh he is more in it than ever and
+
+1147
+01:21:21,960 --> 01:21:25,310
+I don't think he thinks he's like halfway through his journey like I don't
+
+1148
+01:21:25,320 --> 01:21:30,189
+think he's 20 years in at 40 I'll be done I don't get that sense either I
+
+1149
+01:21:30,199 --> 01:21:33,870
+think meta is his vehicle by which he
+
+1150
+01:21:33,880 --> 01:21:38,950
+wants to live his entire life and he wants to make things with this group of
+
+1151
+01:21:38,960 --> 01:21:43,990
+people that he wants to make period and that is kind of the product strategy I
+
+1152
+01:21:44,000 --> 01:21:49,470
+got chills when he said the 20-year mistake and then I got even more chills
+
+1153
+01:21:49,480 --> 01:21:53,189
+when he said but 20 years actually isn't that
+
+1154
+01:21:53,199 --> 01:21:58,510
+long yeah it's a pretty illustrative comment totally I was appreciative that
+
+1155
+01:21:58,520 --> 01:22:02,229
+he engaged with us on the be critical of the company cuz honestly I was asking
+
+1156
+01:22:02,239 --> 01:22:07,350
+that as research for when we inevitably do our meta episode I think he gave us a
+
+1157
+01:22:07,360 --> 01:22:11,510
+regret not a criticism but we were live on stage in front of 6,000 people and
+
+1158
+01:22:11,520 --> 01:22:16,430
+it's it's not really the right format for that yep totally that said obviously
+
+1159
+01:22:16,440 --> 01:22:19,950
+a very interesting answer I think related though back to the he's still in
+
+1160
+01:22:19,960 --> 01:22:24,149
+it in some sense reality Labs you could
+
+1161
+01:22:24,159 --> 01:22:29,870
+look at at like his blue origin 100% it's just within meta I'm glad you
+
+1162
+01:22:29,880 --> 01:22:34,790
+caught this too other big Tech CEO
+
+1163
+01:22:34,800 --> 01:22:39,070
+Founders have their moment running the company they take a board roll they go
+
+1164
+01:22:39,080 --> 01:22:42,990
+do another thing and oftentimes it's big and important for the world and capital
+
+1165
+01:22:43,000 --> 01:22:48,470
+intensive and Mark is doing that but inside meta with reality Labs I think
+
+1166
+01:22:48,480 --> 01:22:52,310
+it'll be super fascinating 20 to 50 years from it out to reflect back and
+
+1167
+01:22:52,320 --> 01:22:57,229
+say what were the unintended or perhaps intended outcomes of co-mingling
+
+1168
+01:22:57,239 --> 01:23:02,229
+multiple huge swings under one corporate umbrella versus having people who are
+
+1169
+01:23:02,239 --> 01:23:05,590
+either CEO of multiple companies concurrently or you know step down from
+
+1170
+01:23:05,600 --> 01:23:08,070
+one to run the other for Mark I kind of
+
+1171
+01:23:08,080 --> 01:23:12,310
+feel like again meta is his vehicle for
+
+1172
+01:23:12,320 --> 01:23:16,750
+executing the things that he thinks are awesome products and of course it's not
+
+1173
+01:23:16,760 --> 01:23:21,350
+just awesome products but like things that could let him have more control
+
+1174
+01:23:21,360 --> 01:23:26,070
+over his Universe he's clearly a guy who values use uh having a lot of
+
+1175
+01:23:26,080 --> 01:23:29,910
+degrees of freedom and and doesn't like being boxed in I loved your uh
+
+1176
+01:23:29,920 --> 01:23:34,990
+turn-based strategy game of get more turns learn more on each turn like oh
+
+1177
+01:23:35,000 --> 01:23:40,110
+man Starcraft Pro Player 101 there yes but it'll be interesting to see the the
+
+1178
+01:23:40,120 --> 01:23:44,669
+knock on effects of having reality labs in The Meta organization versus as a new
+
+1179
+01:23:44,679 --> 01:23:49,750
+Venture totally all of that brings me to you know frankly just my biggest
+
+1180
+01:23:49,760 --> 01:23:55,189
+overwhelming takeaway from the whole experience which is Ben you've developed
+
+1181
+01:23:55,199 --> 01:24:00,709
+a really great research interview question that you use on all the sources
+
+1182
+01:24:00,719 --> 01:24:05,350
+that we talk to now which is you ask what is the one thing that is most
+
+1183
+01:24:05,360 --> 01:24:11,310
+misunderstood about this company this organization Etc and everybody at meta
+
+1184
+01:24:11,320 --> 01:24:15,030
+for years always would say Mark and I
+
+1185
+01:24:15,040 --> 01:24:19,390
+never totally got it until this evening
+
+1186
+01:24:19,400 --> 01:24:24,990
+he's both a singular individual himself but it's not just that it's that
+
+1187
+01:24:25,000 --> 01:24:30,990
+a true superpower of the company is that it is architected from top to bottom
+
+1188
+01:24:31,000 --> 01:24:33,990
+legally financially
+
+1189
+01:24:34,000 --> 01:24:37,470
+organizationally culturally culturally
+
+1190
+01:24:37,480 --> 01:24:41,750
+to reflect and amplify his immense
+
+1191
+01:24:41,760 --> 01:24:45,030
+strength which I think is probably true
+
+1192
+01:24:45,040 --> 01:24:48,109
+of like apple Steve Jobs Bill Gates
+
+1193
+01:24:48,119 --> 01:24:52,550
+Microsoft Nvidia Jensen yes but we are
+
+1194
+01:24:52,560 --> 01:24:57,750
+right up close to the ways in which meta is a sort of an amplifier almost
+
+1195
+01:24:57,760 --> 01:25:03,550
+like it's a way for you to take the gain on Mark's output and turn it up you know
+
+1196
+01:25:03,560 --> 01:25:07,870
+10,000x yes and I think what was so striking about it to me versus you're
+
+1197
+01:25:07,880 --> 01:25:11,149
+absolutely right all those other companies it is generally accepted in
+
+1198
+01:25:11,159 --> 01:25:16,030
+the public narrative about Apple under Steve Jobs about Nvidia under Jensen
+
+1199
+01:25:16,040 --> 01:25:19,669
+that that is the case I don't think it is about meta and Mark I don't think
+
+1200
+01:25:19,679 --> 01:25:23,070
+people understand that I didn't understand that until this experience
+
+1201
+01:25:23,080 --> 01:25:26,870
+are you saying meta is still very much on Mark Zuckerberg
+
+1202
+01:25:26,880 --> 01:25:32,430
+production I'll see myself out well put there we go uh well
+
+1203
+01:25:32,440 --> 01:25:36,390
+listeners thank you so much for joining us on this journey come talk about it
+
+1204
+01:25:36,400 --> 01:25:41,950
+with us in the slack acquired. FMS slack would love to hear all of your thoughts
+
+1205
+01:25:41,960 --> 01:25:44,669
+as well join our email list acquired.
+
+1206
+01:25:44,679 --> 01:25:50,070
+fmil that will let you basically know every single time a new episode drops or
+
+1207
+01:25:50,080 --> 01:25:53,830
+when we are doing something like Chase Center again to be the first to know
+
+1208
+01:25:53,840 --> 01:25:57,669
+about that God if we ever do something like that again we've got a merch store
+
+1209
+01:25:57,679 --> 01:26:03,470
+check it out on acquired. FM we've got aq2 our second show where we are always
+
+1210
+01:26:03,480 --> 01:26:07,310
+interviewing earlier stage companies than meta but where we think there are
+
+1211
+01:26:07,320 --> 01:26:11,870
+great insightful conversations with Founders and CEOs and David I know
+
+1212
+01:26:11,880 --> 01:26:16,109
+you've got some thank yous one last thing final thank yous thank you to mark
+
+1213
+01:26:16,119 --> 01:26:19,550
+thank you to basically the entire meta executive team who helped with the
+
+1214
+01:26:19,560 --> 01:26:24,709
+evening thank you to Hermes for dressing us which was my favorite Easter of the
+
+1215
+01:26:24,719 --> 01:26:29,189
+night yes so fun thank you to Jamie Diamond JP Morgan Chase and JP Morgan
+
+1216
+01:26:29,199 --> 01:26:32,950
+payments for making it all possible it was truly a dream come true and that is
+
+1217
+01:26:32,960 --> 01:26:37,830
+because of our incredible partnership indeed it was well
+
+1218
+01:26:37,840 --> 01:26:42,750
+listeners we'll see you next time yes in a couple of weeks with the full show we
+
+1219
+01:26:42,760 --> 01:26:47,229
+were pumped to drop it we'll see you next time who got the
+
+1220
+01:26:47,239 --> 01:26:50,669
+truth is it you is it you is it you who
+
+1221
+01:26:50,679 --> 01:27:03,830
+got the truth now huh

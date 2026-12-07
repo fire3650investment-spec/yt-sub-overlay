@@ -1,0 +1,4943 @@
+1
+00:00:00,480 --> 00:00:06,190
+I will say David I would love to have nvidia's full production Team every
+
+2
+00:00:06,200 --> 00:00:10,230
+episode it was nice not having to worry about turning the cameras on and off and
+
+3
+00:00:10,240 --> 00:00:14,110
+making sure that nothing bad happened myself while we were recording this yeah
+
+4
+00:00:14,120 --> 00:00:19,310
+just the gear I mean the drives that came out of the camera all right uh RED
+
+5
+00:00:19,320 --> 00:00:23,830
+cameras for the home studio starting next episode yeah great all right let's
+
+6
+00:00:23,840 --> 00:00:29,790
+do it who got the truth is it you is it you is it you who
+
+7
+00:00:29,800 --> 00:00:35,470
+got got the truth now is it you is it you is it you sit it
+
+8
+00:00:35,480 --> 00:00:40,350
+down say it straight another story on the
+
+9
+00:00:40,360 --> 00:00:44,709
+way welcome to this episode of acquired the podcast about great technology
+
+10
+00:00:44,719 --> 00:00:48,790
+companies and the stories and playbooks behind them I'm Ben Gilbert I'm David
+
+11
+00:00:48,800 --> 00:00:53,709
+Rosenthal and we are your hosts listeners just so we don't bury the lead
+
+12
+00:00:53,719 --> 00:00:59,270
+this episode was insanely cool for David and I yeah after researching Nvidia for
+
+13
+00:00:59,280 --> 00:01:04,030
+something like 500 hours over the last 2 years we flew down to Nvidia
+
+14
+00:01:04,040 --> 00:01:08,429
+headquarters to sit down with Jensen himself and Jensen of course is the
+
+15
+00:01:08,439 --> 00:01:13,749
+founder and CEO of Nvidia the company powering this whole AI explosion at the
+
+16
+00:01:13,759 --> 00:01:17,870
+time of recording Nvidia is worth $1.1
+
+17
+00:01:17,880 --> 00:01:23,590
+trillion and is the sixth most valuable company in the entire world and right
+
+18
+00:01:23,600 --> 00:01:29,550
+now is a crucible moment for the company expectations are set High I mean Skyhigh
+
+19
+00:01:29,560 --> 00:01:33,550
+they have about the most impressive strategic position and Lead against
+
+20
+00:01:33,560 --> 00:01:37,910
+their competitors of any company that we've ever studied but here's the
+
+21
+00:01:37,920 --> 00:01:43,069
+question that everyone is wondering will nvidia's insane Prosperity continue for
+
+22
+00:01:43,079 --> 00:01:47,950
+years to come is AI going to be the next trillion dollar technology wave how sure
+
+23
+00:01:47,960 --> 00:01:52,950
+are we of that and if so can Nvidia actually maintain their ridiculous
+
+24
+00:01:52,960 --> 00:01:57,749
+dominance as this Market comes to take shape so Jensen takes us down memory
+
+25
+00:01:57,759 --> 00:02:02,469
+lane with stories of how they went from grass eics to the data center to AI how
+
+26
+00:02:02,479 --> 00:02:06,830
+they survived multiple near-death experiences he also has plenty of advice
+
+27
+00:02:06,840 --> 00:02:11,309
+for Founders and he shared an emotional side to the founder journey toward the
+
+28
+00:02:11,319 --> 00:02:13,910
+end of the episode yeah I got new
+
+29
+00:02:13,920 --> 00:02:19,670
+perspective on the company and on him as a founder and a leader just from doing
+
+30
+00:02:19,680 --> 00:02:23,790
+this despite you know we thought we knew everything before we came in advance and
+
+31
+00:02:23,800 --> 00:02:29,190
+uh it turned out we didn't turns out the protagonist actually knows more yes all
+
+32
+00:02:29,200 --> 00:02:32,550
+right well listeners join the slack there is incredible discussion of
+
+33
+00:02:32,560 --> 00:02:36,350
+everything about this company AI the whole ecosystem and a bunch of other
+
+34
+00:02:36,360 --> 00:02:39,790
+episodes that we've done recently going on in there right now so that is
+
+35
+00:02:39,800 --> 00:02:45,390
+acquired. FMS slack we would love to see you and without further Ado this show is
+
+36
+00:02:45,400 --> 00:02:48,390
+not investment advice David and I may have investments in the companies we
+
+37
+00:02:48,400 --> 00:02:52,390
+discuss and this show is for informational and entertainment purposes
+
+38
+00:02:52,400 --> 00:02:58,309
+only on to Jensen so Jensen this is acquired so we want to start with story
+
+39
+00:02:58,319 --> 00:03:02,070
+time so we want to wind the clock all the way back to I believe it was
+
+40
+00:03:02,080 --> 00:03:04,630
+1997 you're getting ready to ship the
+
+41
+00:03:04,640 --> 00:03:08,949
+Reva 128 which is one of the largest
+
+42
+00:03:08,959 --> 00:03:13,830
+Graphics chips ever created in the history of computing it is the first
+
+43
+00:03:13,840 --> 00:03:17,229
+fully 3D accelerated Graphics pipeline
+
+44
+00:03:17,239 --> 00:03:20,869
+for a computer yeah and you guys have
+
+45
+00:03:20,879 --> 00:03:24,070
+about months of cash left and so you
+
+46
+00:03:24,080 --> 00:03:27,509
+decide to do the entire testing in
+
+47
+00:03:27,519 --> 00:03:32,910
+simulation rather than ever receiving a physical prototype you commission the
+
+48
+00:03:32,920 --> 00:03:36,390
+production run sight on scene with the rest of the company's money so you're
+
+49
+00:03:36,400 --> 00:03:41,710
+betting it all right here on the revo 128 yeah it comes back and of the 32
+
+50
+00:03:41,720 --> 00:03:44,429
+DirectX blend modes it supports eight of
+
+51
+00:03:44,439 --> 00:03:49,949
+them and you have to convince the market to buy it and you got to convince
+
+52
+00:03:49,959 --> 00:03:55,069
+developers not to use anything but those eight blend modes walk us through what
+
+53
+00:03:55,079 --> 00:04:01,030
+that the other 24 weren't that important okay so wait wait first question
+
+54
+00:04:01,040 --> 00:04:06,550
+was that the plan all along like when did you realize that I realized I
+
+55
+00:04:06,560 --> 00:04:10,190
+didn't learn about it until it was too late we should have implemented all 32
+
+56
+00:04:10,200 --> 00:04:14,589
+yeah but but we buil we built and so we had to make the best of it that was
+
+57
+00:04:14,599 --> 00:04:18,590
+really an extraordinary time remember Revo 120 was
+
+58
+00:04:18,600 --> 00:04:22,710
+mv3 mv1 and mv2 were based on forward
+
+59
+00:04:22,720 --> 00:04:28,550
+texture mapping no triangles but curves and it tesselated the curves and because
+
+60
+00:04:28,560 --> 00:04:34,430
+we were rendering higher level objects we essentially avoided using Z buffers
+
+61
+00:04:34,440 --> 00:04:37,550
+and we thought that that was going to be a good rendering approach and turns out
+
+62
+00:04:37,560 --> 00:04:42,790
+to have been completely the wrong answer and so what Revo run 28 was was a reset
+
+63
+00:04:42,800 --> 00:04:47,390
+of our company now remember at the time that we started the company 1993 we were
+
+64
+00:04:47,400 --> 00:04:52,510
+the only consumer 3D Graphics Company ever created and we we were focused on
+
+65
+00:04:52,520 --> 00:04:57,350
+transforming the PC into an accelerated PC because at the time Windows was
+
+66
+00:04:57,360 --> 00:05:02,070
+really a software rendered system and so anyways Revo
+
+67
+00:05:02,080 --> 00:05:06,790
+128 was a reset of our company Because by the time that we realized we had gone
+
+68
+00:05:06,800 --> 00:05:10,710
+down the wrong road Microsoft had already rolled out DirectX it was
+
+69
+00:05:10,720 --> 00:05:15,189
+fundamentally incompatible with nvidia's architecture 30 competitors have already
+
+70
+00:05:15,199 --> 00:05:18,510
+shown up uh even though we were the first company at the time that we were
+
+71
+00:05:18,520 --> 00:05:22,909
+founded so the world was a completely different place the question about what
+
+72
+00:05:22,919 --> 00:05:27,670
+to do as a company strategy at that point I would have said that we made a
+
+73
+00:05:27,680 --> 00:05:33,189
+whole bunch of wrong decisions but on that day that mattered we made a
+
+74
+00:05:33,199 --> 00:05:35,870
+sequence of extraordinarily good
+
+75
+00:05:35,880 --> 00:05:41,790
+decisions and that time 1997 was probably nvidia's best moment and the
+
+76
+00:05:41,800 --> 00:05:44,870
+reason for that was our backs were up against the wall we were running out of
+
+77
+00:05:44,880 --> 00:05:49,150
+time we were running out of money for a lot of employees running out of Hope and
+
+78
+00:05:49,160 --> 00:05:52,309
+the question is what do we do well the first thing that we did was we decided
+
+79
+00:05:52,319 --> 00:05:56,270
+that look direct ex is now here we're not going to fight it let's go figure
+
+80
+00:05:56,280 --> 00:06:01,390
+out a way to build the best thing in the world uh for it and and Revo 128 is the
+
+81
+00:06:01,400 --> 00:06:06,790
+world's first uh fully accelerated Hardware accelerated pipeline for
+
+82
+00:06:06,800 --> 00:06:10,390
+rendering 3D and so the transform the
+
+83
+00:06:10,400 --> 00:06:14,430
+projection every single element all the way down to the frame buffer was
+
+84
+00:06:14,440 --> 00:06:19,990
+completely Hardware accelerated uh we implemented a uh a texture cache we took
+
+85
+00:06:20,000 --> 00:06:24,550
+the bus limit the frame buffer limit to as big as as a physics could afford at
+
+86
+00:06:24,560 --> 00:06:29,670
+the time we made the biggest chip that anybody had ever imagined building we
+
+87
+00:06:29,680 --> 00:06:33,550
+use the fastest memories basically if we built that
+
+88
+00:06:33,560 --> 00:06:36,950
+chip there could be nothing that could be
+
+89
+00:06:36,960 --> 00:06:40,830
+faster and we also chose a cost point
+
+90
+00:06:40,840 --> 00:06:45,390
+that is substantially higher than the highest price that we think that any of
+
+91
+00:06:45,400 --> 00:06:49,790
+our competitors would be willing to go if we built it right we accelerated
+
+92
+00:06:49,800 --> 00:06:54,189
+everything we Implement everything in direct X that we knew of and we build it
+
+93
+00:06:54,199 --> 00:06:58,510
+as larger as we possibly could then obviously nobody can build something
+
+94
+00:06:58,520 --> 00:07:03,950
+faster than that today in a way you kind of do that here at Nvidia too you were a
+
+95
+00:07:03,960 --> 00:07:07,550
+consumer Products Company back then right it was end consumers who were
+
+96
+00:07:07,560 --> 00:07:09,950
+going to have to pay the money to buy this that's right but we observed that
+
+97
+00:07:09,960 --> 00:07:13,869
+there was a segment of the market where people were because at the time the the
+
+98
+00:07:13,879 --> 00:07:17,950
+PC industry was still coming up and it wasn't good enough everybody was
+
+99
+00:07:17,960 --> 00:07:23,230
+clamoring for the next fastest thing and so if your performance was 10 times
+
+100
+00:07:23,240 --> 00:07:27,589
+higher this year than what was available there's a whole large Market of
+
+101
+00:07:27,599 --> 00:07:30,869
+enthusiasts who who we believe with would have gone after it and we were
+
+102
+00:07:30,879 --> 00:07:35,589
+absolutely right that the PC industry had a substantially large Enthusiast
+
+103
+00:07:35,599 --> 00:07:40,790
+Market that would buy the best of everything to this day it's kind of
+
+104
+00:07:40,800 --> 00:07:44,670
+remains true and for certain segments of the market where the technology is never
+
+105
+00:07:44,680 --> 00:07:48,189
+good enough like 3D graphics and we chose the right technology 3D Graphics
+
+106
+00:07:48,199 --> 00:07:53,869
+is never good enough and we call it back then 3D gives us sustainable technology
+
+107
+00:07:53,879 --> 00:07:57,110
+opportunity because it's never good enough and so your technology can keep
+
+108
+00:07:57,120 --> 00:08:01,909
+getting better we chose that we also made the decision to use this technology
+
+109
+00:08:01,919 --> 00:08:07,029
+called emulation there was a company called iOS and on the day that I called
+
+110
+00:08:07,039 --> 00:08:10,950
+them they were just shutting the company down because they had no customers and I
+
+111
+00:08:10,960 --> 00:08:15,990
+said hey look uh I'll buy what you have in inventory and uh you know no promises
+
+112
+00:08:16,000 --> 00:08:20,790
+are necessary and the reason why we needed that emulator is because if you
+
+113
+00:08:20,800 --> 00:08:24,430
+figur out how much money that we have we taped out a
+
+114
+00:08:24,440 --> 00:08:28,070
+chip and we uh got it back from the Fab
+
+115
+00:08:28,080 --> 00:08:32,589
+and we started working on our soft Ware by the time that we found all the bugs
+
+116
+00:08:32,599 --> 00:08:36,269
+because we did the software then we taped out the chip again well we would
+
+117
+00:08:36,279 --> 00:08:39,509
+have been out of business already yeah and so I knew and your competitors would
+
+118
+00:08:39,519 --> 00:08:42,430
+have caught up well not to mention we would have been out of
+
+119
+00:08:42,440 --> 00:08:47,829
+business who cares exactly so if you're going to be out of business anyways that
+
+120
+00:08:47,839 --> 00:08:53,150
+plan obviously wasn't the plan the plan that companies normally go through which
+
+121
+00:08:53,160 --> 00:08:57,990
+is you know build the chip write the software fix the bugs tape out the new
+
+122
+00:08:58,000 --> 00:09:01,790
+chip so on so forth that that method wasn't going to work and so the question
+
+123
+00:09:01,800 --> 00:09:07,110
+is if we only had 6 months and you get to tape out just one time then obviously
+
+124
+00:09:07,120 --> 00:09:11,710
+you're going to tape out a perfect chip so I so I remember having
+
+125
+00:09:11,720 --> 00:09:14,190
+conversation with our leaders and they said but Jensen how do you know it's
+
+126
+00:09:14,200 --> 00:09:17,030
+going to be perfect and I said I know it's going to be perfect because if it's
+
+127
+00:09:17,040 --> 00:09:22,389
+not we'll be out of business and so let's make it perfect we get one shot we
+
+128
+00:09:22,399 --> 00:09:26,910
+essentially virtually prototype the chip by buying this emulator and Dwight and
+
+129
+00:09:26,920 --> 00:09:31,350
+the software team wrote Our software the entire step back and ran it on this
+
+130
+00:09:31,360 --> 00:09:34,550
+emulator and just sat in the lab waiting
+
+131
+00:09:34,560 --> 00:09:39,710
+for Windows to paint you know and it was like 60 seconds per a frame or something
+
+132
+00:09:39,720 --> 00:09:43,430
+like that EAS I actually think that was an hour per frame something like that
+
+133
+00:09:43,440 --> 00:09:46,389
+and so we would just sit there and watch a paint and so on the day that we
+
+134
+00:09:46,399 --> 00:09:50,670
+decided to tape out I assumed that the chip was perfect and everything that
+
+135
+00:09:50,680 --> 00:09:55,310
+we could have tested we tested in advance and told everybody this is it
+
+136
+00:09:55,320 --> 00:09:58,230
+we're going to tape out the chip it's going to be perfect well if you're going
+
+137
+00:09:58,240 --> 00:10:01,870
+to tape out a chip and know it's perfect then what else would you do that's
+
+138
+00:10:01,880 --> 00:10:06,310
+actually the good question if you knew that you hit enter you taped out a chip
+
+139
+00:10:06,320 --> 00:10:08,870
+and you knew it was going to be perfect then what else would you do well the
+
+140
+00:10:08,880 --> 00:10:13,590
+answer obviously go to production and marketing Blitz yeah yeah and developer
+
+141
+00:10:13,600 --> 00:10:17,829
+Rel everything off KCK everything off because you got a perfect chip and so we
+
+142
+00:10:17,839 --> 00:10:21,069
+got in our head that we have a perfect chip how much of this was you and how
+
+143
+00:10:21,079 --> 00:10:24,470
+much of this was like your co-founders the rest the company the board was
+
+144
+00:10:24,480 --> 00:10:26,590
+everybody telling you you were crazy no
+
+145
+00:10:26,600 --> 00:10:31,470
+everybody was clear we had no shot
+
+146
+00:10:31,480 --> 00:10:36,230
+not doing it would be crazy because otherwise you home you're G to be out of
+
+147
+00:10:36,240 --> 00:10:41,030
+business anyways so anything aside from that is crazy so it seemed like a fairly
+
+148
+00:10:41,040 --> 00:10:44,629
+logical thing and quite frankly right now as I'm describing it every you're
+
+149
+00:10:44,639 --> 00:10:48,550
+probably thinking yeah it's pretty sensible well it worked yeah and so we
+
+150
+00:10:48,560 --> 00:10:52,790
+take that out and went directly to production so is the lesson for Founders
+
+151
+00:10:52,800 --> 00:10:55,389
+out there when you have conviction on
+
+152
+00:10:55,399 --> 00:10:59,670
+something like the revo 128 or uh Cuda
+
+153
+00:10:59,680 --> 00:11:04,310
+go bet the company on it and this keeps working for you so it seems like your
+
+154
+00:11:04,320 --> 00:11:08,310
+lesson learned from this is yes keep pushing all the chips in because so far
+
+155
+00:11:08,320 --> 00:11:12,269
+it's worked every time no how do you think about that no no when you push
+
+156
+00:11:12,279 --> 00:11:15,350
+your chips in um I I know it's going to
+
+157
+00:11:15,360 --> 00:11:20,310
+work notice we assume that we taped out a perfect chip the reason why we taped
+
+158
+00:11:20,320 --> 00:11:24,190
+out a perfect chip is because we emulated the whole chip before we taped
+
+159
+00:11:24,200 --> 00:11:29,509
+it out we developed the entire software stack we ran QA on all the drivers and
+
+160
+00:11:29,519 --> 00:11:34,870
+all the software we ran all the games we had we ran every VGA application we had
+
+161
+00:11:34,880 --> 00:11:38,710
+and so when you push your chips in what you really doing is you're when you bet
+
+162
+00:11:38,720 --> 00:11:41,750
+the farm you're saying I'm going to take everything in the future all the risky
+
+163
+00:11:41,760 --> 00:11:46,350
+things and going to pull it in advance and that is probably the lesson and to
+
+164
+00:11:46,360 --> 00:11:51,470
+this day everything that we can prefetch everything in the future that we can
+
+165
+00:11:51,480 --> 00:11:56,350
+simulate today uh we preet it we talk about this a lot we were just talking
+
+166
+00:11:56,360 --> 00:12:00,910
+about this on our Costco episode you want to push your chips in when you know it's going to
+
+167
+00:12:00,920 --> 00:12:05,910
+work so every time we see you make a bet the company move yeah you've already
+
+168
+00:12:05,920 --> 00:12:09,750
+simulated it you know yeah yeah yeah do you feel like that was the case with
+
+169
+00:12:09,760 --> 00:12:12,910
+Cuda uh yeah in fact before there was
+
+170
+00:12:12,920 --> 00:12:18,790
+Cuda there was a CG right and so we were already playing with the concept of how
+
+171
+00:12:18,800 --> 00:12:24,430
+do we create an abstraction layer above our chip that is expressible in a higher
+
+172
+00:12:24,440 --> 00:12:28,509
+level language and higher level expression and and how can we use our
+
+173
+00:12:28,519 --> 00:12:33,189
+GPU for uh things like CT reconstruction image processing we were already down
+
+174
+00:12:33,199 --> 00:12:38,590
+that path and so there were some positive feedback and some intuitive
+
+175
+00:12:38,600 --> 00:12:41,670
+positive feedback that that we think that that general purpose Computing
+
+176
+00:12:41,680 --> 00:12:45,069
+could be possible and if you just looked at the pipeline of a programmable Shader
+
+177
+00:12:45,079 --> 00:12:50,629
+it is a processor and is highly parallel and it is uh massively threaded and it
+
+178
+00:12:50,639 --> 00:12:53,430
+is the only processor in the world that does that and so there were a lot of
+
+179
+00:12:53,440 --> 00:12:57,670
+characteristics about programmable shading that would suggest that Cuda has
+
+180
+00:12:57,680 --> 00:13:00,069
+a great opportunity to succeed and that
+
+181
+00:13:00,079 --> 00:13:04,269
+is true if there was a large Market of
+
+182
+00:13:04,279 --> 00:13:08,829
+machine learning practitioners who would eventually show up and want to do all
+
+183
+00:13:08,839 --> 00:13:12,470
+this great scientific Computing and accelerated Computing but at the time
+
+184
+00:13:12,480 --> 00:13:17,350
+when you were starting to invest what is now something like 10,000 person years
+
+185
+00:13:17,360 --> 00:13:21,269
+in building that platform yeah did you ever feel like oh man we might have
+
+186
+00:13:21,279 --> 00:13:26,189
+invested ahead of the demand for machine learning since we're like a decade
+
+187
+00:13:26,199 --> 00:13:31,990
+before the whole world is realizing it I guess yes and no you know when we saw
+
+188
+00:13:32,000 --> 00:13:37,670
+deep learning when we saw alexnet and realized it's incredible
+
+189
+00:13:37,680 --> 00:13:43,069
+Effectiveness and computer vision we had the good sense if you will to go back to
+
+190
+00:13:43,079 --> 00:13:47,509
+First principles and ask you know what is it about this thing that made it so
+
+191
+00:13:47,519 --> 00:13:52,150
+successful when a new software technology a new algorithm comes along
+
+192
+00:13:52,160 --> 00:13:56,910
+and somehow Leap Frogs 30 years of computer vision work you have to take a
+
+193
+00:13:56,920 --> 00:14:01,629
+step back and ask yourself but why and fundamentally is is it scalable and if
+
+194
+00:14:01,639 --> 00:14:05,470
+it's scalable what other problems can it solve and there were several
+
+195
+00:14:05,480 --> 00:14:09,749
+observations that we made the first observation of course is that if you
+
+196
+00:14:09,759 --> 00:14:15,110
+have a whole lot of example data you could teach this function to make
+
+197
+00:14:15,120 --> 00:14:19,110
+predictions well what we basically done is discovered a universal function
+
+198
+00:14:19,120 --> 00:14:22,430
+approximator because the dimensionality could be as high as you want it to be
+
+199
+00:14:22,440 --> 00:14:26,790
+and because each layer is trained one layer at a time there's no reason why
+
+200
+00:14:26,800 --> 00:14:31,990
+you can't make very very deep uh neural networks okay so now you just reason
+
+201
+00:14:32,000 --> 00:14:37,509
+your way through right okay so I go back to 12 years ago you could just imagine
+
+202
+00:14:37,519 --> 00:14:40,629
+the reasoning I'm going through my head that we've discovered a universal
+
+203
+00:14:40,639 --> 00:14:44,150
+function approximator in fact we might have discovered with a couple more
+
+204
+00:14:44,160 --> 00:14:48,269
+Technologies a universal computer that have you been paying attention to the
+
+205
+00:14:48,279 --> 00:14:51,590
+image neet competition you're leading up to this yeah yeah and the reason for
+
+206
+00:14:51,600 --> 00:14:54,910
+that is because we're already working on computer vision at the time and we were
+
+207
+00:14:54,920 --> 00:14:58,790
+trying to get Cuda to be a good computer vision system or most of the algorithms
+
+208
+00:14:58,800 --> 00:15:02,030
+that were creative for computer vision aren't a good fit for Cuda and so what
+
+209
+00:15:02,040 --> 00:15:05,710
+we're sitting there trying to figure it out all of a sudden Alex net shows up
+
+210
+00:15:05,720 --> 00:15:10,230
+and so that was incredibly intriguing it's so effective that it makes you take
+
+211
+00:15:10,240 --> 00:15:14,470
+a step back and ask yourself why is that happening so by the time that you reason
+
+212
+00:15:14,480 --> 00:15:18,350
+your way through this you go well what are the kind of problems in a world
+
+213
+00:15:18,360 --> 00:15:23,509
+where a universal function approximator can solve right well we
+
+214
+00:15:23,519 --> 00:15:29,389
+know that most of our algorithms uh start from principled Sciences okay you
+
+215
+00:15:29,399 --> 00:15:32,990
+want to understand the causality and from the causality you create a
+
+216
+00:15:33,000 --> 00:15:38,790
+simulation algorithm that allows us to scale well for a lot of problems we kind
+
+217
+00:15:38,800 --> 00:15:42,870
+of don't care about the causality we just care about the predictability of it
+
+218
+00:15:42,880 --> 00:15:46,230
+like do I really care for what reason
+
+219
+00:15:46,240 --> 00:15:51,309
+you prefer this toothpaste over that I don't really care the causality I just
+
+220
+00:15:51,319 --> 00:15:55,030
+want to know that this is the one you would have predicted do I really care
+
+221
+00:15:55,040 --> 00:15:58,990
+that the fundamental cause of somebody who buys a hot dog buys ketchup and
+
+222
+00:15:59,000 --> 00:16:04,110
+mustard it doesn't really matter it only matters that I can predict it it applies
+
+223
+00:16:04,120 --> 00:16:07,430
+to predicting movies predicting music it
+
+224
+00:16:07,440 --> 00:16:10,230
+applies to predicting quite frankly
+
+225
+00:16:10,240 --> 00:16:16,069
+weather we understand thermodynamics we understand radiation from the sun we
+
+226
+00:16:16,079 --> 00:16:19,389
+understand Cloud effects we understand Oceanic effects we understand all these
+
+227
+00:16:19,399 --> 00:16:22,670
+different things we just want to know whether we should wear sweat or not
+
+228
+00:16:22,680 --> 00:16:26,389
+isn't that right and so causality for a lot of problems in the world doesn't
+
+229
+00:16:26,399 --> 00:16:30,430
+matter we just want to emulate the system and predict ICT the outcome and
+
+230
+00:16:30,440 --> 00:16:34,990
+it can be an incredibly lucrative market so if you can predict what the next best
+
+231
+00:16:35,000 --> 00:16:39,670
+performing uh feed item to serve into a social media feed turns out that's a
+
+232
+00:16:39,680 --> 00:16:44,309
+hugely was go I love the examples you pulled it you know toothpaste catchup
+
+233
+00:16:44,319 --> 00:16:48,550
+music movies when you realize this you realize hang hang on a second a
+
+234
+00:16:48,560 --> 00:16:52,470
+universal function approximator a machine Learning System you know
+
+235
+00:16:52,480 --> 00:16:56,949
+something that learns from examples could have tremendous opportunities
+
+236
+00:16:56,959 --> 00:17:01,990
+because just the number of applications is quite enormous and everything from
+
+237
+00:17:02,000 --> 00:17:05,990
+obviously we just talking about Commerce all the way to science and so you
+
+238
+00:17:06,000 --> 00:17:10,350
+realize that maybe this could affect a very large part of the world's
+
+239
+00:17:10,360 --> 00:17:13,590
+Industries almost every piece of software in the world would would
+
+240
+00:17:13,600 --> 00:17:17,549
+eventually be programmed this way and if that's the case then how you build a
+
+241
+00:17:17,559 --> 00:17:21,870
+computer and how you build a chip in fact can be completely changed and
+
+242
+00:17:21,880 --> 00:17:25,189
+realizing that the rest of it is just comes with you know do you have the
+
+243
+00:17:25,199 --> 00:17:29,549
+courage to put your chips behind it so that's where we are today
+
+244
+00:17:29,559 --> 00:17:33,590
+um and that's where Nvidia is today but I'm curious in that you know there's
+
+245
+00:17:33,600 --> 00:17:38,070
+couple years after Alex net and this is when Ben and I were getting into the
+
+246
+00:17:38,080 --> 00:17:41,110
+technology industry and the Venture industry ourselves I started at
+
+247
+00:17:41,120 --> 00:17:46,470
+Microsoft in 2012 so right after Alex snap but before anyone was talking about
+
+248
+00:17:46,480 --> 00:17:49,909
+machine learning and even the mainstream engineering community there were those
+
+249
+00:17:49,919 --> 00:17:55,549
+couple years there where to a lot of the rest of the world
+
+250
+00:17:55,559 --> 00:17:59,950
+these looked like science projects yeah the technology companies here in Silicon
+
+251
+00:17:59,960 --> 00:18:04,549
+Valley particularly the social media companies they were just
+
+252
+00:18:04,559 --> 00:18:08,630
+realizing huge economic value out of this the Googles the Facebooks the
+
+253
+00:18:08,640 --> 00:18:12,430
+Netflix's Etc and obviously that led to lots of things including open AI a
+
+254
+00:18:12,440 --> 00:18:17,390
+couple years later but during those couple years when you saw just that huge
+
+255
+00:18:17,400 --> 00:18:21,630
+economic value unlock here in Silicon Valley how are you feeling during those
+
+256
+00:18:21,640 --> 00:18:26,029
+times the first thought was of course reasoning about uh how we we should
+
+257
+00:18:26,039 --> 00:18:28,990
+change our Computing stack the second
+
+258
+00:18:29,000 --> 00:18:34,870
+thought is where can we find earliest possibilities of use if we were to go
+
+259
+00:18:34,880 --> 00:18:39,230
+build this computer what would people use it to do and we were fortunate that
+
+260
+00:18:39,240 --> 00:18:43,350
+working with the world's universities and researchers was was innate in our
+
+261
+00:18:43,360 --> 00:18:48,149
+company because we were already working on Cuda and cuda's early adopters were
+
+262
+00:18:48,159 --> 00:18:52,870
+researchers because we democratize supercomputing you know Cuda is not just
+
+263
+00:18:52,880 --> 00:18:57,230
+used as you know for AI Cuda is used for almost all fields of science everything
+
+264
+00:18:57,240 --> 00:19:02,990
+from molecular Dynamics to Imaging CT reconstruction to um uh seismic
+
+265
+00:19:03,000 --> 00:19:07,270
+processing to you know weather simulations quantum chemistry the list
+
+266
+00:19:07,280 --> 00:19:11,549
+goes on right and so the number of applications of Cuda in research was
+
+267
+00:19:11,559 --> 00:19:14,990
+very high and so when the time came and we realized that deep learning could be
+
+268
+00:19:15,000 --> 00:19:19,870
+really interesting uh it was natural for us to go back to the researchers and
+
+269
+00:19:19,880 --> 00:19:24,029
+find every single AI researcher on the planet and say how can we help you
+
+270
+00:19:24,039 --> 00:19:26,990
+advance your work and that included Yan
+
+271
+00:19:27,000 --> 00:19:32,390
+Lun and Andrew a and and Jeff Hinton and that's how I met all these people and
+
+272
+00:19:32,400 --> 00:19:35,990
+I used to go to all the AI conferences and that's where you know I
+
+273
+00:19:36,000 --> 00:19:40,630
+met Ilia susc there for the first time yeah and so it was really about at that
+
+274
+00:19:40,640 --> 00:19:43,750
+point what are the systems that we can build and the software Stacks we can
+
+275
+00:19:43,760 --> 00:19:48,110
+build to help you be more successful to advance the research because at the time
+
+276
+00:19:48,120 --> 00:19:52,390
+it looked like a toy but we had confidence that even Gan the first time
+
+277
+00:19:52,400 --> 00:19:56,190
+I met goodfella the Gan was was like 32 by
+
+278
+00:19:56,200 --> 00:20:01,909
+32 and it was just a you know blurry image of a cat you know but how far can
+
+279
+00:20:01,919 --> 00:20:06,230
+it go and so we believed in it we believe that one you could scale deep
+
+280
+00:20:06,240 --> 00:20:10,310
+learning because obviously it's trained layer by layer and you could make the
+
+281
+00:20:10,320 --> 00:20:14,789
+data sets larger and you could make the models larger and we believe that if you
+
+282
+00:20:14,799 --> 00:20:18,549
+made that larger and larger it would get better and better yeah kind of sensible
+
+283
+00:20:18,559 --> 00:20:23,789
+and I think the discussions and the engagements with the researchers was the
+
+284
+00:20:23,799 --> 00:20:27,990
+exact positive feedback system that we needed I would go back to research it
+
+285
+00:20:28,000 --> 00:20:30,390
+was that's where it all happened when
+
+286
+00:20:30,400 --> 00:20:34,390
+open AI was founded in 2015 yeah I mean
+
+287
+00:20:34,400 --> 00:20:39,950
+that was such an important moment that's obvious today now but at the time I I
+
+288
+00:20:39,960 --> 00:20:45,510
+think most people even people in Tech were like what is this were you involved
+
+289
+00:20:45,520 --> 00:20:48,590
+in it at all like you know because you were so connected to the researchers to
+
+290
+00:20:48,600 --> 00:20:52,270
+Ilia taking that Talent out of Google
+
+291
+00:20:52,280 --> 00:20:57,990
+and Facebook to be blunt but reeding the research community and opening it up um
+
+292
+00:20:58,000 --> 00:21:01,190
+was such animportant moment were you involved in it at all I wasn't involved
+
+293
+00:21:01,200 --> 00:21:06,110
+in the founding of it but I knew a lot of the people there and um Elon of
+
+294
+00:21:06,120 --> 00:21:09,350
+course I knew and uh Peter Beal was
+
+295
+00:21:09,360 --> 00:21:13,909
+there and Ilia was there and we have we have some great employees today that
+
+296
+00:21:13,919 --> 00:21:17,750
+were there in the beginning and I knew that they needed this amazing computer
+
+297
+00:21:17,760 --> 00:21:21,789
+that we were building and we're building the first version of the dgx which you
+
+298
+00:21:21,799 --> 00:21:24,510
+know today when you see a hopper it's 70
+
+299
+00:21:24,520 --> 00:21:29,190
+lbs 35,000 Parts 10,000 amps but dgx the
+
+300
+00:21:29,200 --> 00:21:33,149
+first version that we built was uh used internally and I delivered the first one
+
+301
+00:21:33,159 --> 00:21:36,110
+to open Ai and that was a fun day but
+
+302
+00:21:36,120 --> 00:21:40,510
+most of our success was aligned around
+
+303
+00:21:40,520 --> 00:21:45,390
+um in the beginning just about helping the researchers get to the next level I
+
+304
+00:21:45,400 --> 00:21:50,789
+knew it wasn't very useful in its current state but I also believe that in
+
+305
+00:21:50,799 --> 00:21:55,510
+a few clicks it could be really remarkable and that belief system came
+
+306
+00:21:55,520 --> 00:21:59,950
+from the interactions with all these amazing researchers and it came from
+
+307
+00:21:59,960 --> 00:22:03,510
+just seeing the incremental progress at first the papers were coming out every 3
+
+308
+00:22:03,520 --> 00:22:07,350
+months and then then papers today are coming out every day right so you could
+
+309
+00:22:07,360 --> 00:22:12,070
+just monitor the archive papers and I took an interest in learning about the
+
+310
+00:22:12,080 --> 00:22:16,830
+progress of deep learning and and and to the best of myability read these papers
+
+311
+00:22:16,840 --> 00:22:20,029
+and you could just see the progress happening you know in real time
+
+312
+00:22:20,039 --> 00:22:25,909
+exponentially in real time it even seems like within the industry from some
+
+313
+00:22:25,919 --> 00:22:31,590
+researchers we spoke with it seemed like no one predicted how useful
+
+314
+00:22:31,600 --> 00:22:35,590
+language models would become when you just increase the size of the models
+
+315
+00:22:35,600 --> 00:22:38,710
+they thought oh there has to be some algorithmic change that needs to happen
+
+316
+00:22:38,720 --> 00:22:41,669
+but once you cross that 10 billion parameter Mark and certainly once you
+
+317
+00:22:41,679 --> 00:22:45,430
+cross the 100 billion they just magically got much more accurate much
+
+318
+00:22:45,440 --> 00:22:49,669
+more useful much more lifelike were you shocked by that the first time you saw a
+
+319
+00:22:49,679 --> 00:22:53,149
+truly large language model and do you remember that
+
+320
+00:22:53,159 --> 00:22:59,070
+feeling well my first feeling about the language model was how clever it was to
+
+321
+00:22:59,080 --> 00:23:03,630
+just mask out words and and uh make it predict the next word it's
+
+322
+00:23:03,640 --> 00:23:07,909
+self-supervised learning at its best we have all this text you know I know what
+
+323
+00:23:07,919 --> 00:23:12,110
+the answer is I'll just make you guess it and so my first impression of Bert
+
+324
+00:23:12,120 --> 00:23:16,070
+was really how clever it was and now the question is how can you scale that you
+
+325
+00:23:16,080 --> 00:23:19,430
+know the first observation almost everything is interesting and then and
+
+326
+00:23:19,440 --> 00:23:22,630
+then try to understand intuitively why it works and then the next step of
+
+327
+00:23:22,640 --> 00:23:26,549
+course is from first principles how would you extrapolate that yep and so
+
+328
+00:23:26,559 --> 00:23:30,950
+obviously we knew that Bert was going to be a lot larger now one of the things
+
+329
+00:23:30,960 --> 00:23:34,230
+about these language models is it's encoding information isn't that right
+
+330
+00:23:34,240 --> 00:23:39,430
+it's compressing information and So within the world's languages and text
+
+331
+00:23:39,440 --> 00:23:42,830
+there's a fair amount of reasoning that's encoded in it and we describe a
+
+332
+00:23:42,840 --> 00:23:48,190
+lot of reasoning things and and so if you were to say that uh F step reasoning
+
+333
+00:23:48,200 --> 00:23:53,350
+is somehow learnable from just reading things I wouldn't be surprised you know
+
+334
+00:23:53,360 --> 00:23:57,549
+for a lot of us uh we get our common sense and we get our our reasoning
+
+335
+00:23:57,559 --> 00:24:01,909
+ability by reading and so why wouldn't a machine learning model also learn some
+
+336
+00:24:01,919 --> 00:24:05,990
+of the reasoning capabilities from that and from reasoning capabilities you
+
+337
+00:24:06,000 --> 00:24:10,710
+could have emergent capabilities right emergent abilities are consistent with
+
+338
+00:24:10,720 --> 00:24:15,750
+intuitively from reasoning and so some of it could be predictable but
+
+339
+00:24:15,760 --> 00:24:18,789
+still it's still amazing the fact that
+
+340
+00:24:18,799 --> 00:24:24,190
+it's sensible doesn't make it any less amazing right I could visualize
+
+341
+00:24:24,200 --> 00:24:29,669
+literally the entire computer um and and all the modules in self-driving car and
+
+342
+00:24:29,679 --> 00:24:34,190
+the fact that it's still keeping Lanes makes me insanely happy and
+
+343
+00:24:34,200 --> 00:24:38,149
+so I even remember that from my first operating systems class in college when
+
+344
+00:24:38,159 --> 00:24:42,350
+I finally figured out all the way from programming language to the electrical
+
+345
+00:24:42,360 --> 00:24:45,750
+engineering classes bridged in the middle by that OS class I'm like oh I
+
+346
+00:24:45,760 --> 00:24:50,070
+think I understand how the Von noyman Computer Works Soup To Nuts and it's
+
+347
+00:24:50,080 --> 00:24:54,470
+still a miracle yeah yeah yeah yeah exactly yeah yeah when you put it all
+
+348
+00:24:54,480 --> 00:24:58,909
+together it's still a miracle yeah now is a great time to talk about one of our
+
+349
+00:24:58,919 --> 00:25:03,870
+favorite companies stat Zig and we have some tech history for you yes so in our
+
+350
+00:25:03,880 --> 00:25:07,470
+Nvidia part three episode we talked about how the AI research teams at
+
+351
+00:25:07,480 --> 00:25:11,710
+Google and Facebook drove incredible business outcomes with cuttingedge ML
+
+352
+00:25:11,720 --> 00:25:15,710
+models and these models powered features like the Facebook Newsfeed Google ads
+
+353
+00:25:15,720 --> 00:25:21,430
+and the YouTube next video recommendation in the process transforming Google and Facebook into
+
+354
+00:25:21,440 --> 00:25:26,350
+the Jugger kns that we know today and while we talked all about the research
+
+355
+00:25:26,360 --> 00:25:30,750
+we didn't touch on how these models were actually deployed yeah the most
+
+356
+00:25:30,760 --> 00:25:34,710
+common way to deploy new models was through experimentation AB testing when
+
+357
+00:25:34,720 --> 00:25:38,389
+the research team created a new model product Engineers would deploy the model
+
+358
+00:25:38,399 --> 00:25:43,630
+to a subset of users and measure the impact of the model on core product
+
+359
+00:25:43,640 --> 00:25:47,389
+metrics great experimentation tools transformed the machine learning
+
+360
+00:25:47,399 --> 00:25:51,789
+development process they drisk releases since each model could be released to a
+
+361
+00:25:51,799 --> 00:25:56,070
+small set of users they sped up release Cycles researchers could suddenly get
+
+362
+00:25:56,080 --> 00:25:59,909
+quick feedback from real user data and most most importantly they created a
+
+363
+00:25:59,919 --> 00:26:04,350
+pragmatic datadriven culture since researchers were rewarded for driving
+
+364
+00:26:04,360 --> 00:26:08,750
+actual product improvements and over time these experimentation tools gave
+
+365
+00:26:08,760 --> 00:26:13,230
+Facebook and Google a huge Edge because they really became a requirement for
+
+366
+00:26:13,240 --> 00:26:17,510
+leading ml teams yep so now you're probably thinking well that's great for
+
+367
+00:26:17,520 --> 00:26:20,750
+Facebook and Google but my team can't build out our own internal
+
+368
+00:26:20,760 --> 00:26:26,710
+experimentation platform well you don't have to thanks to staig so stat Sig was
+
+369
+00:26:26,720 --> 00:26:30,950
+literally founded by Facebook Engineers who did all this they've built a
+
+370
+00:26:30,960 --> 00:26:35,350
+best-in-class experimentation feature flagging and product analytics platform
+
+371
+00:26:35,360 --> 00:26:40,669
+that's available to anyone and surprise a ton of AI companies are now
+
+372
+00:26:40,679 --> 00:26:46,029
+using stat Sig to improve and deploy their models including open Ai and
+
+373
+00:26:46,039 --> 00:26:49,789
+anthropic yep so whether you're building with AI or not stat Sig can help your
+
+374
+00:26:49,799 --> 00:26:53,750
+team ship faster and make better datadriven product decisions they have a
+
+375
+00:26:53,760 --> 00:26:56,950
+very generous free tier and a special program for venture-backed companies
+
+376
+00:26:56,960 --> 00:27:01,070
+simple pricing for Enterprises and no seat-based fees if you're in the
+
+377
+00:27:01,080 --> 00:27:05,870
+acquired Community there's a special offer you get 5 million free events a
+
+378
+00:27:05,880 --> 00:27:11,029
+month and white glove onboarding support So visit stats.com Acquired and get
+
+379
+00:27:11,039 --> 00:27:15,870
+started on your datadriven journey we have some questions we want to ask you
+
+380
+00:27:15,880 --> 00:27:20,549
+uh some are cultural about Nvidia but um others are generalizable to company
+
+381
+00:27:20,559 --> 00:27:24,950
+building broadly and the first one that we wanted to ask is uh we've heard that
+
+382
+00:27:24,960 --> 00:27:28,310
+you have 40 plus direct reports and that
+
+383
+00:27:28,320 --> 00:27:33,750
+this org chart works a lot differently than a traditional company org chart do
+
+384
+00:27:33,760 --> 00:27:35,510
+you think there's something special
+
+385
+00:27:35,520 --> 00:27:39,830
+about Nvidia that makes you able to have
+
+386
+00:27:39,840 --> 00:27:45,269
+so many direct reports not worry about coddling or focusing on Career growth of
+
+387
+00:27:45,279 --> 00:27:47,750
+your Executives and you're like no you're just here to do your freaking
+
+388
+00:27:47,760 --> 00:27:52,750
+best work and the most important thing in the world now go a is that correct
+
+389
+00:27:52,760 --> 00:27:57,230
+and B is there something special about Nvidia that enables that I don't think
+
+390
+00:27:57,240 --> 00:28:00,870
+it's something special about Nvidia I think that we had the courage to build a
+
+391
+00:28:00,880 --> 00:28:05,950
+system like this Nvidia is not built like a military it's not built like a
+
+392
+00:28:05,960 --> 00:28:10,549
+like the Armed Forces where you have you know generals and Colonels you we just
+
+393
+00:28:10,559 --> 00:28:15,070
+we're not set up like that we're not set up in a command and control and
+
+394
+00:28:15,080 --> 00:28:20,470
+information distribution system from the top down we're really built much more
+
+395
+00:28:20,480 --> 00:28:25,430
+like a Computing stack and a Computing stack the lowest
+
+396
+00:28:25,440 --> 00:28:29,110
+layer is our architecture and then there's our chip and then there's our
+
+397
+00:28:29,120 --> 00:28:33,389
+software and and on top of it there are all these different modules and each one
+
+398
+00:28:33,399 --> 00:28:37,830
+of these layers of modules are people and so the architecture of the company
+
+399
+00:28:37,840 --> 00:28:41,389
+to me is a computer with a Computing
+
+400
+00:28:41,399 --> 00:28:43,870
+stack with um uh people managing
+
+401
+00:28:43,880 --> 00:28:47,549
+different parts of the system and who
+
+402
+00:28:47,559 --> 00:28:52,630
+reports to whom your title is not related to anywhere you are in the stack
+
+403
+00:28:52,640 --> 00:28:57,029
+it just happens to be who is the best at running that module on that function on
+
+404
+00:28:57,039 --> 00:29:02,230
+that layer it is in charge and that person is the pilot in command and so
+
+405
+00:29:02,240 --> 00:29:05,789
+that's one characteristic and have you always thought about the company this
+
+406
+00:29:05,799 --> 00:29:09,549
+way even from the earliest days yeah pretty much yeah and the reason for that
+
+407
+00:29:09,559 --> 00:29:14,470
+is because your organization should be the architecture of the Machinery of
+
+408
+00:29:14,480 --> 00:29:18,389
+building the product right that's what a company is
+
+409
+00:29:18,399 --> 00:29:22,630
+yep and yet everybody's company look exactly the same but they all build
+
+410
+00:29:22,640 --> 00:29:26,710
+different things how does that make any sense do you see what I'm saying yeah
+
+411
+00:29:26,720 --> 00:29:29,789
+you know how you make fried chicken versus how you flip burgers versus how
+
+412
+00:29:29,799 --> 00:29:33,190
+you make you know Chinese fried rice it's different and so why would the
+
+413
+00:29:33,200 --> 00:29:36,630
+Machinery why would the process be exactly the same and so it's not
+
+414
+00:29:36,640 --> 00:29:40,750
+sensible to me that if you look at the or charts of most companies it all kind
+
+415
+00:29:40,760 --> 00:29:44,950
+of looks like this and then that you have one group that's for a business and
+
+416
+00:29:44,960 --> 00:29:49,470
+you have another for another business and they're all kind of supposedly
+
+417
+00:29:49,480 --> 00:29:53,389
+autonomous and so none of that stuff makes any sense to me it just depends on
+
+418
+00:29:53,399 --> 00:29:57,029
+what is it that we're trying to build and what is the architecture of the
+
+419
+00:29:57,039 --> 00:30:00,430
+company that best suit suits to go build it that's so that's number one in terms
+
+420
+00:30:00,440 --> 00:30:04,870
+of information system and how do you enable collaboration we kind of wire it
+
+421
+00:30:04,880 --> 00:30:08,509
+up like a neural network and the way that we say is that there's a phrase in
+
+422
+00:30:08,519 --> 00:30:12,389
+the company called mission is the boss and so we figure out what is the mission
+
+423
+00:30:12,399 --> 00:30:17,830
+of what is the mission and we go wire up the best skills and the best teams and
+
+424
+00:30:17,840 --> 00:30:21,669
+the best resources to achieve that mission and it cuts across the entire
+
+425
+00:30:21,679 --> 00:30:26,269
+organization in a way that doesn't make any sense but it's looks like a little
+
+426
+00:30:26,279 --> 00:30:30,950
+bit like a neuron Network you know when you say mission do you mean Mission like
+
+427
+00:30:30,960 --> 00:30:36,190
+nvidia's mission is yeah okay so it's not like further accelerated Computing
+
+428
+00:30:36,200 --> 00:30:40,310
+it's like we're shipping djx Cloud uh build Hopper or somebody else has build
+
+429
+00:30:40,320 --> 00:30:44,990
+a system for Hopper somebody has uh buil Cuda for Hopper somebody's job is build
+
+430
+00:30:45,000 --> 00:30:50,190
+cou andn for Cuda for Hopper somebody's job is the mission right is is so you
+
+431
+00:30:50,200 --> 00:30:54,149
+know your mission is to do something what are the tradeoffs associated with
+
+432
+00:30:54,159 --> 00:30:58,389
+that versus the traditional structure the downside is the pressure on the
+
+433
+00:30:58,399 --> 00:31:03,470
+leaders is fairly High and the reason for that is because in a command and
+
+434
+00:31:03,480 --> 00:31:08,149
+control system the person who you reports to has more power than you and
+
+435
+00:31:08,159 --> 00:31:11,590
+the reason why they have more power than you is because they're closer to the
+
+436
+00:31:11,600 --> 00:31:16,430
+source of information than you are in our company the information is
+
+437
+00:31:16,440 --> 00:31:21,149
+disseminated fairly quickly to a lot of different people and usually at A Team
+
+438
+00:31:21,159 --> 00:31:25,230
+level so for example just now I was I was in our robotics meeting and we're
+
+439
+00:31:25,240 --> 00:31:28,909
+talking about certain things and we're making some decisions and there are new
+
+440
+00:31:28,919 --> 00:31:32,350
+College grads in a room there's three vice presidents in a room there's two e
+
+441
+00:31:32,360 --> 00:31:35,629
+staffs in a room and at the moment that we decided together we reason through
+
+442
+00:31:35,639 --> 00:31:40,629
+some stuff we made a decision everybody heard at ex exactly the same time so
+
+443
+00:31:40,639 --> 00:31:44,509
+nobody has more power than anybody else does that make sense the new college
+
+444
+00:31:44,519 --> 00:31:49,750
+grad learned at exactly the same time as the eaff and so the executive staff and
+
+445
+00:31:49,760 --> 00:31:55,029
+the leaders that that work for me and myself you earned the right to have
+
+446
+00:31:55,039 --> 00:31:59,430
+your job based on your ability to reason through s and helping other people
+
+447
+00:31:59,440 --> 00:32:03,470
+succeed and and it's not because you have some privilege information that I
+
+448
+00:32:03,480 --> 00:32:08,830
+knew the answer was 3.7 and only I knew you know everybody knew when we did our
+
+449
+00:32:08,840 --> 00:32:14,110
+most recent episode inidia part three that we we just released we sort of did this thought
+
+450
+00:32:14,120 --> 00:32:16,629
+exercise um especially over the last
+
+451
+00:32:16,639 --> 00:32:22,070
+couple years your product shipping cycle has been very impressive especially
+
+452
+00:32:22,080 --> 00:32:25,789
+given the level of technology that you are working with and the difficulty of
+
+453
+00:32:25,799 --> 00:32:28,350
+this all we sort of said like could
+
+454
+00:32:28,360 --> 00:32:32,350
+you imagine Apple shipping two iPhones a
+
+455
+00:32:32,360 --> 00:32:35,909
+year and we said that for illustrative purposes for illustrative purposes not
+
+456
+00:32:35,919 --> 00:32:39,509
+pick on Apple or what a large tech company two Flagship products or their
+
+457
+00:32:39,519 --> 00:32:44,070
+Flagship product twice per year yeah or you know two ww DC's a year yeah there
+
+458
+00:32:44,080 --> 00:32:48,269
+seems to be something like you can't really imagine that whereas that happens
+
+459
+00:32:48,279 --> 00:32:52,149
+here are there other companies either
+
+460
+00:32:52,159 --> 00:32:58,110
+current or historically that you look up to admire maybe took some of this
+
+461
+00:32:58,120 --> 00:33:03,110
+inspiration from in the last 30 years I've read my fair share of business
+
+462
+00:33:03,120 --> 00:33:08,110
+books and as in everything you read you you're supposed to you're supposed to to
+
+463
+00:33:08,120 --> 00:33:10,710
+first of all enjoy it right enjoy it be
+
+464
+00:33:10,720 --> 00:33:15,950
+inspired by it but not to adopt it that's not the whole point of these
+
+465
+00:33:15,960 --> 00:33:20,789
+books the whole point of these books is to share their experiences and and you you're supposed
+
+466
+00:33:20,799 --> 00:33:25,110
+to ask you know what does it mean to me in my world and what does it mean to me
+
+467
+00:33:25,120 --> 00:33:28,389
+in the context of what I'm going through what does this mean to me and the
+
+468
+00:33:28,399 --> 00:33:31,029
+environment that I'm in and what does this mean to me and what I'm trying to
+
+469
+00:33:31,039 --> 00:33:34,789
+achieve and what does this mean to Invidia in the age of our company and
+
+470
+00:33:34,799 --> 00:33:37,509
+the capability of our company and so you're supposed to ask yourself what
+
+471
+00:33:37,519 --> 00:33:41,190
+does it mean to you and then from that point being informed by all these
+
+472
+00:33:41,200 --> 00:33:44,110
+different things that we're learning uh we're supposed to come up with their own
+
+473
+00:33:44,120 --> 00:33:48,029
+strategies you know what I just described is kind of how I go about
+
+474
+00:33:48,039 --> 00:33:51,269
+everything you're supposed to be inspired and learn from every everybody
+
+475
+00:33:51,279 --> 00:33:55,789
+else and and the education's free you know when somebody talks about a new
+
+476
+00:33:55,799 --> 00:33:58,230
+product you're supposed to go listen to it you're not supposed to ignore it
+
+477
+00:33:58,240 --> 00:34:02,549
+you're supposed to go learn from it and it could be a competitor it could be
+
+478
+00:34:02,559 --> 00:34:07,590
+adjacent industry it could be nothing to do with us the more we we learn from uh
+
+479
+00:34:07,600 --> 00:34:11,470
+what's happening out in the world uh the better but then you're you're supposed
+
+480
+00:34:11,480 --> 00:34:14,589
+to come back and ask yourself you know what does this mean to us yeah you don't
+
+481
+00:34:14,599 --> 00:34:18,990
+just want to imitate them that's right yeah yeah I love this teup of learning
+
+482
+00:34:19,000 --> 00:34:24,510
+but not imitating and learning from a wide array of sources there's this sort
+
+483
+00:34:24,520 --> 00:34:29,230
+of um unbelievable third third element I
+
+484
+00:34:29,240 --> 00:34:33,629
+think to what Nvidia has become today and that's the data center it's
+
+485
+00:34:33,639 --> 00:34:38,470
+certainly not obvious I can't reason from alexnet and your engagement with
+
+486
+00:34:38,480 --> 00:34:44,149
+the research Community uh and and you know social media feeders to you
+
+487
+00:34:44,159 --> 00:34:48,389
+deciding and the company deciding we're going to go on a 5year Allin Journey on
+
+488
+00:34:48,399 --> 00:34:53,510
+the data center yeah how did that happen yeah our journey to the data center
+
+489
+00:34:53,520 --> 00:34:58,310
+happened I would say almost 17 years ago I'm always being asked and what are the
+
+490
+00:34:58,320 --> 00:35:03,390
+challenges that the company could see someday and and I've always felt that
+
+491
+00:35:03,400 --> 00:35:06,990
+the fact that nvidia's technology is
+
+492
+00:35:07,000 --> 00:35:10,550
+plugged into a computer and that
+
+493
+00:35:10,560 --> 00:35:15,589
+computer has to sit next to you because it has to be connected to a monitor that
+
+494
+00:35:15,599 --> 00:35:19,670
+will limit our opportunity someday because there are only so many desktop
+
+495
+00:35:19,680 --> 00:35:25,069
+PCS that plug a GPU into and uh there's only so many CRTs
+
+496
+00:35:25,079 --> 00:35:30,190
+and and in the time LCDs that we could possibly drive so the question is
+
+497
+00:35:30,200 --> 00:35:35,030
+wouldn't it be amazing if our computer doesn't have to be connected to the
+
+498
+00:35:35,040 --> 00:35:40,230
+viewing device that that the separation of it um made it possible for us to
+
+499
+00:35:40,240 --> 00:35:44,670
+compute somewhere else and one of our Engineers came and show it to me one day
+
+500
+00:35:44,680 --> 00:35:49,069
+and it was really capturing the frame buffer encoding it into video and
+
+501
+00:35:49,079 --> 00:35:52,990
+streaming it um to a AER device
+
+502
+00:35:53,000 --> 00:35:58,990
+separating Computing from the viewing in many ways that's cloud gaming
+
+503
+00:35:59,000 --> 00:36:04,870
+in in fact that was when we started gfn we knew that gfn was going to be um a
+
+504
+00:36:04,880 --> 00:36:07,870
+journey that would take a long time because you you're fighting you're
+
+505
+00:36:07,880 --> 00:36:12,910
+fighting all kinds of problems including the speed of light and latency
+
+506
+00:36:12,920 --> 00:36:16,550
+everywhere you look that's right for listening gfn GeForce now gForce now
+
+507
+00:36:16,560 --> 00:36:20,550
+yeah GeForce now and and we've been working on your first Cloud product
+
+508
+00:36:20,560 --> 00:36:24,270
+that's right and and look at look at gForce now was nvidia's First Data
+
+509
+00:36:24,280 --> 00:36:28,550
+Center product and our second data center product was REM Graphics putting
+
+510
+00:36:28,560 --> 00:36:33,710
+our gpus in in the world's Enterprise data centers which then led us to our
+
+511
+00:36:33,720 --> 00:36:38,750
+third product which combined Cuda plus our GPU which became a supercomputer
+
+512
+00:36:38,760 --> 00:36:42,309
+which then worked towards you know more and more and more and the reason why
+
+513
+00:36:42,319 --> 00:36:47,990
+it's so important is because the disconnection between where nvidia's uh
+
+514
+00:36:48,000 --> 00:36:52,069
+Computing is done versus where it's enjoyed if you can separate that your
+
+515
+00:36:52,079 --> 00:36:56,510
+Market opportunity explodes yeah yeah and it was completely true and so we're
+
+516
+00:36:56,520 --> 00:37:01,270
+no longer limited by the physical constraints of the desktop PC sitting by
+
+517
+00:37:01,280 --> 00:37:04,109
+your desk um you know and we're not
+
+518
+00:37:04,119 --> 00:37:09,230
+limited by one GPU per person and so it doesn't matter where it is anymore and
+
+519
+00:37:09,240 --> 00:37:13,750
+so that was really the great observation it's a good reminder I you know the data
+
+520
+00:37:13,760 --> 00:37:18,630
+center segment of nvidia's business to me has become synonymous with how's AI
+
+521
+00:37:18,640 --> 00:37:23,670
+going and that's a false equivalence and it's interesting that you were only this
+
+522
+00:37:23,680 --> 00:37:29,550
+ready to sort of explode in Ai and the data center because you had three plus
+
+523
+00:37:29,560 --> 00:37:33,510
+previous products where you learned how to build data center computers even
+
+524
+00:37:33,520 --> 00:37:38,069
+though those markets weren't these like gigantic world changing technology
+
+525
+00:37:38,079 --> 00:37:42,550
+shifts the way that AI is that's how you learned yeah that's right you want to
+
+526
+00:37:42,560 --> 00:37:47,230
+pave the way to Future opportunities you can't wait until the
+
+527
+00:37:47,240 --> 00:37:50,790
+opportunity is sitting in front of you for you to reach out for it and so you
+
+528
+00:37:50,800 --> 00:37:55,670
+have to anticipate you know our job as CEO is to look around corners and and
+
+529
+00:37:55,680 --> 00:38:01,190
+anticipate where will opportunity be someday and even if I'm not exactly sure
+
+530
+00:38:01,200 --> 00:38:06,069
+what and when how do I position the company to be near it to be just
+
+531
+00:38:06,079 --> 00:38:10,550
+standing kind of near under the tree and we can do a diving catch when the Apple
+
+532
+00:38:10,560 --> 00:38:13,589
+Falls you guys know what I'm saying yeah but you got to be close enough to do the
+
+533
+00:38:13,599 --> 00:38:18,190
+diving couch rewinded 2015 in open AI if
+
+534
+00:38:18,200 --> 00:38:23,190
+you hadn't been laying this groundwork in the data center yeah you wouldn't be
+
+535
+00:38:23,200 --> 00:38:28,150
+powering open AI right now yeah but the idea that Computing would be mostly done
+
+536
+00:38:28,160 --> 00:38:32,550
+away from the viewing device that the vast majority of
+
+537
+00:38:32,560 --> 00:38:37,790
+computing will be done away from the computer itself that Insight was good in
+
+538
+00:38:37,800 --> 00:38:41,230
+fact cloud computing everything about today's Computing is about separation of
+
+539
+00:38:41,240 --> 00:38:46,030
+that and by putting it in a data center we can overcome this latency problem
+
+540
+00:38:46,040 --> 00:38:49,470
+meaning you're not going to overcome speed of light speed of light end to end
+
+541
+00:38:49,480 --> 00:38:53,030
+is only 120 milliseconds or something like that it's not that long from a data
+
+542
+00:38:53,040 --> 00:38:57,430
+center to a internet anywhere on the planet yeah and so we I see literally
+
+543
+00:38:57,440 --> 00:39:00,829
+across the planet yeah right so if you could solve that problem approximately
+
+544
+00:39:00,839 --> 00:39:05,349
+something like that I forget the number but 70 milliseconds 100 milliseconds but
+
+545
+00:39:05,359 --> 00:39:10,910
+it's not that long and so my point is if you could remove the obstacles everywhere
+
+546
+00:39:10,920 --> 00:39:16,150
+else then speed of light should be you know perfectly fine and you could build
+
+547
+00:39:16,160 --> 00:39:20,589
+data centers as as large you like and you could do amazing things and and this
+
+548
+00:39:20,599 --> 00:39:24,230
+little tiny device that we use as a computer or you know your TV as a
+
+549
+00:39:24,240 --> 00:39:28,630
+computer whatever computer they all they can all instantly become amazing and so
+
+550
+00:39:28,640 --> 00:39:32,710
+that Insight you know 15 years ago was a good one so speaking of the speed of
+
+551
+00:39:32,720 --> 00:39:35,829
+light infiniband yeah like David's like
+
+552
+00:39:35,839 --> 00:39:41,829
+begging me to go here the same you totally saw that infin band would be way
+
+553
+00:39:41,839 --> 00:39:44,309
+more useful way sooner than anyone else
+
+554
+00:39:44,319 --> 00:39:47,910
+realized acquiring melanox I think you
+
+555
+00:39:47,920 --> 00:39:53,550
+uniquely saw that this was required to train large language models and you were
+
+556
+00:39:53,560 --> 00:39:57,950
+super aggressive in acquiring that company why did you see that when no one
+
+557
+00:39:57,960 --> 00:40:03,630
+else saw that well uh there are several reasons for that first um if you want to
+
+558
+00:40:03,640 --> 00:40:07,910
+be a data center company bu building the processing chip isn't the way to do it a
+
+559
+00:40:07,920 --> 00:40:12,589
+data center is distinguished from a desktop computer versus a cell phone not
+
+560
+00:40:12,599 --> 00:40:17,150
+by the processor in it yeah a desktop computer and a data center uses the same
+
+561
+00:40:17,160 --> 00:40:22,349
+CPUs uses the same gpus apparently right very close and so it's not the chip it's
+
+562
+00:40:22,359 --> 00:40:26,390
+not the processing ship that describes it but it's the networking of it it's
+
+563
+00:40:26,400 --> 00:40:30,190
+the infrastructure of of it it's the you know how the the the Computing is
+
+564
+00:40:30,200 --> 00:40:34,990
+distributed how security is provided how networking is done you know so on so
+
+565
+00:40:35,000 --> 00:40:38,309
+forth and so so it those characteristics
+
+566
+00:40:38,319 --> 00:40:43,990
+are associated with melanox not Nvidia and so the day that I concluded that
+
+567
+00:40:44,000 --> 00:40:47,790
+really Nvidia wants to be a you know build computers of the future and
+
+568
+00:40:47,800 --> 00:40:51,990
+computers of the future are going to be data centers embodied in data centers
+
+569
+00:40:52,000 --> 00:40:55,069
+then then if we want to be data center oriented company then then we really
+
+570
+00:40:55,079 --> 00:40:59,790
+need to get into networking and so that was one the second thing is observation
+
+571
+00:40:59,800 --> 00:41:04,430
+that whereas cloud computing started in hyperscale which is about taking
+
+572
+00:41:04,440 --> 00:41:07,430
+commodity components a lot of users and
+
+573
+00:41:07,440 --> 00:41:13,270
+virtualizing many users uh on top of one computer AI is really about distributed
+
+574
+00:41:13,280 --> 00:41:16,750
+computing where one job one training job
+
+575
+00:41:16,760 --> 00:41:22,750
+um is orchestrated across millions of processors and so it's the inverse of
+
+576
+00:41:22,760 --> 00:41:27,430
+hyperscale almost and the way that you design a hyperscale computer with with
+
+577
+00:41:27,440 --> 00:41:31,349
+off the-shelf commodity ethernet which is just fine for Hadoop it's just fine
+
+578
+00:41:31,359 --> 00:41:34,829
+for search queries it's just fine for all of those things but now when you're
+
+579
+00:41:34,839 --> 00:41:39,470
+sharting a model across you're sharting a model across right and so that
+
+580
+00:41:39,480 --> 00:41:43,589
+observation says that the type of networking you want to do is not exactly
+
+581
+00:41:43,599 --> 00:41:47,630
+ethernet and the way that we do networking for supercomputing is really
+
+582
+00:41:47,640 --> 00:41:52,829
+quite ideal and so the combination of those two ideas um uh you know convinced
+
+583
+00:41:52,839 --> 00:41:56,630
+me that that melanox is is absolutely the right right company because they
+
+584
+00:41:56,640 --> 00:41:59,990
+were they're the world's leading high performance networking company and and
+
+585
+00:42:00,000 --> 00:42:03,109
+we worked with them in so many different areas in in uh high performance
+
+586
+00:42:03,119 --> 00:42:08,790
+Computing already plus I I really like the people um uh the the Israel team is
+
+587
+00:42:08,800 --> 00:42:13,470
+world class uh we have some 3,200 people there now and it was one of the best
+
+588
+00:42:13,480 --> 00:42:18,030
+strategic decisions I'd ever made when we were researching particularly part
+
+589
+00:42:18,040 --> 00:42:22,870
+three of our Nvidia series we talked to a lot of people and many people told us
+
+590
+00:42:22,880 --> 00:42:27,670
+the melanox acquisition is one of if not the best of all time
+
+591
+00:42:27,680 --> 00:42:32,349
+any technology I think so too yeah and it's so disconnected from the work that
+
+592
+00:42:32,359 --> 00:42:36,430
+we normally do it was surprising to everybody but frame this way you were
+
+593
+00:42:36,440 --> 00:42:40,990
+standing near where the action was so you could figure out as soon as
+
+594
+00:42:41,000 --> 00:42:45,990
+that Apple sort of becomes available to purchase like oh llms are about to blow
+
+595
+00:42:46,000 --> 00:42:48,870
+up I'm going to need that everyone's going to need that I think I know that
+
+596
+00:42:48,880 --> 00:42:54,109
+before anyone else does yeah you want to position yourself near opportunities you
+
+597
+00:42:54,119 --> 00:42:59,309
+don't have to be that perfect you know you want to position yourself near the
+
+598
+00:42:59,319 --> 00:43:04,470
+tree and even if you don't catch the the Apple before it hits the ground so
+
+599
+00:43:04,480 --> 00:43:09,910
+long as you're the first one to pick it
+
+600
+00:43:09,920 --> 00:43:14,510
+up you want to position yourself close to the opportunities now and so that's
+
+601
+00:43:14,520 --> 00:43:19,470
+kind of a lot of my work is positioning the company near opportunities and and
+
+602
+00:43:19,480 --> 00:43:23,309
+um having the the uh the company having
+
+603
+00:43:23,319 --> 00:43:28,710
+the skills to to um monetize each one of the steps along the way so that we can
+
+604
+00:43:28,720 --> 00:43:32,790
+be sustainable what you just said reminds me of a great uh aphorism from
+
+605
+00:43:32,800 --> 00:43:36,549
+Buffett and Munger which is it's better to be approximately right than exactly
+
+606
+00:43:36,559 --> 00:43:42,190
+wrong yeah there you go yeah that's a good one a good one yeah all right
+
+607
+00:43:42,200 --> 00:43:46,069
+listeners we are here to tell you about a company that literally couldn't be
+
+608
+00:43:46,079 --> 00:43:50,870
+more perfect for this episode cruso yes cruso as you know by now is a cloud
+
+609
+00:43:50,880 --> 00:43:55,589
+provider built specifically for AI workloads and powered by Clean energy
+
+610
+00:43:55,599 --> 00:43:59,630
+and Nvidia is a major part partner of cuso their data centers are filled with
+
+611
+00:43:59,640 --> 00:44:05,589
+A1 100s and h100s and as you probably know with the rising demand for AI
+
+612
+00:44:05,599 --> 00:44:09,990
+there's been a huge surge in the need for high- performing gpus leading to a
+
+613
+00:44:10,000 --> 00:44:14,870
+noticeable scarcity of Nvidia gpus in the market cruso has been ahead of the
+
+614
+00:44:14,880 --> 00:44:18,990
+curve and is among the first Cloud providers to offer nvidia's h100s at
+
+615
+00:44:19,000 --> 00:44:23,390
+scale they have a very straightforward strategy create the best AI Cloud
+
+616
+00:44:23,400 --> 00:44:27,230
+solution for customers using the very best GPU Hardware on the market the
+
+617
+00:44:27,240 --> 00:44:32,630
+customers ask for like Nvidia and invest heavily in an optimized Cloud software
+
+618
+00:44:32,640 --> 00:44:36,990
+stack yep to illustrate they already have several customers already running
+
+619
+00:44:37,000 --> 00:44:41,790
+large scale generative AI workloads on clusters of Nvidia h100 gpus which are
+
+620
+00:44:41,800 --> 00:44:44,990
+interconnected with 3200 gbit infiniband
+
+621
+00:44:45,000 --> 00:44:50,270
+and leveraging kuso's network attached block storage solution and because their
+
+622
+00:44:50,280 --> 00:44:54,950
+cloud is run on wasted stranded or clean energy they can provide significantly
+
+623
+00:44:54,960 --> 00:44:58,670
+better performance per dollar than traditional Cloud providers yep
+
+624
+00:44:58,680 --> 00:45:02,510
+ultimately this results in a huge win-win they take what is otherwise a
+
+625
+00:45:02,520 --> 00:45:07,069
+huge amount of energy waste that causes environmental harm and use it to power
+
+626
+00:45:07,079 --> 00:45:11,309
+massive Ai workloads and it's worth noting that through their operations
+
+627
+00:45:11,319 --> 00:45:15,630
+cruso is actually reducing more emissions than they would generate in
+
+628
+00:45:15,640 --> 00:45:21,309
+fact in 2022 cruso captured over 4 billion cubic feet of gas which led to
+
+629
+00:45:21,319 --> 00:45:27,030
+the avoidance of approximately 500,000 metric tons of CO2 emissions that's
+
+630
+00:45:27,040 --> 00:45:32,589
+equivalent to taking about 160,000 cars off the road amazing if you your company
+
+631
+00:45:32,599 --> 00:45:35,829
+or your portfolio companies could use lower cost and more performing
+
+632
+00:45:35,839 --> 00:45:38,230
+infrastructure for your AI workloads go
+
+633
+00:45:38,240 --> 00:45:42,230
+to cruso cloud.com acquired that's cruso
+
+634
+00:45:42,240 --> 00:45:47,270
+cloud.com acquired or click the link in the show notes I want to move away from
+
+635
+00:45:47,280 --> 00:45:50,790
+Nvidia if you're okay with it and ask you some questions since we have a lot
+
+636
+00:45:50,800 --> 00:45:55,349
+of Founders that listen to this show sort of advice for company building the
+
+637
+00:45:55,359 --> 00:45:59,750
+first one is when you're starting a startup in the earliest days your
+
+638
+00:45:59,760 --> 00:46:04,670
+biggest competitor is uh you don't make anything people want like your company's
+
+639
+00:46:04,680 --> 00:46:08,589
+likely to diep just because people don't actually care as much as you do about
+
+640
+00:46:08,599 --> 00:46:11,829
+what you're building in the later days you actually have to be very thoughtful
+
+641
+00:46:11,839 --> 00:46:16,349
+about competitive strategy and I'm curious what would be your advice to
+
+642
+00:46:16,359 --> 00:46:19,589
+companies that you know have product Market fit that are starting to grow
+
+643
+00:46:19,599 --> 00:46:24,870
+they're in interesting growing markets um where should they look for
+
+644
+00:46:24,880 --> 00:46:28,109
+competition and how should they handle it well there are all kinds of ways to
+
+645
+00:46:28,119 --> 00:46:32,950
+think about competition we prefer to
+
+646
+00:46:32,960 --> 00:46:36,270
+position ourselves in a way that serves
+
+647
+00:46:36,280 --> 00:46:41,910
+a need that usually hasn't emerged I've heard uh you are others in video I think
+
+648
+00:46:41,920 --> 00:46:45,109
+Ed the phrase zero billion Doll Market that's exactly right yeah it's our way
+
+649
+00:46:45,119 --> 00:46:50,109
+of saying there's no market yet but we believe there will be one and and
+
+650
+00:46:50,119 --> 00:46:54,470
+usually when you're positioned there everybody everybody's trying to figure
+
+651
+00:46:54,480 --> 00:47:00,430
+out why are you here right because when we first got into Automotive because we believe that in
+
+652
+00:47:00,440 --> 00:47:03,829
+the future the car is going to be largely software and if it's going to be
+
+653
+00:47:03,839 --> 00:47:09,390
+largely software um a really incredible computer is necessary and so so when we
+
+654
+00:47:09,400 --> 00:47:13,549
+positioned ourselves there most people I still remember one one of the one of
+
+655
+00:47:13,559 --> 00:47:18,549
+the CTO told me you know what cars cannot tolerate the blue screen of death
+
+656
+00:47:18,559 --> 00:47:23,309
+I I don't think anybody can tolerate that but it doesn't change the fact that
+
+657
+00:47:23,319 --> 00:47:27,549
+someday every car will be a software defined car and I I think you know uh 15
+
+658
+00:47:27,559 --> 00:47:32,430
+years later were were were largely right and so often times there's non-c
+
+659
+00:47:32,440 --> 00:47:35,309
+consumption and we like to navigate our
+
+660
+00:47:35,319 --> 00:47:39,230
+company there and by doing that um by
+
+661
+00:47:39,240 --> 00:47:44,710
+the time that you uh that the market emerges it's very it's very likely there
+
+662
+00:47:44,720 --> 00:47:49,910
+aren't that many competitors shaped that way and so we were early in PC gaming
+
+663
+00:47:49,920 --> 00:47:52,470
+and today uh infid is very large in PC
+
+664
+00:47:52,480 --> 00:47:57,150
+gaming uh we uh reimagined what a what a
+
+665
+00:47:57,160 --> 00:48:00,630
+design workstation would be like and today just about every workstation on
+
+666
+00:48:00,640 --> 00:48:05,950
+the planet uses nvidia's technology we re reimagine um how supercomputing ought
+
+667
+00:48:05,960 --> 00:48:08,910
+to be done and who should who should benefit from supercomputing that we
+
+668
+00:48:08,920 --> 00:48:12,630
+would democratize it and look today NV videas and and accelerated Computing is
+
+669
+00:48:12,640 --> 00:48:18,270
+um quite large and we reimagined how software would be done and today it's
+
+670
+00:48:18,280 --> 00:48:21,710
+called machine learning and how Computing would be done we call it Ai
+
+671
+00:48:21,720 --> 00:48:27,069
+and so we reimagine these kind of things uh try to try to do that about a decade
+
+672
+00:48:27,079 --> 00:48:31,990
+in advance and so we spent about a decade in Z billion doll markets and
+
+673
+00:48:32,000 --> 00:48:36,510
+today I spent a lot of time on Omniverse and Omniverse is a you know classic
+
+674
+00:48:36,520 --> 00:48:40,670
+example of a Zer billion dollar business and there's like 40 customers now
+
+675
+00:48:40,680 --> 00:48:46,309
+something like that hey Amazon BMW no it's cool it's cool so let's say you do
+
+676
+00:48:46,319 --> 00:48:48,750
+get this great 10year lead but then other people figure it out and you got
+
+677
+00:48:48,760 --> 00:48:53,069
+people nipping at your heels what are some structural things that someone
+
+678
+00:48:53,079 --> 00:48:57,270
+who's building a business can do to sort of stay ahead and you can just keep your
+
+679
+00:48:57,280 --> 00:48:59,349
+pedal to the metal and say we're going to outwork them and we're going to be
+
+680
+00:48:59,359 --> 00:49:03,150
+smarter and like that works to some extent but those are tactics what
+
+681
+00:49:03,160 --> 00:49:07,270
+strategically can you do to sort of make sure that you can maintain that lead
+
+682
+00:49:07,280 --> 00:49:12,390
+often times if you created the market you ended up having you know what what
+
+683
+00:49:12,400 --> 00:49:17,950
+people describe as Moes because if you build your product right and it's
+
+684
+00:49:17,960 --> 00:49:20,710
+enabled uh an entire ecosystem around
+
+685
+00:49:20,720 --> 00:49:26,430
+you to help serve that end Market you've essentially created a platform sometimes
+
+686
+00:49:26,440 --> 00:49:31,109
+it's a it's a product based platform sometimes it's a service based platform
+
+687
+00:49:31,119 --> 00:49:35,750
+sometimes a Technology based platform but if you you were early there and you
+
+688
+00:49:35,760 --> 00:49:41,589
+you were mindful about helping the ecosystem um succeed with you you ended
+
+689
+00:49:41,599 --> 00:49:46,230
+up having this network of networks and all these developers and all these
+
+690
+00:49:46,240 --> 00:49:50,870
+customers who are who are built around you y and that network is essentially
+
+691
+00:49:50,880 --> 00:49:55,789
+your moat and so you know I I don't love thinking about it in the context of a
+
+692
+00:49:55,799 --> 00:49:59,789
+moat um and the reason for that is because you're now focused on building
+
+693
+00:49:59,799 --> 00:50:04,789
+stuff around your Castle I tend to like thinking about things in the context of
+
+694
+00:50:04,799 --> 00:50:07,710
+building a network and that network is
+
+695
+00:50:07,720 --> 00:50:12,190
+about enabling other people to enjoy the
+
+696
+00:50:12,200 --> 00:50:16,270
+success of the final Market you know that you're not the only company that
+
+697
+00:50:16,280 --> 00:50:19,589
+enjoys it but you're enjoying it with a whole bunch of other people including
+
+698
+00:50:19,599 --> 00:50:22,829
+you I'm so glad you brought this up because I wanted to ask you um in my
+
+699
+00:50:22,839 --> 00:50:27,630
+mind at least and sounds like in yours too Nvidia is absolutely a platform
+
+700
+00:50:27,640 --> 00:50:32,549
+company of which there are very few meaningful platform companies in the
+
+701
+00:50:32,559 --> 00:50:37,549
+world I think it's also fair to say that when you started for the first few years
+
+702
+00:50:37,559 --> 00:50:42,390
+you were a technology company and not a platform company every example I can
+
+703
+00:50:42,400 --> 00:50:45,470
+think of of a company that tried to start as a platform company fails you
+
+704
+00:50:45,480 --> 00:50:49,190
+got to start as a technology first when did you think about making that
+
+705
+00:50:49,200 --> 00:50:52,750
+transition to being a platform like your first graphics cards were technology
+
+706
+00:50:52,760 --> 00:50:56,670
+they weren't there was no Cuda there was no platform yeah what you observed is
+
+707
+00:50:56,680 --> 00:51:01,230
+not wrong however inside our company we were always a platform company and the
+
+708
+00:51:01,240 --> 00:51:06,309
+reason for that is because from the very first day of our company we had this
+
+709
+00:51:06,319 --> 00:51:12,150
+architecture called UDA it's the UDA of Cuda Cuda is compute unified device
+
+710
+00:51:12,160 --> 00:51:16,230
+architecture that's right and the reason for that is because what we've done what
+
+711
+00:51:16,240 --> 00:51:21,390
+we what we essentially did in the beginning even though Reva 128 only had computer
+
+712
+00:51:21,400 --> 00:51:27,190
+Graphics the architecture described accelerators of all kinds h
+
+713
+00:51:27,200 --> 00:51:30,670
+and we would take that architecture and
+
+714
+00:51:30,680 --> 00:51:35,670
+developers would program to it in fact nvidia's first strategy business
+
+715
+00:51:35,680 --> 00:51:40,750
+strategy was we were going to be a game console inside the
+
+716
+00:51:40,760 --> 00:51:45,710
+PC and a game conso needs developers which is the reason why Nvidia a long
+
+717
+00:51:45,720 --> 00:51:51,390
+time ago one of our first employees was a developer relations person and so it's
+
+718
+00:51:51,400 --> 00:51:54,750
+the reason why we knew all the game developers and all the 3D developers and
+
+719
+00:51:54,760 --> 00:51:58,750
+we knew we knew so was the original business plan to like sort of like to
+
+720
+00:51:58,760 --> 00:52:01,349
+build direct X yeah compete with
+
+721
+00:52:01,359 --> 00:52:04,789
+Nintendo and Sega as like PCS original
+
+722
+00:52:04,799 --> 00:52:07,710
+Nvidia architecture was called direct
+
+723
+00:52:07,720 --> 00:52:13,630
+Envy direct Nvidia yeah and direct X was an API that made it possible for
+
+724
+00:52:13,640 --> 00:52:19,270
+operating system to directly address Hardware yeah but DirectX didn't exist
+
+725
+00:52:19,280 --> 00:52:22,710
+when you started Nvidia right and that's what made your strategy wrong for the
+
+726
+00:52:22,720 --> 00:52:27,670
+first c93 we had Direct Nvidia yeah huh and which in
+
+727
+00:52:27,680 --> 00:52:33,030
+1995 became you know well direct X came out so this is an important lesson you
+
+728
+00:52:33,040 --> 00:52:37,349
+we were always always a developer oriented company the initial attempt was
+
+729
+00:52:37,359 --> 00:52:41,630
+we will get the developers to build on Direct EnV and then they'll build for
+
+730
+00:52:41,640 --> 00:52:46,630
+our chips and then we'll have a platform and exactly what played out is Microsoft
+
+731
+00:52:46,640 --> 00:52:49,670
+already had all these developer relationships so you learned the lesson
+
+732
+00:52:49,680 --> 00:52:52,990
+the hard way of like Yik we just got that's what Microsoft did back in the
+
+733
+00:52:53,000 --> 00:52:55,990
+day they're like oh that could be a developer platform we'll take that thank
+
+734
+00:52:56,000 --> 00:52:59,829
+you you no but they had a lot they did it very differently and and they did a
+
+735
+00:52:59,839 --> 00:53:03,309
+lot of things right we did a lot of things wrong but but having you were
+
+736
+00:53:03,319 --> 00:53:06,750
+competing against Microsoft in the '90s I mean that's uh like trying to against
+
+737
+00:53:06,760 --> 00:53:11,670
+Nvidia today no it's a lot different but I appreciate that but but we were we
+
+738
+00:53:11,680 --> 00:53:15,990
+were nowhere near near competing with them if you look now when Cuda came
+
+739
+00:53:16,000 --> 00:53:21,190
+along there was openg G there was direct X um but there's there's still another
+
+740
+00:53:21,200 --> 00:53:24,430
+uh extension if you will and that extension is Cuda and that Cuda
+
+741
+00:53:24,440 --> 00:53:28,270
+extension allows a chip that got paid
+
+742
+00:53:28,280 --> 00:53:30,470
+for running direct X and
+
+743
+00:53:30,480 --> 00:53:34,510
+openg to create an install base for Cuda
+
+744
+00:53:34,520 --> 00:53:39,950
+yeah and so that's the why you were so militant and I think from our research
+
+745
+00:53:39,960 --> 00:53:45,670
+it really was you being militant that every Nvidia chip will run Cuda yeah if
+
+746
+00:53:45,680 --> 00:53:51,030
+you're a Computing platform everything's got to be compatible we are the only accelerator
+
+747
+00:53:51,040 --> 00:53:54,630
+on the planet where every single accelerator is AR architecturally
+
+748
+00:53:54,640 --> 00:53:59,589
+compatible with the others none has ever existed there are literally a couple of
+
+749
+00:53:59,599 --> 00:54:05,390
+hundred million right 250 million 300 million installed base of active Cuda
+
+750
+00:54:05,400 --> 00:54:10,870
+gpus being used in the world today and they're all architecturally compatible
+
+751
+00:54:10,880 --> 00:54:12,630
+how would you have a Computing platform
+
+752
+00:54:12,640 --> 00:54:17,750
+if if you know mv3 and mv35 and 39 and
+
+753
+00:54:17,760 --> 00:54:23,710
+MV 40 they're all different right at 30 years it's all completely compatible and
+
+754
+00:54:23,720 --> 00:54:28,510
+so that's the only unnegotiable rule in our company everything else is
+
+755
+00:54:28,520 --> 00:54:32,109
+negotiable I mean I guess uh Kudo was a
+
+756
+00:54:32,119 --> 00:54:36,549
+rebirth of UDA but understanding this now UDA going all the way back yeah it
+
+757
+00:54:36,559 --> 00:54:39,069
+really is all the way back to all the chips you've ever had yeah yeah yeah in
+
+758
+00:54:39,079 --> 00:54:44,470
+fact it UDA goes all the way back to all of our chips today wow for the record I
+
+759
+00:54:44,480 --> 00:54:48,589
+didn't help any of the the founding CEOs that that are listening I got to tell
+
+760
+00:54:48,599 --> 00:54:51,589
+you you know while you were asking that question what what lessons would I
+
+761
+00:54:51,599 --> 00:54:56,789
+impart um I I don't know I mean there the characteristics of successful
+
+762
+00:54:56,799 --> 00:55:00,710
+companies and successful CEOs I think are are fairly well described there are
+
+763
+00:55:00,720 --> 00:55:04,030
+a whole bunch of them I just think starting successful companies are
+
+764
+00:55:04,040 --> 00:55:09,870
+insanely hard it's just insanely hard and when I see these amazing companies
+
+765
+00:55:09,880 --> 00:55:14,349
+getting built uh I I have nothing but admiration and respect because I I just
+
+766
+00:55:14,359 --> 00:55:17,349
+know that it's insanely hard and I think
+
+767
+00:55:17,359 --> 00:55:22,230
+that everybody did many similar things there are some good smart things that
+
+768
+00:55:22,240 --> 00:55:26,789
+people do there are some dumb things that you can do um but but you could do
+
+769
+00:55:26,799 --> 00:55:30,829
+all the right smart things and still fail you could do a whole bunch of dumb
+
+770
+00:55:30,839 --> 00:55:35,510
+things and I did many of them and still succeed so obviously that's not exactly
+
+771
+00:55:35,520 --> 00:55:39,190
+right you know just I think skills are the things that you can learn along
+
+772
+00:55:39,200 --> 00:55:44,029
+the way but at important moment certain circumstances have to come together and
+
+773
+00:55:44,039 --> 00:55:46,710
+I do think that that the market has
+
+774
+00:55:46,720 --> 00:55:50,470
+to you know be one of the agents yeah to
+
+775
+00:55:50,480 --> 00:55:54,230
+help you succeed uh it's not enough obviously because a lot of people still
+
+776
+00:55:54,240 --> 00:55:57,990
+fail do you remember any moments nvidia's history where you're like oh we
+
+777
+00:55:58,000 --> 00:56:03,190
+made a bunch of wrong decisions but somehow we got saved because you know it
+
+778
+00:56:03,200 --> 00:56:07,190
+takes the sum of all the luck and all the skill in order to succeed do you
+
+779
+00:56:07,200 --> 00:56:10,109
+remember any moments where I just thought that you starting with re Revo
+
+780
+00:56:10,119 --> 00:56:13,670
+120 was spot on uh Revo 128 as I
+
+781
+00:56:13,680 --> 00:56:16,510
+mentioned the number of smart decisions
+
+782
+00:56:16,520 --> 00:56:20,950
+we made which are smart to this day how
+
+783
+00:56:20,960 --> 00:56:25,150
+we designed ships is exactly the same to this day because gosh you know nobody's
+
+784
+00:56:25,160 --> 00:56:30,150
+ever done it back then and we pulled every trick in the book in
+
+785
+00:56:30,160 --> 00:56:35,910
+a desperation because we had no other choice well guess what that's the way things ought to be
+
+786
+00:56:35,920 --> 00:56:41,069
+done and now everybody does it that way right everybody does it because why
+
+787
+00:56:41,079 --> 00:56:44,950
+should you do things twice if you can do it once why tape out a chip seven times
+
+788
+00:56:44,960 --> 00:56:49,430
+if you could tape it out one time right and so the most efficient the most coste
+
+789
+00:56:49,440 --> 00:56:54,390
+effective the most competitive um uh speed is technology right speed is
+
+790
+00:56:54,400 --> 00:56:58,870
+performance time to Market is performance all of those things apply so why do
+
+791
+00:56:58,880 --> 00:57:03,589
+things twice if you could do it once Y and so Revo 128 made a lot of great
+
+792
+00:57:03,599 --> 00:57:08,710
+decisions and how we spec products um how we how we think about Market needs
+
+793
+00:57:08,720 --> 00:57:13,549
+and and lack of and how do we judge markets and all of this man we made some
+
+794
+00:57:13,559 --> 00:57:18,190
+amazing amazingly good decisions yeah we were you know Back Against The Wall we
+
+795
+00:57:18,200 --> 00:57:22,589
+only had one more shot to do it but once you pull out all the stops and you see
+
+796
+00:57:22,599 --> 00:57:27,309
+what you're capable of why would you put stops in next time pops out all the time
+
+797
+00:57:27,319 --> 00:57:30,069
+that's right every time that's right is it fair to say though maybe on the luck
+
+798
+00:57:30,079 --> 00:57:32,549
+side of the equation thinking back to
+
+799
+00:57:32,559 --> 00:57:36,230
+1997 that that was the moment where
+
+800
+00:57:36,240 --> 00:57:41,349
+consumers tip to really really valuing 3D graphical performance in games oh
+
+801
+00:57:41,359 --> 00:57:42,870
+yeah so for example luck let's let's
+
+802
+00:57:42,880 --> 00:57:47,390
+talk about luck um if if carac had had
+
+803
+00:57:47,400 --> 00:57:52,309
+um decided to use acceleration because remember Doom was completely software
+
+804
+00:57:52,319 --> 00:57:57,190
+rendered and the Nvidia philosophy was that although general purpose Computing
+
+805
+00:57:57,200 --> 00:58:01,309
+is is a fabulous thing and it's going to enable software and it and everything um
+
+806
+00:58:01,319 --> 00:58:05,510
+we felt that there were there were applications that wouldn't be possible
+
+807
+00:58:05,520 --> 00:58:09,069
+or it would be costly if it wasn't accelerated it should be accelerated and
+
+808
+00:58:09,079 --> 00:58:12,549
+3D Graphics was one of them but it wasn't the only one and it was just
+
+809
+00:58:12,559 --> 00:58:16,789
+happens to be the first one and a really great one and I still remember the first
+
+810
+00:58:16,799 --> 00:58:21,510
+times we met John he was quite emphatic about using CPUs and and the software
+
+811
+00:58:21,520 --> 00:58:25,430
+render was really good I mean quite frankly if you look at look at Doom uh
+
+812
+00:58:25,440 --> 00:58:29,630
+the performance of Doom was really hard to achieve even with accelerators at the
+
+813
+00:58:29,640 --> 00:58:34,190
+time you know if you didn't filter if you didn't have to do bilinear filtering
+
+814
+00:58:34,200 --> 00:58:38,990
+um it did a pretty good job the problem with doom though was you needed carac to
+
+815
+00:58:39,000 --> 00:58:42,069
+program it yeah you needed carac to program it exactly it was it was a
+
+816
+00:58:42,079 --> 00:58:45,750
+genius piece of code and um but nonetheless software renderers did a
+
+817
+00:58:45,760 --> 00:58:51,349
+really good job and but and if he hadn't decided to go to opengl and accelerate
+
+818
+00:58:51,359 --> 00:58:55,470
+for Quake uh frankly you know what would be the killer app that put us
+
+819
+00:58:55,480 --> 00:58:58,950
+here right right and so carac and Sweeny
+
+820
+00:58:58,960 --> 00:59:04,270
+both between unreal and Quake created the first two killer applications for
+
+821
+00:59:04,280 --> 00:59:08,390
+Consumer 3D yeah and so I ow owe
+
+822
+00:59:08,400 --> 00:59:12,910
+them a great deal I want to come back real quick to you know you said you told
+
+823
+00:59:12,920 --> 00:59:15,270
+these stories and you're like well I don't know what Founders can take from
+
+824
+00:59:15,280 --> 00:59:18,589
+that I I actually do think um you know if you look at all the big tech
+
+825
+00:59:18,599 --> 00:59:22,710
+companies today perhaps with the exception of Google they did all start
+
+826
+00:59:22,720 --> 00:59:26,670
+and understanding this now about you by addressing Developers
+
+827
+00:59:26,680 --> 00:59:32,069
+planning to build a platform and tools for developers um you know all of them
+
+828
+00:59:32,079 --> 00:59:37,990
+Apple not well I guess with AWS that's how AWS started so I think that actually
+
+829
+00:59:38,000 --> 00:59:41,710
+is a lesson to your point of like that won't guarantee success by any means but
+
+830
+00:59:41,720 --> 00:59:45,710
+that'll get you hanging around a tree if the Apple Falls yeah as many good ideas
+
+831
+00:59:45,720 --> 00:59:50,390
+as we have um you don't have all the world's good ideas and and the benefit
+
+832
+00:59:50,400 --> 00:59:56,230
+of having developers is you get to see a lot of good ideas yep yeah well as we we
+
+833
+00:59:56,240 --> 01:00:00,309
+start to drift toward the end here we spent a lot of time on the past and I
+
+834
+01:00:00,319 --> 01:00:03,309
+want to think about the future a little bit I'm sure you spend a lot of time on
+
+835
+01:00:03,319 --> 01:00:08,710
+this being on The Cutting Edge of AI you know we're moving into an era where the
+
+836
+01:00:08,720 --> 01:00:11,990
+productivity that software can accomplish when a person is using
+
+837
+01:00:12,000 --> 01:00:15,670
+software can massively amplify the impact and the value that they're
+
+838
+01:00:15,680 --> 01:00:19,990
+creating which has to be amazing for Humanity in the long run in the short
+
+839
+01:00:20,000 --> 01:00:23,829
+term it's going to be inevitably bumpy as we sort of figure out what that means
+
+840
+01:00:23,839 --> 01:00:28,910
+what do you think some of the solutions are as AI gets more and more powerful
+
+841
+01:00:28,920 --> 01:00:34,150
+and better at accelerating productivity uh for all the displaced jobs that are
+
+842
+01:00:34,160 --> 01:00:38,589
+going to come from it well first of all we have to keep AI safe and there's a
+
+843
+01:00:38,599 --> 01:00:41,190
+couple of different areas of AI safety
+
+844
+01:00:41,200 --> 01:00:47,150
+um that's really important obviously uh in robotics and self-driving car there's
+
+845
+01:00:47,160 --> 01:00:50,829
+a whole field of AI safety and we've dedicated ourselves to functional safety
+
+846
+01:00:50,839 --> 01:00:54,750
+and active safety and all kinds of different different areas of safety um
+
+847
+01:00:54,760 --> 01:00:59,190
+when to apply human Loop when is it okay for human not to be in the loop uh you
+
+848
+01:00:59,200 --> 01:01:03,589
+know how do you get to a point where um increasingly human doesn't have
+
+849
+01:01:03,599 --> 01:01:07,549
+to be in the loop but human largely in the loop yeah in the case of information
+
+850
+01:01:07,559 --> 01:01:12,390
+safety obviously bias false information and appreciating the the rights of
+
+851
+01:01:12,400 --> 01:01:16,910
+artists and and creators um that that whole area uh deserves a lot of
+
+852
+01:01:16,920 --> 01:01:20,670
+attention and and you've seen some of the work that we've done instead of
+
+853
+01:01:20,680 --> 01:01:26,390
+scraping the internet um we we partnered with Getty and Shutterstock to create
+
+854
+01:01:26,400 --> 01:01:30,910
+commercially Fairway of applying artificial intelligence gen to AI yep in
+
+855
+01:01:30,920 --> 01:01:35,910
+the area of large language models and the in the future of increasingly
+
+856
+01:01:35,920 --> 01:01:40,029
+greater agency AI clearly the answer is
+
+857
+01:01:40,039 --> 01:01:43,470
+for as long as it's sensible and I think it's going to be sensible for a long
+
+858
+01:01:43,480 --> 01:01:45,789
+time is human in the loop the ability
+
+859
+01:01:45,799 --> 01:01:49,829
+for an AI to self-learn and improve and
+
+860
+01:01:49,839 --> 01:01:53,230
+change uh out in the wild uh in a
+
+861
+01:01:53,240 --> 01:01:58,269
+digital form uh should be avoided and um we should collect data we should
+
+862
+01:01:58,279 --> 01:02:01,549
+carry the data we should train the model we should you know test the model
+
+863
+01:02:01,559 --> 01:02:04,829
+validate the model before we release it on the wild again so human is in the
+
+864
+01:02:04,839 --> 01:02:08,829
+loop yep there are a lot of different industries that have already
+
+865
+01:02:08,839 --> 01:02:13,349
+demonstrated how to build systems that are safe and good for Humanity and
+
+866
+01:02:13,359 --> 01:02:19,309
+obviously the way uh autopilot works for a plane and and two pilot system and
+
+867
+01:02:19,319 --> 01:02:24,390
+then air traffic control and um know redundancy and diversity and and all of
+
+868
+01:02:24,400 --> 01:02:29,430
+the basic philosophies of design Safe Systems um apply uh as well in
+
+869
+01:02:29,440 --> 01:02:33,750
+self-driving cars and and so on so forth and and so I I think there's a lot of
+
+870
+01:02:33,760 --> 01:02:39,150
+models of of creating safe Ai and and I think we need to apply them with respect
+
+871
+01:02:39,160 --> 01:02:45,069
+to automation my feeling is that and we'll see but it is more likely that AI
+
+872
+01:02:45,079 --> 01:02:48,990
+is going to create more jobs and in the near term the question is what's the
+
+873
+01:02:49,000 --> 01:02:53,190
+definition of near term and the reason for that is is um uh the first thing
+
+874
+01:02:53,200 --> 01:02:58,390
+that that happens with productivity is prosperity and prosperity when the companies get
+
+875
+01:02:58,400 --> 01:03:01,710
+more successful they hire more people because they want to expand into
+
+876
+01:03:01,720 --> 01:03:07,069
+more areas and so the question is if you think about a company and say okay if we
+
+877
+01:03:07,079 --> 01:03:11,829
+improve the productivity then they need fewer people well that's
+
+878
+01:03:11,839 --> 01:03:15,950
+because the company has no more ideas but that's not true for most companies
+
+879
+01:03:15,960 --> 01:03:20,789
+um if you become more productive and the company becomes more profitable usually
+
+880
+01:03:20,799 --> 01:03:25,309
+they hire more people to expand into new areas and so long as we believe that
+
+881
+01:03:25,319 --> 01:03:29,990
+they're more areas to expand into that the the the there are more ideas in
+
+882
+01:03:30,000 --> 01:03:33,390
+drugs drug Discovery there are more ideas in transportation there are more
+
+883
+01:03:33,400 --> 01:03:37,829
+ideas in retail there more ideas in entertainment that there's more ideas in
+
+884
+01:03:37,839 --> 01:03:42,309
+technology so long as we believe that there are more ideas the prosperity of
+
+885
+01:03:42,319 --> 01:03:46,870
+the industry which comes from improved productivity results in hiring more
+
+886
+01:03:46,880 --> 01:03:52,510
+people more ideas now you go back in history we can fairly say that today's
+
+887
+01:03:52,520 --> 01:03:55,910
+industry is larger than the industry what the the world's industry is a
+
+888
+01:03:55,920 --> 01:03:59,349
+thousand years ago and the reason for that is because obviously humans have a
+
+889
+01:03:59,359 --> 01:04:02,630
+lot of ideas and I think that there's
+
+890
+01:04:02,640 --> 01:04:06,230
+plenty of ideas yet for prosperity and
+
+891
+01:04:06,240 --> 01:04:10,789
+plenty of ideas that can be be get from productivity improvements but that my
+
+892
+01:04:10,799 --> 01:04:14,390
+sense is that it's likely to generate jobs now
+
+893
+01:04:14,400 --> 01:04:19,829
+obviously net generation of jobs doesn't guarantee that any one human doesn't get
+
+894
+01:04:19,839 --> 01:04:22,470
+fired okay I mean that's obviously true
+
+895
+01:04:22,480 --> 01:04:26,230
+and and it's more likely that someone
+
+896
+01:04:26,240 --> 01:04:32,029
+uh will lose a job to someone else some other human that uses an AI you know and
+
+897
+01:04:32,039 --> 01:04:35,950
+not not likely to an AI but there some other human that uses an AI and so I
+
+898
+01:04:35,960 --> 01:04:39,670
+think the the first thing that everybody should do is learn how to use AI so that
+
+899
+01:04:39,680 --> 01:04:43,390
+they can augment their own productivity and every company should augment their
+
+900
+01:04:43,400 --> 01:04:46,870
+own productivity to be more productive so that they could have more Prosperity
+
+901
+01:04:46,880 --> 01:04:51,870
+hire more people and so I think jobs will change my guess is that we'll
+
+902
+01:04:51,880 --> 01:04:56,309
+actually have higher employment will create more jobs
+
+903
+01:04:56,319 --> 01:05:00,870
+I think Industries will be more more productive um and many of the industries
+
+904
+01:05:00,880 --> 01:05:05,950
+that are currently suffering from lack of lack of uh labor workforce is likely
+
+905
+01:05:05,960 --> 01:05:11,750
+to uh use AI to get themselves off the feet and and get back to growth and
+
+906
+01:05:11,760 --> 01:05:16,309
+prosperity so I see it a little bit differently but I do think that jobs
+
+907
+01:05:16,319 --> 01:05:21,390
+will be affected um and I I'd encourage everybody just to learn AI this is
+
+908
+01:05:21,400 --> 01:05:24,309
+appropriate this a version of um something we talk about a lot on
+
+909
+01:05:24,319 --> 01:05:29,269
+acquired we call it the uh Moritz corollary to Mo's law after Mike Moritz
+
+910
+01:05:29,279 --> 01:05:33,789
+from seoa seoa was first investor in our
+
+911
+01:05:33,799 --> 01:05:38,150
+company yeah of course yeah the great story behind it is that uh when Mike was
+
+912
+01:05:38,160 --> 01:05:41,750
+taking over for Don Valentine with with Doug he was sitting and looking at sequ
+
+913
+01:05:41,760 --> 01:05:44,990
+returns and he was looking at fund three or four I think it was four maybe that
+
+914
+01:05:45,000 --> 01:05:48,990
+had Cisco in it he was like how are we ever going to top that you know I can't
+
+915
+01:05:49,000 --> 01:05:51,829
+you know Don's going to have us beat we're never going to beat that they
+
+916
+01:05:51,839 --> 01:05:56,349
+thought about it and he realized that well as compute gets cheaper
+
+917
+01:05:56,359 --> 01:06:01,870
+and it can access more areas of the economy because it gets cheaper and can
+
+918
+01:06:01,880 --> 01:06:06,549
+get adopted more widely well then the markets that we can address should get
+
+919
+01:06:06,559 --> 01:06:11,630
+bigger yeah and AI your argument is basically AI will do the same thing I
+
+920
+01:06:11,640 --> 01:06:17,109
+just gave you exactly the same example that in fact productivity doesn't result
+
+921
+01:06:17,119 --> 01:06:22,269
+in us doing less productivity usually results in us doing
+
+922
+01:06:22,279 --> 01:06:27,829
+more everything we do will be easier but we'll end up doing more y because we
+
+923
+01:06:27,839 --> 01:06:32,150
+have infinite ambition you know the the world has infinite ambition and so so if
+
+924
+01:06:32,160 --> 01:06:36,269
+a company is more profitable they tend to hire more people to do more Yep yeah
+
+925
+01:06:36,279 --> 01:06:41,029
+that's true technology is a lever and the the place where the idea kind of
+
+926
+01:06:41,039 --> 01:06:46,029
+falls down is that like that we would be satisfied like uh humans have never
+
+927
+01:06:46,039 --> 01:06:51,069
+ending ambition no humans will always expand and consume more energy and uh
+
+928
+01:06:51,079 --> 01:06:54,510
+attempt to pursue more ideas that has always been true of every version of our
+
+929
+01:06:54,520 --> 01:06:59,710
+species yeah over time now is a great time to share something new from our
+
+930
+01:06:59,720 --> 01:07:05,069
+friends at blinkist and go one that is very appropriate to this episode yes so
+
+931
+01:07:05,079 --> 01:07:09,269
+personal story time I a few weeks ago was scouring the web to find Jensen's
+
+932
+01:07:09,279 --> 01:07:12,829
+favorite business books which was proving to be difficult I really wanted
+
+933
+01:07:12,839 --> 01:07:16,870
+blink to make blinks of each of those books so you could all access them and I
+
+934
+01:07:16,880 --> 01:07:21,710
+think I found one or two in random articles but that just wasn't enough so
+
+935
+01:07:21,720 --> 01:07:25,630
+finally before I gave up as a last resort I asked an AI chatbot
+
+936
+01:07:25,640 --> 01:07:30,269
+specifically Bard to provide me a list and cite the sources of Jensen's
+
+937
+01:07:30,279 --> 01:07:34,230
+favorite business books and miraculously it worked Bard found books that Jensen
+
+938
+01:07:34,240 --> 01:07:38,069
+had called out in public forums over the past several decades so if you click the
+
+939
+01:07:38,079 --> 01:07:41,870
+link in the show notes or go to blinkist.com Jensen you can get the
+
+940
+01:07:41,880 --> 01:07:46,589
+blinks of all five of those books plus a few more that Jensen specifically told
+
+941
+01:07:46,599 --> 01:07:51,430
+us about later in the episode yes and we also have an offer from blinkist and
+
+942
+01:07:51,440 --> 01:07:56,190
+Goan that goes beyond personal learning blinkist has handpicked a collection of
+
+943
+01:07:56,200 --> 01:08:00,630
+books related to the themes of this episode so Tech Innovation leadership
+
+944
+01:08:00,640 --> 01:08:04,510
+the Dynamics of Acquisitions these books offer the mental models to adapt to a
+
+945
+01:08:04,520 --> 01:08:08,190
+rapidly changing technology environment and just like all other episodes
+
+946
+01:08:08,200 --> 01:08:12,990
+blinkist is giving acquired listeners an exclusive 50% discount on all premium
+
+947
+01:08:13,000 --> 01:08:17,189
+content this gives you key insights from thousands of books at your fingertips
+
+948
+01:08:17,199 --> 01:08:21,390
+all condensed into easy to digest summaries and if you're a Founder a team
+
+949
+01:08:21,400 --> 01:08:25,669
+lead or an L&D manager blinkist also includes curated reading lists and
+
+950
+01:08:25,679 --> 01:08:30,110
+progress tracking features all overseen by a dedicated customer success manager
+
+951
+01:08:30,120 --> 01:08:34,510
+to help your team flourish as you grow yes so to claim the whole free
+
+952
+01:08:34,520 --> 01:08:38,950
+collection unlock the 50% discount and explore blinkist Enterprise solution
+
+953
+01:08:38,960 --> 01:08:44,309
+simply visit blinkist.com Jensen and use the promo code Jensen
+
+954
+01:08:44,319 --> 01:08:48,510
+blinkist and their parent company go1 are truly awesome resources for your
+
+955
+01:08:48,520 --> 01:08:52,870
+company and your teams as they develop from small startup to Enterprise our
+
+956
+01:08:52,880 --> 01:08:57,470
+thanks to them and seriously this offer is pretty awesome go take them up on it
+
+957
+01:08:57,480 --> 01:09:02,510
+we have a few leting round questions we want to ask you and then we have a and
+
+958
+01:09:02,520 --> 01:09:06,349
+then we have a very fun think that fast we'll open an easy one based on all
+
+959
+01:09:06,359 --> 01:09:11,110
+these uh conference rooms we see named around here favorite sci-fi
+
+960
+01:09:11,120 --> 01:09:16,550
+book I've never read a Sci-Fi book before no oh come on yeah yeah what's
+
+961
+01:09:16,560 --> 01:09:21,749
+with the obsession with Star Trek and just you know watch the TV show you know
+
+962
+01:09:21,759 --> 01:09:26,149
+favorite TV series uh Star Trek is my
+
+963
+01:09:26,159 --> 01:09:30,189
+favorite yeah Star Trek's my favorite I saw verer out there on the way in it's a
+
+964
+01:09:30,199 --> 01:09:34,030
+good it's a good conference room name verer is an excellent one yeah yeah what
+
+965
+01:09:34,040 --> 01:09:38,189
+car is your daily driver these days and related question do you still have the
+
+966
+01:09:38,199 --> 01:09:43,349
+Supra oh I is one of my favorite cars um and also favorite memories you guys
+
+967
+01:09:43,359 --> 01:09:46,470
+might not know this but but uh uh Lori
+
+968
+01:09:46,480 --> 01:09:50,870
+and I got engaged um uh Christmas one
+
+969
+01:09:50,880 --> 01:09:56,189
+year and we drove back in my my brand new Supra and we totaled it
+
+970
+01:09:56,199 --> 01:09:59,910
+we were this close to the end thank God you didn't but but nonetheless it wasn't
+
+971
+01:09:59,920 --> 01:10:04,990
+my fault it wasn't wasn't the su's fault but but it's aark I love the one time
+
+972
+01:10:05,000 --> 01:10:10,070
+when it wasn't the supra's fault yeah I love that car I'm driven these days for
+
+973
+01:10:10,080 --> 01:10:15,669
+security reasons and others but um uh uh I'm driven in the uh Mercedes eqs
+
+974
+01:10:15,679 --> 01:10:21,229
+it's a great car ah nice yeah great car nice y using Nvidia technology yeah it
+
+975
+01:10:21,239 --> 01:10:24,149
+has yeah we're we're in the in the uh uh
+
+976
+01:10:24,159 --> 01:10:29,870
+the the U where a Central Computer y sweet I know we already talked a little
+
+977
+01:10:29,880 --> 01:10:34,310
+bit about business books but one or two favorites that you've taken something
+
+978
+01:10:34,320 --> 01:10:38,470
+from Klay Christensen I think has the series is the best I mean there's
+
+979
+01:10:38,480 --> 01:10:43,229
+just no no two ways about it and and the reason for that is is because it's so
+
+980
+01:10:43,239 --> 01:10:48,550
+intuitive and so sensible it's it it's approachable but uh I read a whole bunch
+
+981
+01:10:48,560 --> 01:10:52,110
+of them and I read just about all of them I really enjoyed and Andy Grove's
+
+982
+01:10:52,120 --> 01:10:55,910
+books they're all really good awesome
+
+983
+01:10:55,920 --> 01:10:59,870
+favorite characteristic of Don
+
+984
+01:10:59,880 --> 01:11:04,110
+Valentine grumpy but endearing and uh
+
+985
+01:11:04,120 --> 01:11:08,510
+what he said to me the last time as he uh decided to invest in our company he
+
+986
+01:11:08,520 --> 01:11:14,470
+says if you lose my money I'll kill you of course he did uh and then uh over the
+
+987
+01:11:14,480 --> 01:11:17,630
+course of of the Decades uh uh the years
+
+988
+01:11:17,640 --> 01:11:23,350
+that followed uh when something is nice written about us in Mercury News um it
+
+989
+01:11:23,360 --> 01:11:27,270
+seems like he wrote it in a crayon he you know he'll say he'll say good job
+
+990
+01:11:27,280 --> 01:11:31,950
+done you know just write right over the newspaper and just good job done he
+
+991
+01:11:31,960 --> 01:11:37,510
+mails it to me and and uh I hope I've kept them but anyways you could tell
+
+992
+01:11:37,520 --> 01:11:43,390
+he's a he's a real sweetheart and and um but but he cares about the companies
+
+993
+01:11:43,400 --> 01:11:46,950
+he's a special character yeah he's incredible what is something that you
+
+994
+01:11:46,960 --> 01:11:50,550
+believe today that 40 yearold Jensen
+
+995
+01:11:50,560 --> 01:11:56,550
+would have pushed back on and said no I disagree um there's plenty of
+
+996
+01:11:56,560 --> 01:12:00,229
+time yeah there's plenty of time if you
+
+997
+01:12:00,239 --> 01:12:05,310
+prioritize yourself uh properly and and you make sure that you you uh you don't
+
+998
+01:12:05,320 --> 01:12:09,669
+let Outlook be the controller of your time there's plenty of time plenty of
+
+999
+01:12:09,679 --> 01:12:15,470
+time in the day plenty of time to achieve thing like just don't do
+
+1000
+01:12:15,480 --> 01:12:21,189
+everything prioritize your life make sacrifices don't let Outlook control
+
+1001
+01:12:21,199 --> 01:12:25,310
+what you do every day notice I was late to our meeting and the reason for that
+
+1002
+01:12:25,320 --> 01:12:31,030
+by the time I looked up I oh my gosh you know Ben and Dave are waiting you know
+
+1003
+01:12:31,040 --> 01:12:34,990
+that's already we have time yeah exactly and so didn't stop this from being a
+
+1004
+01:12:35,000 --> 01:12:38,870
+great chat no but you have to prioritize your time really carefully and don't let
+
+1005
+01:12:38,880 --> 01:12:44,550
+Outlook determine that love that what are you afraid of if
+
+1006
+01:12:44,560 --> 01:12:50,149
+anything I'm afraid of the same things today that I was I was uh in in the very
+
+1007
+01:12:50,159 --> 01:12:55,750
+beginning of this company which is letting the employees down you know you have a lot of people
+
+1008
+01:12:55,760 --> 01:12:59,629
+who joined your company because they believe in your hopes and dreams and and
+
+1009
+01:12:59,639 --> 01:13:03,910
+they've adopted it as their hopes and dreams and and uh you you want to be
+
+1010
+01:13:03,920 --> 01:13:08,629
+right for them you want to be successful for them you want them to be able to uh
+
+1011
+01:13:08,639 --> 01:13:12,390
+build a great life as as well as help you build a great company and be able to
+
+1012
+01:13:12,400 --> 01:13:17,149
+build a great career you want them to have to enjoy all of that and these days
+
+1013
+01:13:17,159 --> 01:13:20,669
+I want them to be able to enjoy the the things I've had the benefit of enjoying
+
+1014
+01:13:20,679 --> 01:13:23,830
+and um all the great success I've enjoyed I want them to be able to enjoy
+
+1015
+01:13:23,840 --> 01:13:29,790
+all of that and so so I think I think the uh the greatest fear is that that you let them
+
+1016
+01:13:29,800 --> 01:13:35,110
+down what point did you realize that you
+
+1017
+01:13:35,120 --> 01:13:37,950
+weren't going to have another job that
+
+1018
+01:13:37,960 --> 01:13:41,590
+like this was it I just I don't change
+
+1019
+01:13:41,600 --> 01:13:47,110
+jobs you know if if it wasn't because of Chris and Curtis convincing me to do do
+
+1020
+01:13:47,120 --> 01:13:50,910
+Nvidia I would still be at LS logic today I'm certain of
+
+1021
+01:13:50,920 --> 01:13:55,590
+it wow really yeah yeah I'm certain it I
+
+1022
+01:13:55,600 --> 01:13:59,629
+would keep doing what I'm doing and at the time that I was there I was
+
+1023
+01:13:59,639 --> 01:14:04,149
+completely dedicated and focused on on helping LS logic be the best company
+
+1024
+01:14:04,159 --> 01:14:09,110
+could be and I was LSI logic's best Ambassador I've got great friends that
+
+1025
+01:14:09,120 --> 01:14:14,910
+to this day uh that I've known from from LSI logic it's a company I I loved uh
+
+1026
+01:14:14,920 --> 01:14:19,870
+then I love dearly today I know exactly why I went um uh the Revolutionary
+
+1027
+01:14:19,880 --> 01:14:24,149
+impact it had on chip design and system design and computer design in my
+
+1028
+01:14:24,159 --> 01:14:27,430
+estimation one the most important companies that that ever came to Silicon
+
+1029
+01:14:27,440 --> 01:14:32,270
+Valley and changed everything about how computers were made uh it put me in the
+
+1030
+01:14:32,280 --> 01:14:36,310
+epicenter of some of the most important events in computer industry it
+
+1031
+01:14:36,320 --> 01:14:41,470
+led me to meeting Chris and Curtis and Andy beckos and John Rubenstein and you
+
+1032
+01:14:41,480 --> 01:14:45,270
+know some of the most important people in the world and anded Frank that I I
+
+1033
+01:14:45,280 --> 01:14:47,149
+was with the other day and just I mean
+
+1034
+01:14:47,159 --> 01:14:51,310
+the list goes on and and so uh LSI logic
+
+1035
+01:14:51,320 --> 01:14:55,270
+was really important to me and and I would still be there I I would you know
+
+1036
+01:14:55,280 --> 01:14:59,229
+who knows what LSI logic would have become if I were still there right and
+
+1037
+01:14:59,239 --> 01:15:03,110
+so that's kind of how my my mind works um powering the AI of the world
+
+1038
+01:15:03,120 --> 01:15:06,070
+yeah exactly I mean I might be doing the same thing I'm doing today I got the
+
+1039
+01:15:06,080 --> 01:15:11,030
+sense from remembering back to part one of our uh series on Nvidia but until
+
+1040
+01:15:11,040 --> 01:15:15,550
+I'm fired I'm this is this is my last
+
+1041
+01:15:15,560 --> 01:15:21,510
+job I got the sense that um LSI logic might have also changed your um
+
+1042
+01:15:21,520 --> 01:15:25,189
+perspective and philosophy about Computing too the sense I we got the
+
+1043
+01:15:25,199 --> 01:15:30,110
+research was that when right out of school and when you first went to AMD
+
+1044
+01:15:30,120 --> 01:15:35,229
+first right yeah you believed that like kind of a version of the was it the
+
+1045
+01:15:35,239 --> 01:15:38,950
+Jerry Sanders real men have Fabs like you need to do the whole stack like you
+
+1046
+01:15:38,960 --> 01:15:44,229
+got to do everything and that LSA logic changed you what LSI logic did was was
+
+1047
+01:15:44,239 --> 01:15:50,189
+um realized that you can express um transistors and logical Gates
+
+1048
+01:15:50,199 --> 01:15:53,149
+and Chi functionality in highle
+
+1049
+01:15:53,159 --> 01:15:58,910
+languages that by raising the level of abstraction in what is now called high
+
+1050
+01:15:58,920 --> 01:16:04,870
+level design it was coined by uh Harvey Jones who's on nvidia's board and I met
+
+1051
+01:16:04,880 --> 01:16:09,629
+him uh way back in the early days of synopsis but but during that time there
+
+1052
+01:16:09,639 --> 01:16:14,510
+was disbelief that you can express chip design in high level languages and by
+
+1053
+01:16:14,520 --> 01:16:18,950
+doing so you could take advantage of optimizing compilers and optimization
+
+1054
+01:16:18,960 --> 01:16:23,590
+logic and and and tools um and and be a lot more
+
+1055
+01:16:23,600 --> 01:16:29,390
+productive that logic was so sensible to me and I was 21
+
+1056
+01:16:29,400 --> 01:16:33,790
+years old at the time and I I want to pursue that Vision now frankly that that
+
+1057
+01:16:33,800 --> 01:16:38,629
+idea happened in in um uh machine learning it happened in you know
+
+1058
+01:16:38,639 --> 01:16:43,350
+software programming it I want to see it happen in digital biology so that we can
+
+1059
+01:16:43,360 --> 01:16:48,149
+think about uh biology in a much higher level language uh probably a
+
+1060
+01:16:48,159 --> 01:16:53,110
+large language model um would be the the way to make it make it representable
+
+1061
+01:16:53,120 --> 01:16:56,830
+that transition was so revolutionary I thought that was the best thing ever
+
+1062
+01:16:56,840 --> 01:17:00,030
+happened to the industry and I was I was really happy to be part of it and I was
+
+1063
+01:17:00,040 --> 01:17:03,669
+at Ground Zero and so so I I saw one
+
+1064
+01:17:03,679 --> 01:17:06,790
+industry um change revolutionize another
+
+1065
+01:17:06,800 --> 01:17:10,629
+industry and if not for LSI logic doing
+
+1066
+01:17:10,639 --> 01:17:15,990
+the work that it did uh synopsis shortly after then why would the computer
+
+1067
+01:17:16,000 --> 01:17:20,790
+industry be where it is today yeah it it's uh really really terrific I was I
+
+1068
+01:17:20,800 --> 01:17:24,430
+was uh at the right place at the right time to see all that that's super cool
+
+1069
+01:17:24,440 --> 01:17:30,189
+yeah and it sounded like the CEO of LSI logic uh put a good word in for you with
+
+1070
+01:17:30,199 --> 01:17:34,550
+Don Valentine I didn't know how to write a business plan and which it turns out
+
+1071
+01:17:34,560 --> 01:17:40,070
+is not actually important no no no it it turns out that making a financial
+
+1072
+01:17:40,080 --> 01:17:45,229
+forecast that nobody knows uh it's going to be right or wrong turns out not to be
+
+1073
+01:17:45,239 --> 01:17:49,870
+that important but the important things that a business plan probably could have
+
+1074
+01:17:49,880 --> 01:17:53,430
+teased out I I think that the art of writing a business plan ought to be much
+
+1075
+01:17:53,440 --> 01:17:57,709
+shorter and it forces you to condense you know what what is the true
+
+1076
+01:17:57,719 --> 01:18:01,790
+problem you're trying to solve what is the unmet need that you you believe will
+
+1077
+01:18:01,800 --> 01:18:06,070
+emerge and what is it that you're going to do that is sufficiently hard that
+
+1078
+01:18:06,080 --> 01:18:09,149
+when everybody else finds out is a good idea they're they're not going to swarm
+
+1079
+01:18:09,159 --> 01:18:15,110
+it and you know make you obslete and so it has to be sufficiently hard to do um
+
+1080
+01:18:15,120 --> 01:18:17,950
+there there are a whole bunch of other skills that are involved in just you
+
+1081
+01:18:17,960 --> 01:18:22,550
+know product and positioning and pricing and go to market and you know all that
+
+1082
+01:18:22,560 --> 01:18:25,950
+kind of stuff but those are skills and you can learn those things easily the
+
+1083
+01:18:25,960 --> 01:18:31,110
+stuff that is really really hard is the essence what I described and I did that
+
+1084
+01:18:31,120 --> 01:18:35,709
+okay but I had no idea how to write the business plan and um and and I was
+
+1085
+01:18:35,719 --> 01:18:40,030
+fortunate that W coryan was so pleased with me in the work that I did when I
+
+1086
+01:18:40,040 --> 01:18:45,030
+was at lsic he called up Don Valentine and and told Don you know invest in this
+
+1087
+01:18:45,040 --> 01:18:47,910
+kid and um he's going to come your way
+
+1088
+01:18:47,920 --> 01:18:52,870
+and and uh uh so so I was you know I was set up for Success from that
+
+1089
+01:18:52,880 --> 01:18:57,310
+moment and got it got us something yeah as long as he didn't lose the
+
+1090
+01:18:57,320 --> 01:19:01,510
+money no I think sequa did
+
+1091
+01:19:01,520 --> 01:19:05,950
+okay good yeah we we I I think we probably are one of the best investments
+
+1092
+01:19:05,960 --> 01:19:10,149
+they've ever made have they held through today the VC partner is still on the
+
+1093
+01:19:10,159 --> 01:19:14,470
+board Mark St Mark Hill yeah yeah yeah all these years the two founding
+
+1094
+01:19:14,480 --> 01:19:18,550
+VCS are still on the board Suter Hill and sequa yeah t Cox and Mark Stevens I
+
+1095
+01:19:18,560 --> 01:19:22,030
+don't think that ever happens yeah we are singular in that in that
+
+1096
+01:19:22,040 --> 01:19:26,590
+circumstance I believe they've added Valu this whole time uh been inspiring
+
+1097
+01:19:26,600 --> 01:19:29,470
+this whole time uh uh uh gave great
+
+1098
+01:19:29,480 --> 01:19:32,830
+wisdom and and uh great support uh but
+
+1099
+01:19:32,840 --> 01:19:38,430
+they they also were no not yet but they they've been entertained you know by the
+
+1100
+01:19:38,440 --> 01:19:41,629
+company inspired by the company and and enriched by the company and so they
+
+1101
+01:19:41,639 --> 01:19:46,709
+stayed with it and I I'm really grateful well in that being our final question
+
+1102
+01:19:46,719 --> 01:19:50,950
+for you it's 2023 30 years anniversary
+
+1103
+01:19:50,960 --> 01:19:56,669
+of the founding of Nvidia if you were magically 30 years old again today in
+
+1104
+01:19:56,679 --> 01:20:00,510
+2023 and you were going to Denny's with your two best friends who are the two
+
+1105
+01:20:00,520 --> 01:20:04,470
+smartest people you know and you're talking about starting a company what
+
+1106
+01:20:04,480 --> 01:20:08,390
+are you talking about starting I wouldn't do
+
+1107
+01:20:08,400 --> 01:20:13,790
+it I know and the reason for that is really quite simple ignoring the company
+
+1108
+01:20:13,800 --> 01:20:17,950
+that we would start first of all I'm not exactly sure the reason why I wouldn't
+
+1109
+01:20:17,960 --> 01:20:20,750
+do it and it goes back to why it's so
+
+1110
+01:20:20,760 --> 01:20:26,390
+hard is building a company and building aidia turned out to have been a million
+
+1111
+01:20:26,400 --> 01:20:31,390
+times harder than I expected it to be any of us expected it to be and at that
+
+1112
+01:20:31,400 --> 01:20:36,910
+time if we realize the pain and suffering and just how vulnerable you you're going to
+
+1113
+01:20:36,920 --> 01:20:42,070
+feel um and the challenges that you're going to endure uh the embarrassment and
+
+1114
+01:20:42,080 --> 01:20:46,510
+the shame and you know the list of all the things that that go wrong I don't
+
+1115
+01:20:46,520 --> 01:20:50,510
+think anybody would start a company nobody in their right mind would do it
+
+1116
+01:20:50,520 --> 01:20:56,270
+and I think that that's kind of the the superpower of a entrepreneur
+
+1117
+01:20:56,280 --> 01:21:02,110
+they don't know how hard it is and they only ask themselves how hard can it be
+
+1118
+01:21:02,120 --> 01:21:07,990
+and to this day I I trick my brain into thinking how hard can it be because you
+
+1119
+01:21:08,000 --> 01:21:11,910
+have to still when you wake up in the morning yep how hard can it be
+
+1120
+01:21:11,920 --> 01:21:15,830
+everything that we're doing how hard can it be Omniverse how hard can it be you
+
+1121
+01:21:15,840 --> 01:21:19,830
+know I don't get the sense though that you're um playing to retire anytime soon
+
+1122
+01:21:19,840 --> 01:21:23,990
+though you're still young I'm still young you could choose to say like whoa
+
+1123
+01:21:24,000 --> 01:21:26,669
+this is too hard the trick is still working you're still the trick is still
+
+1124
+01:21:26,679 --> 01:21:30,470
+working no I'm still enjoying myself immensely and I'm adding a little bit of
+
+1125
+01:21:30,480 --> 01:21:35,350
+value but but the the U that's that's really the trick of an
+
+1126
+01:21:35,360 --> 01:21:40,470
+entrepreneur you have to get yourself to believe that it's not that hard because
+
+1127
+01:21:40,480 --> 01:21:44,870
+it's way harder than you think and so if I go taking all of my knowledge now and
+
+1128
+01:21:44,880 --> 01:21:49,310
+I go back and I said I'm going to endure that whole journey again I think it's
+
+1129
+01:21:49,320 --> 01:21:54,590
+too much it is just too much do you have any suggestions on any kind of support
+
+1130
+01:21:54,600 --> 01:21:58,430
+system or a way to get through the emotional trauma that comes with
+
+1131
+01:21:58,440 --> 01:22:02,550
+building something like this uh family and friends and and all the colleagues
+
+1132
+01:22:02,560 --> 01:22:07,310
+we have here I'm surrounded by people who've been here for 30 years right
+
+1133
+01:22:07,320 --> 01:22:11,070
+Chris has been here for 30 years and uh Jeff Fisher's been here 30 years
+
+1134
+01:22:11,080 --> 01:22:15,390
+Dwight's been here 30 years and uh Jonah and Brian have been here you know 25
+
+1135
+01:22:15,400 --> 01:22:19,470
+some years and uh probably longer than that and you know Joe reo's been here 30
+
+1136
+01:22:19,480 --> 01:22:23,669
+years I'm surrounded by these people that never one time gave up and they
+
+1137
+01:22:23,679 --> 01:22:27,910
+never one time gave up up on me and that's the entire ball of wax you know
+
+1138
+01:22:27,920 --> 01:22:33,750
+and and to be able to go home and and uh have your family be fully committed
+
+1139
+01:22:33,760 --> 01:22:38,229
+to to everything that you're trying to do and um uh thick or thin they're
+
+1140
+01:22:38,239 --> 01:22:42,030
+proud of you and proud of the company and you kind of need that you
+
+1141
+01:22:42,040 --> 01:22:46,910
+need the unwavering support of people around you you know Jim Gaithers and the
+
+1142
+01:22:46,920 --> 01:22:51,629
+you know the the tench coxes and Mark Stevens and you know Harvey Jones and
+
+1143
+01:22:51,639 --> 01:22:56,430
+all the the early people of our company the Bill Millers they uh not one time
+
+1144
+01:22:56,440 --> 01:23:01,229
+gave up on the company and us and and you kind of you need that not kind of
+
+1145
+01:23:01,239 --> 01:23:05,950
+need that you need that and I'm pretty sure that almost every successful
+
+1146
+01:23:05,960 --> 01:23:10,750
+company and entrepreneurs that that have gone through some difficult challenges
+
+1147
+01:23:10,760 --> 01:23:15,590
+they they had that support system around them I can only imagine how meaningful
+
+1148
+01:23:15,600 --> 01:23:21,270
+that I mean I know how meaningful that is in any company but for you given I
+
+1149
+01:23:21,280 --> 01:23:25,110
+feel like the Nvidia journey is um particular
+
+1150
+01:23:25,120 --> 01:23:27,430
+on Dimensions right and like you know
+
+1151
+01:23:27,440 --> 01:23:33,430
+you went through two two if not three 80% plus draw Downs in the public
+
+1152
+01:23:33,440 --> 01:23:37,950
+markets to have investors who've stuck with you from day one through that must
+
+1153
+01:23:37,960 --> 01:23:41,629
+be just like so much support yeah yeah
+
+1154
+01:23:41,639 --> 01:23:46,590
+it is incredible and you hate that any of that stuff happened and and most of
+
+1155
+01:23:46,600 --> 01:23:49,629
+it you you know most of it is is out of
+
+1156
+01:23:49,639 --> 01:23:55,149
+your control but you know 80% fall it it
+
+1157
+01:23:55,159 --> 01:24:00,030
+it's an extraordinary thing no no matter how you look at it and I forget exactly
+
+1158
+01:24:00,040 --> 01:24:04,350
+but I mean we traded down at about a
+
+1159
+01:24:04,360 --> 01:24:09,070
+couple of two three billion dollars in market value for a while because of the
+
+1160
+01:24:09,080 --> 01:24:13,550
+decision we made and going into Duda and all that work and your belief system has
+
+1161
+01:24:13,560 --> 01:24:18,149
+to be really really strong you know you have to really really believe it and
+
+1162
+01:24:18,159 --> 01:24:23,510
+really really want it otherwise it's just too much to endure I mean because
+
+1163
+01:24:23,520 --> 01:24:27,229
+you know every is questioning you and employees aren't questioning you but
+
+1164
+01:24:27,239 --> 01:24:32,709
+employees have questions right um people outside are questioning you and uh it's
+
+1165
+01:24:32,719 --> 01:24:36,270
+a little embarrassing it's like you know when your stock price gets hit it's
+
+1166
+01:24:36,280 --> 01:24:40,470
+embarrassing no matter how you think about it and it's hard to explain you
+
+1167
+01:24:40,480 --> 01:24:44,350
+know and so there there's no good good answers to any of that stuff you know
+
+1168
+01:24:44,360 --> 01:24:49,189
+the CEOs are human and companies are buil of humans and and uh these
+
+1169
+01:24:49,199 --> 01:24:53,430
+challenges are hard to endure Ben had an appropriate comment on our uh most
+
+1170
+01:24:53,440 --> 01:24:57,629
+recent episode on you where uh we were talking about you know the current
+
+1171
+01:24:57,639 --> 01:25:01,750
+situation in Nvidia and I think you said for any other company this would be a
+
+1172
+01:25:01,760 --> 01:25:06,149
+you know precarious spot to be in but for NVIDIA this is kind of old hat you
+
+1173
+01:25:06,159 --> 01:25:10,750
+know you guys are familiar familiar with these large swings in amplitude yeah the
+
+1174
+01:25:10,760 --> 01:25:16,310
+thing that that to keep in mind is at all times uh what is the market
+
+1175
+01:25:16,320 --> 01:25:21,870
+opportunity that that you're engaging and that help that informs your size you
+
+1176
+01:25:21,880 --> 01:25:25,709
+know I was I was told a long time ago that video can never be larger than a
+
+1177
+01:25:25,719 --> 01:25:31,070
+billion dollars obviously it's an underestimation under under imagination
+
+1178
+01:25:31,080 --> 01:25:36,310
+of the size of the opportunity yeah it is the case that no chip company can
+
+1179
+01:25:36,320 --> 01:25:41,790
+ever be so big and so but if you're not a chip company then then why is that why
+
+1180
+01:25:41,800 --> 01:25:45,550
+does that apply to you and this is the extraordinary thing about technology
+
+1181
+01:25:45,560 --> 01:25:48,870
+right now is technology is a tool and
+
+1182
+01:25:48,880 --> 01:25:54,470
+it's only so large what's what's unique about our current circumstance today is
+
+1183
+01:25:54,480 --> 01:25:58,030
+that we're in the manufacturing of intelligence we're in the manufacturing
+
+1184
+01:25:58,040 --> 01:26:03,629
+of work world that's Ai and the world of
+
+1185
+01:26:03,639 --> 01:26:07,430
+tasks doing work productive generative
+
+1186
+01:26:07,440 --> 01:26:13,390
+AI work generative intelligent work that market size is enormous it's measured in
+
+1187
+01:26:13,400 --> 01:26:19,270
+trillions one way to think about that is if you build a chip for a car how many
+
+1188
+01:26:19,280 --> 01:26:22,590
+cars are there and how many chips would they consume that's one one way to think
+
+1189
+01:26:22,600 --> 01:26:26,669
+about that however if you if you built a
+
+1190
+01:26:26,679 --> 01:26:31,109
+uh A system that uh whenever needed uh
+
+1191
+01:26:31,119 --> 01:26:36,550
+assisted in the driving of the car um and you know what's the value of a
+
+1192
+01:26:36,560 --> 01:26:41,950
+autonomous chauffeur um every now and then and so now the the market obviously
+
+1193
+01:26:41,960 --> 01:26:46,629
+the problem becomes much larger the opportunity becomes larger um you know
+
+1194
+01:26:46,639 --> 01:26:51,990
+what would it be like if we if we were to magically conjure up um a chauffeur
+
+1195
+01:26:52,000 --> 01:26:56,070
+for everybody uh who has a car and you know how big is that market and
+
+1196
+01:26:56,080 --> 01:27:00,590
+obviously obviously that that that's a much much larger market and so the
+
+1197
+01:27:00,600 --> 01:27:05,870
+technology industry is that the you know where what we discovered what Nvidia has
+
+1198
+01:27:05,880 --> 01:27:08,790
+discovered and what some of the discovered is that by separating
+
+1199
+01:27:08,800 --> 01:27:12,750
+ourselves from being a chip company um but but building on top of a chip and
+
+1200
+01:27:12,760 --> 01:27:17,030
+you're now an the a company the the market opportunity has has grown by
+
+1201
+01:27:17,040 --> 01:27:21,390
+probably a thousand times you know don't be surprised if technology companies
+
+1202
+01:27:21,400 --> 01:27:26,870
+become much larger in the future because uh what you produce uh is
+
+1203
+01:27:26,880 --> 01:27:32,149
+something very different and and that that's the kind of the the uh uh the way
+
+1204
+01:27:32,159 --> 01:27:36,350
+to think about you know how large can your opportunity how large can you be it
+
+1205
+01:27:36,360 --> 01:27:40,750
+has everything to do with the size of the opportunity yep well genton thank
+
+1206
+01:27:40,760 --> 01:27:44,910
+you so much thank you oh David that was
+
+1207
+01:27:44,920 --> 01:27:48,870
+awesome so fun well listeners we want to
+
+1208
+01:27:48,880 --> 01:27:54,189
+tell you that you should totally sign up for our email list of course it is
+
+1209
+01:27:54,199 --> 01:27:57,750
+notifications when we drop a new email but we've added something new we're
+
+1210
+01:27:57,760 --> 01:28:01,910
+including little tidbits that we learn after releasing the episode including
+
+1211
+01:28:01,920 --> 01:28:05,830
+listener Corrections and we also have been sort of teasing what the next
+
+1212
+01:28:05,840 --> 01:28:08,870
+episode will be so if you want to play the little guessing game along with the
+
+1213
+01:28:08,880 --> 01:28:12,750
+rest of the acquired Community sign up at acquired.
+
+1214
+01:28:12,760 --> 01:28:17,910
+fmil our huge thank you to blinkist stat Sig and cruso all the links in the show
+
+1215
+01:28:17,920 --> 01:28:21,830
+notes are available to learn more and get the exclusive offers for the
+
+1216
+01:28:21,840 --> 01:28:26,669
+acquired Community from each of them you should check out acq 2 which is
+
+1217
+01:28:26,679 --> 01:28:31,189
+available at any podcast player as these main acquired episodes get longer and
+
+1218
+01:28:31,199 --> 01:28:34,830
+come out uh you know once a month instead of once every couple weeks it's
+
+1219
+01:28:34,840 --> 01:28:38,390
+a little bit more of a rarity these days we've been upleveling our production
+
+1220
+01:28:38,400 --> 01:28:42,750
+process and that takes time yes acq 2 has become the place to get more from
+
+1221
+01:28:42,760 --> 01:28:46,189
+David and I and we've just got some awesome episodes coming up that we are
+
+1222
+01:28:46,199 --> 01:28:50,149
+excited about if you want to come deeper into the acquired kitchen become an LP
+
+1223
+01:28:50,159 --> 01:28:55,350
+acquired. fm/ LP once every couple months or so we'll be doing a call with
+
+1224
+01:28:55,360 --> 01:28:59,510
+all of you on Zoom just for LPS to get the uh inside scoop of what's going on
+
+1225
+01:28:59,520 --> 01:29:02,750
+in acquired land and get to know David and I a little bit better and once a
+
+1226
+01:29:02,760 --> 01:29:07,709
+season you'll get to help us pick a future episode so that's acquired.
+
+1227
+01:29:07,719 --> 01:29:12,390
+fmlp anyone should join the slack acquire. fm/ slack God we've got a lot
+
+1228
+01:29:12,400 --> 01:29:16,629
+of things now David I know the hamburger bar on our website is expanding
+
+1229
+01:29:16,639 --> 01:29:20,310
+I know that's how you know we're becoming Enterprise we have a mega
+
+1230
+01:29:20,320 --> 01:29:24,830
+menu a menu of menus if you will what is the acquired solution that we can sell
+
+1231
+01:29:24,840 --> 01:29:29,709
+that's true we got to find that all right with that listeners acquire. fm/
+
+1232
+01:29:29,719 --> 01:29:34,189
+slack to join the slack and discuss this episode acquired. fm/ store to get some
+
+1233
+01:29:34,199 --> 01:29:37,750
+of that sweet merch that everyone is talking about and with that listeners we
+
+1234
+01:29:37,760 --> 01:29:42,870
+will see you next time we'll see you next time who got the
+
+1235
+01:29:42,880 --> 01:29:46,310
+truth is it you is it you is it you who
+
+1236
+01:29:46,320 --> 01:29:59,489
+got the truth now huh
