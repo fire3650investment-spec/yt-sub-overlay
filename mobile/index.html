@@ -2,6 +2,7 @@
 <html lang="zh-Hant">
 <head>
   <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow, noarchive" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
@@ -79,12 +80,59 @@
       background: var(--surface);
       color: var(--text);
       font-size: 15px;
-      margin-bottom: 16px;
+      margin-bottom: 12px;
       outline: none;
     }
 
     .search-box:focus {
       border-color: var(--accent);
+    }
+
+    .channel-bar {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 12px;
+      margin-bottom: 6px;
+      scrollbar-width: none;
+      -webkit-overflow-scrolling: touch;
+    }
+
+    .channel-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .channel-pill {
+      flex-shrink: 0;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: #cbd5e1;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .channel-pill.active {
+      background: #0284c7;
+      border-color: var(--accent);
+      color: #ffffff;
+    }
+
+    .thumb-progress {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      height: 3px;
+      background: rgba(255, 255, 255, 0.22);
+    }
+
+    .thumb-progress-fill {
+      height: 100%;
+      background: #38bdf8;
     }
 
     .video-list {
@@ -383,6 +431,7 @@
       <span class="lib-badge" id="video-count">載入中...</span>
     </div>
     <input class="search-box" id="search-input" type="search" placeholder="搜尋影片標題或頻道..." />
+    <div class="channel-bar" id="channel-bar"></div>
     <div class="video-list" id="video-list"></div>
   </div>
 
@@ -425,6 +474,7 @@
       const RATES = [0.75, 1.0, 1.25, 1.5];
       const state = {
         catalog: [],
+        selectedChannel: "ALL",
         currentVideo: null,
         cues: [], // [{ start, end, zh, en }]
         activeIdx: -1,
@@ -440,6 +490,7 @@
       const libraryView = document.getElementById("library-view");
       const playerView = document.getElementById("player-view");
       const videoStage = document.querySelector(".video-stage");
+      const channelBarEl = document.getElementById("channel-bar");
       const videoListEl = document.getElementById("video-list");
       const videoCountEl = document.getElementById("video-count");
       const searchInput = document.getElementById("search-input");
@@ -502,19 +553,55 @@
       }
 
       function saveProgress(videoId, sec) {
-        if (videoId && sec > 3) {
+        if (videoId && Number.isFinite(sec) && sec >= 2) {
           localStorage.setItem(`ag_prog_${videoId}`, String(Math.floor(sec)));
+        }
+      }
+
+      function saveCurrentProgressNow() {
+        if (state.currentVideo && state.player?.getCurrentTime) {
+          try {
+            saveProgress(state.currentVideo.id, state.player.getCurrentTime());
+          } catch (_) {}
+        }
+      }
+
+      function renderChannelBar() {
+        const counts = new Map();
+        for (const v of state.catalog) {
+          const ch = (v.channel || "未分類").trim();
+          counts.set(ch, (counts.get(ch) || 0) + 1);
+        }
+        const channels = Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
+
+        channelBarEl.innerHTML = "";
+        const makeBtn = (key, label) => {
+          const btn = document.createElement("button");
+          btn.className = "channel-pill" + (state.selectedChannel === key ? " active" : "");
+          btn.textContent = label;
+          btn.addEventListener("click", () => {
+            state.selectedChannel = key;
+            renderChannelBar();
+            renderLibrary(searchInput.value);
+          });
+          return btn;
+        };
+
+        channelBarEl.appendChild(makeBtn("ALL", `全部 (${state.catalog.length})`));
+        for (const [ch, cnt] of channels) {
+          channelBarEl.appendChild(makeBtn(ch, `${ch} (${cnt})`));
         }
       }
 
       function renderLibrary(filter = "") {
         const kw = filter.trim().toLowerCase();
-        const items = state.catalog.filter((v) =>
-          !kw ||
-          (v.title || "").toLowerCase().includes(kw) ||
-          (v.channel || "").toLowerCase().includes(kw)
-        );
-        videoCountEl.textContent = `${state.catalog.length} 部影片`;
+        const items = state.catalog.filter((v) => {
+          const ch = (v.channel || "未分類").trim();
+          if (state.selectedChannel !== "ALL" && ch !== state.selectedChannel) return false;
+          if (!kw) return true;
+          return (v.title || "").toLowerCase().includes(kw) || ch.toLowerCase().includes(kw);
+        });
+        videoCountEl.textContent = `${items.length} / ${state.catalog.length} 部`;
 
         if (!items.length) {
           videoListEl.innerHTML = `<div class="empty-msg">找不到符合條件的影片</div>`;
@@ -524,12 +611,14 @@
         videoListEl.innerHTML = "";
         for (const v of items) {
           const saved = getSavedProgress(v.id);
+          const pct = v.duration && saved > 0 ? Math.min(100, Math.round((saved / v.duration) * 100)) : 0;
           const card = document.createElement("div");
           card.className = "video-card";
           card.innerHTML = `
             <div class="thumb-wrap">
               <img src="https://i.ytimg.com/vi/${v.id}/hqdefault.jpg" alt="" loading="lazy" />
               ${v.duration ? `<span class="duration-tag">${formatTime(v.duration)}</span>` : ""}
+              ${pct > 0 ? `<div class="thumb-progress"><div class="thumb-progress-fill" style="width:${pct}%"></div></div>` : ""}
             </div>
             <div class="card-info">
               <div class="card-title"></div>
@@ -606,6 +695,7 @@
             if (state.player?.seekTo) {
               state.player.seekTo(cue.start, true);
               state.player.playVideo?.();
+              if (state.currentVideo) saveProgress(state.currentVideo.id, cue.start);
               setActiveCue(i, false);
             }
           });
@@ -699,7 +789,16 @@
             events: {
               onReady: (e) => {
                 e.target.setPlaybackRate?.(RATES[state.rateIdx]);
+                if (startSec > 2) {
+                  const cur = e.target.getCurrentTime?.() || 0;
+                  if (cur < 2) {
+                    e.target.seekTo?.(startSec, true);
+                  }
+                }
                 startPolling();
+              },
+              onStateChange: () => {
+                saveCurrentProgressNow();
               },
               onError: (e) => {
                 liveSubBox.innerHTML = `<div class="live-empty">YouTube 播放器回傳錯誤（代碼 ${e.data}），請重新整理或改用 Safari 開啟</div>`;
@@ -758,7 +857,12 @@
           }));
 
           renderTranscript();
-          renderLiveSub(-1);
+          const resumeIdx = startSec > 2 ? findCueIndex(startSec) : -1;
+          if (resumeIdx >= 0) {
+            setActiveCue(resumeIdx, true);
+          } else {
+            renderLiveSub(-1);
+          }
         } catch (err) {
           liveSubBox.innerHTML = `<div class="live-empty">字幕載入失敗，請重新整理</div>`;
         }
@@ -801,13 +905,24 @@
 
       document.getElementById("seek-back").addEventListener("click", () => {
         if (!state.player?.getCurrentTime) return;
-        state.player.seekTo(Math.max(0, state.player.getCurrentTime() - 5), true);
+        const target = Math.max(0, state.player.getCurrentTime() - 5);
+        state.player.seekTo(target, true);
+        if (state.currentVideo) saveProgress(state.currentVideo.id, target);
       });
 
       document.getElementById("seek-fwd").addEventListener("click", () => {
         if (!state.player?.getCurrentTime) return;
-        state.player.seekTo(state.player.getCurrentTime() + 5, true);
+        const target = state.player.getCurrentTime() + 5;
+        state.player.seekTo(target, true);
+        if (state.currentVideo) saveProgress(state.currentVideo.id, target);
       });
+
+      // 切換背景、鎖屏或關閉頁面時立刻保存觀看進度
+      document.addEventListener("visibilitychange", () => {
+        if (document.visibilityState === "hidden") saveCurrentProgressNow();
+      });
+      window.addEventListener("pagehide", saveCurrentProgressNow);
+      window.addEventListener("beforeunload", saveCurrentProgressNow);
 
       rateBtn.addEventListener("click", () => {
         state.rateIdx = (state.rateIdx + 1) % RATES.length;
@@ -841,6 +956,7 @@
           const resp = await fetch(`./subtitles/catalog.json?t=${Date.now()}`);
           const data = await resp.json();
           state.catalog = data.videos || [];
+          renderChannelBar();
           renderLibrary();
 
           const vid = new URL(window.location.href).searchParams.get("v");
