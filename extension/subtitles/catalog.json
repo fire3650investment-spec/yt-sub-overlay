@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-07T14:09:57.572087+00:00",
+  "updatedAt": "2026-12-08T00:34:14.553909+00:00",
   "videos": [
+    {
+      "id": "JtqP8AufO64",
+      "title": "The Singularity is Here with Elon Musk",
+      "channel": "Tim Pool Show",
+      "duration": 5642,
+      "hasEn": true,
+      "cueCount": 1720,
+      "addedAt": "2026-12-08T00:34:11.890622+00:00"
+    },
     {
       "id": "Sof42S1icXg",
       "title": "Trader Joe’s: Hawaiian shirts and counter positioning (Audio)",

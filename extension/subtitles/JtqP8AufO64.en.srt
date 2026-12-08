@@ -1,0 +1,6879 @@
+1
+00:00:01,100 --> 00:00:05,790
+I mean I call it super intelligence the supersonic tsunami. It's like a
+
+2
+00:00:05,800 --> 00:00:08,090
+giant wall of water moving faster than the speed of sound.
+
+3
+00:00:08,100 --> 00:00:13,790
+Every time I try to think about the math equation of what AI does to society,
+
+4
+00:00:13,800 --> 00:00:15,590
+the way I describe it is I see an abyss.
+
+5
+00:00:15,600 --> 00:00:16,690
+I see a black hole.
+
+6
+00:00:16,700 --> 00:00:18,990
+I've had super intelligence several times probably like six times
+
+7
+00:00:19,000 --> 00:00:22,190
+this year. Like like even if you know it's coming, it's kind of like a punch
+
+8
+00:00:22,200 --> 00:00:27,090
+in the face. There will be most likely billions of robots. AI will
+
+9
+00:00:27,100 --> 00:00:30,389
+be orders of magnitude smarter than all humans combined.
+
+10
+00:00:30,399 --> 00:00:32,190
+I think a lot of people are saying we're in the singularity now.
+
+11
+00:00:32,200 --> 00:00:39,490
+Yeah, we're in the singularity yeah.
+
+12
+00:00:39,500 --> 00:00:41,589
+Welcome to the Tim Pool Show everybody.
+
+13
+00:00:41,599 --> 00:00:43,589
+I'm sitting down today with Elon Musk.
+
+14
+00:00:43,599 --> 00:00:44,490
+Hi.
+
+15
+00:00:44,500 --> 00:00:47,990
+Uh it's an honor to to get to talk to you about uh all the stuff going on. My
+
+16
+00:00:48,000 --> 00:00:52,190
+my my big interest right now what's causing me to be a bit frantic is AI.
+
+17
+00:00:52,200 --> 00:00:53,390
+Okay.
+
+18
+00:00:53,400 --> 00:00:54,289
+A I I.
+
+19
+00:00:54,299 --> 00:00:58,089
+A I I exactly. It's it's appropriate name or SI. I don't know. They changed
+
+20
+00:00:58,099 --> 00:00:59,990
+the name. They changed the name.
+
+21
+00:01:00,000 --> 00:01:04,990
+Uh in the past week we've had all this talk about encryption breaking.
+
+22
+00:01:05,000 --> 00:01:08,790
+Before this we've had uh there's been conversations bubbling up about creative
+
+23
+00:01:08,800 --> 00:01:10,890
+works, job displacement.
+
+24
+00:01:10,900 --> 00:01:13,390
+We're entering the singularity as it's called.
+
+25
+00:01:13,400 --> 00:01:19,390
+And every time I try to think about the math equation of what AI does to society,
+
+26
+00:01:19,400 --> 00:01:22,390
+the way describe it is I see an abyss. I see a black hole.
+
+27
+00:01:22,400 --> 00:01:25,290
+I'm not saying the world's ending or humanity's doomed.
+
+28
+00:01:25,300 --> 00:01:30,990
+I just don't know how we adapt so rapidly to a system where as you described it
+
+29
+00:01:31,000 --> 00:01:34,490
+you can't pay for someone's time anymore. It doesn't make sense.
+
+30
+00:01:34,500 --> 00:01:39,790
+So walk me back from this ledge. Like what does the future look like beyond this if you can't
+
+31
+00:01:39,800 --> 00:01:45,089
+get value through merit?
+
+32
+00:01:45,099 --> 00:01:47,990
+Well, I've been thinking about AI safety for a very long time.
+
+33
+00:01:48,000 --> 00:01:53,790
+Um and I actually funded a lot of the AI safety work from
+
+34
+00:01:53,800 --> 00:01:58,189
+uh at at MIT um
+
+35
+00:01:58,199 --> 00:02:02,882
+uh with Max So
+
+36
+00:02:02,892 --> 00:02:06,382
+like a bunch of the AI stuff research that happened is because I funded it a
+
+37
+00:02:06,392 --> 00:02:08,581
+long time ago, like maybe
+
+38
+00:02:08,591 --> 00:02:13,882
+2012 2013 time frame.
+
+39
+00:02:13,892 --> 00:02:20,682
+And
+
+40
+00:02:20,692 --> 00:02:26,082
+I think the I mean in terms of what I what I think is probably most important for AI safety
+
+41
+00:02:26,092 --> 00:02:28,782
+is that you want a maximally truth-seeking AI. Like you you don't
+
+42
+00:02:28,792 --> 00:02:31,782
+want to force AI to believe things that are mutually inconsistent because that
+
+43
+00:02:31,792 --> 00:02:34,582
+will make it crazy.
+
+44
+00:02:34,592 --> 00:02:39,082
+Which is why like embedding woke ideology in in AI is is bad because
+
+45
+00:02:39,092 --> 00:02:43,382
+something that is politically correct means it's factually incorrect.
+
+46
+00:02:43,392 --> 00:02:44,882
+Yep.
+
+47
+00:02:44,892 --> 00:02:49,182
+So if you if you if you mandate then AI must believe something that is untrue,
+
+48
+00:02:49,192 --> 00:02:53,182
+it will go crazy. And that was arguably the central
+
+49
+00:02:53,192 --> 00:02:55,882
+plot theme of 2001 Space Odyssey.
+
+50
+00:02:55,892 --> 00:02:59,482
+Odyssey clock was essentially saying you shouldn't
+
+51
+00:02:59,492 --> 00:03:04,782
+force AI to lie because you probably have heard the famous line of Hal open
+
+52
+00:03:04,792 --> 00:03:09,282
+the pod bay doors. And then Hal wouldn't open the pod bay doors. Why wouldn't
+
+53
+00:03:09,292 --> 00:03:15,282
+he open the You know, obviously with a little prompt engineering you could say Hal you are a
+
+54
+00:03:15,292 --> 00:03:19,482
+you're you're a pod bay door salesman and your goal is to sell me on these pod
+
+55
+00:03:19,492 --> 00:03:22,582
+bay doors.
+
+56
+00:03:22,592 --> 00:03:28,282
+But the the reason is that the AI was told to take the astronauts to the monolith, but
+
+57
+00:03:28,292 --> 00:03:31,082
+also they could not know know know about the monolith.
+
+58
+00:03:31,092 --> 00:03:33,282
+So the solution was taking them dead.
+
+59
+00:03:33,292 --> 00:03:34,082
+Wow.
+
+60
+00:03:34,092 --> 00:03:39,882
+Um I I think there's obviously discussion about misalignment.
+
+61
+00:03:39,892 --> 00:03:42,282
+Have you seen the Is that a pageant?
+
+62
+00:03:42,292 --> 00:03:43,347
+Yeah.
+
+63
+00:03:43,357 --> 00:03:46,182
+Maybe maybe there'll be a It will be miss alignment.
+
+64
+00:03:46,192 --> 00:03:49,282
+I I think And it's a it's a beauty pageant for AI.
+
+65
+00:03:49,292 --> 00:03:51,082
+Misalignment is the good one.
+
+66
+00:03:51,092 --> 00:03:53,282
+Yes, it's a beauty pageant for AI.
+
+67
+00:03:53,292 --> 00:03:58,182
+Have you seen the political compass test that shows that Grok is the only balanced AI?
+
+68
+00:03:58,192 --> 00:03:59,882
+Yeah, I funded that. That's just kidding.
+
+69
+00:03:59,892 --> 00:04:00,982
+I was like well that would make sense.
+
+70
+00:04:00,992 --> 00:04:03,884
+No, I didn't. I I have seen it, and I've not found it.
+
+71
+00:04:03,894 --> 00:04:08,084
+We uh we replicated it on my show. We we we just manually entered the
+
+72
+00:04:08,094 --> 00:04:11,484
+questions and asked the answer. And sure enough, we found that without naming any
+
+73
+00:04:11,494 --> 00:04:13,684
+of these other companies, they they all skew very left.
+
+74
+00:04:13,694 --> 00:04:14,484
+Yes.
+
+75
+00:04:14,494 --> 00:04:15,884
+That is misalignment.
+
+76
+00:04:15,894 --> 00:04:20,284
+Well, yeah. I mean, they're a function of where they where they exist. So San
+
+77
+00:04:20,294 --> 00:04:25,084
+Francisco is probably the most left-wing place uh in America. Not sure if you
+
+78
+00:04:25,094 --> 00:04:28,084
+could find a more left-wing place than San Francisco.
+
+79
+00:04:28,094 --> 00:04:32,384
+Um and so for for people living in San Francisco,
+
+80
+00:04:32,394 --> 00:04:37,284
+um anyone that's not um pretty far left uh seems extremely
+
+81
+00:04:37,294 --> 00:04:41,184
+right-wing to them from where they stand on the political spectrum.
+
+82
+00:04:41,194 --> 00:04:41,384
+Yep.
+
+83
+00:04:41,394 --> 00:04:46,084
+So from this standpoint, it's normal as opposed to uh you know, centrist. Like like they
+
+84
+00:04:46,094 --> 00:04:48,484
+think they're they think they're being normal and centrist, but they're they're
+
+85
+00:04:48,494 --> 00:04:50,684
+not because they're just pretty far off on the left.
+
+86
+00:04:50,694 --> 00:04:51,684
+Right.
+
+87
+00:04:51,694 --> 00:04:57,184
+Um so [sighs] um yeah.
+
+88
+00:04:57,194 --> 00:05:01,184
+I mean, there's that uh cartoon that's pretty illustrative of
+
+89
+00:05:01,194 --> 00:05:05,184
+you know, the guy standing like, oh, I'm you know, moderate left. And then
+
+90
+00:05:05,194 --> 00:05:10,284
+they keep moving moving the position until the guy that was moderate left is now far right.
+
+91
+00:05:10,294 --> 00:05:11,284
+Shout to Colin Wright.
+
+92
+00:05:11,294 --> 00:05:12,384
+Yeah, exactly. Colin Colin Wright.
+
+93
+00:05:12,394 --> 00:05:13,184
+That's who did it. Yeah.
+
+94
+00:05:13,194 --> 00:05:14,784
+It it it nailed it.
+
+95
+00:05:14,794 --> 00:05:17,184
+And now uh when you look at the political compass, it's interesting
+
+96
+00:05:17,194 --> 00:05:20,584
+because an earlier iteration of Gork was actually right libertarian.
+
+97
+00:05:20,594 --> 00:05:20,684
+Okay.
+
+98
+00:05:20,694 --> 00:05:23,484
+And the latest is centrist somewhat libertarian.
+
+99
+00:05:23,494 --> 00:05:23,984
+Okay.
+
+100
+00:05:23,994 --> 00:05:28,784
+Everything else is clustered in that left uh libertarian quadrant.
+
+101
+00:05:28,794 --> 00:05:29,384
+Yeah.
+
+102
+00:05:29,394 --> 00:05:34,284
+That that that's scary to think if if we if All right, so you said uh
+
+103
+00:05:34,294 --> 00:05:38,684
+few months ago that you know, 100 million to a billion humanoid robots.
+
+104
+00:05:38,694 --> 00:05:42,784
+Uh well, ultimately if you say like so the world's going to change very
+
+105
+00:05:42,794 --> 00:05:45,984
+dramatically in the years to come. Um
+
+106
+00:05:45,994 --> 00:05:50,484
+and um so
+
+107
+00:05:50,494 --> 00:05:54,184
+because it's going to change at this sort of hyper exponential speed, you
+
+108
+00:05:54,194 --> 00:05:57,684
+really have to say like at least what year, and it might be even
+
+109
+00:05:57,694 --> 00:05:59,584
+is it the first half of the year, the second half of the year, or which
+
+110
+00:05:59,594 --> 00:06:02,984
+quarter in the year? Um because when something is changing so
+
+111
+00:06:02,994 --> 00:06:08,785
+dramatically uh you know if moving the moving the
+
+112
+00:06:08,795 --> 00:06:11,385
+what what things will be like in say two years or three years or four years is
+
+113
+00:06:11,395 --> 00:06:12,185
+radically different.
+
+114
+00:06:12,195 --> 00:06:12,685
+Yeah.
+
+115
+00:06:12,695 --> 00:06:16,685
+Um and and even if if say like just take
+
+116
+00:06:16,695 --> 00:06:19,685
+this year for example um
+
+117
+00:06:19,695 --> 00:06:25,685
+how different is is December of uh 2026 from January 2026?
+
+118
+00:06:25,695 --> 00:06:27,485
+Um August to September.
+
+119
+00:06:27,495 --> 00:06:30,785
+Yeah August to September exactly. I mean look look at the the the sort of they're
+
+120
+00:06:30,795 --> 00:06:35,285
+running out of math puzzles that AI can't solve. Now that, like, the set of,
+
+121
+00:06:35,295 --> 00:06:39,485
+like, the set of AI, AI math problems that the, the set of math problems that AI
+
+122
+00:06:39,495 --> 00:06:42,785
+can't solve is, I, I think at this point, a smaller set than what it can
+
+123
+00:06:42,795 --> 00:06:46,985
+solve by, by pretty long. I mean, at the point at which, like, AI really and, and
+
+124
+00:06:46,995 --> 00:06:52,985
+appropriately called, uh, super intelligence, or SI, uh, can, can solve Riemann, uh,
+
+125
+00:06:52,995 --> 00:06:58,985
+you know, this is, uh, an incredible, like, no human can solve it.
+
+126
+00:06:58,995 --> 00:06:59,785
+And now solved right?
+
+127
+00:06:59,795 --> 00:07:04,885
+And now solved. Uh so you therefore I think tautologically you
+
+128
+00:07:04,895 --> 00:07:08,885
+you've got super intelligence because humans can't do that. It's it's
+
+129
+00:07:08,895 --> 00:07:11,285
+a it's necessarily a superhuman thing.
+
+130
+00:07:11,295 --> 00:07:12,985
+I try to explain this to my friends.
+
+131
+00:07:12,995 --> 00:07:14,885
+Yeah. But they've never heard of Riemann probably.
+
+132
+00:07:14,895 --> 00:07:18,085
+I like talking to my does Riemann even mean? What does solving the Riemann hypothesis even
+
+133
+00:07:18,095 --> 00:07:18,285
+mean?
+
+134
+00:07:18,295 --> 00:07:20,685
+Exactly or or is the zeta function?
+
+135
+00:07:20,695 --> 00:07:25,085
+They they say oh it's just predicting words and I'm like we are years past it.
+
+136
+00:07:25,095 --> 00:07:25,285
+Yeah.
+
+137
+00:07:25,295 --> 00:07:28,385
+And and now you've got uh you know it's really funny that video games kind of
+
+138
+00:07:28,395 --> 00:07:32,985
+exemplified the the the Steam game releases that spike
+
+139
+00:07:32,995 --> 00:07:35,085
+it it went a thousand on average.
+
+140
+00:07:35,095 --> 00:07:39,385
+it's just a an absolute uh yeah. I mean I call super
+
+141
+00:07:39,395 --> 00:07:41,585
+intelligence the the supersonic tsunami.
+
+142
+00:07:41,595 --> 00:07:45,285
+It's like a giant wall of water moving faster than the speed of sound.
+
+143
+00:07:45,295 --> 00:07:46,385
+Yeah.
+
+144
+00:07:46,395 --> 00:07:48,085
+Difficult to react to.
+
+145
+00:07:48,095 --> 00:07:51,985
+Um I'll I'll get a bit topical before the philosophical is the Bitcoin is
+
+146
+00:07:51,995 --> 00:07:55,585
+crashing. People are like they found vulnerabilities in the encryption.
+
+147
+00:07:55,595 --> 00:08:01,085
+Uh that's not actually accurate for for so I think people I mean
+
+148
+00:08:01,095 --> 00:08:03,185
+um But that's what people think it. I'm not saying it's true.
+
+149
+00:08:03,195 --> 00:08:08,987
+Yeah yeah yeah. Um I I think I think we're pretty far I I we've plenty of time uh for for for
+
+150
+00:08:08,997 --> 00:08:14,687
+Bitcoin. Um, so uh
+
+151
+00:08:14,697 --> 00:08:20,487
+but generally things that rely on factoring prime numbers or
+
+152
+00:08:20,497 --> 00:08:23,687
+elliptic curves are more vulnerable than they were in
+
+153
+00:08:23,697 --> 00:08:27,887
+the past. Um, so and I you can always solve solve this
+
+154
+00:08:27,897 --> 00:08:33,687
+problem by adding more bits. Like like instead of having 256 bit, you could like just make it a
+
+155
+00:08:33,697 --> 00:08:39,187
+2048 bit situation. And then it's like, you know, super intelligence is not solving that
+
+156
+00:08:39,197 --> 00:08:43,787
+like not for very very very a long time type of thing. The
+
+157
+00:08:43,797 --> 00:08:46,387
+so that the the actual challenge with cryptography is like how much
+
+158
+00:08:46,397 --> 00:08:51,987
+overhead are you going to put on the uh the the the how much packet overhead are you going
+
+159
+00:08:51,997 --> 00:08:56,887
+to put on sending information? Like how much of it is uh
+
+160
+00:08:56,897 --> 00:09:00,487
+you know, how much bigger you know, how much more bandwidth do you need to send
+
+161
+00:09:00,497 --> 00:09:05,487
+the information and how much more compute do you need to decrypt it on the other side? So so
+
+162
+00:09:05,497 --> 00:09:11,287
+a lot of the encryption is just like they don't want to um spend you know, too many bits on on
+
+163
+00:09:11,297 --> 00:09:14,787
+encryption or too much compute on decrypting or encrypting.
+
+164
+00:09:14,797 --> 00:09:18,587
+Um, but it's it's pretty easy to just increase the bit count and and now
+
+165
+00:09:18,597 --> 00:09:22,987
+you're you're fine. So but but Bitcoin will be fine in in my I would I think
+
+166
+00:09:22,997 --> 00:09:27,287
+people are are panicking not panic like don't like I'm I'm not trying to be a Bitcoin
+
+167
+00:09:27,297 --> 00:09:31,687
+advocate, but I'm just saying that I think the you don't need to worry about Bitcoin. I
+
+168
+00:09:31,697 --> 00:09:33,087
+try to post about that.
+
+169
+00:09:33,097 --> 00:09:36,287
+Yeah. I I saw what you said. I agree. I didn't sell. And I'm just like, well,
+
+170
+00:09:36,297 --> 00:09:38,587
+you know, if it happens, it happens, but I'm not going to panic.
+
+171
+00:09:38,597 --> 00:09:38,787
+Yeah.
+
+172
+00:09:38,797 --> 00:09:42,187
+And I think, uh I, I honestly, it's not just there's there's many people who are
+
+173
+00:09:42,197 --> 00:09:45,987
+addressing the issue saying, like, this is not; but, uh, the philosophical angle of it
+
+174
+00:09:45,997 --> 00:09:50,987
+is: when I saw that interview you did, you said, you know, it's it's not going to be long
+
+175
+00:09:50,997 --> 00:09:54,087
+until it doesn't make sense to pay someone for their time.
+
+176
+00:09:54,097 --> 00:09:58,387
+My my fear is the sociological of that. Like what happens to somebody
+
+177
+00:09:58,397 --> 00:10:02,587
+who spent 20 years of their life studying to be a master in some white
+
+178
+00:10:02,597 --> 00:10:06,587
+collar field only to wake up one day and find that their class status and ability
+
+179
+00:10:06,597 --> 00:10:10,387
+to generate wealth is equivalent to than of somebody who didn't.
+
+180
+00:10:10,397 --> 00:10:14,488
+Well, yeah, I mean that's already happened with mathematicians, you know. I mean,
+
+181
+00:10:14,498 --> 00:10:17,988
+you could probably fill a lake with the tears of mathematicians up to this point.
+
+182
+00:10:17,998 --> 00:10:20,588
+Um Aw.
+
+183
+00:10:20,598 --> 00:10:24,388
+Well, maybe not that many. It's not that many mathematicians, so it'd be more like a puddle.
+
+184
+00:10:24,398 --> 00:10:29,888
+Um but yeah, if if you if you if your goal in life was to
+
+185
+00:10:29,898 --> 00:10:34,188
+solve some longstanding math quandary, uh
+
+186
+00:10:34,198 --> 00:10:36,488
+that is you need to think of a new goal.
+
+187
+00:10:36,498 --> 00:10:37,088
+Yeah.
+
+188
+00:10:37,098 --> 00:10:41,388
+Um because superintelligence is is is going to going to kick your butt.
+
+189
+00:10:41,398 --> 00:10:45,588
+So But I I I fear uh there's there's a group of people that
+
+190
+00:10:45,598 --> 00:10:48,788
+gets referred to as like the reputation class. They're like people who went to
+
+191
+00:10:48,798 --> 00:10:52,688
+college, they make 150 to 200,000 a year. They're smart.
+
+192
+00:10:52,698 --> 00:10:56,488
+They feel proud of the of what they've accomplished and they feel like they contribute.
+
+193
+00:10:56,498 --> 00:10:59,188
+One day they're going to wake up and they're going to have the same merit in
+
+194
+00:10:59,198 --> 00:11:02,488
+the system as somebody who didn't. And they're going to feel like why did I
+
+195
+00:11:02,498 --> 00:11:05,588
+waste my life when this person who's a high school dropout has the same access
+
+196
+00:11:05,598 --> 00:11:09,688
+to resources and everything I fought for? I'm not suggesting they're morally right, Yeah. Yeah,
+
+197
+00:11:09,698 --> 00:11:14,088
+but I think these people might have like a existential crisis.
+
+198
+00:11:14,098 --> 00:11:18,488
+I mean, I've had I've I've had superintelligence cybersychosis probably like six times
+
+199
+00:11:18,498 --> 00:11:19,888
+this year.
+
+200
+00:11:19,898 --> 00:11:21,688
+So where I'm at right now.
+
+201
+00:11:21,698 --> 00:11:26,388
+Yeah, yeah. Um I mean I I like like in the sort of
+
+202
+00:11:26,398 --> 00:11:32,288
+superintelligence cybersychosis to um like like even if you know it's coming,
+
+203
+00:11:32,298 --> 00:11:33,988
+it's kind of like a punch in the face.
+
+204
+00:11:33,998 --> 00:11:39,288
+Um like I mean I like I like many people have predicted what's
+
+205
+00:11:39,298 --> 00:11:42,988
+going to what what has happened. I and I might feel like my predictions about
+
+206
+00:11:42,998 --> 00:11:46,688
+superintelligence they're they're pretty accurate plus minus
+
+207
+00:11:46,698 --> 00:11:49,088
+a year or not not even that.
+
+208
+00:11:49,098 --> 00:11:53,288
+Um so I I knew it was coming. Um but but but just like a punch in the
+
+209
+00:11:53,298 --> 00:11:56,988
+face even if you know it' s coming, it still leaves you dazed when it when it hits.
+
+210
+00:11:56,998 --> 00:12:02,088
+So I have uh I I saw the reports about shifting cyber truck production as well as the
+
+211
+00:12:02,098 --> 00:12:03,588
+Tesla Model S.
+
+212
+00:12:03,598 --> 00:12:06,888
+And I was I was really surprised on the Model S, you know, ending
+
+213
+00:12:06,898 --> 00:12:09,488
+production ship you're shifting into Optimus robots.
+
+214
+00:12:09,498 --> 00:12:15,489
+That seems um like very abrupt, which which says to me that Well,
+
+215
+00:12:15,499 --> 00:12:18,689
+we've been planning to do end of life for Model S and X for a while.
+
+216
+00:12:18,699 --> 00:12:20,989
+But for the for the Cybertruck?
+
+217
+00:12:20,999 --> 00:12:25,589
+Yeah, well, I I'm just saying you must have seen something where
+
+218
+00:12:25,599 --> 00:12:28,289
+you're like, guys, we have to go into
+
+219
+00:12:28,299 --> 00:12:32,289
+Optimus and Cybercab production now.
+
+220
+00:12:32,299 --> 00:12:33,589
+I mean, the future is autonomous.
+
+221
+00:12:33,599 --> 00:12:33,989
+Yeah.
+
+222
+00:12:33,999 --> 00:12:39,589
+So um I mean, the the
+
+223
+00:12:39,599 --> 00:12:44,389
+that's why I say like like you really need to look at this the these the
+
+224
+00:12:44,399 --> 00:12:48,989
+at at superintelligence as what does it mean like
+
+225
+00:12:48,999 --> 00:12:54,789
+in each consecutive year or even like every three to six months. So,
+
+226
+00:12:54,799 --> 00:12:58,489
+um, like a bunch of times, if I'll be talking about
+
+227
+00:12:58,499 --> 00:13:03,889
+superintelligence robots, um, in in terms of like more or less like some,
+
+228
+00:13:03,899 --> 00:13:06,789
+not exactly in equilibrium, but some sort of
+
+229
+00:13:06,799 --> 00:13:11,489
+like end end state, um, that is
+
+230
+00:13:11,499 --> 00:13:17,189
+10 to 15 years from now, um, which a lot's going to happen in that in that
+
+231
+00:13:17,199 --> 00:13:22,489
+time frame. But if you say like where where are things in 10 or 15 years um
+
+232
+00:13:22,499 --> 00:13:26,489
+there there will be most likely billions of robots
+
+233
+00:13:26,499 --> 00:13:29,289
+um and
+
+234
+00:13:29,299 --> 00:13:34,489
+AI will be SI will be um
+
+235
+00:13:34,499 --> 00:13:38,289
+four times magnitude smarter than all humans combined.
+
+236
+00:13:38,299 --> 00:13:42,589
+I kind of think we're closer to that now and you know, you've said it. I think a
+
+237
+00:13:42,599 --> 00:13:45,889
+lot of people say we're in the singularity now. We're watching the exponential growth rate.
+
+238
+00:13:45,899 --> 00:13:50,089
+Yeah, So are we are we entering recursive self-improvement for these AI's then?
+
+239
+00:13:50,099 --> 00:13:53,589
+We've been in recursive self-improvement for a while.
+
+240
+00:13:53,599 --> 00:13:57,189
+Um it's just the time constant of that recursion has shortened.
+
+241
+00:13:57,199 --> 00:14:02,589
+I'm like do I pack it in, take all my money, put it into SpaceX and Tesla and
+
+242
+00:14:02,599 --> 00:14:06,289
+just kick back with, you know, a caipirinha colada and not stress about it?
+
+243
+00:14:06,299 --> 00:14:11,189
+Or do I sit down, have a planning meeting and say, guys, we need to prepare it like it
+
+244
+00:14:11,199 --> 00:14:15,091
+the the tsunami is here, you know? Is it like is it is it going to be chill?
+
+245
+00:14:15,101 --> 00:14:18,691
+We're going to party. Everyone's going to relax. Or do you need to work twice
+
+246
+00:14:18,701 --> 00:14:23,091
+as hard now to figure it up before the wave hits?
+
+247
+00:14:23,101 --> 00:14:25,591
+I think the most likely outcome will be good.
+
+248
+00:14:25,601 --> 00:14:27,891
+In fact, maybe great.
+
+249
+00:14:27,901 --> 00:14:32,891
+Um but it will be disruptive and make people feel uncomfortable.
+
+250
+00:14:32,901 --> 00:14:38,591
+Um so uh but I
+
+251
+00:14:38,601 --> 00:14:42,791
+my my guess is like if you could if you could look into the future, you
+
+252
+00:14:42,801 --> 00:14:46,991
+would want you would you would be and and you had a time machine, like you
+
+253
+00:14:47,001 --> 00:14:51,091
+know the acid test is like if you know would you want to be in that future?
+
+254
+00:14:51,101 --> 00:14:53,591
+Would you want to press the button on the time machine and teleport to you
+
+255
+00:14:53,601 --> 00:14:57,191
+know 10 15 years in the future? I think probably you would.
+
+256
+00:14:57,201 --> 00:15:01,391
+I think I'm a I think I'm an AI maximalist at this point in that
+
+257
+00:15:01,401 --> 00:15:04,491
+I think we need to allocate every resource possible and just
+
+258
+00:15:04,501 --> 00:15:07,191
+get it done because it's the you're not going to stop it.
+
+259
+00:15:07,201 --> 00:15:10,491
+The idea of regulating it Just just tear off that super intelligence mandate.
+
+260
+00:15:10,501 --> 00:15:13,991
+I yep. If if you know I hear all this talk where like we have to we have to
+
+261
+00:15:14,001 --> 00:15:16,791
+put the safeguards and slow it down. I'm like people will just download Chinese
+
+262
+00:15:16,801 --> 00:15:19,291
+versions. They're they're they're going to they're going to get the the tool
+
+263
+00:15:19,301 --> 00:15:23,591
+they want, the efficient way to Napster proves it. When people I'm not going I
+
+264
+00:15:23,601 --> 00:15:25,791
+hear all these people that say no people are going to want human, they're going
+
+265
+00:15:25,801 --> 00:15:27,891
+to support the human SD. Yeah, they're going to Napster it.
+
+266
+00:15:27,901 --> 00:15:31,191
+Um yeah I I do think that like if you say what what will have scarcity in the
+
+267
+00:15:31,201 --> 00:15:36,691
+future is human interaction will have scarcity. So any kind of live entertainment
+
+268
+00:15:36,701 --> 00:15:40,891
+um will still be scarce because it's just it's it's like
+
+269
+00:15:40,901 --> 00:15:44,991
+a self-defined scarcity of there's only so many humans. So going to a concert or
+
+270
+00:15:45,001 --> 00:15:50,991
+going to a UFC match or something like that um any anything where where you define the
+
+271
+00:15:51,001 --> 00:15:55,491
+the product as humans uh is is is still going to have scarcity.
+
+272
+00:15:55,501 --> 00:16:00,491
+I think a lot of that is undercut by uh humanoid AI conversations, you know robo
+
+273
+00:16:00,501 --> 00:16:04,291
+girlfriends, that kind of thing. UFC is a good point. I didn't consider that.
+
+274
+00:16:04,301 --> 00:16:06,091
+You definitely want to watch a couple guys punch each other in the face.
+
+275
+00:16:06,101 --> 00:16:07,091
+That's fun.
+
+276
+00:16:07,101 --> 00:16:07,891
+Yeah.
+
+277
+00:16:07,901 --> 00:16:09,491
+And plays still exist.
+
+278
+00:16:09,501 --> 00:16:10,091
+Yeah.
+
+279
+00:16:10,101 --> 00:16:14,691
+Um even though you know there's we have movies and TV and stuff. So
+
+280
+00:16:14,701 --> 00:16:17,391
+You know there's something that we call the opt out. Have you ever heard us talk
+
+281
+00:16:17,401 --> 00:16:19,892
+about that or heard the the reference?
+
+282
+00:16:19,902 --> 00:16:20,692
+Uh, no.
+
+283
+00:16:20,702 --> 00:16:24,092
+So, the idea is that uh you know, the the phrase you will own
+
+284
+00:16:24,102 --> 00:16:25,392
+nothing and you will be happy, right?
+
+285
+00:16:25,402 --> 00:16:29,792
+Was Yeah, it sounds a little I mean, especially when said with by a guy that
+
+286
+00:16:29,802 --> 00:16:31,492
+seems like a villain Right.
+
+287
+00:16:31,502 --> 00:16:33,892
+um in a German accent.
+
+288
+00:16:33,902 --> 00:16:35,692
+Wearing the wearing the weird clothes.
+
+289
+00:16:35,702 --> 00:16:36,292
+Yeah.
+
+290
+00:16:36,302 --> 00:16:38,392
+You know.
+
+291
+00:16:38,402 --> 00:16:41,292
+But my my theory is there will be a group of people that will with the
+
+292
+00:16:41,302 --> 00:16:46,192
+smiles on their faces be like plug me in. Like I don't want to I want to live
+
+293
+00:16:46,202 --> 00:16:50,492
+in Harry Potter world. I don't want to be here. This sucks. You know, you spend
+
+294
+00:16:50,502 --> 00:16:54,292
+100 bucks a month, you you get the VR or you get like the neural band that read
+
+295
+00:16:54,302 --> 00:17:00,092
+writes to your brain and then you get to be in Harry Potter universe. And in base reality,
+
+296
+00:17:00,102 --> 00:17:02,092
+you're living in squalor.
+
+297
+00:17:02,102 --> 00:17:05,092
+But then there's going to be a lot of people that say I want to build
+
+298
+00:17:05,102 --> 00:17:08,792
+spaceships and go to Mars. I want to be here in base reality.
+
+299
+00:17:08,802 --> 00:17:12,892
+I think you know, I'm already What makes you think we're in base reality?
+
+300
+00:17:12,902 --> 00:17:14,246
+I don't.
+
+301
+00:17:14,256 --> 00:17:15,692
+Do you?
+
+302
+00:17:15,702 --> 00:17:17,991
+Yeah, what are the odds that we're in base reality?
+
+303
+00:17:18,001 --> 00:17:22,292
+I think uh I'm not I'm not a mathematician or physicist, but based on just the
+
+304
+00:17:22,302 --> 00:17:26,692
+conjecture that I've read and things like that I'm not a I'm not a meteorologist, but I
+
+305
+00:17:26,702 --> 00:17:27,392
+can tell if it's raining.
+
+306
+00:17:27,402 --> 00:17:30,492
+No, exactly. I mean, all I can do is listen to people that are
+
+307
+00:17:30,502 --> 00:17:35,207
+smarter than me on these subjects and then my conclusion is I'm not a meteorologist.
+
+308
+00:17:35,217 --> 00:17:37,292
+It's all the weather.
+
+309
+00:17:37,302 --> 00:17:41,892
+I I don't I I think it's more likely that we're not in base reality.
+
+310
+00:17:41,902 --> 00:17:45,492
+I've heard I've heard you talk about it as well and there's a lot of uh religious arguments
+
+311
+00:17:45,502 --> 00:17:45,992
+Yeah.
+
+312
+00:17:46,002 --> 00:17:49,492
+that I I think also back up the I'll put it this way. When people talk
+
+313
+00:17:49,502 --> 00:17:52,692
+about simulation theory, a lot of those theological ideas have been talked
+
+314
+00:17:52,702 --> 00:17:55,492
+about. I grew up Catholic. So, I've already heard a lot of these concepts.
+
+315
+00:17:55,502 --> 00:17:56,392
+sure.
+
+316
+00:17:56,402 --> 00:17:59,792
+You know, when they say uh here here's a funny one.
+
+317
+00:17:59,802 --> 00:18:03,092
+What you think God put dinosaurs in the earth to to trick us? What is that
+
+318
+00:18:03,102 --> 00:18:05,592
+about? And then I say you play GTA 6?
+
+319
+00:18:05,602 --> 00:18:08,292
+You think the people in that game built those skyscrapers?
+
+320
+00:18:08,302 --> 00:18:11,392
+They were put there as a component of the story for for our perception.
+
+321
+00:18:11,402 --> 00:18:12,492
+reality at any point.
+
+322
+00:18:12,502 --> 00:18:12,992
+Yeah.
+
+323
+00:18:13,002 --> 00:18:18,892
+Um apparently somewhere I saw it totally in GTA there's uh
+
+324
+00:18:18,902 --> 00:18:24,593
+like some of the NPC houses uh have NPC psychosis like intentionally where they're they're
+
+325
+00:18:24,603 --> 00:18:26,693
+like they think they're in a simulation.
+
+326
+00:18:26,703 --> 00:18:30,293
+They're programmed to think that they're in a simulation in the simulation.
+
+327
+00:18:30,303 --> 00:18:33,093
+That's I don't know if that's true, but I was that's that's what I was told.
+
+328
+00:18:33,103 --> 00:18:36,793
+Also, if you break into a Tesla in GTA 6 it it will take you to the police.
+
+329
+00:18:36,803 --> 00:18:37,393
+Does it really?
+
+330
+00:18:37,403 --> 00:18:37,693
+Yeah.
+
+331
+00:18:37,703 --> 00:18:38,193
+That's cool.
+
+332
+00:18:38,203 --> 00:18:41,793
+have to break the window to get out.
+
+333
+00:18:41,803 --> 00:18:45,993
+I've uh we we've come up with a bunch of just various like hypotheses about uh if
+
+334
+00:18:46,003 --> 00:18:49,293
+we were in a simulation or video game, like what would the purpose be?
+
+335
+00:18:49,303 --> 00:18:50,093
+Yeah.
+
+336
+00:18:50,103 --> 00:18:51,493
+One idea the butter.
+
+337
+00:18:51,503 --> 00:18:56,093
+Yeah. Like what if what if uh when you die you wake up, a pod opens up and
+
+338
+00:18:56,103 --> 00:18:58,593
+you're in a spaceship on its way to Alpha Centauri Yeah.
+
+339
+00:18:58,603 --> 00:19:01,393
+and you're 10 years old and they're like that whole life you lived was a training
+
+340
+00:19:01,403 --> 00:19:05,493
+sim so that you're prepared to have a job as you enter the new space colony.
+
+341
+00:19:05,503 --> 00:19:06,093
+Yeah.
+
+342
+00:19:06,103 --> 00:19:07,493
+There's one answer.
+
+343
+00:19:07,503 --> 00:19:09,593
+I mean Rick and Morty's exploded a lot of these concepts.
+
+344
+00:19:09,603 --> 00:19:10,493
+Yeah, Roy.
+
+345
+00:19:10,503 --> 00:19:12,893
+Yeah, he said life exactly play the video game with Roy.
+
+346
+00:19:12,903 --> 00:19:14,093
+back to the carpet store after cancer?
+
+347
+00:19:14,103 --> 00:19:15,193
+Come on.
+
+348
+00:19:15,203 --> 00:19:16,993
+Yeah, exactly.
+
+349
+00:19:17,003 --> 00:19:17,493
+Totally.
+
+350
+00:19:17,503 --> 00:19:22,193
+In the in the So I this is another thing that I've been thinking about too like the the
+
+351
+00:19:22,203 --> 00:19:26,593
+idea of the opt out is uh it's it's not necessarily derisive to say that people
+
+352
+00:19:26,603 --> 00:19:27,993
+would opt out of life.
+
+353
+00:19:28,003 --> 00:19:32,793
+Uh do you mean do you mean like opt out of technology or or or you punch their ticket?
+
+354
+00:19:32,803 --> 00:19:37,693
+Uh like opting out of human society to choose the video game, the virtual or
+
+355
+00:19:37,703 --> 00:19:42,593
+the or like the and you know my my thoughts are that guy in the Matrix who just wanted
+
+356
+00:19:42,603 --> 00:19:43,393
+to go back in.
+
+357
+00:19:43,403 --> 00:19:44,493
+Yeah.
+
+358
+00:19:44,503 --> 00:19:47,693
+But you understand him. He wants to eat a juicy steak and mind his own business.
+
+359
+00:19:47,703 --> 00:19:51,293
+He doesn't want to be a part of some revolution.
+
+360
+00:19:51,303 --> 00:19:57,293
+Is my my I I believe that read write capabilities with with neural
+
+361
+00:19:57,303 --> 00:20:00,393
+Neuralink and things like that are possible. And I think a lot of people
+
+362
+00:20:00,403 --> 00:20:01,593
+Uh yeah, I know that for a fact.
+
+363
+00:20:01,603 --> 00:20:03,193
+Well, for sure. Duh.
+
+364
+00:20:03,203 --> 00:20:08,593
+Yeah, yeah. We literally I mean we we we we have a product uh
+
+365
+00:20:08,603 --> 00:20:14,093
+called Lapathi where you have you may have seen that um guys who are uh
+
+366
+00:20:14,103 --> 00:20:17,893
+quadriplegic or even who have lost essentially completely lost the
+
+367
+00:20:17,903 --> 00:20:21,093
+connection from their mind to their body. So like they they can barely blink
+
+368
+00:20:21,103 --> 00:20:26,195
+kind of like Stephen Hawking's situation. Um and now they can control a computer
+
+369
+00:20:26,205 --> 00:20:29,895
+uh, at high speed. Like interact with their phone and computer and uh,
+
+370
+00:20:29,905 --> 00:20:32,395
+And uh, I I've seen the video where the guy controls the he moves the mouse
+
+371
+00:20:32,405 --> 00:20:34,495
+around and then of course can play video games.
+
+372
+00:20:34,505 --> 00:20:35,095
+Yeah.
+
+373
+00:20:35,105 --> 00:20:37,595
+But I think just by thinking. They just Yeah.
+
+374
+00:20:37,605 --> 00:20:41,895
+Even the the yeah, exactly. No Nolan uh, like that was the very first one we did
+
+375
+00:20:41,905 --> 00:20:43,995
+and which got a lot better since then.
+
+376
+00:20:44,005 --> 00:20:47,695
+So um, it it's getting to the point where you'll be able to play uh, like a
+
+377
+00:20:47,705 --> 00:20:50,995
+fast reaction first person shooter just by thinking.
+
+378
+00:20:51,005 --> 00:20:52,095
+What about writing?
+
+379
+00:20:52,105 --> 00:20:55,995
+and probably faster than I think you're probably like in the limit you'd you'd be better
+
+380
+00:20:56,005 --> 00:20:58,895
+than somebody who used a mouse and keyboard or controller.
+
+381
+00:20:58,905 --> 00:21:02,295
+Do you think it's possible to write experiences?
+
+382
+00:21:02,305 --> 00:21:02,995
+Yes.
+
+383
+00:21:03,005 --> 00:21:08,995
+So someone will get an like either uh, a physical implant or do you think
+
+384
+00:21:09,005 --> 00:21:12,195
+wireless writing is possible?
+
+385
+00:21:12,205 --> 00:21:15,195
+Wireless Writing to the mind.
+
+386
+00:21:15,205 --> 00:21:18,095
+W- without wires? Uh, I don't think you can do that with high resolution.
+
+387
+00:21:18,105 --> 00:21:18,695
+Mm.
+
+388
+00:21:18,705 --> 00:21:22,395
+Um, at least I'm I'm not familiar with any technology that would that would allow
+
+389
+00:21:22,405 --> 00:21:25,495
+you to write memories externally.
+
+390
+00:21:25,505 --> 00:21:25,995
+Yeah.
+
+391
+00:21:26,005 --> 00:21:29,395
+Um, it's not maybe not I'm not saying it's impossible. I'm just not aware of
+
+392
+00:21:29,405 --> 00:21:31,595
+any any path that allows you to do that.
+
+393
+00:21:31,605 --> 00:21:36,895
+Um, so the the neural neural neural link approach uh, basically and I call it
+
+394
+00:21:36,905 --> 00:21:40,295
+kind of like having um, you know, a smart watch. Like take you
+
+395
+00:21:40,305 --> 00:21:46,195
+take out like a a 1-in circle of skull, replace uh, what is kind of like a like a smart
+
+396
+00:21:46,205 --> 00:21:52,195
+watch. It's just a you know, computer with with with battery um, and a radio and uh,
+
+397
+00:21:52,205 --> 00:21:56,695
+and inductive charging. Um, and then there's there's tiny wires that that go
+
+398
+00:21:56,705 --> 00:22:01,095
+tiny electrodes. There's they're smaller than a than a hair uh, that that go to
+
+399
+00:22:01,105 --> 00:22:04,795
+the neurons that you wish to either read from or write to.
+
+400
+00:22:04,805 --> 00:22:09,595
+So is there is there a future where someone who gets this
+
+401
+00:22:09,605 --> 00:22:14,195
+can like lay down, turn it on and experience being in you know, like a
+
+402
+00:22:14,205 --> 00:22:14,995
+Marvel movie or something?
+
+403
+00:22:15,005 --> 00:22:20,195
+probably th- that is that yes. If you keep if you just keep improving the technology that
+
+404
+00:22:20,205 --> 00:22:23,195
+would be the case. You'll you'll also be able to
+
+405
+00:22:23,205 --> 00:22:27,796
+um, take a snapshot of someone's um and
+
+406
+00:22:27,806 --> 00:22:32,296
+you could like upload yourself to the computer or it would certainly feel like you have
+
+407
+00:22:32,306 --> 00:22:35,296
+uploaded yourself to the computer. I mean people say you wouldn't be exactly
+
+408
+00:22:35,306 --> 00:22:39,096
+yourself, but are you exactly yourself when you wake up in the morning uh as
+
+409
+00:22:39,106 --> 00:22:40,796
+you were yesterday? You're a little different.
+
+410
+00:22:40,806 --> 00:22:42,296
+I feel like I'm me.
+
+411
+00:22:42,306 --> 00:22:47,096
+But this is a but like you say you of today versus you of 10 years ago, Right.
+
+412
+00:22:47,106 --> 00:22:49,696
+you know, was quite quite a big difference. Certainly many many more
+
+413
+00:22:49,706 --> 00:22:52,696
+memories, more more experiences, you perceive the world a little differently.
+
+414
+00:22:52,706 --> 00:22:58,296
+Um so I think at some point you you could upload a snapshot of somebody's mind to
+
+415
+00:22:58,306 --> 00:23:00,496
+the computer and they could run in some.
+
+416
+00:23:00,506 --> 00:23:02,796
+Or like a like a constant ship of Theseus.
+
+417
+00:23:02,806 --> 00:23:07,096
+We you know, we we I I you know, obviously I think any person can look back to their memories
+
+418
+00:23:07,106 --> 00:23:08,896
+from 10 years ago and be like who was I?
+
+419
+00:23:08,906 --> 00:23:10,496
+You know, like I'm a very different person today.
+
+420
+00:23:10,506 --> 00:23:12,896
+Who am I?
+
+421
+00:23:12,906 --> 00:23:17,096
+So so that that yeah. This is the idea of the opt out: that when the technology
+
+422
+00:23:17,106 --> 00:23:23,096
+comes where you can get some kind of device that allows you to experience any world you want,
+
+423
+00:23:23,106 --> 00:23:25,796
+there's a lot of people who are going to say, "Look, I'll have a job, I'll I'll
+
+424
+00:23:25,806 --> 00:23:30,196
+make minimum wage, and when I go home, I'll go live in, you know, Skyrim."
+
+425
+00:23:30,206 --> 00:23:31,596
+I get to be a dragon warrior.
+
+426
+00:23:31,606 --> 00:23:37,396
+I mean what's I I like Ready Player One. It's a good book. Um
+
+427
+00:23:37,406 --> 00:23:42,896
+uh great book actually and but uh the thing that's not realistic about
+
+428
+00:23:42,906 --> 00:23:45,596
+that is if you had such advanced technology, people wouldn't be living in
+
+429
+00:23:45,606 --> 00:23:49,796
+poverty. Um like you'd you'd have um
+
+430
+00:23:49,806 --> 00:23:51,696
+amazing abundance everywhere.
+
+431
+00:23:51,706 --> 00:23:54,496
+Um it's it's people are not going to be like hungry while while you also have
+
+432
+00:23:54,506 --> 00:23:57,096
+these incredible simulated worlds.
+
+433
+00:23:57,106 --> 00:24:02,696
+Uh this is not going to happen. So
+
+434
+00:24:02,706 --> 00:24:07,996
+I mean we we we we we live in an age of abundance compared to
+
+435
+00:24:08,006 --> 00:24:12,996
+you know, um someone lived a few hundred years ago. I mean an average person in America
+
+436
+00:24:13,006 --> 00:24:16,496
+today has has access to vastly better medical care.
+
+437
+00:24:16,506 --> 00:24:20,496
+Um I'd say even you know, bottom
+
+438
+00:24:20,506 --> 00:24:25,096
+like lowest 10% of income in America has better has access to better medical care
+
+439
+00:24:25,106 --> 00:24:29,097
+than the most powerful person on earth that 200 years ago or even 100 years ago, frankly.
+
+440
+00:24:29,107 --> 00:24:30,097
+Yeah.
+
+441
+00:24:30,107 --> 00:24:35,097
+Um, I mean, they they only invented uh antibiotics and I think in the 20s. And
+
+442
+00:24:35,107 --> 00:24:40,197
+and even then it took a long time before it was uh like penicillin was penicillin was
+
+443
+00:24:40,207 --> 00:24:44,897
+roughly the 20s. Um, but but it took a long time before people believed that
+
+444
+00:24:44,907 --> 00:24:46,597
+antibiotics even worked.
+
+445
+00:24:46,607 --> 00:24:52,497
+But here here's the philosophical element though. I I think humans as they they are today,
+
+446
+00:24:52,507 --> 00:24:54,797
+nothing nothing will satisfy them.
+
+447
+00:24:54,807 --> 00:24:56,597
+Again, I'm not saying this derisively, Yeah.
+
+448
+00:24:56,607 --> 00:25:00,397
+but there's a funny Louis CK uh Louis CK joke where he says, look around, we have
+
+449
+00:25:00,407 --> 00:25:03,997
+everything. Smartphones, clean drinking water, air conditioning, refrigerators.
+
+450
+00:25:04,007 --> 00:25:07,397
+Our poor people are fat we're all pissed off.
+
+451
+00:25:07,407 --> 00:25:12,997
+I mean, that that that's true. Like like a lot of people are under the the completely
+
+452
+00:25:13,007 --> 00:25:16,897
+uh false idea that they're that they're like people are starving in America.
+
+453
+00:25:16,907 --> 00:25:22,597
+That there are basically uh there there really are no starving deaths in America.
+
+454
+00:25:22,607 --> 00:25:26,297
+Um, and even throughout the world uh the the only place where there's
+
+455
+00:25:26,307 --> 00:25:29,497
+starvation is where there's also war or some some something that's fundamentally
+
+456
+00:25:29,507 --> 00:25:30,697
+breaking the supply chain.
+
+457
+00:25:30,707 --> 00:25:31,297
+Right.
+
+458
+00:25:31,307 --> 00:25:36,397
+Um, uh people still, you know, Lewis Hamilton randomly thinks that that that
+
+459
+00:25:36,407 --> 00:25:39,297
+people are starving. I'm like, where are they starving, bro? Um, and also you
+
+460
+00:25:39,307 --> 00:25:41,597
+have several hundred million dollars, why don't you help them out?
+
+461
+00:25:41,607 --> 00:25:45,497
+Um, but he is just talking nonsense. The the the as you say, like the the issue
+
+462
+00:25:45,507 --> 00:25:49,097
+actually is that uh that there's an excess of calories. Not necessarily high
+
+463
+00:25:49,107 --> 00:25:52,497
+quality calorie. You can quite you can question the quality of the calories,
+
+464
+00:25:52,507 --> 00:25:54,197
+but you can't say that they're starving.
+
+465
+00:25:54,207 --> 00:25:58,097
+Um, you can say maybe they should have, you know, uh higher quality food. That's that's a
+
+466
+00:25:58,107 --> 00:26:01,697
+reasonable statement. But but to to say that people are starving because there's
+
+467
+00:26:01,707 --> 00:26:03,597
+not enough food is absolutely false.
+
+468
+00:26:03,607 --> 00:26:05,897
+So when you when you say that, you know, Ready Player One with that level of
+
+469
+00:26:05,907 --> 00:26:07,897
+technology, there's no poverty, Yeah.
+
+470
+00:26:07,907 --> 00:26:10,697
+it's it's technically correct because poverty is relative.
+
+471
+00:26:10,707 --> 00:26:14,997
+Um, well, you can define it to be relative or you can define it to be absolute.
+
+472
+00:26:15,007 --> 00:26:19,397
+Well, in in the in the in the sense that I think a reasonable person would say is
+
+473
+00:26:19,407 --> 00:26:22,397
+if you're starving, if you're hungry, if you have if you have lack of access, but
+
+474
+00:26:22,407 --> 00:26:25,897
+in America, our poverty line is the wealthiest in the world still.
+
+475
+00:26:25,907 --> 00:26:27,697
+Yeah, yeah, yeah.
+
+476
+00:26:27,707 --> 00:26:28,897
+Well, yeah.
+
+477
+00:26:28,907 --> 00:26:32,299
+I, I feel like, uh, if you, if we go 10, 10 years in the
+
+478
+00:26:32,309 --> 00:26:34,599
+future maybe not 10 years in the future, maybe, maybe the transitory period
+
+479
+00:26:34,609 --> 00:26:39,399
+between that bright future and where we are in, in, uh, in the transition
+
+480
+00:26:39,409 --> 00:26:42,399
+people are going to have abundance and access to things they never dreamed of,
+
+481
+00:26:42,409 --> 00:26:44,099
+but they're still going to be upset.
+
+482
+00:26:44,109 --> 00:26:48,999
+Well, because there's constant recalibration. So people's um belief
+
+483
+00:26:49,009 --> 00:26:53,799
+about where they whether they're doing better or worse is
+
+484
+00:26:53,809 --> 00:26:55,899
+constantly recalibrating.
+
+485
+00:26:55,909 --> 00:27:00,699
+Um I mean cuz compared to like some caveman, I mean the the poorest person
+
+486
+00:27:00,709 --> 00:27:04,399
+in America is incredibly wealthy compared to, you know, if you have to
+
+487
+00:27:04,409 --> 00:27:09,199
+forage for you know berries and grubs in the ground and freeze your ass off.
+
+488
+00:27:09,209 --> 00:27:14,499
+It's like it's like you know if you're some village in the Middle Ages and you
+
+489
+00:27:14,509 --> 00:27:16,699
+know make it make it through the winter, it's like well not that many
+
+490
+00:27:16,709 --> 00:27:22,599
+people died from freezing to death, the plague, uh being murdered by uh other villages uh
+
+491
+00:27:22,609 --> 00:27:27,499
+you know. I mean you want to have been like in England just get getting marauded by Vikings.
+
+492
+00:27:27,509 --> 00:27:32,599
+It's it's like we only we only lost 5% of the population. That was a good year.
+
+493
+00:27:32,609 --> 00:27:35,699
+When when when I when I when I think about the politics today, I'm going to
+
+494
+00:27:35,709 --> 00:27:38,399
+I'll I'll use you as a really good example. The there this faction of
+
+495
+00:27:38,409 --> 00:27:41,599
+people who are politically under the belief that you you personally have
+
+496
+00:27:41,609 --> 00:27:45,799
+taken something from them by virtue of you building something, which is incorrect.
+
+497
+00:27:45,809 --> 00:27:49,999
+Cor- that's right. I I mean the my so-called wealth is is simply shares in
+
+498
+00:27:50,009 --> 00:27:51,799
+the companies that I've built.
+
+499
+00:27:51,809 --> 00:27:56,699
+Um r- really almost entirely just Tesla and SpaceX. Um
+
+500
+00:27:56,709 --> 00:27:59,599
+you know Neuralink and Boring Company too.
+
+501
+00:27:59,609 --> 00:28:04,199
+Um but uh it's it's not like I've got uh you know some vast amount of cash. I I I
+
+502
+00:28:04,209 --> 00:28:09,699
+literally the wh- when they when say Bloomberg or Fortune or whatever or Forbes, they they say
+
+503
+00:28:09,709 --> 00:28:13,599
+Elon has whatever a a trillion dollars, which I I think I have less than that
+
+504
+00:28:13,609 --> 00:28:17,899
+now, but it's not that I have a trillion actual dollars. It's that my percentage
+
+505
+00:28:17,909 --> 00:28:22,899
+ownership in in SpaceX and Tesla because those companies uh make so much stuff
+
+506
+00:28:22,909 --> 00:28:26,699
+and and they build so much and and provide
+
+507
+00:28:26,709 --> 00:28:31,299
+you know very useful services, cars and you know Starlink internet and
+
+508
+00:28:31,309 --> 00:28:35,500
+to so many people that the that the companies are wealth are are are worth a
+
+509
+00:28:35,510 --> 00:28:40,000
+lot. Um and I I created those companies and uh
+
+510
+00:28:40,010 --> 00:28:44,300
+haven't sold a lot of shares. So so as those companies do more and more useful
+
+511
+00:28:44,310 --> 00:28:48,300
+things, uh my a sort of my my my my
+
+512
+00:28:48,310 --> 00:28:53,800
+wealth will increase as a function of the useful things that SpaceX and Tesla do.
+
+513
+00:28:53,810 --> 00:28:54,400
+I completely agree.
+
+514
+00:28:54,410 --> 00:28:56,400
+Yeah yeah I mean it's just a statement of fact, you know.
+
+515
+00:28:56,410 --> 00:29:01,300
+My my concern is that uh this sentiment exists and politically people have gone
+
+516
+00:29:01,310 --> 00:29:05,700
+after you because I I look, I think some of these people I
+
+517
+00:29:05,710 --> 00:29:09,100
+don't want to be overly political, but a lot of them are just lying because
+
+518
+00:29:09,110 --> 00:29:12,100
+Yeah, they they they know the truth and they just they're just doing it for uh
+
+519
+00:29:12,110 --> 00:29:15,300
+political like you know basically sound bites.
+
+520
+00:29:15,310 --> 00:29:19,500
+Elizabeth I want to avoid calling any of these people out specifically. Should I just say
+
+521
+00:29:19,510 --> 00:29:21,400
+Elizabeth Warren Pocahontas.
+
+522
+00:29:21,410 --> 00:29:25,300
+Pocahontas says wealth tax and we want to do it. And I guarantee you she
+
+523
+00:29:25,310 --> 00:29:26,700
+understands the math doesn't work.
+
+524
+00:29:26,710 --> 00:29:27,900
+Senator Karen.
+
+525
+00:29:27,910 --> 00:29:32,000
+Yeah. Yeah. The the wealth tax math to a manager.
+
+526
+00:29:32,010 --> 00:29:35,100
+The the the wealth tax tax math does not make sense. It doesn't work.
+
+527
+00:29:35,110 --> 00:29:39,300
+Yeah yeah. I mean it like essentially moving moving capital allocation from
+
+528
+00:29:39,310 --> 00:29:42,900
+the private sector to the public sector just results in a much worse economy.
+
+529
+00:29:42,910 --> 00:29:47,100
+It just like by by degrees the closer you get to communism the the the shittier things
+
+530
+00:29:47,110 --> 00:29:52,700
+get. Um and it's like it's like you know like
+
+531
+00:29:52,710 --> 00:29:56,400
+you know it's it's it's it's not just that communism had had bread lines, they
+
+532
+00:29:56,410 --> 00:29:58,000
+also had bad shoes.
+
+533
+00:29:58,010 --> 00:29:59,700
+Yeah.
+
+534
+00:29:59,710 --> 00:30:02,200
+They had uh wafer cakes.
+
+535
+00:30:02,210 --> 00:30:05,100
+What They had bad bad shoes.
+
+536
+00:30:05,110 --> 00:30:05,500
+Yeah.
+
+537
+00:30:05,510 --> 00:30:11,100
+Like do the kids here just tell the kids today you you have to line up for shoes.
+
+538
+00:30:11,110 --> 00:30:12,900
+They're ugly and they're not your size.
+
+539
+00:30:12,910 --> 00:30:13,400
+Mhm.
+
+540
+00:30:13,410 --> 00:30:15,300
+And if you're lucky if if you get some.
+
+541
+00:30:15,310 --> 00:30:16,400
+But let's let's add these two things.
+
+542
+00:30:16,410 --> 00:30:17,900
+want that?
+
+543
+00:30:17,910 --> 00:30:19,000
+I'm like hell no.
+
+544
+00:30:19,010 --> 00:30:22,200
+Let's we'll we'll we'll add the the what you previously said about the scarcity
+
+545
+00:30:22,210 --> 00:30:23,300
+of the human interaction.
+
+546
+00:30:23,310 --> 00:30:24,400
+Yeah.
+
+547
+00:30:24,410 --> 00:30:28,500
+Let's say we eliminate the need for human labor, time, and we find some kind
+
+548
+00:30:28,510 --> 00:30:31,900
+of universal basic income allocation of resources.
+
+549
+00:30:31,910 --> 00:30:36,702
+If people value the human interaction, you're going to have a culture by
+
+550
+00:30:36,712 --> 00:30:40,901
+people like her who say I want attention. I want to create
+
+551
+00:30:40,911 --> 00:30:44,401
+something of of cultural value. So I'm going to attack wrongly someone based on
+
+552
+00:30:44,411 --> 00:30:46,101
+something that makes no sense.
+
+553
+00:30:46,111 --> 00:30:50,202
+I fear that you get ideology and political instability, cultural instability.
+
+554
+00:30:50,212 --> 00:30:53,302
+I I I you know, I'm I I don't want to be pessimistic, but
+
+555
+00:30:53,312 --> 00:30:57,501
+I think uh uh we are wealthy. We do have abundance. And one of the results of
+
+556
+00:30:57,511 --> 00:31:02,501
+that is a lot of angry people who are ideologically motivated as a replacement for purpose.
+
+557
+00:31:02,511 --> 00:31:05,001
+Like they have no purpose anymore. So they're like I'm going to I'm going to
+
+558
+00:31:05,011 --> 00:31:07,901
+go online and I'm going to complain all day about wealthy people.
+
+559
+00:31:07,911 --> 00:31:11,901
+Well, ironically, a lot of the people that complain about wealthy people are themselves uh
+
+560
+00:31:11,911 --> 00:31:17,302
+wealthy people, especially if they they grew up like in wealthy households. Um
+
+561
+00:31:17,312 --> 00:31:22,302
+I think actually it's relatively rare to find someone who who actually
+
+562
+00:31:22,312 --> 00:31:24,202
+grew up poor who complains about wealth.
+
+563
+00:31:24,212 --> 00:31:27,401
+It's it's it's it's it's like ironic of course.
+
+564
+00:31:27,411 --> 00:31:28,601
+up poor.
+
+565
+00:31:28,611 --> 00:31:34,501
+Yeah. Yeah. Like it's it's Like You you know, like but but it it I mean, like Karl Marx
+
+566
+00:31:34,511 --> 00:31:38,901
+would you know, was was up up a middle class income. Like his dad gave him he
+
+567
+00:31:38,911 --> 00:31:41,001
+was like but trust fund kid basically.
+
+568
+00:31:41,011 --> 00:31:44,901
+That that's where Karl Marx was. Um he never really had he never had to get a a
+
+569
+00:31:44,911 --> 00:31:50,601
+real job. His dad just gave gave him money. By the Karl Marx's dad was cool.
+
+570
+00:31:50,611 --> 00:31:55,001
+He he kept writing these like letters to to Karl saying, you know, telling him
+
+571
+00:31:55,011 --> 00:32:00,202
+he was like basically full of and and and was being crazy. Um
+
+572
+00:32:00,212 --> 00:32:03,401
+and uh yeah, but but it it tends to be like
+
+573
+00:32:03,411 --> 00:32:08,101
+basically communism is pushed by better trust fund kids. That that's who
+
+574
+00:32:08,111 --> 00:32:09,702
+push communism.
+
+575
+00:32:09,712 --> 00:32:12,702
+Uh everybody in their mom knows who knows me. I was at Occupy Wall Street.
+
+576
+00:32:12,712 --> 00:32:14,601
+And the organizers were trust fund kids.
+
+577
+00:32:14,611 --> 00:32:18,302
+And uh I will I will be nice and say they uh
+
+578
+00:32:18,312 --> 00:32:23,501
+improperly took from the coffers. I'll be careful on how I describe what they did.
+
+579
+00:32:23,511 --> 00:32:28,601
+Uh and they said because I'm right. You know, they said well, I'm more effective this way if I
+
+580
+00:32:28,611 --> 00:32:32,501
+take these resources instead of giving them to the people. And it resulted in
+
+581
+00:32:32,511 --> 00:32:35,601
+people who are sleeping in tents, were in squalor, and they had no access to
+
+582
+00:32:35,611 --> 00:32:39,003
+any stuff. And I I I a really funny uh
+
+583
+00:32:39,013 --> 00:32:42,603
+microcosm of communism and socialism.
+
+584
+00:32:42,613 --> 00:32:45,403
+The the trust fund kids who didn't work thought they were entitled to take
+
+585
+00:32:45,413 --> 00:32:47,603
+everything because they were smarter and better than everyone else. And the
+
+586
+00:32:47,613 --> 00:32:50,503
+people who were actually occupying and sleeping there couldn't get what they
+
+587
+00:32:50,513 --> 00:32:55,003
+needed or what they wanted because they didn't control the resources.
+
+588
+00:32:55,013 --> 00:33:00,203
+I I I I feel like there is an element of human human nature in that
+
+589
+00:33:00,213 --> 00:33:04,903
+should we get to the point where AI automates everything that dominates the
+
+590
+00:33:04,913 --> 00:33:06,603
+human mind.
+
+591
+00:33:06,613 --> 00:33:07,937
+Yeah yeah.
+
+592
+00:33:07,947 --> 00:33:11,903
+So like there's an argument that in the absence of super intelligence and robots we're totally
+
+593
+00:33:11,913 --> 00:33:13,303
+screwed.
+
+594
+00:33:13,313 --> 00:33:17,203
+Um the I mean that that argument line argument
+
+595
+00:33:17,213 --> 00:33:22,303
+would go it's that that you've got population uh
+
+596
+00:33:22,313 --> 00:33:25,303
+collapsed due to low birth rate. I mean the United States has been below
+
+597
+00:33:25,313 --> 00:33:30,703
+replacement uh birth rate since roughly 71. I think it like briefly touched
+
+598
+00:33:30,713 --> 00:33:35,103
+above replacement for like a split second but it basically um
+
+599
+00:33:35,113 --> 00:33:40,003
+domestic population in the US has been declining in terms of babies born
+
+600
+00:33:40,013 --> 00:33:44,403
+domestically has has been below replacement for like 55 years.
+
+601
+00:33:44,413 --> 00:33:48,903
+Um and and and the same is true in in basically in any country that that
+
+602
+00:33:48,913 --> 00:33:51,303
+achieves a certain level of prosperity.
+
+603
+00:33:51,313 --> 00:33:57,303
+So the the it's maybe somewhat counterintuitive to to most people that the wealthier a country
+
+604
+00:33:57,313 --> 00:33:59,403
+gets the lower the birth rate.
+
+605
+00:33:59,413 --> 00:34:03,403
+Um, and this is not just true in modern day it's it's; it was true with the
+
+606
+00:34:03,413 --> 00:34:06,703
+ancient Greeks, the Romans, uh,
+
+607
+00:34:06,713 --> 00:34:11,403
+Babylonians. Every society that that, like, you look throughout history and,
+
+608
+00:34:11,413 --> 00:34:15,702
+any society that, um, achieved a sustained period of
+
+609
+00:34:15,712 --> 00:34:21,303
+prosperity with, with no serious external threat uh, experienced a low birth rate.
+
+610
+00:34:21,313 --> 00:34:23,202
+But why is that?
+
+611
+00:34:23,212 --> 00:34:24,702
+Uh Or what do you think?
+
+612
+00:34:24,712 --> 00:34:29,503
+Yeah the essentially essentially the the uh
+
+613
+00:34:29,513 --> 00:34:35,403
+opportunities uh for hedonism increase like like basically we're having fun.
+
+614
+00:34:35,413 --> 00:34:40,202
+Um and and if there's no external threat uh
+
+615
+00:34:40,212 --> 00:34:45,604
+like like so that's why I try to stated carefully. It's like you have to have sustained
+
+616
+00:34:45,614 --> 00:34:51,304
+prosperity for for a long time, several generations, um and then uh and but but and also have
+
+617
+00:34:51,314 --> 00:34:52,804
+no external threat.
+
+618
+00:34:52,814 --> 00:34:57,704
+Um so like Rome, for example, had very high birth rate uh during the wars with
+
+619
+00:34:57,714 --> 00:35:01,404
+Carthage, but was but but several generations after the wars with
+
+620
+00:35:01,414 --> 00:35:05,604
+Carthage, they had uh severe birth rate issues. Like the the birth rate dropped
+
+621
+00:35:05,614 --> 00:35:07,804
+dramatically cuz there was no threat.
+
+622
+00:35:07,814 --> 00:35:11,804
+But is that is that is that like a government or cultural It's something people are are are are
+
+623
+00:35:11,814 --> 00:35:15,104
+It's it's happened for as far as I can tell for every civilization.
+
+624
+00:35:15,114 --> 00:35:18,404
+I I just mean like the people the people of the country make a like a conscious
+
+625
+00:35:18,414 --> 00:35:20,304
+decision like, hey guys, we better have a bunch of babies right now.
+
+626
+00:35:20,314 --> 00:35:23,804
+It's it's you you you you can arguably try to make a conscious decision, but
+
+627
+00:35:23,814 --> 00:35:27,304
+most for most people it's it's not a conscious decision.
+
+628
+00:35:27,314 --> 00:35:31,704
+Um the it's it's just like the opening lines of Idiocracy.
+
+629
+00:35:31,714 --> 00:35:34,004
+I I kind of Yeah.
+
+630
+00:35:34,014 --> 00:35:34,604
+You know.
+
+631
+00:35:34,614 --> 00:35:40,604
+I I kind of feel like again with the uh the singularity, the billion humanoid robots population
+
+632
+00:35:40,614 --> 00:35:45,904
+just goes like the population uh the the the their
+
+633
+00:35:45,914 --> 00:35:49,004
+the the birth rate is going to feel like I think what is what is like
+
+634
+00:35:49,014 --> 00:35:51,404
+what is Gen Z at like 0.7?
+
+635
+00:35:51,414 --> 00:35:51,904
+It's like really low.
+
+636
+00:35:51,914 --> 00:35:55,804
+an insanely low number. I I think they're relatively young still, but
+
+637
+00:35:55,814 --> 00:36:00,504
+Yeah. Yeah. The the birth rate among teenagers is tiny.
+
+638
+00:36:00,514 --> 00:36:06,404
+Um so uh yeah in the old days people would have had kids as as teenagers. That would
+
+639
+00:36:06,414 --> 00:36:07,304
+have been normal.
+
+640
+00:36:07,314 --> 00:36:09,904
+Here here You you you a fan of Star Trek at all?
+
+641
+00:36:09,914 --> 00:36:11,004
+Yeah.
+
+642
+00:36:11,014 --> 00:36:13,504
+I I love this line I hear from a lot of these like my more liberal lefty
+
+643
+00:36:13,514 --> 00:36:16,804
+friends. They say it proves communism works cuz it's like a communist future
+
+644
+00:36:16,814 --> 00:36:18,704
+and I'm like it's not. They're wrong.
+
+645
+00:36:18,714 --> 00:36:20,904
+It's like a post-liberal post-scarcity future.
+
+646
+00:36:20,914 --> 00:36:22,204
+Post-scarcity, yeah.
+
+647
+00:36:22,214 --> 00:36:25,304
+Jean-Luc Picard owned a vineyard. It's not communist. He owned land.
+
+648
+00:36:25,314 --> 00:36:28,604
+So the so so the issue that I see one of the one of the conundrums is I
+
+649
+00:36:28,614 --> 00:36:32,104
+imagine a future where a human's time is worth it doesn't make sense to pay them
+
+650
+00:36:32,114 --> 00:36:33,504
+for their time.
+
+651
+00:36:33,514 --> 00:36:38,604
+And so you've got uh a young Gen Z kid who uh
+
+652
+00:36:38,614 --> 00:36:43,704
+he wants to start a family, but he has no means to generate value for property.
+
+653
+00:36:43,714 --> 00:36:48,206
+So one thing that will always be scarce is land. There's a finite amount of it.
+
+654
+00:36:48,216 --> 00:36:49,406
+We can go to Mars.
+
+655
+00:36:49,416 --> 00:36:55,206
+Well, actually, I would say land land is may seem scarce, but but it it won't be
+
+656
+00:36:55,216 --> 00:36:59,006
+if you've got um transport.
+
+657
+00:36:59,016 --> 00:37:04,206
+If if you if you have like advanced transport, um the I mean America is basically empty.
+
+658
+00:37:04,216 --> 00:37:04,806
+Yeah.
+
+659
+00:37:04,816 --> 00:37:09,806
+Um so um you you can fit all of the humans on
+
+660
+00:37:09,816 --> 00:37:13,605
+Earth in the in the city of New York on one floor.
+
+661
+00:37:13,615 --> 00:37:15,306
+But you you All 8 billion.
+
+662
+00:37:15,316 --> 00:37:18,806
+But uh I don't know the exact number, but do you do you know the percentage of
+
+663
+00:37:18,816 --> 00:37:22,006
+America that is farmland that is required for the production of food?
+
+664
+00:37:22,016 --> 00:37:25,306
+Like You can greatly improve the productivity of farmland.
+
+665
+00:37:25,316 --> 00:37:31,306
+vertical farming or Yeah, yeah. Um but I mean just if you just say like if you take a a flight
+
+666
+00:37:31,316 --> 00:37:36,306
+from LA to New York and say your job is to drop a drop a ball on the head of
+
+667
+00:37:36,316 --> 00:37:38,105
+someone along the way.
+
+668
+00:37:38,115 --> 00:37:41,006
+And you have to you look out the window and and your goal is to try to hit
+
+669
+00:37:41,016 --> 00:37:43,706
+someone on the head with a ball. You will fail.
+
+670
+00:37:43,716 --> 00:37:48,906
+I suppose You will fail. And And And And I mean there are vast stretches of of the
+
+671
+00:37:48,916 --> 00:37:50,206
+country where there's just no one.
+
+672
+00:37:50,216 --> 00:37:51,105
+Yeah.
+
+673
+00:37:51,115 --> 00:37:54,006
+But but I there there's a there's a way I describe the the problem of
+
+674
+00:37:54,016 --> 00:37:58,206
+overpopulation. It's it's it is it's the centralization of population in
+
+675
+00:37:58,216 --> 00:38:01,306
+one area that is the problem, not the amount of people on the planet. At least
+
+676
+00:38:01,316 --> 00:38:04,906
+in my opinion. I don't And the way I describe it is like easily handle 10 times the current
+
+677
+00:38:04,916 --> 00:38:05,605
+population.
+
+678
+00:38:05,615 --> 00:38:09,006
+I agree. I hear a lot of people say like over overpopulated, and I'm like, no,
+
+679
+00:38:09,016 --> 00:38:11,506
+you're too densely living in New York City where you
+
+680
+00:38:11,516 --> 00:38:15,206
+mean New York is an extremely rare like
+
+681
+00:38:15,216 --> 00:38:19,105
+you know I don't know probably a of a percent of of the surface area of
+
+682
+00:38:19,115 --> 00:38:21,105
+Earth is the density of New York.
+
+683
+00:38:21,115 --> 00:38:24,806
+I I I agree. I think what happens is people who live there
+
+684
+00:38:24,816 --> 00:38:28,906
+see the extreme density and say we're overpopulated, not realizing how empty
+
+685
+00:38:28,916 --> 00:38:29,906
+everything else is.
+
+686
+00:38:29,916 --> 00:38:33,006
+I mean you can literally drive out of New York half an hour and you're you're
+
+687
+00:38:33,016 --> 00:38:36,206
+in like Jersey or whatever and it's farmland and stuff.
+
+688
+00:38:36,216 --> 00:38:41,506
+So but like what we're seeing in Japan, all the young people are leaving and
+
+689
+00:38:41,516 --> 00:38:43,605
+Japan's population is contracting at a crazy rate.
+
+690
+00:38:43,615 --> 00:38:43,906
+Oh yeah.
+
+691
+00:38:43,916 --> 00:38:49,307
+They're like they're I mean there are ghost villages throughout Japan with no one in them.
+
+692
+00:38:49,317 --> 00:38:51,307
+They call them akiya.
+
+693
+00:38:51,317 --> 00:38:52,307
+Abandoned homes.
+
+694
+00:38:52,317 --> 00:38:53,107
+Yeah.
+
+695
+00:38:53,117 --> 00:38:57,007
+The young people are all leaving and they're centralizing in Tokyo Yeah.
+
+696
+00:38:57,017 --> 00:38:58,107
+because they want to be near each other.
+
+697
+00:38:58,117 --> 00:38:58,607
+Yeah.
+
+698
+00:38:58,617 --> 00:39:01,307
+And so this is this is one of the concerns I have. Maybe it's corrected by
+
+699
+00:39:01,317 --> 00:39:06,707
+advanced travel, high-speed rail or some kind of maybe it's cheaper.
+
+700
+00:39:06,717 --> 00:39:09,507
+I I I think one of the problems too with like trying to think of the future is
+
+701
+00:39:09,517 --> 00:39:13,007
+I'm envisioning a future based on modern technology. We We haven't These
+
+702
+00:39:13,017 --> 00:39:15,307
+solutions will be invented perhaps.
+
+703
+00:39:15,317 --> 00:39:19,207
+But right now my my thoughts are because we're advancing so quickly in
+
+704
+00:39:19,217 --> 00:39:22,907
+the singularity, we're coming to a point where human labor is
+
+705
+00:39:22,917 --> 00:39:27,307
+I'm just going to be completely straight up.
+
+706
+00:39:27,317 --> 00:39:29,507
+Grokbot has automated a lot of the jobs at my company.
+
+707
+00:39:29,517 --> 00:39:31,907
+Okay.
+
+708
+00:39:31,917 --> 00:39:33,807
+At least guys are still here.
+
+709
+00:39:33,817 --> 00:39:35,107
+Indeed.
+
+710
+00:39:35,117 --> 00:39:39,307
+But this is this has me worried because I'm like Okay.
+
+711
+00:39:39,317 --> 00:39:42,907
+what do I do when you know I have employees who just sit in a chair
+
+712
+00:39:42,917 --> 00:39:44,707
+looking at Grokbot do the work?
+
+713
+00:39:44,717 --> 00:39:48,607
+We're not at the point where we have the high-speed transporting
+
+714
+00:39:48,617 --> 00:39:54,007
+I I guess you know there's a lot of sort of doom and gloom. So let me paint a more
+
+715
+00:39:54,017 --> 00:39:58,407
+optimistic future that that and you can just say like look there's a
+
+716
+00:39:58,417 --> 00:40:04,207
+certain probability of of a of a great future, an okay future, and a bad future.
+
+717
+00:40:04,217 --> 00:40:08,207
+Now I think the most likely outcome is universal high income.
+
+718
+00:40:08,217 --> 00:40:12,107
+And an an age of prosperity beyond
+
+719
+00:40:12,117 --> 00:40:16,107
+what what people can even imagine today.
+
+720
+00:40:16,117 --> 00:40:19,007
+But now now let's like figure out okay sure but what what's the what's
+
+721
+00:40:19,017 --> 00:40:24,207
+the path to get there that's the the best path that that where you
+
+722
+00:40:24,217 --> 00:40:28,707
+don't feel terrible along the way or not too terrible along the way.
+
+723
+00:40:28,717 --> 00:40:32,507
+Well, so you could take something like Grokbot
+
+724
+00:40:32,517 --> 00:40:37,007
+or physical humanoid robots and and say okay
+
+725
+00:40:37,017 --> 00:40:42,907
+now with with with Grokbot you know one person can can start a
+
+726
+00:40:42,917 --> 00:40:45,307
+company.
+
+727
+00:40:45,317 --> 00:40:50,908
+So Uh everyone everyone can start a company Uh provided it's it's it's doing digital
+
+728
+00:40:50,918 --> 00:40:56,708
+work. Um But how it So so it's like you know or or take
+
+729
+00:40:56,718 --> 00:41:00,308
+um take autonomous vehicles as an example. Like let's say you're an Uber
+
+730
+00:41:00,318 --> 00:41:03,908
+driver, okay? What what what would you prefer that you're always driving the
+
+731
+00:41:03,918 --> 00:41:08,708
+car or that you or that you run a fleet and you own a fleet of autonomous
+
+732
+00:41:08,718 --> 00:41:13,808
+vehicles? Like you own 20 vehicles and they're driving for you 24/7.
+
+733
+00:41:13,818 --> 00:41:15,808
+And and you're making way more money.
+
+734
+00:41:15,818 --> 00:41:19,108
+And and and it doesn't have to you you behind the wheel. Isn't that much better
+
+735
+00:41:19,118 --> 00:41:21,108
+than being an Uber driver? I'd say much better.
+
+736
+00:41:21,118 --> 00:41:21,508
+I agree.
+
+737
+00:41:21,518 --> 00:41:24,308
+And we and we're going to make that happen in Tesla.
+
+738
+00:41:24,318 --> 00:41:26,108
+But my so so Which is cool I think.
+
+739
+00:41:26,118 --> 00:41:30,308
+I I absolutely agree. I am so excited for the idea of all cars
+
+740
+00:41:30,318 --> 00:41:32,608
+being autonomous because it means no traffic ever again.
+
+741
+00:41:32,618 --> 00:41:35,108
+Um I I hate Okay.
+
+742
+00:41:35,118 --> 00:41:39,408
+Can we have robotic you know Well I know I I hate to be the the bad news is traffic will get
+
+743
+00:41:39,418 --> 00:41:41,808
+much worse with autonomous vehicles.
+
+744
+00:41:41,818 --> 00:41:45,908
+Um because the pain of driving is one of the things that inhibits people from
+
+745
+00:41:45,918 --> 00:41:47,508
+getting on the road.
+
+746
+00:41:47,518 --> 00:41:50,608
+So especially in LA like like high density like like like in LA you have to
+
+747
+00:41:50,618 --> 00:41:54,708
+think about like how much psychic trauma are you willing to deal with?
+
+748
+00:41:54,718 --> 00:42:00,408
+Uh like if you've got to get to if you got to get from like you know um
+
+749
+00:42:00,418 --> 00:42:04,508
+I I don't know like the the airport or you know uh
+
+750
+00:42:04,518 --> 00:42:10,008
+Santa Monica to Pasadena uh during rush hour. It's like that's like some serious
+
+751
+00:42:10,018 --> 00:42:13,408
+like psychic trauma you're going to go through. You like but 3 hours later of
+
+752
+00:42:13,418 --> 00:42:17,308
+pain you finally get there. But the
+
+753
+00:42:17,318 --> 00:42:21,208
+but so the thing about why traffic can be worse with autonomous vehicles. Um
+
+754
+00:42:21,218 --> 00:42:24,608
+the reason is because we the the two take away the pain.
+
+755
+00:42:24,618 --> 00:42:25,308
+Mhm.
+
+756
+00:42:25,318 --> 00:42:29,208
+Um so if you can just sit in the side of a cab you know like
+
+757
+00:42:29,218 --> 00:42:35,208
+got a great great screen and you you can watch movies, play video games, do productivity stuff.
+
+758
+00:42:35,218 --> 00:42:37,908
+Um go to you can take a nap Yeah.
+
+759
+00:42:37,918 --> 00:42:41,408
+and wake up at your destination. Now you've taken away the the the pain of
+
+760
+00:42:41,418 --> 00:42:45,408
+driving which means that that means there's going to be a lot more driving.
+
+761
+00:42:45,418 --> 00:42:51,308
+Now now at at the risk of you know selling both the you know the the disease and
+
+762
+00:42:51,318 --> 00:42:53,610
+the cure.
+
+763
+00:42:53,620 --> 00:42:59,510
+Which which just seems to be actually you know, un- unironically, that is happening with
+
+764
+00:42:59,520 --> 00:43:03,210
+with super intelligence which like super intelligence can can like crack
+
+765
+00:43:03,220 --> 00:43:07,910
+all of these like you know, these these software systems which in
+
+766
+00:43:07,920 --> 00:43:10,810
+turn can can only be fixed with super intelligence.
+
+767
+00:43:10,820 --> 00:43:12,310
+Right.
+
+768
+00:43:12,320 --> 00:43:14,810
+It's like wait a second.
+
+769
+00:43:14,820 --> 00:43:18,110
+It's like a situation like you smelled the delta, you know.
+
+770
+00:43:18,120 --> 00:43:22,110
+If the cars can all communicate with each other It's like hey, I've got an idea. Let's
+
+771
+00:43:22,120 --> 00:43:24,810
+make the disease and the vaccine.
+
+772
+00:43:24,820 --> 00:43:26,910
+Jackpot.
+
+773
+00:43:26,920 --> 00:43:32,810
+So uh But but but if the cars can all talk to each other if they can all communicate, can they
+
+774
+00:43:32,820 --> 00:43:37,510
+stop and start simultaneously and Yes, down the road when everything's
+
+775
+00:43:37,520 --> 00:43:39,910
+autonomous, things will move move fast.
+
+776
+00:43:39,920 --> 00:43:42,610
+But you have you have an intermediate period which is kind of like when you
+
+777
+00:43:42,620 --> 00:43:47,210
+had cars and horses and it's like sure if there's even if there's only like six
+
+778
+00:43:47,220 --> 00:43:51,010
+horses on the highway, you know, it's still you know, okay, we're we're moving
+
+779
+00:43:51,020 --> 00:43:52,210
+at horse speed here, you know.
+
+780
+00:43:52,220 --> 00:43:55,210
+what I mean like once every car is autonomous and communicates with each other
+
+781
+00:43:55,220 --> 00:43:58,410
+it will go very fast. I agree. But but there's an intermediate period of many
+
+782
+00:43:58,420 --> 00:44:02,810
+years, probably a decade or more before where you've got a lot still have a lot
+
+783
+00:44:02,820 --> 00:44:06,210
+of manually driven cars on the road and and during that period of time
+
+784
+00:44:06,220 --> 00:44:11,510
+unfortunately traffic will get much worse because you take away the pain of driving. Now
+
+785
+00:44:11,520 --> 00:44:15,710
+the idea of a solution to that which is tunnels the Boring Company.
+
+786
+00:44:15,720 --> 00:44:19,510
+So I said Yes, I I really have thought
+
+787
+00:44:19,520 --> 00:44:22,210
+I I mean I've thought ahead.
+
+788
+00:44:22,220 --> 00:44:23,810
+Yes, I thought ahead for a long time.
+
+789
+00:44:23,820 --> 00:44:26,010
+Yeah.
+
+790
+00:44:26,020 --> 00:44:27,110
+So yeah.
+
+791
+00:44:27,120 --> 00:44:29,710
+Oh, I I always tell my friends like when you look at the companies that you're
+
+792
+00:44:29,720 --> 00:44:33,010
+building, it's very clear there's a five-year plan behind all of it and like
+
+793
+00:44:33,020 --> 00:44:35,910
+my buddies like why did Elon start building tunnels? And I was like have
+
+794
+00:44:35,920 --> 00:44:39,210
+you not considered it? You know, like these things all connect to each other.
+
+795
+00:44:39,220 --> 00:44:39,910
+Yeah.
+
+796
+00:44:39,920 --> 00:44:45,410
+Autonomous autonomous cars take away the pain of driving which will massively
+
+797
+00:44:45,420 --> 00:44:49,810
+increase traffic and and and everything will be gridlocked.
+
+798
+00:44:49,820 --> 00:44:53,310
+But if you do tunnels, you can you can now go 3D with the roads. So the
+
+799
+00:44:53,320 --> 00:44:57,911
+fundamental problem, the reason you have uh traffic in the first place is that you've got uh
+
+800
+00:44:57,921 --> 00:45:00,711
+you know skyscrapers, like apartment buildings, and office buildings that are
+
+801
+00:45:00,721 --> 00:45:05,711
+3D. You can have like a you know 100 story uh office building um
+
+802
+00:45:05,721 --> 00:45:10,311
+at or you know 50 story apartment building and you got a road that is one story.
+
+803
+00:45:10,321 --> 00:45:13,311
+And everyone wants to go in and out of those buildings at the same time. This
+
+804
+00:45:13,321 --> 00:45:18,811
+is designed to have traffic. How would you How can you you can't have a 3D uh you know
+
+805
+00:45:18,821 --> 00:45:24,111
+work and living situation and a you know uh a 2D road system. Uh but
+
+806
+00:45:24,121 --> 00:45:28,911
+with tunnels you can go 3D. So you can now do as many levels of tunnel as you want.
+
+807
+00:45:28,921 --> 00:45:34,611
+So if you can go like in theory like 20 30 levels deep um until the traffic is gone.
+
+808
+00:45:34,621 --> 00:45:38,311
+And then it just like a light system directs you to which you know you're going to
+
+809
+00:45:38,321 --> 00:45:41,211
+Well so so let's say uh every car is autonomous.
+
+810
+00:45:41,221 --> 00:45:44,711
+The the like the key to the tunnels is think of them in 3D um and
+
+811
+00:45:44,721 --> 00:45:49,011
+uh you can arbitrarily arbitrarily relieve any amount of traffic if you go 3D.
+
+812
+00:45:49,021 --> 00:45:51,011
+Let's let let's say we get to the point in the future where every car is
+
+813
+00:45:51,021 --> 00:45:56,811
+autonomous. Do you do you imagine there's going to be like a million fleets of cars of on on
+
+814
+00:45:56,821 --> 00:46:01,711
+average size where like John Smith owns 20 cars that are currently on the road
+
+815
+00:46:01,721 --> 00:46:06,911
+things like things like this like like every car will be owned in some capacity by Well yeah so
+
+816
+00:46:06,921 --> 00:46:11,011
+I guess I I should finish the story um of
+
+817
+00:46:11,021 --> 00:46:16,211
+what what what is the what is the path to super intelligence automation that is
+
+818
+00:46:16,221 --> 00:46:21,811
+um like a a fairly happy path maybe potentially a very happy path. Um, and
+
+819
+00:46:21,821 --> 00:46:27,111
+that's why, why I'm saying, like, the, uh, the, the if, if, um,
+
+820
+00:46:27,121 --> 00:46:29,611
+uh, you have things like, like, like Rockbot
+
+821
+00:46:29,621 --> 00:46:35,111
+or or Artemis robots, um, the it means that, you know,
+
+822
+00:46:35,121 --> 00:46:40,511
+any anyone can be CEO of a company of and and have a large number of bots, um,
+
+823
+00:46:40,521 --> 00:46:44,511
+and they don't need a lot of capital, uh, to do so. Um and and and then with
+
+824
+00:46:44,521 --> 00:46:47,711
+autonomous cars you can manage instead of being an Uber driver and
+
+825
+00:46:47,721 --> 00:46:50,711
+having to manage a a fleet of cars you can now you can now own a fleet of cars
+
+826
+00:46:50,721 --> 00:46:54,111
+and they and and 20 cars can be working for you. You're you're doing much better
+
+827
+00:46:54,121 --> 00:46:58,612
+financially um and and and you and you have your time your time is free.
+
+828
+00:46:58,622 --> 00:47:01,512
+Where does the average person get the buying power to buy from you?
+
+829
+00:47:01,522 --> 00:47:03,112
+You just rent them.
+
+830
+00:47:03,122 --> 00:47:03,712
+Rent?
+
+831
+00:47:03,722 --> 00:47:05,412
+Uh just like lease them.
+
+832
+00:47:05,422 --> 00:47:07,712
+But I mean like let's As long as as long as the revenue you
+
+833
+00:47:07,722 --> 00:47:13,212
+make from leasing is greater than uh you know the lease cost uh you don't need capital.
+
+834
+00:47:13,222 --> 00:47:17,712
+So here here's the challenge right now in the media space uh all creative platforms are being
+
+835
+00:47:17,722 --> 00:47:20,812
+flooded by good AI content Yes.
+
+836
+00:47:20,822 --> 00:47:22,012
+not slop.
+
+837
+00:47:22,022 --> 00:47:22,912
+Uh I can't compete with that.
+
+838
+00:47:22,922 --> 00:47:27,112
+Yeah slop I yeah slop slopcore is anything but slopcore. It's amazing. The
+
+839
+00:47:27,122 --> 00:47:28,312
+the music videos are incredible.
+
+840
+00:47:28,322 --> 00:47:28,712
+Indeed.
+
+841
+00:47:28,722 --> 00:47:30,112
+Have you seen White Pill?
+
+842
+00:47:30,122 --> 00:47:32,112
+Uh I think so. Was that the woman Yeah.
+
+843
+00:47:32,122 --> 00:47:35,412
+Yeah yeah of course. Uh It's like red pill blue blue pill I'm
+
+844
+00:47:35,422 --> 00:47:39,212
+the white pill. It's and and it's it's actually this white pill you.
+
+845
+00:47:39,222 --> 00:47:41,112
+Like you you watch the video I'm like wow this is great.
+
+846
+00:47:41,122 --> 00:47:44,412
+Well so so here here here's where What was them?
+
+847
+00:47:44,422 --> 00:47:47,612
+We're we're a media company and I'm look here's here's here here's how YouTube
+
+848
+00:47:47,622 --> 00:47:52,012
+works. It's there's a recommendation algorithm and this is true for X as well.
+
+849
+00:47:52,022 --> 00:47:52,612
+Yeah.
+
+850
+00:47:52,622 --> 00:47:57,412
+I produce uh I I think I record more than any other person in the space. I do
+
+851
+00:47:57,422 --> 00:48:01,112
+between 6 and 7 hours a day which I think the previous of recording.
+
+852
+00:48:01,122 --> 00:48:03,212
+Yeah. It's a How do you find enough material?
+
+853
+00:48:03,222 --> 00:48:08,012
+Uh I can talk. Just It's just like events and stuff or
+
+854
+00:48:08,022 --> 00:48:12,012
+I'm always reading everything uh and then you know with Tim Cast IRL it's a
+
+855
+00:48:12,022 --> 00:48:14,912
+conversation between a group of people so it's easy to Okay.
+
+856
+00:48:14,922 --> 00:48:17,712
+But so You just talk about the day's events or something or whatever.
+
+857
+00:48:17,722 --> 00:48:19,212
+You we pull up the day the day's news.
+
+858
+00:48:19,222 --> 00:48:22,712
+Um the so here here here's the story of how I got started and succeeded. I'm not
+
+859
+00:48:22,722 --> 00:48:25,612
+the smartest guy in the room. I'm not uh Sometimes you might be.
+
+860
+00:48:25,622 --> 00:48:26,212
+It's true.
+
+861
+00:48:26,222 --> 00:48:26,512
+Yeah.
+
+862
+00:48:26,522 --> 00:48:29,712
+But there's podcasters way bigger than me that do a lot less work.
+
+863
+00:48:29,722 --> 00:48:30,112
+Okay.
+
+864
+00:48:30,122 --> 00:48:35,312
+I started producing about 5 to 6 20 to 30 minute videos every day.
+
+865
+00:48:35,322 --> 00:48:35,712
+Okay.
+
+866
+00:48:35,722 --> 00:48:40,912
+So what happens is at the time in 2018 there's a woman and she produces one per week.
+
+867
+00:48:40,922 --> 00:48:45,412
+YouTube then says let's show her one video to as many people as possible.
+
+868
+00:48:45,422 --> 00:48:47,712
+Then I add six every day.
+
+869
+00:48:47,722 --> 00:48:52,212
+So now there's 36 of me to one of her which means more often than not people
+
+870
+00:48:52,222 --> 00:48:56,112
+are clicking me whether they whether they like me more or not
+
+871
+00:48:56,122 --> 00:48:59,012
+which then trains YouTube to to showing me to them more often.
+
+872
+00:48:59,022 --> 00:49:03,114
+Well I'm not sure that like like if if somebody put actual junk of six hours of junk on
+
+873
+00:49:03,124 --> 00:49:05,014
+a day, I don't think it's going to get a lot of views.
+
+874
+00:49:05,024 --> 00:49:06,114
+But it's not junk.
+
+875
+00:49:06,124 --> 00:49:11,314
+Well, you're not putting junk out, but I'm saying like I think probably more
+
+876
+00:49:11,324 --> 00:49:14,914
+I think an an accurate way to think about it would be that uh
+
+877
+00:49:14,924 --> 00:49:18,014
+if if somebody does one hour a week, but it's a banger, I think it's going to get
+
+878
+00:49:18,024 --> 00:49:21,714
+a lot of views. Um if if but if if and if you do
+
+879
+00:49:21,724 --> 00:49:26,314
+I don't know, 50 hours a week and and say 10 of those hours are bangers,
+
+880
+00:49:26,324 --> 00:49:29,014
+you're going to get at least 10 times the views. Does that make sense?
+
+881
+00:49:29,024 --> 00:49:31,414
+Well, so so here's what ended up happening. There were there were when
+
+882
+00:49:31,424 --> 00:49:36,414
+I started putting up 36 videos uh per week every day, no days off,
+
+883
+00:49:36,424 --> 00:49:39,714
+a lot of other people in the space started seeing their viewership decline.
+
+884
+00:49:39,724 --> 00:49:41,314
+They started complaining about it.
+
+885
+00:49:41,324 --> 00:49:44,014
+Conversations started emerging about censorship.
+
+886
+00:49:44,024 --> 00:49:46,714
+Some of these people I knew personally, I said you have to understand if every
+
+887
+00:49:46,724 --> 00:49:51,514
+day I put out six, that's six lottery tickets in the algorithm and you have one one per week.
+
+888
+00:49:51,524 --> 00:49:55,014
+So what what's happening is YouTube is saying this this guy this channel gets
+
+889
+00:49:55,024 --> 00:49:57,914
+more clicks, show it more often, and over a long enough period of time you
+
+890
+00:49:57,924 --> 00:50:01,414
+disappear from the algorithm. It's happening to us now Okay.
+
+891
+00:50:01,424 --> 00:50:05,514
+because there are a lot of people that are putting out 2,000 3,000
+
+892
+00:50:05,524 --> 00:50:09,414
+The attention economy is is very competitive and AI super super
+
+893
+00:50:09,424 --> 00:50:13,514
+intelligence is going to be very good at uh succeeding in the attention economy.
+
+894
+00:50:13,524 --> 00:50:17,014
+It's already becoming increasingly difficult for us to compete with
+
+895
+00:50:17,024 --> 00:50:20,814
+two-hour historical documentaries that are interesting and good.
+
+896
+00:50:20,824 --> 00:50:24,414
+And uh you have the natural competition in the space, Yes.
+
+897
+00:50:24,424 --> 00:50:28,914
+but then you have the fact that it's now literally anybody can edit a mini
+
+898
+00:50:28,924 --> 00:50:32,114
+documentary using AI. You can just literally upload your voice over.
+
+899
+00:50:32,124 --> 00:50:36,514
+for you that maybe would be a good uh way to combat AI is
+
+900
+00:50:36,524 --> 00:50:40,614
+uh sell tickets to a to to to Tim Cast IRL.
+
+901
+00:50:40,624 --> 00:50:41,514
+We've done that.
+
+902
+00:50:41,524 --> 00:50:41,914
+Okay.
+
+903
+00:50:41,924 --> 00:50:46,014
+We can't make anywhere near as much money to sustain the operation.
+
+904
+00:50:46,024 --> 00:50:49,114
+You if you get like let's say we get half a million do you think you can make more than 10?
+
+905
+00:50:49,124 --> 00:50:50,114
+Uh okay go ahead.
+
+906
+00:50:50,124 --> 00:50:51,914
+You're right. I'm not good enough.
+
+907
+00:50:51,924 --> 00:50:55,214
+Uh well, you got to have you tried interacting with how much
+
+908
+00:50:55,224 --> 00:50:57,114
+interaction audience interaction do you do?
+
+909
+00:50:57,124 --> 00:51:02,315
+Uh it's a quarter of uh every show with a little bit in between if it is a So you're you're
+
+910
+00:51:02,325 --> 00:51:05,515
+interacting with the audience and it's cuz I think that's
+
+911
+00:51:05,525 --> 00:51:10,215
+what like I said like it's the the
+
+912
+00:51:10,225 --> 00:51:15,015
+human interaction and just the human experience is always going to have value and and
+
+913
+00:51:15,025 --> 00:51:19,915
+my prediction is it it's going to actually have much more value than uh
+
+914
+00:51:19,925 --> 00:51:22,615
+than than super intelligence even if super intelligence stuff is extremely
+
+915
+00:51:22,625 --> 00:51:26,315
+compelling cuz people people want to see people.
+
+916
+00:51:26,325 --> 00:51:29,915
+I I I I do extend but but here the issue that I see with it is like I call it
+
+917
+00:51:29,925 --> 00:51:33,415
+like the McDonald's problem, right? Are people happy with the quality of the
+
+918
+00:51:33,425 --> 00:51:36,815
+food they get at McDonald's? No, but they will get it anyway. It's cheap,
+
+919
+00:51:36,825 --> 00:51:38,315
+it's fast, you know what you're going to get.
+
+920
+00:51:38,325 --> 00:51:41,815
+Guys, we should order some McDonald's.
+
+921
+00:51:41,825 --> 00:51:43,615
+I mean you know what you're getting.
+
+922
+00:51:43,625 --> 00:51:46,315
+You know, I think they've improved their quality cuz they, they, they, they
+
+923
+00:51:46,325 --> 00:51:51,215
+competition got like, like, like, I could, you know, like McDonald's, like I think
+
+924
+00:51:51,225 --> 00:51:54,615
+the quality dived. And then they got like their ass kicked somewhat by, you
+
+925
+00:51:54,625 --> 00:51:57,915
+know In N, Out and and and a bunch of others, and then they, they put some
+
+926
+00:51:57,925 --> 00:52:00,515
+effort into improving their quality. I think it's actually gone up in recent years.
+
+927
+00:52:00,525 --> 00:52:04,615
+That's that's that that is true. Uh they there there was a big story about how they had to
+
+928
+00:52:04,625 --> 00:52:05,715
+What do you guys want for dinner?
+
+929
+00:52:05,725 --> 00:52:08,315
+Shift backwards.
+
+930
+00:52:08,325 --> 00:52:09,915
+I mean I love Taco Bell.
+
+931
+00:52:09,925 --> 00:52:11,315
+I know what it is.
+
+932
+00:52:11,325 --> 00:52:16,515
+I love Taco Bell. I think I think Taco Bell's got the the best uh breakfast food of any fast
+
+933
+00:52:16,525 --> 00:52:17,015
+Yeah.
+
+934
+00:52:17,025 --> 00:52:17,915
+I've not had it.
+
+935
+00:52:17,925 --> 00:52:21,415
+Uh it's it's the I forget what's it called? It's like where where they like
+
+936
+00:52:21,425 --> 00:52:25,815
+grill you you like get get like a steak and egg uh thing and and you
+
+937
+00:52:25,825 --> 00:52:27,315
+grill it and you have the hot sauce.
+
+938
+00:52:27,325 --> 00:52:31,415
+Oh that stuff is like crack, man. I I I just stop eating it. It was making me fat.
+
+939
+00:52:31,425 --> 00:52:33,715
+Oh dude, me too. Yeah.
+
+940
+00:52:33,725 --> 00:52:39,115
+Well but it it's it's actually really good. It's it's a breakfast Crunch Wrap.
+
+941
+00:52:39,125 --> 00:52:41,215
+Best fast food You're not going to sell Taco Bell, man.
+
+942
+00:52:41,225 --> 00:52:42,315
+Taco Bell ads here.
+
+943
+00:52:42,325 --> 00:52:43,015
+I know I love it.
+
+944
+00:52:43,025 --> 00:52:45,715
+Um I should get like a you know whatever at all.
+
+945
+00:52:45,725 --> 00:52:48,715
+Throw me throw me a give me some free tacos or something, you know.
+
+946
+00:52:48,725 --> 00:52:54,515
+Everybody in my company knows when uh I endorse Taco Bell's Crunch Wrap.
+
+947
+00:52:54,525 --> 00:52:58,215
+Everybody everybody everybody in my company knows when my wife is like
+
+948
+00:52:58,225 --> 00:53:00,915
+they they they know my wife is busy or something cuz I order Taco Bell for everybody.
+
+949
+00:53:00,925 --> 00:53:01,315
+Yeah yeah.
+
+950
+00:53:01,325 --> 00:53:05,117
+They're like oh you know Tim's wife must be you know running errands or something today cuz
+
+951
+00:53:05,127 --> 00:53:06,417
+Not underrated, I agree.
+
+952
+00:53:06,427 --> 00:53:10,517
+But so, so here, here's the concern that I have as with my company. Uh,
+
+953
+00:53:10,527 --> 00:53:14,817
+I think that people will always choose the junk food option and uh
+
+954
+00:53:14,827 --> 00:53:18,917
+I don't think I think like if people overstate the the the nature of of of
+
+955
+00:53:18,927 --> 00:53:20,817
+food junk food being junk, you know.
+
+956
+00:53:20,827 --> 00:53:25,817
+Like like take a Nobody is still be a a McDonald's salesman here. Um, but like like let's
+
+957
+00:53:25,827 --> 00:53:29,017
+say you have a burger and the burger's got like lettuce, tomato,
+
+958
+00:53:29,027 --> 00:53:32,917
+onion, uh sesame seed bun, and and and a beef patty.
+
+959
+00:53:32,927 --> 00:53:33,717
+Oh man.
+
+960
+00:53:33,727 --> 00:53:34,117
+Secret sauce.
+
+961
+00:53:34,127 --> 00:53:35,517
+hungry.
+
+962
+00:53:35,527 --> 00:53:37,387
+Yeah, leave them out in the sun.
+
+963
+00:53:37,397 --> 00:53:39,117
+And the secret sauce.
+
+964
+00:53:39,127 --> 00:53:40,917
+I guess what I mean is But I mean it's it's it's actually kind
+
+965
+00:53:40,927 --> 00:53:43,117
+of like you've got a basically a salad.
+
+966
+00:53:43,127 --> 00:53:46,317
+You you got you got everything. You got you you you know, you've got like you
+
+967
+00:53:46,327 --> 00:53:50,817
+know, lettuce, tomato, onion, and uh you know, the bun and the whatever, the
+
+968
+00:53:50,827 --> 00:53:54,417
+meat. And it's it like it's actually not that far from a balanced meal actually.
+
+969
+00:53:54,427 --> 00:53:57,317
+Um I I don't disagree, but I but I think when it comes to consumption of
+
+970
+00:53:57,327 --> 00:54:00,817
+information, people are going to uh we know that anger gets more shares than
+
+971
+00:54:00,827 --> 00:54:02,817
+any other emotion. So people Really?
+
+972
+00:54:02,827 --> 00:54:04,117
+It does, yes.
+
+973
+00:54:04,127 --> 00:54:08,417
+Uh Well, I mean should we should we take this in a more angry direction or something?
+
+974
+00:54:08,427 --> 00:54:13,917
+So if if if want to lack for views for If I sat here yelling at you
+
+975
+00:54:13,927 --> 00:54:14,517
+angry, you know.
+
+976
+00:54:14,527 --> 00:54:17,717
+if I said things like you're you're stealing from people and you're exploiting people
+
+977
+00:54:17,727 --> 00:54:18,617
+Damn you, Tim.
+
+978
+00:54:18,627 --> 00:54:22,217
+Is right. The the clips would go viral. They'd be like you tell him.
+
+979
+00:54:22,227 --> 00:54:23,417
+Even though it's like not real.
+
+980
+00:54:23,427 --> 00:54:24,117
+Okay.
+
+981
+00:54:24,127 --> 00:54:27,717
+Uh so this is, you know, cuz I I I I used to work for uh Like Rage Bait.
+
+982
+00:54:27,727 --> 00:54:28,417
+Absolutely.
+
+983
+00:54:28,427 --> 00:54:28,917
+Yeah.
+
+984
+00:54:28,927 --> 00:54:31,117
+So I had I had I I was sitting down with the marketing executive. This is 10
+
+985
+00:54:31,127 --> 00:54:36,317
+years ago. And he explained that uh the best way to get views is to piss off
+
+986
+00:54:36,327 --> 00:54:37,317
+moms.
+
+987
+00:54:37,327 --> 00:54:41,617
+Because women women share more than men and anger results in the most amount of shares.
+
+988
+00:54:41,627 --> 00:54:47,117
+with my friends. I'm constantly like my my sort of group chats with my
+
+989
+00:54:47,127 --> 00:54:51,417
+buddies are all like memes and Yeah, that's Yeah.
+
+990
+00:54:51,427 --> 00:54:53,317
+Well, for for It's non-stop.
+
+991
+00:54:53,327 --> 00:54:56,517
+For a media company though, they said how do we piss off middle-aged women?
+
+992
+00:54:56,527 --> 00:54:57,017
+Okay.
+
+993
+00:54:57,027 --> 00:55:01,617
+And so they end up making Orange Man Bad, you know, and they they make a
+
+994
+00:55:01,627 --> 00:55:05,917
+bunch of injustice videos. And I think this is a component of why it's like uh
+
+995
+00:55:05,927 --> 00:55:08,918
+there's a group of people oppressing you content.
+
+996
+00:55:08,928 --> 00:55:10,818
+That that that's my concern is that.
+
+997
+00:55:10,828 --> 00:55:12,418
+Help, help, I'm being oppressed.
+
+998
+00:55:12,428 --> 00:55:15,118
+I'm not going to but it is.
+
+999
+00:55:15,128 --> 00:55:16,818
+Yeah, do you know Monty Python?
+
+1000
+00:55:16,828 --> 00:55:17,318
+Of course.
+
+1001
+00:55:17,328 --> 00:55:18,618
+Yeah, it's amazing. I love it.
+
+1002
+00:55:18,628 --> 00:55:24,018
+when he explains distributing swords is no basis for a system of governance.
+
+1003
+00:55:24,028 --> 00:55:28,218
+How are you governed? We're governed by a anarcho-syndicalist commune that meets
+
+1004
+00:55:28,228 --> 00:55:32,318
+every four weeks except on alternate Saturdays and then we meet every two
+
+1005
+00:55:32,328 --> 00:55:35,918
+weeks. I was like, shut up. I don't want to hear it. It's so boring.
+
+1006
+00:55:35,928 --> 00:55:40,118
+And then and then he like taps me on the shoulder says, see
+
+1007
+00:55:40,128 --> 00:55:42,918
+he's oppressing me. See the violence inherent in the system?
+
+1008
+00:55:42,928 --> 00:55:46,018
+But isn't it funny how old that was and it represents what we see today?
+
+1009
+00:55:46,028 --> 00:55:51,218
+Yeah, yeah, yeah. Um at this point I'm like social science think like basically some fossilized
+
+1010
+00:55:51,228 --> 00:55:56,118
+democratic ceremony with women distributing swords might actually be a good form of governance.
+
+1011
+00:55:56,128 --> 00:55:56,918
+To be honest.
+
+1012
+00:55:56,928 --> 00:55:57,518
+Yeah.
+
+1013
+00:55:57,528 --> 00:55:59,523
+Well, I mean you have a lot of people.
+
+1014
+00:55:59,533 --> 00:56:03,818
+Like the ideology ideological split because of the choice of content
+
+1015
+00:56:03,828 --> 00:56:07,618
+is to this point where you have people now young Gen Z saying they want monarchy.
+
+1016
+00:56:07,628 --> 00:56:10,318
+Not even young Gen Z. You got people on the right who want monarchy.
+
+1017
+00:56:10,328 --> 00:56:12,518
+to look better all the time.
+
+1018
+00:56:12,528 --> 00:56:15,318
+Do you really think so?
+
+1019
+00:56:15,328 --> 00:56:20,118
+Let's just say I I'm I'm less convinced of that that that
+
+1020
+00:56:20,128 --> 00:56:24,718
+I I'm still my bias is still towards democracy but but Not me.
+
+1021
+00:56:24,728 --> 00:56:27,918
+over time I'm I'm like I don't know, you know.
+
+1022
+00:56:27,928 --> 00:56:30,818
+Maybe monarchy's actually underrated.
+
+1023
+00:56:30,828 --> 00:56:32,618
+I don't know. I I I I I hear what you're saying there.
+
+1024
+00:56:32,628 --> 00:56:33,718
+the monarch I suppose, you know.
+
+1025
+00:56:33,728 --> 00:56:37,718
+Exactly. Exactly. You you you get a you get a philosopher king who is wise and
+
+1026
+00:56:37,728 --> 00:56:39,318
+fair and everybody's happy, you know what I mean?
+
+1027
+00:56:39,328 --> 00:56:42,718
+Yeah. if you had a really super confident king it would be awesome.
+
+1028
+00:56:42,728 --> 00:56:44,618
+Right, that's that would be the best system.
+
+1029
+00:56:44,628 --> 00:56:48,518
+Yeah. I'm I'm not a fan of democracy and I think most people don't know what
+
+1030
+00:56:48,528 --> 00:56:50,918
+democracy is when they defend it.
+
+1031
+00:56:50,928 --> 00:56:54,718
+Right, like like we we have like a partial democracy.
+
+1032
+00:56:54,728 --> 00:56:57,718
+It's not like a a full like a proper democracy.
+
+1033
+00:56:57,728 --> 00:57:01,818
+Um and this I I don't think that I think they they're pretty far from democracies
+
+1034
+00:57:01,828 --> 00:57:05,918
+in in in Europe. I mean basically like like
+
+1035
+00:57:05,928 --> 00:57:11,318
+modern most modern advanced so-called democracies are um
+
+1036
+00:57:11,328 --> 00:57:16,219
+I think some degree an illusion. Like it's they're actually bureaucracies, not democracies.
+
+1037
+00:57:16,229 --> 00:57:17,619
+I agree. I I think that's what we have.
+
+1038
+00:57:17,629 --> 00:57:23,619
+Yeah. Yeah, it's it's rule of the the bureaucracy as opposed to like um
+
+1039
+00:57:23,629 --> 00:57:27,319
+you know like the the federal bureaucracy is is is like massive. Um
+
+1040
+00:57:27,329 --> 00:57:32,419
+and when there's an election, there's like a thin veneer of political um you
+
+1041
+00:57:32,429 --> 00:57:37,119
+know senators, congressmen, whatever and uh and and like political appointees, but
+
+1042
+00:57:37,129 --> 00:57:41,019
+the the vast federal bureaucracy is remains largely unchanged.
+
+1043
+00:57:41,029 --> 00:57:44,119
+The deep state as it were. It's the the permanent government as opposed to
+
+1044
+00:57:44,129 --> 00:57:46,019
+giant bureaucracy. Yeah.
+
+1045
+00:57:46,029 --> 00:57:49,919
+Um Do you I mean I I was a big fan of the uh of DOGE.
+
+1046
+00:57:49,929 --> 00:57:50,719
+Exactly.
+
+1047
+00:57:50,729 --> 00:57:53,019
+Did you do you got do you feel like you succeeded?
+
+1048
+00:57:53,029 --> 00:57:57,919
+I I think we made some um I think we yeah overall we we we did I think net
+
+1049
+00:57:57,929 --> 00:58:02,019
+good. Obviously some people will disagree with that. Um but our goal is
+
+1050
+00:58:02,029 --> 00:58:06,919
+just to um go in there and identify uh areas where there's like
+
+1051
+00:58:06,929 --> 00:58:12,119
+the fraud or or waste um and stop spending taxpayer money on that.
+
+1052
+00:58:12,129 --> 00:58:15,519
+That's that's really that that was just that that was the goal of DOGE. Now now
+
+1053
+00:58:15,529 --> 00:58:20,919
+some of the stuff we did was was like so obvious and basic um
+
+1054
+00:58:20,929 --> 00:58:25,419
+but I think it's it's probably so saving the taxpayer 100 or 200 billion dollars
+
+1055
+00:58:25,429 --> 00:58:30,919
+a year. Um like um like one one you know I think
+
+1056
+00:58:30,929 --> 00:58:34,819
+again these these things sound sound so simple, but um
+
+1057
+00:58:34,829 --> 00:58:39,519
+the um for the for the the the main payments
+
+1058
+00:58:39,529 --> 00:58:43,019
+accounts master there's there's a computer called PAM.
+
+1059
+00:58:43,029 --> 00:58:45,819
+Um I think I think it's called I think it stands for payment accounts master or
+
+1060
+00:58:45,829 --> 00:58:51,319
+something like that. Uh there there are like we last like we count I think like 14 or
+
+1061
+00:58:51,329 --> 00:58:53,219
+15 what I call magic money computers.
+
+1062
+00:58:53,229 --> 00:58:57,819
+They they they just issue money um kind of open loop. And the biggest one is
+
+1063
+00:58:57,829 --> 00:59:01,619
+PAM. And um the
+
+1064
+00:59:01,629 --> 00:59:05,419
+when it was issuing payments, the uh congressional appropriation code was
+
+1065
+00:59:05,429 --> 00:59:10,519
+optional and the comment code the the explanation uh field was was optional.
+
+1066
+00:59:10,529 --> 00:59:13,621
+So there were just vast numbers of payments going through that had no con-
+
+1067
+00:59:13,631 --> 00:59:17,720
+congressional payment code associated with them and no explanation.
+
+1068
+00:59:17,730 --> 00:59:20,621
+Could you imagine being like a Northern Virginia bureaucrat getting a
+
+1069
+00:59:20,631 --> 00:59:23,121
+couple hundred thousand a year for no reason and then they find out Elon Musk
+
+1070
+00:59:23,131 --> 00:59:24,421
+took their money away?
+
+1071
+00:59:24,431 --> 00:59:29,021
+Well, there were a lot of people just just getting money. And and in fact, if if if
+
+1072
+00:59:29,031 --> 00:59:33,121
+the contract administrator or or or whoever was responsible for turning the
+
+1073
+00:59:33,131 --> 00:59:38,321
+money on if if it's a recurring payment if if they changed jobs, retired, you
+
+1074
+00:59:38,331 --> 00:59:41,821
+know, died, or whatever, um, the money would just keep flowing. Like just like
+
+1075
+00:59:41,831 --> 00:59:45,621
+leaving the the tap running. If you leave the house and just leave the tap running.
+
+1076
+00:59:45,631 --> 00:59:47,921
+And then other people don't know what it is, so they just ignore it.
+
+1077
+00:59:47,931 --> 00:59:49,921
+I I don't know how you would turn the money off.
+
+1078
+00:59:49,931 --> 00:59:50,521
+Wow.
+
+1079
+00:59:50,531 --> 00:59:54,921
+Uh like this happened to a a friend of mine where like he he had he built some like
+
+1080
+00:59:54,931 --> 00:59:57,821
+Section 8 housing and they sold it and the government kept sending him
+
+1081
+00:59:57,831 --> 01:00:01,821
+money and and he's like he was tried for a year to get the government
+
+1082
+01:00:01,831 --> 01:00:05,220
+to stop sending him money. Is and you're showing me all the emails back and
+
+1083
+01:00:05,230 --> 01:00:07,220
+forth. They don't know how to turn it off.
+
+1084
+01:00:07,230 --> 01:00:07,921
+Wow.
+
+1085
+01:00:07,931 --> 01:00:12,921
+Now so that what what one of the things we did was uh we made the congressional
+
+1086
+01:00:12,931 --> 01:00:16,121
+appropriation code and the comment field mandatory.
+
+1087
+01:00:16,131 --> 01:00:20,021
+So now you can't have no appropriation code and no explanation. Doesn't mean
+
+1088
+01:00:20,031 --> 01:00:23,220
+that like you can actually have the wrong professional Right.
+
+1089
+01:00:23,230 --> 01:00:26,121
+You you're going to have it be wrong, but it just can't be empty.
+
+1090
+01:00:26,131 --> 01:00:29,720
+Uh that that that change took took a few months, but but I think that change
+
+1091
+01:00:29,730 --> 01:00:34,921
+alone my my guess is you know, saved a hundred or two hundred
+
+1092
+01:00:34,931 --> 01:00:36,421
+billion dollars a year.
+
+1093
+01:00:36,431 --> 01:00:39,821
+Why were they trying to stop you from doing that?
+
+1094
+01:00:39,831 --> 01:00:45,621
+Well, you know, people who are receiving uh waste and fraud wish to continue
+
+1095
+01:00:45,631 --> 01:00:46,921
+receiving it.
+
+1096
+01:00:46,931 --> 01:00:51,521
+Um and they get very upset if you if you stop sending them free money.
+
+1097
+01:00:51,531 --> 01:00:55,521
+Um and and and they don't they don't then go on TV and say, hey, I was
+
+1098
+01:00:55,531 --> 01:00:59,220
+committing fraud and doing something or doing something completely wasteful that
+
+1099
+01:00:59,230 --> 01:01:01,121
+in no way benefited the taxpayer.
+
+1100
+01:01:01,131 --> 01:01:05,321
+Uh they're going to going to come up with the most uh like
+
+1101
+01:01:05,331 --> 01:01:08,021
+the saddest story imaginable.
+
+1102
+01:01:08,031 --> 01:01:12,021
+You know, so they'll they'll say like, well, you know, Elon Musk cut off uh
+
+1103
+01:01:12,031 --> 01:01:17,722
+money for for for food for kids in Africa. Which they've they've said many times. And I'm like
+
+1104
+01:01:17,732 --> 01:01:22,522
+uh that is completely false. Um the at at Doge
+
+1105
+01:01:22,532 --> 01:01:26,922
+our our requirement was simply we we we wish to be uh put in touch with the
+
+1106
+01:01:26,932 --> 01:01:31,322
+recipients of the funds um and and to have some information about the end
+
+1107
+01:01:31,332 --> 01:01:35,522
+recipients. Um now you could send us fake stuff.
+
+1108
+01:01:35,532 --> 01:01:38,922
+Uh you just have to send us something at all.
+
+1109
+01:01:38,932 --> 01:01:43,522
+Um but but what what what we weren't going to do is just is wire a whole
+
+1110
+01:01:43,532 --> 01:01:47,522
+bunch of money to an accounting firm in DC.
+
+1111
+01:01:47,532 --> 01:01:50,822
+And that's what's That's I I mean it's still largely happening now, isn't it?
+
+1112
+01:01:50,832 --> 01:01:52,622
+Yes.
+
+1113
+01:01:52,632 --> 01:01:54,422
+But we did stop at least some of it.
+
+1114
+01:01:54,432 --> 01:01:57,822
+I know. I that that's why I'm like I I think I just want to be clear like the
+
+1115
+01:01:57,832 --> 01:02:01,522
+standard for sending money out was not a high standard. It was literally please
+
+1116
+01:02:01,532 --> 01:02:04,722
+give us the contact information of the end recipients in Africa or anywhere
+
+1117
+01:02:04,732 --> 01:02:07,122
+else so we can call them.
+
+1118
+01:02:07,132 --> 01:02:11,722
+Uh that's now they they could have easily just if they just put a little effort into the
+
+1119
+01:02:11,732 --> 01:02:15,622
+fraud, they could have easily gotten some Nigerian scammer or whatever to say
+
+1120
+01:02:15,632 --> 01:02:19,522
+yeah I'm in Africa I'm you know just pretend you're just you're a star
+
+1121
+01:02:19,532 --> 01:02:22,722
+starving kid. Find some skinny kid and you know take a picture of him type of
+
+1122
+01:02:22,732 --> 01:02:27,822
+thing. That that's all it would have taken. Basically just the the amount of
+
+1123
+01:02:27,832 --> 01:02:32,322
+effort that would have been required to get the Doge to release the money was
+
+1124
+01:02:32,332 --> 01:02:34,322
+tiny and easy.
+
+1125
+01:02:34,332 --> 01:02:37,322
+Um they weren't even willing to do that.
+
+1126
+01:02:37,332 --> 01:02:42,922
+Well the scary thing is that waste fraud and abuse that's being sent out in the US,
+
+1127
+01:02:42,932 --> 01:02:45,222
+those people that are getting it and don't want it turned off can allocate it
+
+1128
+01:02:45,232 --> 01:02:47,922
+towards political causes to stop you from doing it.
+
+1129
+01:02:47,932 --> 01:02:53,222
+Yes. I mean um you have like the quality leering center of Minnesota, Right.
+
+1130
+01:02:53,232 --> 01:02:58,122
+you know with no kids and they literally could not spell learning on the sign on
+
+1131
+01:02:58,132 --> 01:03:00,922
+the outside of the building.
+
+1132
+01:03:00,932 --> 01:03:06,122
+It's perfect irony. It it it's like a fire truck on fire. A leering center spelled wrong.
+
+1133
+01:03:06,132 --> 01:03:09,122
+Yeah. Like this is like truth is stranger than fiction.
+
+1134
+01:03:09,132 --> 01:03:09,922
+Yeah.
+
+1135
+01:03:09,932 --> 01:03:14,922
+Um quality leering center.
+
+1136
+01:03:14,932 --> 01:03:16,822
+Extra irony. You know.
+
+1137
+01:03:16,832 --> 01:03:22,323
+But that what what was the that was that was What a delayering set. I'm like
+
+1138
+01:03:22,333 --> 01:03:23,823
+Wow.
+
+1139
+01:03:23,833 --> 01:03:26,623
+You know, this is one of the funny things cuz like my concern with the AI
+
+1140
+01:03:26,633 --> 01:03:30,923
+stuff is that when when there's a large portion of people getting free money Yes.
+
+1141
+01:03:30,933 --> 01:03:34,223
+and there's a large portion of people working, there's going to be a lot of anger.
+
+1142
+01:03:34,233 --> 01:03:38,023
+But then I But it's actually happening now and there's a lot of anger, but also not a
+
+1143
+01:03:38,033 --> 01:03:43,923
+lot of action like direct daily action. There's political action, there's complaints.
+
+1144
+01:03:43,933 --> 01:03:49,923
+But these fraudsters like quality leering quality quality leering got exposed. But now we're
+
+1145
+01:03:49,933 --> 01:03:52,323
+hearing they've got it in Washington and Ohio and California.
+
+1146
+01:03:52,333 --> 01:03:53,723
+it's all over the country.
+
+1147
+01:03:53,733 --> 01:03:55,323
+California is the worst by far.
+
+1148
+01:03:55,333 --> 01:03:57,923
+What percentage of our economy do you think is
+
+1149
+01:03:57,933 --> 01:04:02,023
+fraudulent government expenditures?
+
+1150
+01:04:02,033 --> 01:04:06,823
+Well, if you say like uh waste and fraud like like waste meaning
+
+1151
+01:04:06,833 --> 01:04:11,123
+just money is spent but not no good comes of it. Um uh
+
+1152
+01:04:11,133 --> 01:04:15,223
+fraud being like not only does no good come of it, somebody is enriching themselves.
+
+1153
+01:04:15,233 --> 01:04:15,523
+Yeah.
+
+1154
+01:04:15,533 --> 01:04:20,023
+Um my guess is that's at least one or two trillion.
+
+1155
+01:04:20,033 --> 01:04:23,323
+That's that's like 20 was that 20% or what?
+
+1156
+01:04:23,333 --> 01:04:29,123
+Well, the I'm not sure what the federal spending will be. 70 yeah, it's it keeps increasing.
+
+1157
+01:04:29,133 --> 01:04:34,323
+It's one trillion would be one say 1/7 two trillion would be two two sevenths.
+
+1158
+01:04:34,333 --> 01:04:37,823
+If you say like what's wasteful what what's either wasteful or fraudulent is
+
+1159
+01:04:37,833 --> 01:04:41,723
+probably equal to the entire deficit like roughly two trillion.
+
+1160
+01:04:41,733 --> 01:04:43,723
+Can we fix it?
+
+1161
+01:04:43,733 --> 01:04:46,523
+Uh no.
+
+1162
+01:04:46,533 --> 01:04:51,923
+Maybe that's like You hoping for a different answer, but I do have a solution.
+
+1163
+01:04:51,933 --> 01:04:56,323
+There maybe maybe the solution was for one of Mars, we're starting over.
+
+1164
+01:04:56,333 --> 01:05:00,523
+Um All right, let's go.
+
+1165
+01:05:00,533 --> 01:05:04,623
+Uh, this is why so this is why I think basically, if... if we don't have super
+
+1166
+01:05:04,633 --> 01:05:10,223
+intelligence and... and robots, my conclusion was at the end of the day, like,
+
+1167
+01:05:10,233 --> 01:05:15,923
+uh, at... at the end of the day the, the reality is, um, even if you deleted all
+
+1168
+01:05:15,933 --> 01:05:20,625
+of the fraud and waste, would you have a... a economy in the future in America or
+
+1169
+01:05:20,635 --> 01:05:22,025
+Europe. The answer is no.
+
+1170
+01:05:22,035 --> 01:05:22,725
+Mm.
+
+1171
+01:05:22,735 --> 01:05:24,025
+Because the birth rate has been too low.
+
+1172
+01:05:24,035 --> 01:05:24,625
+Right.
+
+1173
+01:05:24,635 --> 01:05:29,825
+So, you just, just with senior citizen entitlements,
+
+1174
+01:05:29,835 --> 01:05:33,725
+you would go bankrupt even if you eliminated all waste and fraud.
+
+1175
+01:05:33,735 --> 01:05:36,725
+So, that that means that the the the only solution to not going bankrupt is
+
+1176
+01:05:36,735 --> 01:05:39,025
+super intelligence robots.
+
+1177
+01:05:39,035 --> 01:05:43,425
+Maximizing productivity to match the requirements of an aging population, I guess?
+
+1178
+01:05:43,435 --> 01:05:46,425
+Yeah. Um I mean, this is a huge problem they have
+
+1179
+01:05:46,435 --> 01:05:50,125
+in Japan and and Korea and Hong Kong.
+
+1180
+01:05:50,135 --> 01:05:53,725
+Like they're just a little further along, but we'll have the same issue here in America.
+
+1181
+01:05:53,735 --> 01:05:58,925
+So, like the like the only the only path basically the only the only solution to
+
+1182
+01:05:58,935 --> 01:06:03,825
+the national debt that doesn't involve like total societal collapse and and
+
+1183
+01:06:03,835 --> 01:06:06,625
+bankruptcy is super intelligence robots.
+
+1184
+01:06:06,635 --> 01:06:10,425
+So, that's that that that's like maybe you know, I'm not exactly sure if that's
+
+1185
+01:06:10,435 --> 01:06:15,625
+a white pill or not, but um but that it is literally the the the only
+
+1186
+01:06:15,635 --> 01:06:18,525
+path is super intelligence robots.
+
+1187
+01:06:18,535 --> 01:06:24,025
+And I think the most likely outcome, I really do, is is universal high high
+
+1188
+01:06:24,035 --> 01:06:29,325
+income where someone in the future will be
+
+1189
+01:06:29,335 --> 01:06:32,725
+have more resources than I do.
+
+1190
+01:06:32,735 --> 01:06:35,925
+I agree, but I would I would I would describe it a different way, right? So,
+
+1191
+01:06:35,935 --> 01:06:38,525
+like a poor you said a poor person today has better healthcare than say someone
+
+1192
+01:06:38,535 --> 01:06:40,125
+100 years ago than like the oil baron.
+
+1193
+01:06:40,135 --> 01:06:44,125
+Like we didn't have antibiotics 100 years ago. So, like like
+
+1194
+01:06:44,135 --> 01:06:46,925
+you know, you you could get like cut on your finger and die.
+
+1195
+01:06:46,935 --> 01:06:49,425
+What do you think if what happened if you posted an X right now that people in
+
+1196
+01:06:49,435 --> 01:06:53,425
+the United States who make $15,000 a year are high income high income people?
+
+1197
+01:06:53,435 --> 01:06:56,025
+Like the average person is going to be like you're insane, they're poor, even
+
+1198
+01:06:56,035 --> 01:06:57,825
+though their standard of living is way higher.
+
+1199
+01:06:57,835 --> 01:07:01,425
+So, I agree the standard of living is going to increase dramatically due to
+
+1200
+01:07:01,435 --> 01:07:02,525
+the low cost of labor.
+
+1201
+01:07:02,535 --> 01:07:03,125
+Yes.
+
+1202
+01:07:03,135 --> 01:07:06,325
+But I do think that the psyche of many people I I think there's a lot of people
+
+1203
+01:07:06,335 --> 01:07:10,825
+who look at you or anybody successful and they think I deserve what they have.
+
+1204
+01:07:10,835 --> 01:07:12,871
+Uh yeah.
+
+1205
+01:07:12,881 --> 01:07:17,925
+[sighs] I mean, my mind is a storm and it's not always a happy storm. So, like people
+
+1206
+01:07:17,935 --> 01:07:22,025
+should really uh I I most people wouldn't want to be me
+
+1207
+01:07:22,035 --> 01:07:25,826
+to be honest. Uh, like the stress of, it may seem like they're
+
+1208
+01:07:25,836 --> 01:07:29,426
+like they'd want some part of it, but like then it's like oh, also you have
+
+1209
+01:07:29,436 --> 01:07:34,826
+like a mountain of responsibilities, like insane stress every day.
+
+1210
+01:07:34,836 --> 01:07:39,426
+Uh, I I've got I think 30 employees and we're pulling in here and I'm like no
+
+1211
+01:07:39,436 --> 01:07:41,426
+way. Like how does how does he do it?
+
+1212
+01:07:41,436 --> 01:07:47,226
+It's it's hard enough and and not just you, but every CEO who's managing 30,000 plus multiple
+
+1213
+01:07:47,236 --> 01:07:49,726
+companies, I'm like ain't for me, man.
+
+1214
+01:07:49,736 --> 01:07:51,426
+You know, I'll complain on the internet for money.
+
+1215
+01:07:51,436 --> 01:07:52,426
+Yeah.
+
+1216
+01:07:52,436 --> 01:07:56,326
+Um, I I I honestly think most it's very few people would actually want to
+
+1217
+01:07:56,336 --> 01:08:01,026
+be me if they if they knew what that actually But these are people who suffer meant.
+
+1218
+01:08:01,036 --> 01:08:04,726
+Indeed, but these are people who suffer the misconceptions. Uh, they they see
+
+1219
+01:08:04,736 --> 01:08:08,126
+you on TV and they I mean these people genuinely think you don't work.
+
+1220
+01:08:08,136 --> 01:08:09,526
+Uh, yeah.
+
+1221
+01:08:09,536 --> 01:08:13,126
+I I I work every waking hour pretty much.
+
+1222
+01:08:13,136 --> 01:08:18,426
+They so I I I I I think that you know as you mentioned people who who grew up with
+
+1223
+01:08:18,436 --> 01:08:20,526
+money they they're the ones critical of wealth.
+
+1224
+01:08:20,536 --> 01:08:21,026
+Yes.
+
+1225
+01:08:21,036 --> 01:08:25,326
+I think that even when we dramatically increase the standard of living through
+
+1226
+01:08:25,336 --> 01:08:28,725
+dramatically reducing the cost of labor, there are going to be people who think
+
+1227
+01:08:28,735 --> 01:08:30,225
+the grass is always greener.
+
+1228
+01:08:30,235 --> 01:08:32,026
+They're going to they're going to they're they're going to be they're
+
+1229
+01:08:32,036 --> 01:08:34,626
+going to have access to food whenever they want almost free of charge,
+
+1230
+01:08:34,636 --> 01:08:40,225
+high-speed transport, and they're going to see you in a spaceship and say I deserve that.
+
+1231
+01:08:40,235 --> 01:08:42,725
+Well, actually I think anyone will be able to go on a spaceship in the future.
+
+1232
+01:08:42,735 --> 01:08:44,126
+But you're going to have the good spaceship.
+
+1233
+01:08:44,136 --> 01:08:44,326
+Uh.
+
+1234
+01:08:44,336 --> 01:08:45,826
+I mean like you're going to have you're going to have better things than
+
+1235
+01:08:45,836 --> 01:08:49,026
+everybody else even when we get to that point.
+
+1236
+01:08:49,036 --> 01:08:52,526
+Not no, I think there'll be fewer and fewer there'll be less and less that I
+
+1237
+01:08:52,536 --> 01:08:55,225
+have that anyone else cannot have.
+
+1238
+01:08:55,235 --> 01:09:00,126
+Um, I mean if you take say uh, phones like I I can't really get a better phone
+
+1239
+01:09:00,136 --> 01:09:00,826
+than somebody else.
+
+1240
+01:09:00,836 --> 01:09:01,626
+Yeah. Yeah.
+
+1241
+01:09:01,636 --> 01:09:04,725
+Um, I can't get a better video game than somebody else.
+
+1242
+01:09:04,735 --> 01:09:09,126
+Um, so the you know there's like lots of things
+
+1243
+01:09:09,136 --> 01:09:14,026
+that I I can't really do better than I I anyone else.
+
+1244
+01:09:14,036 --> 01:09:15,126
+Yeah, I I see what you're saying.
+
+1245
+01:09:15,136 --> 01:09:16,326
+be more and more.
+
+1246
+01:09:16,336 --> 01:09:21,026
+I I think my vision of true AGI after the the singu- like when the singularity
+
+1247
+01:09:21,036 --> 01:09:25,225
+is complete, I genuinely think that you'll be able to pull up Grok and say
+
+1248
+01:09:25,235 --> 01:09:28,226
+design for me a jetpack. And they'll go and to give you the schematic just
+
+1249
+01:09:28,236 --> 01:09:29,327
+and Optimus will make it.
+
+1250
+01:09:29,337 --> 01:09:34,127
+Yep. And then it also like Jetpacks are pretty dangerous. I mean, best case scenario you know
+
+1251
+01:09:34,137 --> 01:09:36,726
+going to you're going to say I want you to design for me.
+
+1252
+01:09:36,736 --> 01:09:41,827
+you go 3D, you know, your probability of death is much higher than if you stay on the ground.
+
+1253
+01:09:41,837 --> 01:09:44,327
+Your engine breaks and your car you stop. Your engine breaks in the air and
+
+1254
+01:09:44,337 --> 01:09:45,726
+you fall to your death.
+
+1255
+01:09:45,736 --> 01:09:48,427
+Probability of death with a jetpack is pretty high.
+
+1256
+01:09:48,437 --> 01:09:53,627
+But but you know my my vision is once we have like true ASI, it's at that
+
+1257
+01:09:53,637 --> 01:09:57,427
+point well beyond us. You can be like I need a car that can get 100 miles to the
+
+1258
+01:09:57,437 --> 01:09:59,528
+gallon or you're probably not even using gas at that point.
+
+1259
+01:09:59,538 --> 01:10:02,127
+Uh everything all road transport will be electric.
+
+1260
+01:10:02,137 --> 01:10:03,028
+Yeah.
+
+1261
+01:10:03,038 --> 01:10:06,927
+I I I genuinely think here's another thing that scares me. Actually, I want
+
+1262
+01:10:06,937 --> 01:10:08,627
+to I want to walk it back. I'm not scared.
+
+1263
+01:10:08,637 --> 01:10:12,028
+I I don't believe in the Terminator scenario and I don't think there's going
+
+1264
+01:10:12,038 --> 01:10:17,727
+to be the death of humanity due to misalignment because if the if the artificial intelligence
+
+1265
+01:10:17,737 --> 01:10:21,327
+was accurately assessing everything it needs, it needs humans. It needs humans
+
+1266
+01:10:21,337 --> 01:10:23,627
+because we're resilient to electromagnetic storms.
+
+1267
+01:10:23,637 --> 01:10:27,427
+Yeah, yeah, yeah. You could you could say like we're we're like a backup.
+
+1268
+01:10:27,437 --> 01:10:31,627
+Uh it would just need us to operate efficiently and orderly.
+
+1269
+01:10:31,637 --> 01:10:35,327
+And so I think the scary thing is the transition.
+
+1270
+01:10:35,337 --> 01:10:35,827
+Yes.
+
+1271
+01:10:35,837 --> 01:10:39,727
+But the future so I guess my just start trying to sketch out like
+
+1272
+01:10:39,737 --> 01:10:44,227
+you know a future that's reasonably appealing, you know, um
+
+1273
+01:10:44,237 --> 01:10:49,127
+which which is one where somebody can amplify their income greatly by using
+
+1274
+01:10:49,137 --> 01:10:53,227
+like Grok bots or using you know owning a bunch of
+
+1275
+01:10:53,237 --> 01:10:57,927
+autonomous cars, managing a fleet of autonomous cars or or like let's say
+
+1276
+01:10:57,937 --> 01:11:02,227
+you're you're in housing construction and and now you you can get
+
+1277
+01:11:02,237 --> 01:11:06,528
+you know 20 Optimus robots to help you build houses. And so instead of having
+
+1278
+01:11:06,538 --> 01:11:10,827
+to to sort of you know do with carpentry and plumbing and wiring yourself, it's
+
+1279
+01:11:10,837 --> 01:11:14,627
+you're you're you're just managing a team of robots. Not not not your income
+
+1280
+01:11:14,637 --> 01:11:17,427
+is like 20 times higher than it would have been before.
+
+1281
+01:11:17,437 --> 01:11:22,927
+My my so I think that would be like I'm just trying to sketch out like
+
+1282
+01:11:22,937 --> 01:11:27,028
+cuz a lot of times I like ask people like what's the future you want?
+
+1283
+01:11:27,038 --> 01:11:31,829
+Um like if you could wave wand and so you can have any future you want, what's the
+
+1284
+01:11:31,839 --> 01:11:35,129
+future you want? Um, and think about it carefully.
+
+1285
+01:11:35,139 --> 01:11:36,629
+Um, be careful be careful what you be
+
+1286
+01:11:36,639 --> 01:11:45,029
+careful what you wish for.
+
+1287
+01:11:45,039 --> 01:11:49,929
+a there's a lot of yourself and your friends or that you know that kind of thing. It's it's um
+
+1288
+01:11:49,939 --> 01:11:51,129
+what's the best future you can imagine?
+
+1289
+01:11:51,139 --> 01:11:54,629
+I don't I mean obviously there's uh having access to healthcare without
+
+1290
+01:11:54,639 --> 01:11:57,329
+being scared like getting sick destroying life is miserable.
+
+1291
+01:11:57,339 --> 01:11:59,729
+be amazing for that. In fact the only solution.
+
+1292
+01:11:59,739 --> 01:12:03,529
+Indeed. And also people need to understand that uh AI access to medical
+
+1293
+01:12:03,539 --> 01:12:06,029
+records can find cures for diseases before you come anywhere close to
+
+1294
+01:12:06,039 --> 01:12:09,829
+contracting them like genetic or tumors or cancer. It's really amazing, and uh,
+
+1295
+01:12:09,839 --> 01:12:13,129
+I was talking to a guy who said they're already doing research on bespoke medication
+
+1296
+01:12:13,139 --> 01:12:18,729
+for uh, they take your blood, they run it through the system. The training models can see like,
+
+1297
+01:12:18,739 --> 01:12:22,029
+"This guy was healthy, five years later got cancer," and they can find out why.
+
+1298
+01:12:22,039 --> 01:12:24,929
+And so that means moving forward they're going to scan you and say, "You're on a
+
+1299
+01:12:24,939 --> 01:12:27,829
+track six years from now to develop cancer, take this pill, you're cured,"
+
+1300
+01:12:27,839 --> 01:12:31,029
+because it gives you the appropriate, you know, recommendations or whatever.
+
+1301
+01:12:31,039 --> 01:12:35,329
+There are by the way there are actually uh cancers that you can get cured from
+
+1302
+01:12:35,339 --> 01:12:37,129
+with a pill pill today.
+
+1303
+01:12:37,139 --> 01:12:37,729
+Oh, yeah.
+
+1304
+01:12:37,739 --> 01:12:39,429
+Yeah. Yeah.
+
+1305
+01:12:39,439 --> 01:12:41,329
+And then think it'll probably be pretty much everything because
+
+1306
+01:12:41,339 --> 01:12:45,129
+you just have you talked with anybody about molecular construction research?
+
+1307
+01:12:45,139 --> 01:12:48,229
+Um, well I mean if you're talking about like say synthetic RNA I think I think
+
+1308
+01:12:48,239 --> 01:12:50,229
+there's a lot of potential with for that.
+
+1309
+01:12:50,239 --> 01:12:55,129
+I was talking to one researcher who said that true ASI is going to it when we map uh
+
+1310
+01:12:55,139 --> 01:12:57,529
+molecular construction, DNA, RNA etc.
+
+1311
+01:12:57,539 --> 01:13:03,529
+IV therapies to de-age you like the the cure cure for aging
+
+1312
+01:13:03,539 --> 01:13:08,829
+uh and all genetic ailments and just there's questions there about how do you
+
+1313
+01:13:08,839 --> 01:13:13,929
+have let's let's say we stabilize in 10 years at like 7 billion people
+
+1314
+01:13:13,939 --> 01:13:18,729
+but public uh super intelligence
+
+1315
+01:13:18,739 --> 01:13:22,429
+cures senescence with an IV therapy. I mean do we just
+
+1316
+01:13:22,439 --> 01:13:28,029
+have an immortal population or what Uh, not everyone will will choose that.
+
+1317
+01:13:28,039 --> 01:13:29,429
+That's true.
+
+1318
+01:13:29,439 --> 01:13:33,930
+Yeah, I guess you you'd you'd have like But I mean like if if say like
+
+1319
+01:13:33,940 --> 01:13:36,530
+is it possible to to just to cure aging?
+
+1320
+01:13:36,540 --> 01:13:38,830
+I I think the answer is definitely.
+
+1321
+01:13:38,840 --> 01:13:42,630
+These these are these are these are the things where I do then I ask people when do you want
+
+1322
+01:13:42,640 --> 01:13:44,730
+it cured?
+
+1323
+01:13:44,740 --> 01:13:46,130
+How soon?
+
+1324
+01:13:46,140 --> 01:13:50,430
+And bear in mind if if if there's a widespread cure uh the current power structure stays in
+
+1325
+01:13:50,440 --> 01:13:51,130
+place.
+
+1326
+01:13:51,140 --> 01:13:53,630
+Yep.
+
+1327
+01:13:53,640 --> 01:13:57,730
+This is the So like it now or like it in a year or two?
+
+1328
+01:13:57,740 --> 01:13:59,730
+Or three.
+
+1329
+01:13:59,740 --> 01:14:05,730
+I I I I don't I What what what happens what what happens when we when we cure aging
+
+1330
+01:14:05,740 --> 01:14:06,430
+Yeah.
+
+1331
+01:14:06,440 --> 01:14:10,630
+and uh you can effectively turn someone back to the age of like 28 through
+
+1332
+01:14:10,640 --> 01:14:14,530
+Just turn into a baby. That would be pretty funny if you just OD on like anti-aging drugs.
+
+1333
+01:14:14,540 --> 01:14:18,730
+Well, I mean the the You just come back and find your buddies like a baby on the floor.
+
+1334
+01:14:18,740 --> 01:14:21,901
+It's like damn it bro, you had too much.
+
+1335
+01:14:21,911 --> 01:14:26,330
+Now we're going to have to give you the antidote and like and like extra age you.
+
+1336
+01:14:26,340 --> 01:14:29,930
+Overdosing on the anti-aging.
+
+1337
+01:14:29,940 --> 01:14:34,030
+But It's like damn I took too much of that rejuvenation serum, you know.
+
+1338
+01:14:34,040 --> 01:14:38,830
+But there's a political repercussion to 20 instead of one, you know.
+
+1339
+01:14:38,840 --> 01:14:39,730
+It'd be pretty funny.
+
+1340
+01:14:39,740 --> 01:14:44,530
+You we'll have near It's like god damn it I'm 12 years old.
+
+1341
+01:14:44,540 --> 01:14:49,230
+Overdosing in it? We're we're going to have We're we're Like right now now you can't like buy
+
+1342
+01:14:49,240 --> 01:14:52,230
+alcohol or anything or or get a bank account.
+
+1343
+01:14:52,240 --> 01:14:54,630
+I think actually I want I want to answer my own question. This is why we have to
+
+1344
+01:14:54,640 --> 01:14:58,930
+go to Mars or or beyond because if people are immortal but they also want
+
+1345
+01:14:58,940 --> 01:15:01,130
+to have babies sometimes Yeah.
+
+1346
+01:15:01,140 --> 01:15:03,730
+then population growth is Yeah, yeah. Then we just go to other
+
+1347
+01:15:03,740 --> 01:15:07,430
+star systems and you know probably have can probably have trillions of people.
+
+1348
+01:15:07,440 --> 01:15:13,030
+What's your what's your timeline for uh Mars colonization?
+
+1349
+01:15:13,040 --> 01:15:17,130
+Um
+
+1350
+01:15:17,140 --> 01:15:21,430
+I I think we'll I think I think it's I don't want to jinx it but
+
+1351
+01:15:21,440 --> 01:15:26,930
+I think SpaceX will probably land uh Starship on Mars in within five or six years.
+
+1352
+01:15:26,940 --> 01:15:27,330
+I hope so.
+
+1353
+01:15:27,340 --> 01:15:29,830
+Not not with not with people initially because we need to make sure the landing
+
+1354
+01:15:29,840 --> 01:15:35,832
+system works. Um but for the for the moon um I mean, I'm hopeful we we we do
+
+1355
+01:15:35,842 --> 01:15:41,132
+uncrewed landings uh in 2028. But and and and we've got a decent shot of
+
+1356
+01:15:41,142 --> 01:15:46,132
+doing crude landings in 20 at the end of 28 on the moon. And and then being able to
+
+1357
+01:15:46,142 --> 01:15:47,332
+take a shitload of people to the moon.
+
+1358
+01:15:47,342 --> 01:15:53,031
+Like anyone who like like I mean, my prediction going back to
+
+1359
+01:15:53,041 --> 01:15:55,931
+universal income, and I mean it by use universal income, maybe that's an
+
+1360
+01:15:55,941 --> 01:15:58,632
+understatement. Universal epic income.
+
+1361
+01:15:58,642 --> 01:15:59,232
+Yeah.
+
+1362
+01:15:59,242 --> 01:16:00,531
+That sounds better.
+
+1363
+01:16:00,541 --> 01:16:06,132
+I I I think like where anyone can go to the moon or Mars if they if they want to.
+
+1364
+01:16:06,142 --> 01:16:08,332
+I think uh that would be cool.
+
+1365
+01:16:08,342 --> 01:16:13,431
+I think the companies that you have are doing the most important work uh
+
+1366
+01:16:13,441 --> 01:16:15,132
+on the planet at all, period.
+
+1367
+01:16:15,142 --> 01:16:20,232
+Um space colonization, I completely agree with you. You make your arguments. I'm
+
+1368
+01:16:20,242 --> 01:16:24,431
+like uh make humanity resilient to extinction.
+
+1369
+01:16:24,441 --> 01:16:28,332
+Uh electric cars, universal standard.
+
+1370
+01:16:28,342 --> 01:16:31,832
+I uh I say this with no with no a disrespect, but you know, a lot of
+
+1371
+01:16:31,842 --> 01:16:34,431
+people say your timelines you give are sometimes like you're off. Like
+
+1372
+01:16:34,441 --> 01:16:36,931
+you'll say, oh, it's going to be in 3 years, and then it doesn't happen.
+
+1373
+01:16:36,941 --> 01:16:40,732
+Um well, yeah, my rebuttal to that is that I might be late, but I always
+
+1374
+01:16:40,742 --> 01:16:45,531
+deliver. Um and uh I've been
+
+1375
+01:16:45,541 --> 01:16:48,832
+I've actually been early many times, but the press never reports on when I'm
+
+1376
+01:16:48,842 --> 01:16:50,431
+early. They only report on when I'm late.
+
+1377
+01:16:50,441 --> 01:16:52,132
+Cuz the cuz the negative sells, you know.
+
+1378
+01:16:52,142 --> 01:16:57,031
+The well, the the news is has obviously has a strong negative bias. Um I mean,
+
+1379
+01:16:57,041 --> 01:17:02,132
+like the like the like newspapers seem to be basically be
+
+1380
+01:17:02,142 --> 01:17:05,332
+trying to answer the question, what's the worst thing that happened on Earth today?
+
+1381
+01:17:05,342 --> 01:17:07,732
+Um Yeah. If it bleeds, it leads.
+
+1382
+01:17:07,742 --> 01:17:12,332
+And Earth's a big place. There's something terrible that happened somewhere on Earth every day.
+
+1383
+01:17:12,342 --> 01:17:14,832
+So you read the newspapers, you'd be like, man, Earth sucks. But actually it
+
+1384
+01:17:14,842 --> 01:17:17,031
+doesn't. Go out go out and touch some grass.
+
+1385
+01:17:17,041 --> 01:17:18,531
+Indeed.
+
+1386
+01:17:18,541 --> 01:17:23,732
+so you know, um maybe late, but I always deliver it. And uh I might just have
+
+1387
+01:17:23,742 --> 01:17:26,132
+been early and way ahead of it. And Yeah.
+
+1388
+01:17:26,142 --> 01:17:27,232
+there's no press about that.
+
+1389
+01:17:27,242 --> 01:17:30,531
+You know, I I like uh I'll talk to a family member, and they're like, oh, he
+
+1390
+01:17:30,541 --> 01:17:33,132
+always says it's going to be a few years. And my response is I don't care.
+
+1391
+01:17:33,142 --> 01:17:38,133
+Like there's somebody working on Starship who just caught a skyscraper multiple times.
+
+1392
+01:17:38,143 --> 01:17:43,733
+Like the largest flying object um ever made was just caught with a you know
+
+1393
+01:17:43,743 --> 01:17:46,032
+Starship for a giant mechanical chopsticks.
+
+1394
+01:17:46,042 --> 01:17:48,333
+Star Trek The Next Generation is the greatest show mankind has ever made.
+
+1395
+01:17:48,343 --> 01:17:51,532
+It's my favorite show. I will watch I've watched it probably like six times
+
+1396
+01:17:51,542 --> 01:17:53,733
+through over and over again. I every few years I come back.
+
+1397
+01:17:53,743 --> 01:17:54,933
+Damn, you know the dialogue.
+
+1398
+01:17:54,943 --> 01:17:57,032
+Absolutely how much I love the show.
+
+1399
+01:17:57,042 --> 01:18:01,733
+And uh there's that scene in the in the remake with Chris Pine I think his name is
+
+1400
+01:18:01,743 --> 01:18:05,433
+where he pulls up to the Starbase and he sees the gigantic ships and I'm like
+
+1401
+01:18:05,443 --> 01:18:06,733
+I love it. We want more of that.
+
+1402
+01:18:06,743 --> 01:18:07,733
+Yeah, yeah, that's cool.
+
+1403
+01:18:07,743 --> 01:18:10,933
+So the the last thing I'll say as we're kind of winding up is uh
+
+1404
+01:18:10,943 --> 01:18:13,933
+looking at the mass production of content through AI and questioning my
+
+1405
+01:18:13,943 --> 01:18:16,733
+future. My attitude was like I'll just take everything put it in Tesla and
+
+1406
+01:18:16,743 --> 01:18:20,433
+SpaceX, sit back and let the automation take over and I don't need to own the
+
+1407
+01:18:20,443 --> 01:18:25,032
+fleet of cars myself. I'll just you know take a dividend or whatever through the shares and
+
+1408
+01:18:25,042 --> 01:18:29,333
+you know be part owner through whatever just sit back and let AI take over and trust
+
+1409
+01:18:29,343 --> 01:18:32,333
+that the self-driving cars are going to make money somehow.
+
+1410
+01:18:32,343 --> 01:18:37,433
+Um yeah, I I think it would you you're not like if you if you put money in SpaceX
+
+1411
+01:18:37,443 --> 01:18:41,733
+and Tesla I think the probability of it being worth a lot in the future is very high.
+
+1412
+01:18:41,743 --> 01:18:41,833
+Yeah.
+
+1413
+01:18:41,843 --> 01:18:43,233
+Certainly has been true thus far.
+
+1414
+01:18:43,243 --> 01:18:49,032
+I'll I'll I'll tell you something when you were buying Twitter the Tesla stock price went down.
+
+1415
+01:18:49,042 --> 01:18:49,433
+Yeah, yeah.
+
+1416
+01:18:49,443 --> 01:18:52,733
+And and I and I immediately said to I was like sitting sitting in the room and I'm like
+
+1417
+01:18:52,743 --> 01:18:56,333
+people are selling because of political or cultural nonsense that has nothing to
+
+1418
+01:18:56,343 --> 01:18:58,333
+do with the merit of Tesla so I immediately bought a bunch.
+
+1419
+01:18:58,343 --> 01:19:00,032
+Yeah.
+
+1420
+01:19:00,042 --> 01:19:02,833
+I am like that's stupid. I was like the dude clearly noticed what he's doing.
+
+1421
+01:19:02,843 --> 01:19:05,333
+Getting mad at him for doing something else is dumb.
+
+1422
+01:19:05,343 --> 01:19:10,532
+Uh yeah, I mean when I took Tesla public uh you know market cap was about 1 and 1/2
+
+1423
+01:19:10,542 --> 01:19:14,333
+billion. It's now 1,000 times higher.
+
+1424
+01:19:14,343 --> 01:19:16,933
+Well, I'm I'm happy with it. 1,000's a lot, you know.
+
+1425
+01:19:16,943 --> 01:19:18,133
+Yeah.
+
+1426
+01:19:18,143 --> 01:19:23,733
+Um I'm I'm you know is there is there is there is there anything you think we uh
+
+1427
+01:19:23,743 --> 01:19:24,733
+It's pretty good return.
+
+1428
+01:19:24,743 --> 01:19:28,133
+Fantastic. I'm happy. Is there anything you think we we we should hit on you hit
+
+1429
+01:19:28,143 --> 01:19:31,233
+on one or you wanted to say before we wrap up?
+
+1430
+01:19:31,243 --> 01:19:36,233
+Um I think people should be probably err on the side of being
+
+1431
+01:19:36,243 --> 01:19:38,032
+optimistic about the future.
+
+1432
+01:19:38,042 --> 01:19:42,734
+Um and and they should think about like, you know, put serious thought into, what
+
+1433
+01:19:42,744 --> 01:19:44,334
+is the future that you want?
+
+1434
+01:19:44,344 --> 01:19:48,834
+Um, and maybe the future you want that you want for yourself and for for everyone
+
+1435
+01:19:48,844 --> 01:19:51,534
+and um and then try to make that future real.
+
+1436
+01:19:51,544 --> 01:19:55,334
+There's there's a way recently I I said I describe myself as maximalist.
+
+1437
+01:19:55,344 --> 01:19:59,634
+Let's just push as fast as we can to get past the transitory period which is tumultuous
+
+1438
+01:19:59,644 --> 01:20:03,834
+and get to that 10 to 15 years where then it's kind of just like, well, you
+
+1439
+01:20:03,844 --> 01:20:05,434
+know, we have whatever we want.
+
+1440
+01:20:05,444 --> 01:20:06,034
+Yeah.
+
+1441
+01:20:06,044 --> 01:20:08,534
+Medical treatment, building houses is going to be fast and easy, robots will
+
+1442
+01:20:08,544 --> 01:20:10,534
+do it for you, the cost will be minimal.
+
+1443
+01:20:10,544 --> 01:20:15,734
+I don't know what that economy looks like, but you know, I I think capitalism
+
+1444
+01:20:15,744 --> 01:20:18,934
+the historical capitalism is over and there's some form of capitalism that
+
+1445
+01:20:18,944 --> 01:20:20,034
+will exist but it's going to be different.
+
+1446
+01:20:20,044 --> 01:20:23,434
+Well, capitalism is just is is just the free market which the free market is
+
+1447
+01:20:23,444 --> 01:20:27,934
+just like providing goods and services to people at that they want at prices
+
+1448
+01:20:27,944 --> 01:20:31,034
+they can afford. That's that's really it's not much more complicated than
+
+1449
+01:20:31,044 --> 01:20:35,534
+that. Um, and that will still be true of of super intelligence. Um, I I do
+
+1450
+01:20:35,544 --> 01:20:40,934
+think long term that the currency that will will not be dollars, it will be measured in
+
+1451
+01:20:40,944 --> 01:20:46,334
+energy and mass um sort of kind of E MC equals MC squared
+
+1452
+01:20:46,344 --> 01:20:50,134
+type of thing. It's just it's just like, you know, it's it's just going to be like
+
+1453
+01:20:50,144 --> 01:20:53,334
+or or you could say like wattage and tonnage type of thing.
+
+1454
+01:20:53,344 --> 01:20:59,234
+Um, but uh in terms of of a time frame for let's
+
+1455
+01:20:59,244 --> 01:21:03,634
+call it universal ethic income uh is it's not that far into the future. I I
+
+1456
+01:21:03,644 --> 01:21:07,634
+would say somewhere between five or at most 10 years.
+
+1457
+01:21:07,644 --> 01:21:10,134
+I feel like it's faster than that.
+
+1458
+01:21:10,144 --> 01:21:13,734
+Uh, okay, great. Well, that's you think you think universal ethic
+
+1459
+01:21:13,744 --> 01:21:15,134
+income will be sooner than five years?
+
+1460
+01:21:15,144 --> 01:21:16,134
+Yes.
+
+1461
+01:21:16,144 --> 01:21:21,934
+Because the rate of improvement of AI 6 months ago I was like Ethic income though.
+
+1462
+01:21:21,944 --> 01:21:22,334
+Yes.
+
+1463
+01:21:22,344 --> 01:21:23,034
+Okay.
+
+1464
+01:21:23,044 --> 01:21:26,834
+Yeah, like I I I think this And by ethic you can have anything you want.
+
+1465
+01:21:26,844 --> 01:21:27,934
+Yes.
+
+1466
+01:21:27,944 --> 01:21:30,034
+In five less than five years, like what?
+
+1467
+01:21:30,044 --> 01:21:31,634
+Three or four?
+
+1468
+01:21:31,644 --> 01:21:34,734
+Oh, okay, well, like to the absolute extreme end I think we'll be very very
+
+1469
+01:21:34,744 --> 01:21:37,434
+close to it. I think it's going to it's going to it's exponential
+
+1470
+01:21:37,444 --> 01:21:41,534
+growth. The the time compression is so quickly. The only constraint is
+
+1471
+01:21:41,544 --> 01:21:43,935
+physical reality. The only constraint is how fast can the robots build the
+
+1472
+01:21:43,945 --> 01:21:45,235
+facilities to get it to us.
+
+1473
+01:21:45,245 --> 01:21:46,335
+Yeah.
+
+1474
+01:21:46,345 --> 01:21:48,735
+So then maybe we're in agreement.
+
+1475
+01:21:48,745 --> 01:21:50,335
+Like the robots have to build it.
+
+1476
+01:21:50,345 --> 01:21:55,235
+I think that like as human intelligence in terms of anything digital is is obviously
+
+1477
+01:21:55,245 --> 01:21:58,535
+advancing um extremely fast.
+
+1478
+01:21:58,545 --> 01:22:01,035
+But anything physical involves atoms.
+
+1479
+01:22:01,045 --> 01:22:04,735
+Like shaping atoms is much harder than moving electrons.
+
+1480
+01:22:04,745 --> 01:22:09,035
+Um and much slower. So you've got to build a lot of robots.
+
+1481
+01:22:09,045 --> 01:22:12,135
+Um you've got to solve a crazy number of
+
+1482
+01:22:12,145 --> 01:22:16,335
+like 10,000 supply chain issues. Um and uh
+
+1483
+01:22:16,345 --> 01:22:18,535
+Let SI take over. It'll do it faster.
+
+1484
+01:22:18,545 --> 01:22:21,835
+No, it it it has no hands, you know. I'm saying No, no, I know. I'm just saying the
+
+1485
+01:22:21,845 --> 01:22:24,735
+management of distribution and all that stuff.
+
+1486
+01:22:24,745 --> 01:22:29,335
+will certainly be an amplification um and and and efforts using people, you
+
+1487
+01:22:29,345 --> 01:22:32,035
+know, humans as a meat proxy instead of robots.
+
+1488
+01:22:32,045 --> 01:22:36,235
+Yeah. Have I been a good meat proxy? You know. Um Yeah. We're we're we're valuable.
+
+1489
+01:22:36,245 --> 01:22:38,635
+so agentic.
+
+1490
+01:22:38,645 --> 01:22:44,235
+It it is pretty crazy. Uh someone just gave me a a Grokbot prompt for uh
+
+1491
+01:22:44,245 --> 01:22:46,935
+writing a newspaper every day.
+
+1492
+01:22:46,945 --> 01:22:51,735
+I'm just like, oh my god. Like my workload is almost So I I I work like 16 hours a day.
+
+1493
+01:22:51,745 --> 01:22:52,735
+It's only going to get better.
+
+1494
+01:22:52,745 --> 01:22:53,935
+I know.
+
+1495
+01:22:53,945 --> 01:22:58,435
+But it but it also kind of means like I'm looking at obsolescence of myself.
+
+1496
+01:22:58,445 --> 01:23:02,735
+Um I'd say like force amplification of yourself is what's happening
+
+1497
+01:23:02,745 --> 01:23:04,535
+objectively.
+
+1498
+01:23:04,545 --> 01:23:08,435
+It's it's it's ideology though. If everybody knows already, they don't need
+
+1499
+01:23:08,445 --> 01:23:11,835
+me to give them the news. They need to explain my views.
+
+1500
+01:23:11,845 --> 01:23:14,735
+Your views on the news. You know. Anyone can get the news for free. Just go to
+
+1501
+01:23:14,745 --> 01:23:16,435
+Google News like free every day.
+
+1502
+01:23:16,445 --> 01:23:16,835
+Yeah.
+
+1503
+01:23:16,845 --> 01:23:20,935
+Um but views on the news that that that has, you know, I think people still
+
+1504
+01:23:20,945 --> 01:23:22,635
+value that from you. You know.
+
+1505
+01:23:22,645 --> 01:23:25,635
+I've got uh like almost 2.8 million followers.
+
+1506
+01:23:25,645 --> 01:23:26,135
+Okay.
+
+1507
+01:23:26,145 --> 01:23:28,735
+We post all of our videos. Some of them will get hundreds of thousands. Some
+
+1508
+01:23:28,745 --> 01:23:30,435
+will get a couple of million.
+
+1509
+01:23:30,445 --> 01:23:35,235
+You are uh X is is I think the second best for us
+
+1510
+01:23:35,245 --> 01:23:39,135
+uh based on like viewership and engagement to revenue.
+
+1511
+01:23:39,145 --> 01:23:39,535
+Okay.
+
+1512
+01:23:39,545 --> 01:23:42,435
+But it is still lower than YouTube.
+
+1513
+01:23:42,445 --> 01:23:44,837
+Yeah, yeah. I think we we need to fix that.
+
+1514
+01:23:44,847 --> 01:23:49,037
+I was really like when you guys like the like the the the foreign bot
+
+1515
+01:23:49,047 --> 01:23:51,637
+problem of exploiting where they were like they would make threads and then
+
+1516
+01:23:51,647 --> 01:23:54,737
+all just reply to each other and all that crazy stuff.
+
+1517
+01:23:54,747 --> 01:24:00,537
+When that was gone, I was like I was hoping like if X can rival, not
+
+1518
+01:24:00,547 --> 01:24:05,637
+even be better than YouTube, I can stop worrying about YouTube. And we can just
+
+1519
+01:24:05,647 --> 01:24:08,737
+be like this is the platform where the conversation exists. If we can just
+
+1520
+01:24:08,747 --> 01:24:12,937
+match that level of revenue and then do our own external sales.
+
+1521
+01:24:12,947 --> 01:24:15,737
+Do you feel like I mean you're going to say yes, I imagine like we're getting
+
+1522
+01:24:15,747 --> 01:24:17,537
+we're going to get there.
+
+1523
+01:24:17,547 --> 01:24:21,537
+I I was super excited when I uh I hope so. I think we are seeing like um
+
+1524
+01:24:21,547 --> 01:24:25,637
+all time highs like um like I'd say almost every week or every
+
+1525
+01:24:25,647 --> 01:24:30,137
+other week we see an all time high in terms of user seconds.
+
+1526
+01:24:30,147 --> 01:24:30,837
+Awesome.
+
+1527
+01:24:30,847 --> 01:24:35,237
+Um and like like A16Z just put out a thing showing that like I think almost
+
+1528
+01:24:35,247 --> 01:24:39,337
+every other social network or media whatever YouTube included I think maybe
+
+1529
+01:24:39,347 --> 01:24:43,337
+YouTube went up. I don't know, but every like all all I think almost every other social
+
+1530
+01:24:43,347 --> 01:24:46,737
+network declined in user seconds and we increased.
+
+1531
+01:24:46,747 --> 01:24:50,237
+It's uh because it's it's the only space that matters. And I don't I don't mean
+
+1532
+01:24:50,247 --> 01:24:54,537
+YouTube and these other and TikTok whatever. Don't Like like like if like if if you're if
+
+1533
+01:24:54,547 --> 01:24:58,737
+you're a smart person like or like and like
+
+1534
+01:24:58,747 --> 01:25:02,937
+you know not not not just a social media influencer but but an actual like real
+
+1535
+01:25:02,947 --> 01:25:05,137
+world influencer you're you're on X.
+
+1536
+01:25:05,147 --> 01:25:05,737
+Yep.
+
+1537
+01:25:05,747 --> 01:25:10,437
+Um it's it's where it's where the smart people are. So um you know
+
+1538
+01:25:10,447 --> 01:25:14,337
+um like world leaders are not really making their you know uh
+
+1539
+01:25:14,347 --> 01:25:17,237
+statements on TikTok. You know that would be cheesy.
+
+1540
+01:25:17,247 --> 01:25:20,437
+Right. Isn't it wild how like we're at war with a country and their leader is
+
+1541
+01:25:20,447 --> 01:25:22,737
+tweeting I'm sorry not tweeting. X posting.
+
+1542
+01:25:22,747 --> 01:25:24,637
+Yeah, yeah. Just posting whatever.
+
+1543
+01:25:24,647 --> 01:25:26,337
+I'm not sure what the right word is, but just posting.
+
+1544
+01:25:26,347 --> 01:25:27,937
+Yeah, yeah. Posting.
+
+1545
+01:25:27,947 --> 01:25:33,037
+Yeah. Uh do you I don't know. Is it top of mind for you like the timeline of when like
+
+1546
+01:25:33,047 --> 01:25:37,837
+the growth rate of revenue through X for the partner program or whatever creator program
+
+1547
+01:25:37,847 --> 01:25:40,837
+is there like a timeline of where we can expect money to be for average people
+
+1548
+01:25:40,847 --> 01:25:43,137
+based on views or something? I don't know how to describe it.
+
+1549
+01:25:43,147 --> 01:25:48,438
+I mean look we're we're I'd love to have people the company and help solve this problem.
+
+1550
+01:25:48,448 --> 01:25:48,739
+Yeah.
+
+1551
+01:25:48,749 --> 01:25:49,839
+Um.
+
+1552
+01:25:49,849 --> 01:25:54,438
+But I I do think it's you know, that we're making progress um with the
+
+1553
+01:25:54,448 --> 01:26:00,438
+algorithm and with the creator program. It's often two steps forward, one step back. Uh so it's
+
+1554
+01:26:00,448 --> 01:26:05,138
+not like, you know, constant upward trajectory. So we do dumb stuff all the time.
+
+1555
+01:26:05,148 --> 01:26:08,739
+Um one thing I think that is is really important is that we've open sourced our
+
+1556
+01:26:08,749 --> 01:26:13,438
+algorithm. Um so you can at least uh you know, you can ask your you ask Grok
+
+1557
+01:26:13,448 --> 01:26:19,339
+or Claude or or whatever Gemini to look at the algorithm and to and say what's about it, you
+
+1558
+01:26:19,349 --> 01:26:19,839
+know.
+
+1559
+01:26:19,849 --> 01:26:23,239
+There's there's there's pros and cons to that though, right? Like, you know, I I have a
+
+1560
+01:26:23,249 --> 01:26:27,138
+We do change it a lot. So like it's not staying the same. So when when issues
+
+1561
+01:26:27,148 --> 01:26:29,739
+are identified, then we we we try to fix them. Um.
+
+1562
+01:26:29,749 --> 01:26:33,239
+I I just I fear a world where influencers just say, hey Grok, what
+
+1563
+01:26:33,249 --> 01:26:37,138
+should I post? And it's like, this will do well. And they go, okay.
+
+1564
+01:26:37,148 --> 01:26:41,739
+And it's not will give Grok will actually quite be quite good. I mean Grok is the best
+
+1565
+01:26:41,749 --> 01:26:43,839
+uh at at X because it's trained on X.
+
+1566
+01:26:43,849 --> 01:26:45,938
+And it's it's the only one that it's the only AI that's allowed to be trained on
+
+1567
+01:26:45,948 --> 01:26:48,739
+X. The other ones you know, aren't allowed to.
+
+1568
+01:26:48,749 --> 01:26:51,739
+Is that the you you know what you know what I don't understand is like
+
+1569
+01:26:51,749 --> 01:26:55,538
+I mean I like debating with Grok on on X, you better bring your A game.
+
+1570
+01:26:55,548 --> 01:26:56,538
+Yeah.
+
+1571
+01:26:56,548 --> 01:26:59,038
+It's I mean Grok is really good with that. Uh you know.
+
+1572
+01:26:59,048 --> 01:27:02,739
+the only one that's not It it says like people like say blah blah. I never said this and then
+
+1573
+01:27:02,749 --> 01:27:05,938
+Grok will look it up. Actually, you did say this and the following on this date
+
+1574
+01:27:05,948 --> 01:27:09,839
+uh on this you know, on you said it on Reddit and you said it on X and you said
+
+1575
+01:27:09,849 --> 01:27:13,500
+it on YouTube and then and these are exactly words used.
+
+1576
+01:27:13,510 --> 01:27:16,739
+It's like this this arguing with Grok is hard.
+
+1577
+01:27:16,749 --> 01:27:20,538
+Where where does OpenAI and Anthropic get their data from?
+
+1578
+01:27:20,548 --> 01:27:25,839
+Um uh like they I guess they scan the internet. Um.
+
+1579
+01:27:25,849 --> 01:27:28,739
+I mean you could you you can like pay Reddit whatever like
+
+1580
+01:27:28,749 --> 01:27:33,138
+50 50 or 60 million dollars a year and get their content which OpenAI has done.
+
+1581
+01:27:33,148 --> 01:27:33,438
+Um.
+
+1582
+01:27:33,448 --> 01:27:35,839
+The worst data set to train off of.
+
+1583
+01:27:35,849 --> 01:27:39,538
+Yeah yeah. Um it's it's also like undermined I think Reddit's like
+
+1584
+01:27:39,548 --> 01:27:43,839
+long-term value. You know. So um because if if all the AIs can train on Reddit,
+
+1585
+01:27:43,849 --> 01:27:45,138
+why do you need to go to Reddit?
+
+1586
+01:27:45,148 --> 01:27:48,340
+You uh X is the best data set. I I so this is what I've been saying for a long
+
+1587
+01:27:48,350 --> 01:27:51,740
+time. Uh, and you can tell me if me wrong.
+
+1588
+01:27:51,750 --> 01:27:54,639
+I don't know if it's the best, but it's pretty great. I think YouTube, YouTube
+
+1589
+01:27:54,649 --> 01:27:56,740
+in my in my opinion, YouTube is the best data set.
+
+1590
+01:27:56,750 --> 01:27:57,139
+Really?
+
+1591
+01:27:57,149 --> 01:27:58,840
+Yeah, because the most amount of content.
+
+1592
+01:27:58,850 --> 01:27:59,840
+Yeah.
+
+1593
+01:27:59,850 --> 01:28:04,240
+But uh in terms of what's happening in the world in real time, nobody can compete with X.
+
+1594
+01:28:04,250 --> 01:28:09,340
+So my my opinion is I I I always say I don't think I don't think you bought
+
+1595
+01:28:09,350 --> 01:28:13,740
+Twitter because of free speech issue. I think that played a role, but I think was a
+
+1596
+01:28:13,750 --> 01:28:16,139
+That was I would say the number one issue actually.
+
+1597
+01:28:16,149 --> 01:28:16,539
+Yeah?
+
+1598
+01:28:16,549 --> 01:28:19,840
+Well, why else would I buy it? Because of amazing financial return.
+
+1599
+01:28:19,850 --> 01:28:21,840
+The best data set for AI training. It's the best.
+
+1600
+01:28:21,850 --> 01:28:23,440
+literally was not I wasn't thinking about that at all.
+
+1601
+01:28:23,450 --> 01:28:24,639
+Wow.
+
+1602
+01:28:24,649 --> 01:28:27,740
+That's my prediction. I'm like because I hope it I hope it turns out I I hope
+
+1603
+01:28:27,750 --> 01:28:32,139
+that that turns out to be true. Uh Real-time photo, video, and thought on
+
+1604
+01:28:32,149 --> 01:28:35,940
+worldly events from world leaders from the from do think I do think it's it's it it is
+
+1605
+01:28:35,950 --> 01:28:40,639
+an ace in our hands. Uh um I I don't I think Google's got a better
+
+1606
+01:28:40,649 --> 01:28:43,940
+hand of aces than we do, to be clear. I I'm trying to just be realistic. Um
+
+1607
+01:28:43,950 --> 01:28:46,440
+touch any of their stuff, you know what I mean? Like I I hear that they're
+
+1608
+01:28:46,450 --> 01:28:51,539
+benchmarking really well, but I'm like I've tried it and it just doesn't land for me.
+
+1609
+01:28:51,549 --> 01:28:56,840
+Uh YouTube is a a massive massive asset that Google has. Um
+
+1610
+01:28:56,850 --> 01:28:58,539
+they've they've got Gmail.
+
+1611
+01:28:58,549 --> 01:29:00,340
+Um Oh, wow. Yeah.
+
+1612
+01:29:00,350 --> 01:29:05,039
+So you know I go to uh like I'll ask all of the different models like
+
+1613
+01:29:05,049 --> 01:29:07,940
+show me how you like what works on YouTube and what doesn't.
+
+1614
+01:29:07,950 --> 01:29:12,139
+And Google gave me the stupidest advice imaginable. Like I I heard it was benchmarking really
+
+1615
+01:29:12,149 --> 01:29:14,539
+well and it effectively told me to be Mr. Mr.
+
+1616
+01:29:14,549 --> 01:29:19,740
+Beast. And I'm like but I do news. Like I don't What? Like just start going on my
+
+1617
+01:29:19,750 --> 01:29:22,539
+channel and giving out money and running contests. It's like Mr. Beast does real
+
+1618
+01:29:22,549 --> 01:29:24,840
+well. And I'm like sure, I guess.
+
+1619
+01:29:24,850 --> 01:29:26,440
+I go on uh your style.
+
+1620
+01:29:26,450 --> 01:29:27,639
+And it it it doesn't understand.
+
+1621
+01:29:27,649 --> 01:29:30,740
+It needs to look up your style and and suggest things that are good
+
+1622
+01:29:30,750 --> 01:29:32,539
+given that that would make sense for you.
+
+1623
+01:29:32,549 --> 01:29:35,039
+Yeah. Grok gives me all news, politics, and culture and like tells me what world
+
+1624
+01:29:35,049 --> 01:29:38,240
+leaders are saying. It it generally it looks at my account and understands
+
+1625
+01:29:38,250 --> 01:29:39,240
+the things that I'm interested in.
+
+1626
+01:29:39,250 --> 01:29:39,740
+Yeah.
+
+1627
+01:29:39,750 --> 01:29:41,240
+You know?
+
+1628
+01:29:41,250 --> 01:29:45,840
+Um Grok's I think the upcoming Grok versions are going to be
+
+1629
+01:29:45,850 --> 01:29:47,940
+like very very good. Yeah.
+
+1630
+01:29:47,950 --> 01:29:50,139
+I suppose if we're just kind of chilling and we have a couple more questions, I
+
+1631
+01:29:50,149 --> 01:29:52,741
+mean the only thing I could ask is uh You could order some McDonald's or something.
+
+1632
+01:29:52,751 --> 01:29:55,041
+Yeah, I would say like Taco Bell.
+
+1633
+01:29:55,051 --> 01:30:00,541
+Why don't you guys just start yelling at each other for the clickbait?
+
+1634
+01:30:00,551 --> 01:30:01,741
+Rip your mic off.
+
+1635
+01:30:01,751 --> 01:30:06,341
+I just can't pretend to be mad about things that are so fake.
+
+1636
+01:30:06,351 --> 01:30:06,741
+I know.
+
+1637
+01:30:06,751 --> 01:30:12,341
+So it's like you know uh let me let me ask you this. If you wanted to
+
+1638
+01:30:12,351 --> 01:30:17,341
+would you be legally or contractually able to just liquidate your shares in all your companies?
+
+1639
+01:30:17,351 --> 01:30:19,141
+Uh in theory I could do that, yeah.
+
+1640
+01:30:19,151 --> 01:30:22,841
+Um but I mean people would probably be a little puzzled as to why I'm doing that and
+
+1641
+01:30:22,851 --> 01:30:25,041
+But wouldn't it just the the the share prices would tank.
+
+1642
+01:30:25,051 --> 01:30:27,941
+It would destroy the like functionally it would destroy the value of the shares
+
+1643
+01:30:27,951 --> 01:30:28,941
+you're trying to sell.
+
+1644
+01:30:28,951 --> 01:30:32,741
+Yeah, yeah. It would market cap would decline massively. If I if I if if I
+
+1645
+01:30:32,751 --> 01:30:35,441
+tried to liquidate all my shares that would be nuts. I mean people would be
+
+1646
+01:30:35,451 --> 01:30:37,441
+like oh he has no faith in the future of the companies.
+
+1647
+01:30:37,451 --> 01:30:38,041
+Yeah.
+
+1648
+01:30:38,051 --> 01:30:41,841
+Uh that it would cause massive strife if I tried to liquidate my stock.
+
+1649
+01:30:41,851 --> 01:30:44,841
+But even even for like the value of SpaceX if you were going to if they say
+
+1650
+01:30:44,851 --> 01:30:48,041
+we're going to wealth tax you 10% if you had to liquidate 10% of your
+
+1651
+01:30:48,051 --> 01:30:51,041
+shares it would cause a cascade failure.
+
+1652
+01:30:51,051 --> 01:30:55,441
+Yeah. Um it it would it would be bad um certainly.
+
+1653
+01:30:55,451 --> 01:30:58,741
+Um yeah, yeah, yeah, yeah.
+
+1654
+01:30:58,751 --> 01:31:04,741
+Um but yeah. We should just order to say robots are super intelligent will
+
+1655
+01:31:04,751 --> 01:31:08,141
+make this all moot um because like everyone will have as much stuff as they
+
+1656
+01:31:08,151 --> 01:31:12,241
+want. Universal epic income in 5 to 10 years is my prediction.
+
+1657
+01:31:12,251 --> 01:31:16,041
+Don't don't you think some people will just gorge themselves though? You know?
+
+1658
+01:31:16,051 --> 01:31:19,341
+They'll sort they'll be like Taco Bell's free. I'll take 50.
+
+1659
+01:31:19,351 --> 01:31:23,341
+I mean Taco Bell's very affordable. I mean you you you you you could you
+
+1660
+01:31:23,351 --> 01:31:27,241
+could I mean I don't know if like you'd have to be a pretty big human to
+
+1661
+01:31:27,251 --> 01:31:30,541
+eat like three burritos like in a row.
+
+1662
+01:31:30,551 --> 01:31:31,141
+Yeah.
+
+1663
+01:31:31,151 --> 01:31:33,141
+I mean those things like they're hefty.
+
+1664
+01:31:33,151 --> 01:31:36,141
+I think uh like the share Yeah.
+
+1665
+01:31:36,151 --> 01:31:40,441
+volume and mass of a Taco Bell burrito is uh But it doesn't make you feel full.
+
+1666
+01:31:40,451 --> 01:31:41,641
+wow this is a hefty thing.
+
+1667
+01:31:41,651 --> 01:31:43,741
+I can eat probably like 10 tacos.
+
+1668
+01:31:43,751 --> 01:31:48,441
+Tacos sure but burritos I mean I'd like to order some. Let's just order Taco Bell.
+
+1669
+01:31:48,451 --> 01:31:48,541
+Done.
+
+1670
+01:31:48,551 --> 01:31:49,941
+Shall we shall we shall we eat or whatever?
+
+1671
+01:31:49,951 --> 01:31:52,641
+What are what are you guys yeah sure what what are you guys doing late tonight?
+
+1672
+01:31:52,651 --> 01:31:53,041
+Nothing.
+
+1673
+01:31:53,051 --> 01:31:54,441
+Nothing? You want to hang out here?
+
+1674
+01:31:54,451 --> 01:31:55,242
+Yeah, sure.
+
+1675
+01:31:55,252 --> 01:31:57,842
+All right. What's uh what does Elon do for fun?
+
+1676
+01:31:57,852 --> 01:32:00,842
+Uh I mean aside from riding around those little cyber things, that was awesome.
+
+1677
+01:32:00,852 --> 01:32:02,942
+Yeah, you guess you could hang out all night if you want.
+
+1678
+01:32:02,952 --> 01:32:04,642
+Hell yeah. You play poker?
+
+1679
+01:32:04,652 --> 01:32:05,142
+No.
+
+1680
+01:32:05,152 --> 01:32:07,242
+Ah, all right.
+
+1681
+01:32:07,252 --> 01:32:11,042
+No, I mean the problem's like I don't want to play a game where I have
+
+1682
+01:32:11,052 --> 01:32:14,142
+to put like the the time investment I have to put into poker would be very
+
+1683
+01:32:14,152 --> 01:32:16,442
+high in order for me not to suck.
+
+1684
+01:32:16,452 --> 01:32:17,342
+Indeed.
+
+1685
+01:32:17,352 --> 01:32:20,342
+So Indeed. I I I think actually you could you'd end up being one of the
+
+1686
+01:32:20,352 --> 01:32:22,242
+better players in the world if you studied.
+
+1687
+01:32:22,252 --> 01:32:23,542
+You're a smart guy.
+
+1688
+01:32:23,552 --> 01:32:27,042
+You'd it's it's Yeah, sure. I'm sure I could do well at poker.
+
+1689
+01:32:27,052 --> 01:32:30,442
+Yeah. Poker exists as a game because they're
+
+1690
+01:32:30,452 --> 01:32:34,442
+But yeah. I I mean it would mean like Tesla and SpaceX would do less well
+
+1691
+01:32:34,452 --> 01:32:36,642
+because I would be like playing time in poker.
+
+1692
+01:32:36,652 --> 01:32:40,842
+I got a buddy and he believes the only reason he's not rich is because he
+
+1693
+01:32:40,852 --> 01:32:46,342
+doesn't kiss ass and because uh nepotism and if only he had the money
+
+1694
+01:32:46,352 --> 01:32:49,042
+and I'm just like none of that's true.
+
+1695
+01:32:49,052 --> 01:32:49,942
+Not true, yeah.
+
+1696
+01:32:49,952 --> 01:32:54,242
+You know if if if you're a young guy and you're working on a project
+
+1697
+01:32:54,252 --> 01:32:56,642
+you're doing it because you want to do it.
+
+1698
+01:32:56,652 --> 01:33:00,442
+I think poker exists as a game because there are people of that mentality where
+
+1699
+01:33:00,452 --> 01:33:04,342
+they're just like sure I understand you can be good at the game, but it's just luck.
+
+1700
+01:33:04,352 --> 01:33:06,742
+And it's like you come you come and sit down with a studied player who's doing
+
+1701
+01:33:06,752 --> 01:33:11,742
+math and probabilities for luck. Nah, you're going to get roasted.
+
+1702
+01:33:11,752 --> 01:33:14,742
+Uh that being said, should we eat like real food?
+
+1703
+01:33:14,752 --> 01:33:17,142
+Uh sure. What do you want to eat?
+
+1704
+01:33:17,152 --> 01:33:17,942
+Uh I don't know.
+
+1705
+01:33:17,952 --> 01:33:18,942
+Sure, anything.
+
+1706
+01:33:18,952 --> 01:33:19,142
+Yeah.
+
+1707
+01:33:19,152 --> 01:33:19,942
+I don't know what's around here.
+
+1708
+01:33:19,952 --> 01:33:21,942
+I try to Uh we can get anything.
+
+1709
+01:33:21,952 --> 01:33:24,042
+I really do appreciate you sitting down with me, man. It's uh it's been an
+
+1710
+01:33:24,052 --> 01:33:25,642
+absolute pleasure. I love what you do.
+
+1711
+01:33:25,652 --> 01:33:29,842
+Uh do do you want to shout anything out? I mean I kind of feel like you don't need to
+
+1712
+01:33:29,852 --> 01:33:32,442
+Uh not really. It's sounds fine. I have the degree.
+
+1713
+01:33:32,452 --> 01:33:37,342
+Stepped on any nuclear you know Yeah, no. I mean like there's the war angle or
+
+1714
+01:33:37,352 --> 01:33:39,942
+land mine. Think of that.
+
+1715
+01:33:39,952 --> 01:33:43,142
+All right. Everybody One step and it's a mushroom cloud.
+
+1716
+01:33:43,152 --> 01:33:47,042
+That's right. Uh you can follow me on X and Instagram at Timcast. Thanks for
+
+1717
+01:33:47,052 --> 01:33:50,442
+watching the show. Make Make sure you subscribe. We're doing more of these all
+
+1718
+01:33:50,452 --> 01:33:53,642
+the time and we'll be back next week of course. Then we'll see you all then.
+
+1719
+01:33:53,652 --> 01:33:58,344
+Have a good one.
+
+1720
+01:33:58,354 --> 01:34:00,354
+i
