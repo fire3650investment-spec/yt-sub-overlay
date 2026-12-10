@@ -1,5 +1,7 @@
 .DS_Store
 raw/
 _site/
+.venv/
+podcast_demo/
 __pycache__/
 *.pyc
