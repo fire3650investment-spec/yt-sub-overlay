@@ -27,16 +27,19 @@ jobs:
       - name: Assemble Pages site
         run: |
           rm -rf _site
-          mkdir -p _site/subtitles
+          mkdir -p _site/subtitles _site/articles
           cp -r mobile/* _site/
           cp -r extension/subtitles/* _site/subtitles/
+          if [ -d extension/articles ] && [ "$(ls -A extension/articles)" ]; then
+            cp -r extension/articles/* _site/articles/
+          fi
           touch _site/.nojekyll
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: "_site"
 

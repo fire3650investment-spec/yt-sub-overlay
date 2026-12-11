@@ -1,0 +1,17 @@
+{
+  "updatedAt": "2026-12-11T09:48:00+00:00",
+  "articles": [
+    {
+      "id": "2026-12-10-reuters-nscale-wv-ai-campus",
+      "title": "Nscale to Temporarily Pause Work on West Virginia AI Campus Over Financing Delays",
+      "titleZh": "因融資延宕，Nvidia 投資的 AI 雲端業者 Nscale 暫停西維吉尼亞州超級 AI 園區工程",
+      "source": "Reuters",
+      "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+      "publishedAt": "2026-12-10",
+      "addedAt": "2026-12-11T09:48:00+00:00",
+      "readMinutes": 3,
+      "paragraphCount": 6,
+      "note": "試作整理版（Reuters 原站有反機器人驗證；貼上原文即可一鍵替換為逐字完整版）"
+    }
+  ]
+}

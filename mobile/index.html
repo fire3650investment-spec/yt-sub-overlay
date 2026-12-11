@@ -53,7 +53,204 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
+      margin-bottom: 12px;
+    }
+
+    .tab-switcher {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      padding: 4px;
+      border-radius: 12px;
+      background: var(--surface);
+      border: 1px solid var(--border);
       margin-bottom: 14px;
+    }
+
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      padding: 9px 10px;
+      border-radius: 9px;
+      font-size: 14px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+
+    .tab-btn.active {
+      background: #0284c7;
+      color: #ffffff;
+    }
+
+    .article-card {
+      position: relative;
+      overflow: hidden;
+      padding: 14px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      transition: transform 0.12s ease, border-color 0.15s ease;
+    }
+
+    .article-card:active {
+      transform: scale(0.985);
+      border-color: var(--accent);
+    }
+
+    .article-card-zh {
+      font-size: 15.5px;
+      font-weight: 600;
+      line-height: 1.42;
+      color: var(--text);
+      margin-bottom: 5px;
+    }
+
+    .article-card-en {
+      font-size: 13px;
+      line-height: 1.38;
+      color: #93c5fd;
+      margin-bottom: 8px;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .article-card-meta {
+      font-size: 12px;
+      color: var(--text-muted);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      align-items: center;
+    }
+
+    .source-tag {
+      color: #38bdf8;
+      background: rgba(56, 189, 248, 0.14);
+      padding: 1px 7px;
+      border-radius: 5px;
+      font-weight: 600;
+    }
+
+    /* 雙語文章閱讀頁 */
+    #article-view {
+      display: none;
+      flex-direction: column;
+      height: 100dvh;
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--bg);
+    }
+
+    #article-view.active {
+      display: flex;
+    }
+
+    .article-scroll {
+      flex: 1;
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 16px 16px calc(44px + var(--safe-bottom));
+    }
+
+    .article-meta-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin-bottom: 10px;
+      flex-wrap: wrap;
+    }
+
+    .article-h1-zh {
+      font-size: 21px;
+      font-weight: 700;
+      line-height: 1.38;
+      color: #ffffff;
+      margin: 0 0 8px 0;
+    }
+
+    .article-h1-en {
+      font-size: 15px;
+      font-weight: 500;
+      line-height: 1.42;
+      color: #93c5fd;
+      margin: 0 0 14px 0;
+    }
+
+    .article-note {
+      font-size: 12.5px;
+      line-height: 1.5;
+      color: #fde68a;
+      background: rgba(245, 158, 11, 0.12);
+      border: 1px solid rgba(245, 158, 11, 0.32);
+      border-radius: 10px;
+      padding: 10px 12px;
+      margin-bottom: 14px;
+    }
+
+    .summary-card {
+      background: rgba(14, 165, 233, 0.1);
+      border: 1px solid rgba(56, 189, 248, 0.32);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+    }
+
+    .summary-title {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--accent);
+      margin: 0 0 8px 0;
+      letter-spacing: 0.03em;
+    }
+
+    .summary-list {
+      margin: 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 14.5px;
+      line-height: 1.55;
+      color: #e2e8f0;
+    }
+
+    .para-block {
+      padding: 14px 0;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+    }
+
+    .para-zh {
+      font-size: var(--sub-size);
+      line-height: 1.65;
+      color: #f8fafc;
+      font-weight: 400;
+      margin-bottom: 8px;
+    }
+
+    .para-en {
+      font-size: calc(var(--sub-size) * 0.84);
+      line-height: 1.58;
+      color: #93c5fd;
+    }
+
+    .orig-link-btn {
+      text-decoration: none;
+      margin-left: auto;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: #38bdf8;
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      flex-shrink: 0;
     }
 
     .lib-title {
@@ -519,15 +716,37 @@
   </style>
 </head>
 <body>
-  <!-- 首頁：影片庫 -->
+  <!-- 首頁：影片庫與文章庫 -->
   <div id="library-view">
     <div class="lib-header">
-      <h1 class="lib-title">雙語字幕庫</h1>
+      <h1 class="lib-title">雙語學習庫</h1>
       <span class="lib-badge" id="video-count">載入中...</span>
     </div>
-    <input class="search-box" id="search-input" type="search" placeholder="搜尋影片標題或頻道..." />
+    <div class="tab-switcher">
+      <button class="tab-btn active" id="tab-videos">🎬 雙語影片</button>
+      <button class="tab-btn" id="tab-articles">📰 雙語文章</button>
+    </div>
+    <input class="search-box" id="search-input" type="search" placeholder="搜尋標題、頻道或媒體..." />
     <div class="channel-bar" id="channel-bar"></div>
     <div class="video-list" id="video-list"></div>
+  </div>
+
+  <!-- 雙語文章精讀頁 -->
+  <div id="article-view">
+    <div class="top-bar">
+      <button class="back-btn" id="art-back-btn">← 清單</button>
+      <div class="top-title" id="art-top-title">載入中...</div>
+      <a class="orig-link-btn" id="art-orig-link" href="#" target="_blank" rel="noopener">原文 ↗</a>
+    </div>
+    <div class="controls-bar">
+      <button class="ctrl-btn" data-mode="bilingual">雙語</button>
+      <button class="ctrl-btn" data-mode="zh">僅中</button>
+      <button class="ctrl-btn" data-mode="en">僅英</button>
+      <span class="ctrl-sep"></span>
+      <button class="ctrl-btn" id="art-font-dec">A-</button>
+      <button class="ctrl-btn" id="art-font-inc">A+</button>
+    </div>
+    <div class="article-scroll" id="article-scroll"></div>
   </div>
 
   <!-- 播放頁 -->
@@ -579,9 +798,13 @@
 
       const RATES = [0.75, 1.0, 1.25, 1.5];
       const state = {
+        activeTab: "videos", // "videos" | "articles"
         catalog: [],
+        articles: [],
         selectedChannel: "ALL",
+        selectedSource: "ALL",
         currentVideo: null,
+        currentArticle: null,
         cues: [], // [{ start, end, zh, en }]
         activeIdx: -1,
         mode: localStorage.getItem("ag_m_mode") || "bilingual",
@@ -595,6 +818,12 @@
 
       const libraryView = document.getElementById("library-view");
       const playerView = document.getElementById("player-view");
+      const articleView = document.getElementById("article-view");
+      const articleScroll = document.getElementById("article-scroll");
+      const artTopTitle = document.getElementById("art-top-title");
+      const artOrigLink = document.getElementById("art-orig-link");
+      const tabVideosBtn = document.getElementById("tab-videos");
+      const tabArticlesBtn = document.getElementById("tab-articles");
       const videoStage = document.querySelector(".video-stage");
       const channelBarEl = document.getElementById("channel-bar");
       const videoListEl = document.getElementById("video-list");
@@ -655,6 +884,7 @@
         localStorage.setItem("ag_m_mode", state.mode);
         renderTranscript();
         renderLiveSub(state.activeIdx);
+        if (state.currentArticle) renderArticleBody();
       }
 
       function getSavedProgress(videoId) {
@@ -674,9 +904,61 @@
             saveProgress(state.currentVideo.id, state.player.getCurrentTime());
           } catch (_) {}
         }
+        if (state.currentArticle && articleScroll) {
+          saveArticleProgress(state.currentArticle.id);
+        }
+      }
+
+      function getArticleProgress(artId) {
+        const val = Number(localStorage.getItem(`ag_art_prog_${artId}`) || 0);
+        return Number.isFinite(val) ? val : 0;
+      }
+
+      function saveArticleProgress(artId) {
+        if (!artId || !articleScroll) return;
+        const maxScroll = articleScroll.scrollHeight - articleScroll.clientHeight;
+        if (maxScroll <= 0) return;
+        const pct = Math.min(100, Math.max(0, Math.round((articleScroll.scrollTop / maxScroll) * 100)));
+        if (pct > 0) {
+          localStorage.setItem(`ag_art_prog_${artId}`, String(pct));
+        }
+      }
+
+      function switchTab(tab) {
+        state.activeTab = tab;
+        tabVideosBtn.classList.toggle("active", tab === "videos");
+        tabArticlesBtn.classList.toggle("active", tab === "articles");
+        renderChannelBar();
+        renderLibrary(searchInput.value);
       }
 
       function renderChannelBar() {
+        channelBarEl.innerHTML = "";
+        if (state.activeTab === "articles") {
+          const counts = new Map();
+          for (const a of state.articles) {
+            const src = (a.source || "其他").trim();
+            counts.set(src, (counts.get(src) || 0) + 1);
+          }
+          const sources = Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
+          const makeBtn = (key, label) => {
+            const btn = document.createElement("button");
+            btn.className = "channel-pill" + (state.selectedSource === key ? " active" : "");
+            btn.textContent = label;
+            btn.addEventListener("click", () => {
+              state.selectedSource = key;
+              renderChannelBar();
+              renderLibrary(searchInput.value);
+            });
+            return btn;
+          };
+          channelBarEl.appendChild(makeBtn("ALL", `全部 (${state.articles.length})`));
+          for (const [src, cnt] of sources) {
+            channelBarEl.appendChild(makeBtn(src, `${src} (${cnt})`));
+          }
+          return;
+        }
+
         const counts = new Map();
         for (const v of state.catalog) {
           const ch = (v.channel || "未分類").trim();
@@ -684,7 +966,6 @@
         }
         const channels = Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
 
-        channelBarEl.innerHTML = "";
         const makeBtn = (key, label) => {
           const btn = document.createElement("button");
           btn.className = "channel-pill" + (state.selectedChannel === key ? " active" : "");
@@ -705,6 +986,49 @@
 
       function renderLibrary(filter = "") {
         const kw = filter.trim().toLowerCase();
+        tabVideosBtn.textContent = `🎬 雙語影片 (${state.catalog.length})`;
+        tabArticlesBtn.textContent = `📰 雙語文章 (${state.articles.length})`;
+
+        if (state.activeTab === "articles") {
+          const items = state.articles.filter((a) => {
+            const src = (a.source || "其他").trim();
+            if (state.selectedSource !== "ALL" && src !== state.selectedSource) return false;
+            if (!kw) return true;
+            return (
+              (a.titleZh || "").toLowerCase().includes(kw) ||
+              (a.title || "").toLowerCase().includes(kw) ||
+              src.toLowerCase().includes(kw)
+            );
+          });
+          videoCountEl.textContent = `${items.length} / ${state.articles.length} 篇`;
+          if (!items.length) {
+            videoListEl.innerHTML = `<div class="empty-msg">尚無符合條件的雙語文章</div>`;
+            return;
+          }
+          videoListEl.innerHTML = "";
+          for (const a of items) {
+            const pct = getArticleProgress(a.id);
+            const card = document.createElement("div");
+            card.className = "article-card";
+            card.innerHTML = `
+              <div class="article-card-zh"></div>
+              <div class="article-card-en"></div>
+              <div class="article-card-meta">
+                <span class="source-tag">${a.source || "Web"}</span>
+                <span>${a.publishedAt || ""}</span>
+                <span>· 約 ${a.readMinutes || 3} 分鐘</span>
+                ${pct > 0 ? `<span class="resume-pill">已讀 ${pct}%</span>` : ""}
+              </div>
+              ${pct > 0 ? `<div class="thumb-progress"><div class="thumb-progress-fill" style="width:${pct}%"></div></div>` : ""}
+            `;
+            card.querySelector(".article-card-zh").textContent = a.titleZh || a.title;
+            card.querySelector(".article-card-en").textContent = a.title || "";
+            card.addEventListener("click", () => openArticle(a));
+            videoListEl.appendChild(card);
+          }
+          return;
+        }
+
         const items = state.catalog.filter((v) => {
           const ch = (v.channel || "未分類").trim();
           if (state.selectedChannel !== "ALL" && ch !== state.selectedChannel) return false;
@@ -993,7 +1317,133 @@
         renderLibrary(searchInput.value);
       }
 
+      function renderArticleBody() {
+        const art = state.currentArticle;
+        if (!art) return;
+        const showZh = state.mode === "bilingual" || state.mode === "zh";
+        const showEn = state.mode === "bilingual" || state.mode === "en";
+
+        articleScroll.innerHTML = "";
+
+        const metaRow = document.createElement("div");
+        metaRow.className = "article-meta-row";
+        metaRow.innerHTML = `<span class="source-tag">${art.source || "Web"}</span><span>${art.publishedAt || ""}</span>`;
+        articleScroll.appendChild(metaRow);
+
+        if (art.titleZh) {
+          const h1z = document.createElement("h1");
+          h1z.className = "article-h1-zh";
+          h1z.textContent = art.titleZh;
+          articleScroll.appendChild(h1z);
+        }
+        if (art.title) {
+          const h1e = document.createElement("div");
+          h1e.className = "article-h1-en";
+          h1e.textContent = art.title;
+          articleScroll.appendChild(h1e);
+        }
+        if (art.note) {
+          const noteEl = document.createElement("div");
+          noteEl.className = "article-note";
+          noteEl.textContent = art.note;
+          articleScroll.appendChild(noteEl);
+        }
+
+        if (Array.isArray(art.summary) && art.summary.length) {
+          const card = document.createElement("div");
+          card.className = "summary-card";
+          card.innerHTML = `<div class="summary-title">⚡ 30 秒重點摘要（TL;DR）</div><ul class="summary-list"></ul>`;
+          const ul = card.querySelector("ul");
+          for (const pt of art.summary) {
+            const li = document.createElement("li");
+            li.textContent = pt;
+            ul.appendChild(li);
+          }
+          articleScroll.appendChild(card);
+        }
+
+        for (const p of art.paragraphs || []) {
+          const blk = document.createElement("div");
+          blk.className = "para-block";
+          if (showZh && p.zh) {
+            const dz = document.createElement("div");
+            dz.className = "para-zh";
+            dz.textContent = p.zh;
+            blk.appendChild(dz);
+          }
+          if (showEn && p.en) {
+            const de = document.createElement("div");
+            de.className = "para-en";
+            de.textContent = p.en;
+            blk.appendChild(de);
+          }
+          articleScroll.appendChild(blk);
+        }
+      }
+
+      async function openArticle(meta) {
+        libraryView.style.display = "none";
+        playerView.classList.remove("active");
+        articleView.classList.add("active");
+        artTopTitle.textContent = meta.titleZh || meta.title;
+        artOrigLink.href = meta.url || "#";
+        articleScroll.innerHTML = `<div class="empty-msg">正在載入雙語文章…</div>`;
+
+        const url = new URL(window.location.href);
+        url.searchParams.delete("v");
+        url.searchParams.set("a", meta.id);
+        history.replaceState(null, "", url.toString());
+
+        try {
+          const resp = await fetch(`./articles/${meta.id}.json?t=${Date.now()}`);
+          const art = await resp.json();
+          state.currentArticle = art;
+          renderArticleBody();
+
+          const savedPct = getArticleProgress(meta.id);
+          if (savedPct > 0) {
+            requestAnimationFrame(() => {
+              const maxScroll = articleScroll.scrollHeight - articleScroll.clientHeight;
+              if (maxScroll > 0) articleScroll.scrollTop = Math.round((savedPct / 100) * maxScroll);
+            });
+          } else {
+            articleScroll.scrollTop = 0;
+          }
+        } catch (err) {
+          articleScroll.innerHTML = `<div class="empty-msg">文章載入失敗，請重新整理</div>`;
+        }
+      }
+
+      function closeArticle() {
+        if (state.currentArticle) saveArticleProgress(state.currentArticle.id);
+        state.currentArticle = null;
+        articleView.classList.remove("active");
+        libraryView.style.display = "block";
+        const url = new URL(window.location.href);
+        url.searchParams.delete("a");
+        history.replaceState(null, "", url.toString());
+        renderLibrary(searchInput.value);
+      }
+
       // 事件綁定
+      tabVideosBtn.addEventListener("click", () => switchTab("videos"));
+      tabArticlesBtn.addEventListener("click", () => switchTab("articles"));
+      document.getElementById("art-back-btn").addEventListener("click", closeArticle);
+      document.getElementById("art-font-dec").addEventListener("click", () => {
+        state.fontSize = Math.max(14, state.fontSize - 2);
+        applyFontSize();
+      });
+      document.getElementById("art-font-inc").addEventListener("click", () => {
+        state.fontSize = Math.min(30, state.fontSize + 2);
+        applyFontSize();
+      });
+      let artScrollTimer = null;
+      articleScroll.addEventListener("scroll", () => {
+        clearTimeout(artScrollTimer);
+        artScrollTimer = setTimeout(() => {
+          if (state.currentArticle) saveArticleProgress(state.currentArticle.id);
+        }, 300);
+      });
       document.getElementById("back-btn").addEventListener("click", closeVideo);
       document.getElementById("hud-back").addEventListener("click", closeVideo);
       document.getElementById("hud-mode").addEventListener("click", () => {
@@ -1078,20 +1528,40 @@
         applyFontSize();
         applyModeUI();
         try {
-          const resp = await fetch(`./subtitles/catalog.json?t=${Date.now()}`);
-          const data = await resp.json();
+          const [vidResp, artResp] = await Promise.all([
+            fetch(`./subtitles/catalog.json?t=${Date.now()}`),
+            fetch(`./articles/articles.json?t=${Date.now()}`).catch(() => null),
+          ]);
+          const data = await vidResp.json();
           state.catalog = data.videos || [];
+          if (artResp && artResp.ok) {
+            const artData = await artResp.json();
+            state.articles = artData.articles || [];
+          }
+
+          const params = new URL(window.location.href).searchParams;
+          const aid = params.get("a");
+          const vid = params.get("v");
+
+          if (aid) {
+            state.activeTab = "articles";
+            tabVideosBtn.classList.remove("active");
+            tabArticlesBtn.classList.add("active");
+          }
+
           renderChannelBar();
           renderLibrary();
 
-          const vid = new URL(window.location.href).searchParams.get("v");
-          if (vid) {
+          if (aid) {
+            const artMatch = state.articles.find((x) => x.id === aid);
+            if (artMatch) openArticle(artMatch);
+          } else if (vid) {
             const match = state.catalog.find((x) => x.id === vid);
             if (match) openVideo(match);
           }
         } catch (err) {
           videoCountEl.textContent = "載入失敗";
-          videoListEl.innerHTML = `<div class="empty-msg">無法載入影片清單，請稍後重試</div>`;
+          videoListEl.innerHTML = `<div class="empty-msg">無法載入清單，請稍後重試</div>`;
         }
       }
 

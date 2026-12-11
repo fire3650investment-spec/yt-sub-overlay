@@ -1,0 +1,41 @@
+{
+  "id": "2026-12-10-reuters-nscale-wv-ai-campus",
+  "title": "Nscale to Temporarily Pause Work on West Virginia AI Campus Over Financing Delays",
+  "titleZh": "因融資延宕，Nvidia 投資的 AI 雲端業者 Nscale 暫停西維吉尼亞州超級 AI 園區工程",
+  "source": "Reuters",
+  "url": "https://www.reuters.com/business/nscale-temporarily-pause-work-west-virginia-ai-campus-over-financing-delays-2026-12-10/",
+  "publishedAt": "2026-12-10",
+  "note": "因 Reuters 原站觸發 DataDome 機器人驗證，本篇為依多方公開財經報導整理之雙語試作版；若需 100% 逐段原文對照，只要複製網頁內文貼給 Antigravity 即可立刻更新。",
+  "summary": [
+    "英國 AI 雲端基礎設施新創 Nscale（獲 Nvidia 支持）宣布，因專案融資進度延宕，將暫時中止西維吉尼亞州 Monarch Compute Campus 的建設工程。",
+    "該園區佔地 2,250 英畝、規劃總資本支出超過 690 億美元，是 Nscale 與 AI 巨頭 Anthropic 簽訂 450 億美元算力合約的核心基地。",
+    "Nscale 表示正進行「有序降載（managed ramp-down）」，預期融資將於 2027 年第一季到位並重啟施工；同時也取消了原訂 16.5 億美元收購 AI 軟體新創 Anyscale 的交易。",
+    "消息引發全球科技股與 AI 基礎設施板塊震盪，市場開始重新檢視中小型「新雲端（neocloud）」業者以高槓桿支撐天價 AI 資料中心建設的資金風險。"
+  ],
+  "paragraphs": [
+    {
+      "en": "Nscale, a British artificial intelligence cloud infrastructure provider backed by Nvidia, announced in December 2026 that it will temporarily pause construction work on its massive Monarch Compute Campus in Mason County, West Virginia, citing delays in securing full project financing.",
+      "zh": "獲 Nvidia 支持的英國 AI 雲端基礎設施業者 Nscale 於 2026 年 12 月宣布，由於完整專案融資尚未到位，將暫時中止位於西維吉尼亞州梅森郡（Mason County）的巨型「Monarch Compute Campus」建設工程。"
+    },
+    {
+      "en": "Spanning 2,250 acres with planned capital investments exceeding $69 billion, the West Virginia facility is designed as a cornerstone for a landmark $45 billion AI computing agreement under which Nscale is contracted to supply computing capacity to AI leader Anthropic.",
+      "zh": "這座西維吉尼亞州資料中心園區佔地達 2,250 英畝、規劃總資本支出超過 690 億美元，是 Nscale 與 AI 巨頭 Anthropic 簽署 450 億美元算力供應合約的核心基石。"
+    },
+    {
+      "en": "The company noted that challenging capital market conditions have stretched out its financing timeline. As a result, Nscale is initiating a managed ramp-down of on-site construction while continuing negotiations with lenders and investors, targeting financing completion and a resumption of work in the first quarter of 2027.",
+      "zh": "該公司指出，近期艱困的資本市場環境拉長了融資時程。因此，Nscale 正針對工地啟動「有序降載（managed ramp-down）」，同時持續與貸款方及投資人協商，目標在 2027 年第一季完成融資並恢復施工。"
+    },
+    {
+      "en": "Alongside the West Virginia pause, Nscale also scrapped a planned $1.65 billion acquisition of AI software startup Anyscale and faced delays in its public listing timeline, underscoring broader cash-flow and execution pressures.",
+      "zh": "除了暫停西維吉尼亞州園區工程外，Nscale 也取消了原訂以 16.5 億美元收購 AI 軟體新創 Anyscale 的計畫，其上市時程亦面臨延後，凸顯出公司整體面臨的現金流與執行壓力。"
+    },
+    {
+      "en": "Industry analysts say the abrupt halt highlights the growing financial strain facing smaller, specialized 'neocloud' AI infrastructure providers as they attempt to finance capital-intensive data center buildouts in an era of tighter credit scrutiny.",
+      "zh": "產業分析師表示，這場突如其來的停工凸顯出中小型專業「新雲端（neocloud）」AI 基礎設施業者所面臨的沉重財務壓力——在信貸審核趨嚴的環境下，要為極度資本密集的資料中心擴建籌資變得越來越困難。"
+    },
+    {
+      "en": "The announcement sent ripples across global equity markets, weighing on AI infrastructure names, semiconductor stocks, and broader tech indices as investors reassessed the debt-heavy funding models underpinning the ongoing AI buildout boom.",
+      "zh": "這項消息在全球股市掀起波瀾，拖累 AI 基礎設施概念股、半導體類股與大盤科技指數走低，投資人也開始重新評估支撐這波 AI 建置熱潮的高負債融資模式是否具可持續性。"
+    }
+  ]
+}

@@ -5,7 +5,7 @@ cd "$(dirname "$0")/.."
 
 python3 scripts/update_catalog.py
 
-git add extension/subtitles mobile scripts .github README.md .gitignore extension/manifest.json extension/content.js extension/styles.css extension/popup.html
+git add extension/subtitles extension/articles mobile scripts .github README.md .gitignore extension/manifest.json extension/content.js extension/styles.css extension/popup.html
 
 if git diff --cached --quiet; then
   echo "沒有需要推送的變更。"
