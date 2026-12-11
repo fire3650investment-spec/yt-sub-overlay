@@ -1,0 +1,1407 @@
+1
+00:00:00,160 --> 00:00:05,829
+Today we're going to cover one of my most requested videos, Norwegian singles
+
+2
+00:00:05,839 --> 00:00:09,589
+training. Now, what in the world is this? If you're an endurance or running
+
+3
+00:00:09,599 --> 00:00:14,150
+nerd, you've probably heard of Yakabinger Britson's double threshold,
+
+4
+00:00:14,160 --> 00:00:19,830
+which basically means in the same day, we want to stack two sub threshold
+
+5
+00:00:19,840 --> 00:00:24,230
+workouts together. And we do that maybe once or twice a week, add some more
+
+6
+00:00:24,240 --> 00:00:29,109
+threshold stuff, couple it with some other training, and we get the Inger
+
+7
+00:00:29,119 --> 00:00:34,790
+Britson method. Now, here's where Norwegian singles comes into play. It's
+
+8
+00:00:34,800 --> 00:00:40,549
+basically taking Inger Britson's method and saying, how do we apply this to the
+
+9
+00:00:40,559 --> 00:00:45,990
+serious common folk? So, the person who's not able to do double thresholds,
+
+10
+00:00:46,000 --> 00:00:51,029
+the person who's maybe training 50 or 60 miles a week or something in that range.
+
+11
+00:00:51,039 --> 00:00:55,670
+and saying, "Hey, I'm not an elite. I'm not a sub elite. I'm a serious amateur.
+
+12
+00:00:55,680 --> 00:01:00,229
+This is what I do." As best as I can tell, it came out of some Let's Run
+
+13
+00:01:00,239 --> 00:01:04,229
+threads, which is strange and interesting, but I'm going to summarize
+
+14
+00:01:04,239 --> 00:01:08,390
+what in the world it is first, and then we'll talk about is it appropriate,
+
+15
+00:01:08,400 --> 00:01:12,550
+where are its strengths and weaknesses, its pitfalls, all of that stuff. So,
+
+16
+00:01:12,560 --> 00:01:18,390
+follow along. So, there's hundreds of pages of documents on this thing, okay?
+
+17
+00:01:18,400 --> 00:01:20,870
+But we're going to simplify it. It's
+
+18
+00:01:20,880 --> 00:01:24,710
+essentially two to three sub threshold
+
+19
+00:01:24,720 --> 00:01:28,230
+workouts a week with everything else
+
+20
+00:01:28,240 --> 00:01:34,149
+being easy. Okay? And when I mean easy, I mean easy. So slow, easy running, not
+
+21
+00:01:34,159 --> 00:01:38,630
+steady running. Sometimes there's variation, some strides. Sometimes they
+
+22
+00:01:38,640 --> 00:01:40,469
+say you can add in other workouts, but
+
+23
+00:01:40,479 --> 00:01:45,109
+the core of it is all sub threshold plus
+
+24
+00:01:45,119 --> 00:01:50,789
+easy. Okay, this goes away from the traditional Jack Daniels approach, which
+
+25
+00:01:50,799 --> 00:01:53,749
+is essentially mix up your threshold
+
+26
+00:01:53,759 --> 00:01:59,510
+stuff, your reps, your V2 max work, your long runs, two hard workouts a week, and
+
+27
+00:01:59,520 --> 00:02:02,630
+a long run and have at it.
+
+28
+00:02:02,640 --> 00:02:05,590
+The theory is that you can accumulate a
+
+29
+00:02:05,600 --> 00:02:10,070
+higher amount of load with less risk of
+
+30
+00:02:10,080 --> 00:02:15,190
+overtraining, injury, etc. because you're going below threshold. Okay?
+
+31
+00:02:15,200 --> 00:02:19,910
+because it's not as strenuous, we'll say, as going down and hammering out 800
+
+32
+00:02:19,920 --> 00:02:25,270
+meter repeats or what have you, which is hard, especially for a serious amateur
+
+33
+00:02:25,280 --> 00:02:28,869
+athlete. That's the theory behind it.
+
+34
+00:02:28,879 --> 00:02:34,309
+Now, let's slice and dice this apart a little bit. Where where did this really
+
+35
+00:02:34,319 --> 00:02:37,190
+come from? So, when I started to look at
+
+36
+00:02:37,200 --> 00:02:43,190
+this, my mind goes back to, oh, this is Marius backend. This is just a
+
+37
+00:02:43,200 --> 00:02:47,990
+simplification of Mary's back end which makes sense because if you know anything
+
+38
+00:02:48,000 --> 00:02:53,509
+and I covered this in another video on the Inger Britson double thresholding
+
+39
+00:02:53,519 --> 00:02:58,229
+Britson got his idea from Mary's Back Backan another Norwegian athlete in the
+
+40
+00:02:58,239 --> 00:03:01,350
+early 2000s ran I think 1306 for 5K one
+
+41
+00:03:01,360 --> 00:03:04,630
+of the few non East Africans who was
+
+42
+00:03:04,640 --> 00:03:09,910
+competitive at that time in the world he went to York High School in the US
+
+43
+00:03:09,920 --> 00:03:15,350
+famous high school for running was state champ, all that good stuff. And he had
+
+44
+00:03:15,360 --> 00:03:19,190
+this message board in the early 2000s where he essentially put out all his
+
+45
+00:03:19,200 --> 00:03:23,990
+training and said, "I'm going all in essentially on threshold training or sub
+
+46
+00:03:24,000 --> 00:03:29,350
+threshold training." And I should mention the key here in the Norwegian
+
+47
+00:03:29,360 --> 00:03:33,750
+singles is it's sub threshold. So Daniels likes to ride right at that line
+
+48
+00:03:33,760 --> 00:03:38,470
+or right below that line. Back in and others including the singles say, "Hey,
+
+49
+00:03:38,480 --> 00:03:43,350
+let's be a little cautious. Let's go down a little bit." So if threshold was
+
+50
+00:03:43,360 --> 00:03:47,910
+4 millm moles, we'd want most of our stuff between 2 and a half and 3 and 1/2
+
+51
+00:03:47,920 --> 00:03:53,430
+millles of lactate. So basically a tad playing it safe. Back in originated this
+
+52
+00:03:53,440 --> 00:03:56,630
+idea, okay, he said don't ride that line
+
+53
+00:03:56,640 --> 00:03:59,830
+like play it safe. And back's whole idea
+
+54
+00:03:59,840 --> 00:04:03,670
+was for aerobic development. Okay, the
+
+55
+00:04:03,680 --> 00:04:08,630
+more we can accumulate of this stuff in this kind of area, the better off we
+
+56
+00:04:08,640 --> 00:04:14,550
+are. he'd suggest building up to 30 to 40% of your mileage
+
+57
+00:04:14,560 --> 00:04:16,949
+coming from this sub threshold work.
+
+58
+00:04:16,959 --> 00:04:22,310
+Now, the Norwegian singles often says between 20 and 25% which makes sense
+
+59
+00:04:22,320 --> 00:04:27,350
+given the different audience, but back wasn't obsessed with two threshold
+
+60
+00:04:27,360 --> 00:04:31,909
+workouts in a day. Like we've kind of simplified the Inger Britson method. His
+
+61
+00:04:31,919 --> 00:04:36,550
+was essentially we need to accumulate sessions. Sometimes that's back to back
+
+62
+00:04:36,560 --> 00:04:41,189
+in the same day. Sometimes it's like doing two, three, four in a week. We're
+
+63
+00:04:41,199 --> 00:04:44,790
+just trying to accumulate the most amount of volume while we're covering
+
+64
+00:04:44,800 --> 00:04:48,390
+and etc. to be able to handle this.
+
+65
+00:04:48,400 --> 00:04:53,590
+Okay. So, the Norwegian singles is a simplification for the lay person of
+
+66
+00:04:53,600 --> 00:04:57,350
+what back was doing. Okay.
+
+67
+00:04:57,360 --> 00:05:02,390
+How do I know this? Cuz I tried this method with some variation back in the
+
+68
+00:05:02,400 --> 00:05:05,830
+early 2000s. I want to say 2005 2006
+
+69
+00:05:05,840 --> 00:05:11,350
+range. I was reading back in message board. I got myself a lactate measuring
+
+70
+00:05:11,360 --> 00:05:14,550
+device, portable lactate measuring device and said, you know what, during
+
+71
+00:05:14,560 --> 00:05:16,550
+my base train, I'm going to try this.
+
+72
+00:05:16,560 --> 00:05:20,710
+So, I went from the traditional Daniels one threshold thing to doing two to
+
+73
+00:05:20,720 --> 00:05:24,950
+three threshold sessions a week. And again, this is a sub threshold. It was
+
+74
+00:05:24,960 --> 00:05:30,230
+based on backends work. There was a variation though here is contrary to the
+
+75
+00:05:30,240 --> 00:05:35,110
+Norwegian singles and I think this is important. back and didn't say just do
+
+76
+00:05:35,120 --> 00:05:40,550
+threshold and easy running. No, he came out of the
+
+77
+00:05:40,560 --> 00:05:45,670
+Sebastian Co, Peter Co model of training. Peter Co was one of his early
+
+78
+00:05:45,680 --> 00:05:50,790
+coaches who had a mixed blended model where it said, "Hey, we need to balance
+
+79
+00:05:50,800 --> 00:05:54,950
+these things out. We need a little bit of all these spices. Different periods
+
+80
+00:05:54,960 --> 00:06:00,070
+of time we emphasize different things." So, backend was very keen on, which
+
+81
+00:06:00,080 --> 00:06:03,670
+we'll get to in a minute, balancing things out. And if we went too far on
+
+82
+00:06:03,680 --> 00:06:07,110
+the threshold, even though we emphasized it a lot, if we don't counterbalance
+
+83
+00:06:07,120 --> 00:06:10,150
+that, some things that might harm us in
+
+84
+00:06:10,160 --> 00:06:15,189
+training will occur. So, when I was experimenting with this two to three
+
+85
+00:06:15,199 --> 00:06:20,309
+threshold sessions a week during the my base phase training, I'd include hill
+
+86
+00:06:20,319 --> 00:06:22,870
+sprints or what I'd call rhythm 200s.
+
+87
+00:06:22,880 --> 00:06:27,110
+The key is they weren't hard that hard because they had longer recovery, but
+
+88
+00:06:27,120 --> 00:06:32,150
+they were there to keep the speed plus anorobic capacity
+
+89
+00:06:32,160 --> 00:06:36,550
+in session. Now, how did this work for me? It worked really well for a base
+
+90
+00:06:36,560 --> 00:06:41,350
+phase training. Okay, I think during those years, we used to have this 10mi
+
+91
+00:06:41,360 --> 00:06:45,749
+hill circuit in Houston and it had some good hills and I ran it a couple times
+
+92
+00:06:45,759 --> 00:06:49,670
+in 51 and 50 minutes. I think 5015 was
+
+93
+00:06:49,680 --> 00:06:52,790
+my best time which was really stout for
+
+94
+00:06:52,800 --> 00:06:56,870
+this course. Okay, so aerobically it
+
+95
+00:06:56,880 --> 00:07:02,309
+works really well. The way I used to frame it back then and I kind of
+
+96
+00:07:02,319 --> 00:07:07,029
+borrowed this from back is it gets you in good enough shape where if you change
+
+97
+00:07:07,039 --> 00:07:12,309
+and you start to peak in 6 to 8 weeks you can be in really good shape for most
+
+98
+00:07:12,319 --> 00:07:17,990
+races with some caveats. Okay. So, the upside to this method is it's like a
+
+99
+00:07:18,000 --> 00:07:22,870
+supercharger to your high-end aerobic system. So, lactate threshold, those
+
+100
+00:07:22,880 --> 00:07:25,670
+other things. It really works and it
+
+101
+00:07:25,680 --> 00:07:29,510
+really works quickly. The downside
+
+102
+00:07:29,520 --> 00:07:34,070
+though is this is that it can squash
+
+103
+00:07:34,080 --> 00:07:38,309
+your anorobic capacity. Now, we're going to simplify things instead of use
+
+104
+00:07:38,319 --> 00:07:41,110
+jargon. Think of it as your anorobic
+
+105
+00:07:41,120 --> 00:07:45,189
+systems ability or capacity to like
+
+106
+00:07:45,199 --> 00:07:47,909
+throw a ton of lactate into the system.
+
+107
+00:07:47,919 --> 00:07:52,550
+So if I was to tell you to go run all out 400, go race the 4x4 and then I took
+
+108
+00:07:52,560 --> 00:07:58,309
+your lactate afterwards. This is a rough estimate of our anorobic capacity. If I
+
+109
+00:07:58,319 --> 00:08:03,749
+get 20 bim moles of lactate, which is a ton after that 400, that tells me my
+
+110
+00:08:03,759 --> 00:08:09,189
+capacity to produce energy anorobically is higher than if I only got 15 millm
+
+111
+00:08:09,199 --> 00:08:13,909
+moles. And you'll often see a correlation to the speed as well given
+
+112
+00:08:13,919 --> 00:08:16,390
+some other constraints.
+
+113
+00:08:16,400 --> 00:08:20,710
+We need some of that. Okay,
+
+114
+00:08:20,720 --> 00:08:24,950
+this is why. And if you look at the work, I'd highly recommend it's a little
+
+115
+00:08:24,960 --> 00:08:30,390
+technical, but the work of Yan Olrech who was a swim coach and scientist who
+
+116
+00:08:30,400 --> 00:08:34,870
+in his book the science of winning illustrated this brilliantly is it's
+
+117
+00:08:34,880 --> 00:08:40,070
+almost we have the this this push and pull of the aerobic and anorobic
+
+118
+00:08:40,080 --> 00:08:42,790
+systems. Okay? And if we swing too far
+
+119
+00:08:42,800 --> 00:08:48,389
+in one direction, we kind of diminish the other. Right? This is why you don't
+
+120
+00:08:48,399 --> 00:08:52,389
+take a 100 meter sprinter who's very fast twitch orientated and make them run
+
+121
+00:08:52,399 --> 00:08:54,470
+cross country to develop a base.
+
+122
+00:08:54,480 --> 00:08:58,150
+Instead, to develop that base or foundation, you have them do some not so
+
+123
+00:08:58,160 --> 00:09:02,630
+fast 200s or 150s or grass fart licks,
+
+124
+00:09:02,640 --> 00:09:05,269
+which isn't as aerobically demanding so
+
+125
+00:09:05,279 --> 00:09:08,710
+it doesn't pull that rope out of
+
+126
+00:09:08,720 --> 00:09:12,230
+alignment or misplace the the seessaw of
+
+127
+00:09:12,240 --> 00:09:16,070
+balancing things. This is why I did 200s
+
+128
+00:09:16,080 --> 00:09:20,949
+or hill sprints. This was why Backin during his heavy threshold sessions
+
+129
+00:09:20,959 --> 00:09:24,790
+institute what he'd call real speed
+
+130
+00:09:24,800 --> 00:09:27,269
+once every 10 to 14 days. What was real
+
+131
+00:09:27,279 --> 00:09:31,110
+speed? Essentially anything from 30 m to
+
+132
+00:09:31,120 --> 00:09:36,230
+150 m very fast long rest. Generally
+
+133
+00:09:36,240 --> 00:09:41,269
+strides won't do it for you. Okay, strides are nice. They have some good
+
+134
+00:09:41,279 --> 00:09:43,829
+benefits, but they're not going to
+
+135
+00:09:43,839 --> 00:09:49,670
+maintain that anorobic capacity. Well, the other downside, so now that we have
+
+136
+00:09:49,680 --> 00:09:53,430
+this seessaw balance, does that matter so much? If you're a ultramarathon
+
+137
+00:09:53,440 --> 00:09:57,190
+runner, not as much. But if you're training for the mile or if you're a
+
+138
+00:09:57,200 --> 00:10:02,550
+more speedoriented 5K runner, it absolutely matters. How do we know this?
+
+139
+00:10:02,560 --> 00:10:07,190
+Again, we can go back to the source. We can go back to Marius Backan who when
+
+140
+00:10:07,200 --> 00:10:09,030
+he's outlining these theories in the
+
+141
+00:10:09,040 --> 00:10:14,790
+early 2000s writes okay for fast twitch guys
+
+142
+00:10:14,800 --> 00:10:16,710
+too much
+
+143
+00:10:16,720 --> 00:10:22,150
+sub threshold kills them okay
+
+144
+00:10:22,160 --> 00:10:26,470
+at training what he's calling sub threshold and now I'm quoting him
+
+145
+00:10:26,480 --> 00:10:32,069
+training must be avoided if the athlete is a pure 800 meter type then he goes on
+
+146
+00:10:32,079 --> 00:10:36,790
+to give the example of olymp Olympic champion Rodal who started with this
+
+147
+00:10:36,800 --> 00:10:41,030
+heavy emphasis of sub threshold
+
+148
+00:10:41,040 --> 00:10:45,990
+training after he won the Olympics a couple years later and he went from 142
+
+149
+00:10:46,000 --> 00:10:50,790
+in 1996 to barely getting sub 146 once
+
+150
+00:10:50,800 --> 00:10:55,990
+in 1998. Okay. Why? Because too much
+
+151
+00:10:56,000 --> 00:11:00,550
+threshold, especially fast treadoriented athletes, especially in the 800 or the
+
+152
+00:11:00,560 --> 00:11:05,190
+815 athletes, like it shifts that balance. Their anorobic capacity goes
+
+153
+00:11:05,200 --> 00:11:10,069
+down. They have a huge aerobic engine, all that stuff, lactate threshold, but
+
+154
+00:11:10,079 --> 00:11:14,150
+they can't utilize it. As well, if we
+
+155
+00:11:14,160 --> 00:11:19,030
+move on from the pure 800 runner to the more 15 oriented athlete, it depends or
+
+156
+00:11:19,040 --> 00:11:24,230
+mile oriented athlete depends who you are. right back and went on to point out
+
+157
+00:11:24,240 --> 00:11:27,509
+more aerobic base like Elgar Rouge who
+
+158
+00:11:27,519 --> 00:11:31,430
+was highly successful 155k double gold.
+
+159
+00:11:31,440 --> 00:11:35,590
+If you're more of like them, you can get away with more lactate threshold and
+
+160
+00:11:35,600 --> 00:11:37,509
+disrupting that balance a little bit.
+
+161
+00:11:37,519 --> 00:11:42,630
+But if you're more of the 850 athlete like a Sebastian co for example or in
+
+162
+00:11:42,640 --> 00:11:46,069
+our modern world a Josh Hoey then too
+
+163
+00:11:46,079 --> 00:11:50,310
+much of the lactate threshold stuff or
+
+164
+00:11:50,320 --> 00:11:54,069
+sub threshold is going to disrupt that
+
+165
+00:11:54,079 --> 00:11:58,790
+balance back and went on to say for that type you're actually a little bit better
+
+166
+00:11:58,800 --> 00:12:03,829
+training right at threshold than the sub threshold stuff in decreasing the volume
+
+167
+00:12:03,839 --> 00:12:07,910
+of the stuff. The point is we have this balance. Does that apply to a
+
+168
+00:12:07,920 --> 00:12:12,870
+marathoner? To a degree, but to a smaller degree because the fiber type
+
+169
+00:12:12,880 --> 00:12:17,829
+combination isn't as large. Okay? Hope that makes sense. But if you're training
+
+170
+00:12:17,839 --> 00:12:20,790
+for a 5K, still applies. And I remember
+
+171
+00:12:20,800 --> 00:12:26,389
+this from doing lactate testing is I would mess up this balance every once in
+
+172
+00:12:26,399 --> 00:12:30,069
+a while. And all of a sudden in my anorobic capacity, I'd go from running a
+
+173
+00:12:30,079 --> 00:12:35,750
+50-cond 400 producing 18 millles to the next time I'd run a 52 second 400 all
+
+174
+00:12:35,760 --> 00:12:40,870
+out producing like 14 millm moles. I just didn't have the anorobic capacity
+
+175
+00:12:40,880 --> 00:12:46,550
+to produce that stuff and my 1500 time would tank and even my five 5k time
+
+176
+00:12:46,560 --> 00:12:50,949
+would tank a little bit a little bit less but still go into the toilet a
+
+177
+00:12:50,959 --> 00:12:55,509
+little bit because I didn't have the correct balance.
+
+178
+00:12:55,519 --> 00:13:01,430
+The other thing that is really important here, okay, lactate threshold aerobic
+
+179
+00:13:01,440 --> 00:13:05,750
+ability is just one component that contributes to performance. Depending on
+
+180
+00:13:05,760 --> 00:13:11,350
+the race, it contributes a large amount, but depending on the individual, as we
+
+181
+00:13:11,360 --> 00:13:14,629
+saw with the fast twitch, slow twitch orientation, which we'll cover in a
+
+182
+00:13:14,639 --> 00:13:18,389
+future video in depth, is the limiting
+
+183
+00:13:18,399 --> 00:13:21,110
+factor can shift, especially among
+
+184
+00:13:21,120 --> 00:13:26,790
+amateurs. Okay. So for instance, we have V2 max, we have lactate threshold, we
+
+185
+00:13:26,800 --> 00:13:32,310
+have running economy, we have what's now called physiological resilience, which
+
+186
+00:13:32,320 --> 00:13:36,790
+basically means how much do those parameters change under fatigue. So your
+
+187
+00:13:36,800 --> 00:13:42,389
+running economy is different at mile 20 than it is at mile one. Okay? And how
+
+188
+00:13:42,399 --> 00:13:47,910
+much it declines differs based on your training. For instance, we have what we
+
+189
+00:13:47,920 --> 00:13:53,509
+could call speed reserves. So the gap between your sprint or your we'll call
+
+190
+00:13:53,519 --> 00:13:56,790
+it anorobic capacity and your aerobic or
+
+191
+00:13:56,800 --> 00:14:01,750
+V2 max like how much space do you have between that for every individual the
+
+192
+00:14:01,760 --> 00:14:06,389
+limiting factor will differ okay
+
+193
+00:14:06,399 --> 00:14:11,269
+and for each training quality what directs it or
+
+194
+00:14:11,279 --> 00:14:14,069
+attacks it or helps it differs as well.
+
+195
+00:14:14,079 --> 00:14:18,550
+For instance, if we take running economy, running a lot of miles helps,
+
+196
+00:14:18,560 --> 00:14:21,269
+but what else helps? Running pretty
+
+197
+00:14:21,279 --> 00:14:26,790
+fast. As back said, you have to, quoting him, you have to run at faster speeds to
+
+198
+00:14:26,800 --> 00:14:31,350
+improve running economy, and you have to do this on top of heavy sub threshold
+
+199
+00:14:31,360 --> 00:14:37,110
+work and mileage. If you don't, your kink in the pipe will eventually
+
+200
+00:14:37,120 --> 00:14:42,629
+shift. Now, for amateurs or serious amateurs, the good news is this is
+
+201
+00:14:42,639 --> 00:14:47,910
+they're generally not near their capacity at any of these qualities. So,
+
+202
+00:14:47,920 --> 00:14:51,750
+if you go heavy on the threshold, you get a big boost. Some of these other
+
+203
+00:14:51,760 --> 00:14:55,990
+things won't improve much, but you're still going to see large improvements in
+
+204
+00:14:56,000 --> 00:15:01,030
+races because you've shored up one of the important ones. But at some point,
+
+205
+00:15:01,040 --> 00:15:06,470
+you're going to get to a point where the kink in the pipe has shifted. Okay? So,
+
+206
+00:15:06,480 --> 00:15:11,269
+we have to think about it. So, all of this said, what's the conclusion? What
+
+207
+00:15:11,279 --> 00:15:16,550
+would I do here? I think it's a good way to improve your base. I think it's a
+
+208
+00:15:16,560 --> 00:15:18,069
+good way to improve your aerobic
+
+209
+00:15:18,079 --> 00:15:22,949
+foundation. It's like I knew in 2005 and
+
+210
+00:15:22,959 --> 00:15:27,350
+later incorporated into high school training. You can see logs of this. If
+
+211
+00:15:27,360 --> 00:15:29,670
+you want to boost high-end aerobic
+
+212
+00:15:29,680 --> 00:15:33,509
+ability, doing two to three thresh sub
+
+213
+00:15:33,519 --> 00:15:36,550
+threshold sessions a week will get you a
+
+214
+00:15:36,560 --> 00:15:40,230
+nice boost pretty quickly. Okay. The
+
+215
+00:15:40,240 --> 00:15:46,150
+downside is it does have an effect on that anorobic capacity or that speed
+
+216
+00:15:46,160 --> 00:15:49,509
+unlike what we see in the Norwegian singles
+
+217
+00:15:49,519 --> 00:15:55,189
+method. I would say, you know, for caution sake and for development sake,
+
+218
+00:15:55,199 --> 00:15:59,189
+you should counterbalance it. If you do two threshold sessions a week and add
+
+219
+00:15:59,199 --> 00:16:01,509
+one hill sprint session, guess what?
+
+220
+00:16:01,519 --> 00:16:04,870
+You're probably going to be pretty good for most people, unless you're 800
+
+221
+00:16:04,880 --> 00:16:07,509
+runner or maybe even 800500 runner.
+
+222
+00:16:07,519 --> 00:16:13,350
+Okay? But you counterbalance it. I take it a step further and say sometimes you
+
+223
+00:16:13,360 --> 00:16:17,430
+should do a hill sprint and sometimes you should do what I call rhythm 200s
+
+224
+00:16:17,440 --> 00:16:20,710
+during that base phase which are essentially and I've covered this in
+
+225
+00:16:20,720 --> 00:16:24,870
+other videos aerobic intervals but essentially going out running some 200s
+
+226
+00:16:24,880 --> 00:16:28,230
+at mile pace or a little bit faster with
+
+227
+00:16:28,240 --> 00:16:33,590
+longer recovery a slow 200 jog or standing around for 90 seconds. The
+
+228
+00:16:33,600 --> 00:16:39,110
+point isn't to create fatigue. is to get that rhythm of running faster which will
+
+229
+00:16:39,120 --> 00:16:41,430
+improve your economy and some other
+
+230
+00:16:41,440 --> 00:16:46,870
+aspects as well. Even if
+
+231
+00:16:46,880 --> 00:16:50,870
+you are training for a longer distance event, you say, "Hey, this Norwegian
+
+232
+00:16:50,880 --> 00:16:52,870
+singles method is is going great.
+
+233
+00:16:52,880 --> 00:16:58,310
+Awesome." But at some point, if you want to optimize that performance, you're
+
+234
+00:16:58,320 --> 00:16:59,670
+going to have to shift your training.
+
+235
+00:16:59,680 --> 00:17:05,590
+How do we know this? Again, back told us this 20 years ago. Okay? And before that
+
+236
+00:17:05,600 --> 00:17:09,510
+we had people like Co and Lyd and others.
+
+237
+00:17:09,520 --> 00:17:11,350
+Let me take you a step through history.
+
+238
+00:17:11,360 --> 00:17:15,350
+The sub threshold although it was more than two to three times a week. This is
+
+239
+00:17:15,360 --> 00:17:19,990
+essentially what people like Ron Clark
+
+240
+00:17:20,000 --> 00:17:23,510
+did in the 60s where everything was kind
+
+241
+00:17:23,520 --> 00:17:29,270
+of moderately hard most days of the week. What we know from Clark is exactly
+
+242
+00:17:29,280 --> 00:17:33,510
+what I just explained. He would got in really good aerobics shape so he could
+
+243
+00:17:33,520 --> 00:17:37,669
+break world records and smash world records at 5k and 10k. But when it came
+
+244
+00:17:37,679 --> 00:17:43,430
+to racing, what's he famous for? Never winning the gold medal. Why? because he
+
+245
+00:17:43,440 --> 00:17:48,390
+never trained that anorobic ability, that speed side
+
+246
+00:17:48,400 --> 00:17:54,230
+to be able to shift gears and have that gap between and the capacity of his
+
+247
+00:17:54,240 --> 00:17:59,029
+anorobic system to shift gears to recruit fast twitch fibers
+
+248
+00:17:59,039 --> 00:18:04,789
+off even a moderate pace. That's why he never won a gold. So, it's a perfect
+
+249
+00:18:04,799 --> 00:18:09,270
+example. Although Clark was much more than two days a week of threshold, you
+
+250
+00:18:09,280 --> 00:18:14,630
+get the idea. Okay, so that's how I would look at it. The other thing that I
+
+251
+00:18:14,640 --> 00:18:17,110
+would I would say is we need to shift.
+
+252
+00:18:17,120 --> 00:18:21,110
+So at some point you're not going to need to go from your Norwegian singles
+
+253
+00:18:21,120 --> 00:18:25,590
+of two to three threshold and easy run or hopefully two threshold and some fast
+
+254
+00:18:25,600 --> 00:18:30,310
+work. You're going to say, "Hey, we got to top up the system." And that's where
+
+255
+00:18:30,320 --> 00:18:34,470
+depending on the race you're training for, you bring in some either
+
+256
+00:18:34,480 --> 00:18:36,310
+specificity, meaning if you're training
+
+257
+00:18:36,320 --> 00:18:41,110
+for a 5k, some 5k pace rep work, either
+
+258
+00:18:41,120 --> 00:18:45,110
+working down to it or working from the bottom up from those 200s, extending it
+
+259
+00:18:45,120 --> 00:18:49,750
+out and slowing down. You're bringing in some of that specificity, create
+
+260
+00:18:49,760 --> 00:18:54,630
+specific endurance, which will bring the speed and endurance together to help you
+
+261
+00:18:54,640 --> 00:18:59,110
+improve. Or if we're looking at longer events, we're looking at some sort of
+
+262
+00:18:59,120 --> 00:19:05,110
+speed endurance or speed anorobic support, which can help as well. But at
+
+263
+00:19:05,120 --> 00:19:09,350
+some point, we have to change the stimulus
+
+264
+00:19:09,360 --> 00:19:12,549
+in order to bring everything together as
+
+265
+00:19:12,559 --> 00:19:17,669
+it is important in the marathon. No. But what I would argue is depending on what
+
+266
+00:19:17,679 --> 00:19:23,270
+you're you call your sub threshold is what we know in Canova outline this is
+
+267
+00:19:23,280 --> 00:19:29,110
+that peak half marathon shape and peak marathon shape are not the same thing.
+
+268
+00:19:29,120 --> 00:19:33,430
+So for instance, what happens is if we do a lot of work in that three to three
+
+269
+00:19:33,440 --> 00:19:38,230
+and a half to close to four mill moles depending on the athlete but basically
+
+270
+00:19:38,240 --> 00:19:43,990
+faster than marathon pace. We don't get as good at sparing glycogen, burning
+
+271
+00:19:44,000 --> 00:19:48,549
+more fat, becoming more fuel efficient during training, which doesn't translate
+
+272
+00:19:48,559 --> 00:19:53,830
+into racing. So at some point, even if you're doing this threshold session, I
+
+273
+00:19:53,840 --> 00:19:58,310
+know people have run relatively fast marathons off this. I get it. But if you
+
+274
+00:19:58,320 --> 00:20:02,230
+care about your overall performance, we need to shift gears and not keep
+
+275
+00:20:02,240 --> 00:20:07,669
+propping up that threshold. But create a little bit of gap between our marathon
+
+276
+00:20:07,679 --> 00:20:12,310
+pace or sometimes our first aerobic threshold or first lactate threshold
+
+277
+00:20:12,320 --> 00:20:16,630
+depending on the science you like and our lactate threshold or second lactate
+
+278
+00:20:16,640 --> 00:20:21,669
+threshold. Okay. How do we do that? More longer marathon pace work much sub
+
+279
+00:20:21,679 --> 00:20:26,630
+threshold more around 2 millm moles depending on the person. that really
+
+280
+00:20:26,640 --> 00:20:29,590
+makes a difference. The last thing I'll
+
+281
+00:20:29,600 --> 00:20:34,470
+say as well um on the threshold development is something that Kenova
+
+282
+00:20:34,480 --> 00:20:39,110
+pointed out and that I've measured as well is that the threshold doesn't just
+
+283
+00:20:39,120 --> 00:20:43,750
+respond or develop from pushing it up from the bottom. Occasionally, we need
+
+284
+00:20:43,760 --> 00:20:49,590
+to go over the top and pull it up. Now, this applies to more serious elite sub
+
+285
+00:20:49,600 --> 00:20:54,710
+elite athletes, but at some point you have to transition where we're saying,
+
+286
+00:20:54,720 --> 00:20:57,909
+"Hey, we're doing more of the sub threshold stuff, but we're going to do a
+
+287
+00:20:57,919 --> 00:21:01,830
+little bit of that a little ahead of above threshold." This is where the
+
+288
+00:21:01,840 --> 00:21:06,230
+critical velocity ideas come in or Kenova's alternations where you're
+
+289
+00:21:06,240 --> 00:21:11,830
+pulling that threshold up as well. All right. So, we've gone
+
+290
+00:21:11,840 --> 00:21:17,750
+through a lot in some I think it's great for boosting your lactate threshold high
+
+291
+00:21:17,760 --> 00:21:23,430
+and aerobic system. I think it's a very limited slice of the pie. Going back to
+
+292
+00:21:23,440 --> 00:21:28,710
+the original thesis of does it allow us to accumulate more load depending on how
+
+293
+00:21:28,720 --> 00:21:32,950
+we define load. Sure, to a degree. But
+
+294
+00:21:32,960 --> 00:21:37,830
+if I really wanted to accumulate load that was a little higher quality like
+
+295
+00:21:37,840 --> 00:21:43,669
+the sub threshold idea, I'd probably do some variation of a zatipekc iglooy blot
+
+296
+00:21:43,679 --> 00:21:48,070
+short intervals. I could get more load out of that. Just look at swimmers,
+
+297
+00:21:48,080 --> 00:21:51,669
+right? I get it. No pounding. But Danny
+
+298
+00:21:51,679 --> 00:21:56,789
+Henderson did this famously to run a I think a 1320 something 5K. He trained
+
+299
+00:21:56,799 --> 00:22:01,110
+with a swim coach. His training is fascinating. Go Google it. Look it up.
+
+300
+00:22:01,120 --> 00:22:06,630
+But if I really wanted to maximize load while reducing injury risk, I'd do some
+
+301
+00:22:06,640 --> 00:22:12,070
+variation of this. This is why Zatipek got away with doing 5400s in army boots
+
+302
+00:22:12,080 --> 00:22:17,990
+because he's doing not so fast 400s with some rest, which allows him to
+
+303
+00:22:18,000 --> 00:22:22,549
+accumulate ton of load. This is the same reason I athletes were able to
+
+304
+00:22:22,559 --> 00:22:24,710
+accumulate a hell of a lot of load.
+
+305
+00:22:24,720 --> 00:22:30,390
+Okay, now I get it. I'm not suggesting anyone go train out with Zadipc, but the
+
+306
+00:22:30,400 --> 00:22:36,390
+point is load in terms of stress isn't all the beall end all. We need the right
+
+307
+00:22:36,400 --> 00:22:41,990
+balances of different loads to bring the different physiological components to
+
+308
+00:22:42,000 --> 00:22:46,149
+the right place. We also need to forget about the physiology and look at what
+
+309
+00:22:46,159 --> 00:22:50,789
+Kenova and I called the math, which is what pace are you trying to run at and
+
+310
+00:22:50,799 --> 00:22:53,750
+is your body connected to that pace?
+
+311
+00:22:53,760 --> 00:22:56,149
+Meaning, do you have the rhythm at it?
+
+312
+00:22:56,159 --> 00:23:01,430
+Does the rhythm mechanically match up with the physiology? Is there a common
+
+313
+00:23:01,440 --> 00:23:05,590
+component to it? This is why Kenova brings all of this training towards
+
+314
+00:23:05,600 --> 00:23:11,029
+specificity at some point to be able to develop this. Okay, if you're just an
+
+315
+00:23:11,039 --> 00:23:16,470
+amateur, does it matter too much? It depends on what your goals are. So
+
+316
+00:23:16,480 --> 00:23:21,750
+hopefully that gives you the nuance, the science, the history to look at
+
+317
+00:23:21,760 --> 00:23:25,830
+Norwegian singles in a better look. And
+
+318
+00:23:25,840 --> 00:23:28,230
+the last thing I'll tell you is this is
+
+319
+00:23:28,240 --> 00:23:32,470
+that no system is perfect. And if you
+
+320
+00:23:32,480 --> 00:23:37,990
+only rely on one system, you're going to fail at some point. This is why the best
+
+321
+00:23:38,000 --> 00:23:41,990
+coaches don't just say, "Hey, I'm going to use easy interval method. I'm going
+
+322
+00:23:42,000 --> 00:23:45,270
+to use Jack Daniels. I'm going to use Kenova. I'm going to use Norwegian
+
+323
+00:23:45,280 --> 00:23:47,669
+singles. I'm going to go strict lineard.
+
+324
+00:23:47,679 --> 00:23:52,310
+No, the best coaches figure out, okay, what applies to this athlete in this
+
+325
+00:23:52,320 --> 00:23:55,029
+moment at this point? You need more
+
+326
+00:23:55,039 --> 00:24:00,789
+tools and eventually the Norwegian singles, if you just stick to the
+
+327
+00:24:00,799 --> 00:24:06,230
+threshold and the easy stuff, you got to hit a wall or you're going to be very
+
+328
+00:24:06,240 --> 00:24:12,230
+far from maximizing stuff. And I would argue that you can do it with even lower
+
+329
+00:24:12,240 --> 00:24:15,990
+injury risk if you add in some of the
+
+330
+00:24:16,000 --> 00:24:20,630
+hill sprints, the rhythm 200s, the transitioning to
+
+331
+00:24:20,640 --> 00:24:25,430
+somewhat fast but not that hard intervals. I think the mistake many
+
+332
+00:24:25,440 --> 00:24:30,710
+people make is they see key sessions and they think, "Oh, I got to knock this out
+
+333
+00:24:30,720 --> 00:24:36,070
+of the freaking park. This is a really hard session." That's not true. You can
+
+334
+00:24:36,080 --> 00:24:40,230
+get away with moderate adjusted 800s at
+
+335
+00:24:40,240 --> 00:24:44,870
+controlled pace iglooy style short reps at controlled
+
+336
+00:24:44,880 --> 00:24:47,510
+efforts and still got go run your
+
+337
+00:24:47,520 --> 00:24:53,190
+intervals at specific paces without you know banging your head against the wall
+
+338
+00:24:53,200 --> 00:24:58,950
+and introducing a lot of fatigue. And if I was to say one thing on what's the
+
+339
+00:24:58,960 --> 00:25:02,710
+hole in the systems approach, it is that
+
+340
+00:25:02,720 --> 00:25:06,950
+it doesn't include or consider that we
+
+341
+00:25:06,960 --> 00:25:12,710
+don't have to have these V2 max sessions that wipe us out. We can get the same
+
+342
+00:25:12,720 --> 00:25:18,070
+kind of stimulus or very similar stimulus, very similar in terms of
+
+343
+00:25:18,080 --> 00:25:23,510
+specificity without destroying ourselves on the track. And if you include some of
+
+344
+00:25:23,520 --> 00:25:28,310
+that stuff into this Norwegian singles method, especially after you've built
+
+345
+00:25:28,320 --> 00:25:32,390
+that aerobic foundation and topped it off with some good high-end aerobic
+
+346
+00:25:32,400 --> 00:25:34,870
+stuff, that's going to be much better.
+
+347
+00:25:34,880 --> 00:25:39,590
+So, there you go. History lesson, science, all of it in one place. If you
+
+348
+00:25:39,600 --> 00:25:45,190
+enjoyed this hopefully non-biased breakdown, share with your friends,
+
+349
+00:25:45,200 --> 00:25:49,510
+share with your coaches, colleagues, runners. Let me know what you think, if
+
+350
+00:25:49,520 --> 00:25:51,750
+I got anything wrong or if you agree or
+
+351
+00:25:51,760 --> 00:25:57,669
+disagree. And um like it, subscribe, all that good stuff. Till next time, we're
+
+352
+00:25:57,679 --> 00:26:00,640
+just gonna keep it real
