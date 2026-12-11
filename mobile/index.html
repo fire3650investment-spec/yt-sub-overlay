@@ -681,8 +681,7 @@
         position: fixed;
         top: max(10px, var(--safe-top));
         left: max(12px, env(safe-area-inset-left, 0px));
-        right: max(12px, env(safe-area-inset-right, 0px));
-        justify-content: space-between;
+        justify-content: flex-start;
         align-items: center;
         z-index: 45;
         pointer-events: none;
@@ -763,9 +762,8 @@
     <div class="landscape-hud">
       <div class="hud-group">
         <button class="hud-btn" id="hud-back">← 清單</button>
-      </div>
-      <div class="hud-group">
         <button class="hud-btn" id="hud-mode">雙語</button>
+        <button class="hud-btn" id="hud-rate">1.0x</button>
         <button class="hud-btn" id="hud-font-dec">A-</button>
         <button class="hud-btn" id="hud-font-inc">A+</button>
       </div>
@@ -796,7 +794,7 @@
     (() => {
       "use strict";
 
-      const RATES = [0.75, 1.0, 1.25, 1.5];
+      const RATES = [1.0, 1.25, 1.5, 1.75, 2.0, 0.75];
       const state = {
         activeTab: "videos", // "videos" | "articles"
         catalog: [],
@@ -810,7 +808,7 @@
         mode: localStorage.getItem("ag_m_mode") || "bilingual",
         fontSize: Number(localStorage.getItem("ag_m_size")) || 19,
         autoFollow: true,
-        rateIdx: 1,
+        rateIdx: 0,
         ytReady: false,
         player: null,
         pollTimer: null,
@@ -1206,6 +1204,7 @@
           enablejsapi: "1",
           playsinline: "1",
           fs: "0",
+          cc_load_policy: "0",
           rel: "0",
           modestbranding: "1",
           origin: window.location.origin,
@@ -1499,12 +1498,18 @@
       window.addEventListener("pagehide", saveCurrentProgressNow);
       window.addEventListener("beforeunload", saveCurrentProgressNow);
 
-      rateBtn.addEventListener("click", () => {
+      const hudRateBtn = document.getElementById("hud-rate");
+      function cyclePlaybackRate() {
         state.rateIdx = (state.rateIdx + 1) % RATES.length;
         const rate = RATES[state.rateIdx];
-        rateBtn.textContent = `${rate}x`;
+        const label = `${rate}x`;
+        rateBtn.textContent = label;
+        if (hudRateBtn) hudRateBtn.textContent = label;
         state.player?.setPlaybackRate?.(rate);
-      });
+      }
+
+      rateBtn.addEventListener("click", cyclePlaybackRate);
+      if (hudRateBtn) hudRateBtn.addEventListener("click", cyclePlaybackRate);
 
       followBtn.addEventListener("click", () => {
         state.autoFollow = !state.autoFollow;
