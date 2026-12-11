@@ -1,9 +1,9 @@
 {
   "manifest_version": 3,
-  "name": "YouTube 自訂中文字幕 (Antigravity)",
-  "version": "1.0.0",
-  "description": "在 YouTube 播放器中自動載入 Antigravity 翻譯的繁體中文字幕（或拖曳載入任意 .srt / .vtt 字幕檔）。",
-  "permissions": ["storage"],
+  "name": "YouTube 自訂雙語字幕 & 文章擷取 (Antigravity)",
+  "version": "1.1.0",
+  "description": "在 YouTube 播放器自動載入中英雙語字幕，並可在任意英文網頁一鍵擷取文章正文交給 Antigravity 翻譯至手機閱讀庫。",
+  "permissions": ["storage", "activeTab", "scripting"],
   "host_permissions": ["https://www.youtube.com/*"],
   "content_scripts": [
     {
@@ -21,6 +21,6 @@
   ],
   "action": {
     "default_popup": "popup.html",
-    "default_title": "YouTube 自訂中文字幕"
+    "default_title": "Antigravity 雙語字幕 & 文章擷取"
   }
 }
