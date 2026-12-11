@@ -421,6 +421,101 @@
       padding: 40px 16px;
       font-size: 14px;
     }
+
+    /* 橫向滿版時的極簡懸浮控制（直向隱藏） */
+    .landscape-hud {
+      display: none;
+    }
+
+    /* iPhone 橫向自動進入「劇院滿版＋浮動雙語字幕」模式 */
+    @media (orientation: landscape) and (max-height: 560px) {
+      #player-view.active {
+        max-width: none;
+        width: 100vw;
+        height: 100dvh;
+        background: #000000;
+        position: relative;
+        overflow: hidden;
+      }
+
+      #player-view.active .top-bar,
+      #player-view.active .controls-bar,
+      #player-view.active .transcript-wrap {
+        display: none;
+      }
+
+      #player-view.active .video-stage {
+        width: 100vw;
+        height: 100dvh;
+        aspect-ratio: auto;
+        flex: 1;
+      }
+
+      #player-view.active .live-sub-box {
+        position: fixed;
+        left: 50%;
+        bottom: max(16px, var(--safe-bottom));
+        transform: translateX(-50%);
+        z-index: 40;
+        pointer-events: none;
+        background: transparent;
+        border: none;
+        min-height: 0;
+        padding: 0;
+        max-width: min(88vw, 760px);
+      }
+
+      #player-view.active .live-sub-box:has(.live-empty) {
+        display: none;
+      }
+
+      #player-view.active .live-zh,
+      #player-view.active .live-en {
+        display: inline-block;
+        background: rgba(8, 10, 16, 0.78);
+        padding: 3px 12px;
+        border-radius: 6px;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.9);
+        backdrop-filter: blur(2px);
+      }
+
+      #player-view.active .landscape-hud {
+        display: flex;
+        position: fixed;
+        top: max(10px, var(--safe-top));
+        left: max(12px, env(safe-area-inset-left, 0px));
+        right: max(12px, env(safe-area-inset-right, 0px));
+        justify-content: space-between;
+        align-items: center;
+        z-index: 45;
+        pointer-events: none;
+      }
+
+      .hud-group {
+        display: flex;
+        gap: 6px;
+        pointer-events: auto;
+        opacity: 0.45;
+        transition: opacity 0.2s ease;
+      }
+
+      .hud-group:active,
+      .hud-group:hover {
+        opacity: 1;
+      }
+
+      .hud-btn {
+        border: 1px solid rgba(255, 255, 255, 0.22);
+        background: rgba(15, 23, 42, 0.78);
+        color: #f8fafc;
+        padding: 5px 10px;
+        border-radius: 999px;
+        font-size: 12px;
+        font-weight: 600;
+        cursor: pointer;
+        backdrop-filter: blur(4px);
+      }
+    }
   </style>
 </head>
 <body>
@@ -444,6 +539,17 @@
 
     <div class="video-stage">
       <div id="yt-player"></div>
+    </div>
+
+    <div class="landscape-hud">
+      <div class="hud-group">
+        <button class="hud-btn" id="hud-back">← 清單</button>
+      </div>
+      <div class="hud-group">
+        <button class="hud-btn" id="hud-mode">雙語</button>
+        <button class="hud-btn" id="hud-font-dec">A-</button>
+        <button class="hud-btn" id="hud-font-inc">A+</button>
+      </div>
     </div>
 
     <div class="live-sub-box" id="live-sub-box">
@@ -542,6 +648,10 @@
         document.querySelectorAll("[data-mode]").forEach((btn) => {
           btn.classList.toggle("active", btn.dataset.mode === state.mode);
         });
+        const hudModeBtn = document.getElementById("hud-mode");
+        if (hudModeBtn) {
+          hudModeBtn.textContent = state.mode === "bilingual" ? "雙語" : state.mode === "zh" ? "僅中" : "僅英";
+        }
         localStorage.setItem("ag_m_mode", state.mode);
         renderTranscript();
         renderLiveSub(state.activeIdx);
@@ -771,6 +881,7 @@
         const params = new URLSearchParams({
           enablejsapi: "1",
           playsinline: "1",
+          fs: "0",
           rel: "0",
           modestbranding: "1",
           origin: window.location.origin,
@@ -884,6 +995,20 @@
 
       // 事件綁定
       document.getElementById("back-btn").addEventListener("click", closeVideo);
+      document.getElementById("hud-back").addEventListener("click", closeVideo);
+      document.getElementById("hud-mode").addEventListener("click", () => {
+        const order = ["bilingual", "zh", "en"];
+        state.mode = order[(order.indexOf(state.mode) + 1) % order.length];
+        applyModeUI();
+      });
+      document.getElementById("hud-font-dec").addEventListener("click", () => {
+        state.fontSize = Math.max(14, state.fontSize - 2);
+        applyFontSize();
+      });
+      document.getElementById("hud-font-inc").addEventListener("click", () => {
+        state.fontSize = Math.min(30, state.fontSize + 2);
+        applyFontSize();
+      });
       searchInput.addEventListener("input", (e) => renderLibrary(e.target.value));
 
       document.querySelectorAll("[data-mode]").forEach((btn) => {
