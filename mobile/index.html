@@ -253,6 +253,84 @@
       flex-shrink: 0;
     }
 
+    /* 文章加密解鎖卡片 */
+    .lock-card {
+      margin: 24px auto;
+      max-width: 340px;
+      padding: 24px 20px;
+      border-radius: 16px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      text-align: center;
+    }
+
+    .lock-icon {
+      font-size: 32px;
+      margin-bottom: 8px;
+    }
+
+    .lock-title {
+      font-size: 16px;
+      font-weight: 700;
+      margin: 0 0 6px 0;
+      color: #f8fafc;
+    }
+
+    .lock-desc {
+      font-size: 12.5px;
+      color: var(--text-muted);
+      margin: 0 0 16px 0;
+      line-height: 1.5;
+    }
+
+    .lock-input {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: #ffffff;
+      font-size: 18px;
+      text-align: center;
+      letter-spacing: 0.25em;
+      outline: none;
+      margin-bottom: 12px;
+    }
+
+    .lock-input:focus {
+      border-color: var(--accent);
+    }
+
+    .lock-remember {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      font-size: 12.5px;
+      color: #cbd5e1;
+      margin-bottom: 14px;
+      cursor: pointer;
+    }
+
+    .lock-btn {
+      width: 100%;
+      padding: 11px 14px;
+      border: none;
+      border-radius: 10px;
+      background: #0284c7;
+      color: #ffffff;
+      font-size: 14.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .lock-err {
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: #f87171;
+      min-height: 18px;
+    }
+
     .lib-title {
       font-size: 22px;
       font-weight: 700;
@@ -799,6 +877,9 @@
         activeTab: "videos", // "videos" | "articles"
         catalog: [],
         articles: [],
+        vault: null,
+        articlesUnlocked: false,
+        pendingArticleId: null,
         selectedChannel: "ALL",
         selectedSource: "ALL",
         currentVideo: null,
@@ -930,9 +1011,79 @@
         renderLibrary(searchInput.value);
       }
 
+      function b64ToBytes(b64) {
+        const bin = atob(b64);
+        const bytes = new Uint8Array(bin.length);
+        for (let i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+        return bytes;
+      }
+
+      async function decryptVault(vault, passcode) {
+        const enc = new TextEncoder();
+        const baseKey = await crypto.subtle.importKey(
+          "raw",
+          enc.encode(passcode),
+          "PBKDF2",
+          false,
+          ["deriveKey"]
+        );
+        const aesKey = await crypto.subtle.deriveKey(
+          {
+            name: "PBKDF2",
+            salt: b64ToBytes(vault.salt),
+            iterations: vault.iter || 200000,
+            hash: "SHA-256",
+          },
+          baseKey,
+          { name: "AES-GCM", length: 256 },
+          false,
+          ["decrypt"]
+        );
+        const plainBuf = await crypto.subtle.decrypt(
+          { name: "AES-GCM", iv: b64ToBytes(vault.iv) },
+          aesKey,
+          b64ToBytes(vault.data)
+        );
+        return JSON.parse(new TextDecoder().decode(plainBuf));
+      }
+
+      async function tryUnlockArticles(passcode, remember = true) {
+        if (!state.vault) return false;
+        try {
+          const decoded = await decryptVault(state.vault, passcode);
+          state.articles = decoded.articles || [];
+          state.articlesUnlocked = true;
+          if (remember) {
+            localStorage.setItem("ag_art_pass", passcode);
+          }
+          renderChannelBar();
+          renderLibrary(searchInput.value);
+          if (state.pendingArticleId) {
+            const target = state.articles.find((x) => x.id === state.pendingArticleId);
+            state.pendingArticleId = null;
+            if (target) openArticle(target);
+          }
+          return true;
+        } catch (_) {
+          return false;
+        }
+      }
+
+      function lockArticles() {
+        localStorage.removeItem("ag_art_pass");
+        state.articles = [];
+        state.articlesUnlocked = false;
+        state.currentArticle = null;
+        articleView.classList.remove("active");
+        libraryView.style.display = "block";
+        renderChannelBar();
+        renderLibrary(searchInput.value);
+      }
+
       function renderChannelBar() {
         channelBarEl.innerHTML = "";
         if (state.activeTab === "articles") {
+          if (!state.articlesUnlocked) return;
           const counts = new Map();
           for (const a of state.articles) {
             const src = (a.source || "其他").trim();
@@ -954,6 +1105,11 @@
           for (const [src, cnt] of sources) {
             channelBarEl.appendChild(makeBtn(src, `${src} (${cnt})`));
           }
+          const lockBtn = document.createElement("button");
+          lockBtn.className = "channel-pill";
+          lockBtn.textContent = "🔒 上鎖";
+          lockBtn.addEventListener("click", lockArticles);
+          channelBarEl.appendChild(lockBtn);
           return;
         }
 
@@ -985,9 +1141,54 @@
       function renderLibrary(filter = "") {
         const kw = filter.trim().toLowerCase();
         tabVideosBtn.textContent = `🎬 雙語影片 (${state.catalog.length})`;
-        tabArticlesBtn.textContent = `📰 雙語文章 (${state.articles.length})`;
+        tabArticlesBtn.textContent = state.articlesUnlocked
+          ? `📰 雙語文章 (${state.articles.length})`
+          : `🔒 雙語文章`;
 
         if (state.activeTab === "articles") {
+          if (!state.articlesUnlocked) {
+            videoCountEl.textContent = "已加密上鎖";
+            videoListEl.innerHTML = `
+              <div class="lock-card">
+                <div class="lock-icon">🔒</div>
+                <h2 class="lock-title">私人雙語文章庫</h2>
+                <p class="lock-desc">文章內容已透過 AES-256 加密保護，請輸入密碼以在本機解密閱讀。</p>
+                <input class="lock-input" id="vault-pass-input" type="password" inputmode="numeric" placeholder="輸入密碼" autocomplete="off" />
+                <label class="lock-remember">
+                  <input type="checkbox" id="vault-remember" checked />
+                  記住此裝置（下次免重複輸入）
+                </label>
+                <button class="lock-btn" id="vault-unlock-btn">解鎖閱讀</button>
+                <div class="lock-err" id="vault-err"></div>
+              </div>
+            `;
+            const passInput = document.getElementById("vault-pass-input");
+            const rememberBox = document.getElementById("vault-remember");
+            const unlockBtn = document.getElementById("vault-unlock-btn");
+            const errEl = document.getElementById("vault-err");
+
+            const doUnlock = async () => {
+              const code = (passInput.value || "").trim();
+              if (!code) return;
+              unlockBtn.disabled = true;
+              unlockBtn.textContent = "解密中...";
+              errEl.textContent = "";
+              const ok = await tryUnlockArticles(code, rememberBox.checked);
+              if (!ok) {
+                errEl.textContent = "密碼錯誤，無法解密文章庫";
+                unlockBtn.disabled = false;
+                unlockBtn.textContent = "解鎖閱讀";
+                passInput.select();
+              }
+            };
+
+            unlockBtn.addEventListener("click", doUnlock);
+            passInput.addEventListener("keydown", (e) => {
+              if (e.key === "Enter") doUnlock();
+            });
+            return;
+          }
+
           const items = state.articles.filter((a) => {
             const src = (a.source || "其他").trim();
             if (state.selectedSource !== "ALL" && src !== state.selectedSource) return false;
@@ -1380,36 +1581,29 @@
         }
       }
 
-      async function openArticle(meta) {
+      function openArticle(art) {
         libraryView.style.display = "none";
         playerView.classList.remove("active");
         articleView.classList.add("active");
-        artTopTitle.textContent = meta.titleZh || meta.title;
-        artOrigLink.href = meta.url || "#";
-        articleScroll.innerHTML = `<div class="empty-msg">正在載入雙語文章…</div>`;
+        artTopTitle.textContent = art.titleZh || art.title;
+        artOrigLink.href = art.url || "#";
 
         const url = new URL(window.location.href);
         url.searchParams.delete("v");
-        url.searchParams.set("a", meta.id);
+        url.searchParams.set("a", art.id);
         history.replaceState(null, "", url.toString());
 
-        try {
-          const resp = await fetch(`./articles/${meta.id}.json?t=${Date.now()}`);
-          const art = await resp.json();
-          state.currentArticle = art;
-          renderArticleBody();
+        state.currentArticle = art;
+        renderArticleBody();
 
-          const savedPct = getArticleProgress(meta.id);
-          if (savedPct > 0) {
-            requestAnimationFrame(() => {
-              const maxScroll = articleScroll.scrollHeight - articleScroll.clientHeight;
-              if (maxScroll > 0) articleScroll.scrollTop = Math.round((savedPct / 100) * maxScroll);
-            });
-          } else {
-            articleScroll.scrollTop = 0;
-          }
-        } catch (err) {
-          articleScroll.innerHTML = `<div class="empty-msg">文章載入失敗，請重新整理</div>`;
+        const savedPct = getArticleProgress(art.id);
+        if (savedPct > 0) {
+          requestAnimationFrame(() => {
+            const maxScroll = articleScroll.scrollHeight - articleScroll.clientHeight;
+            if (maxScroll > 0) articleScroll.scrollTop = Math.round((savedPct / 100) * maxScroll);
+          });
+        } else {
+          articleScroll.scrollTop = 0;
         }
       }
 
@@ -1533,15 +1727,14 @@
         applyFontSize();
         applyModeUI();
         try {
-          const [vidResp, artResp] = await Promise.all([
+          const [vidResp, vaultResp] = await Promise.all([
             fetch(`./subtitles/catalog.json?t=${Date.now()}`),
-            fetch(`./articles/articles.json?t=${Date.now()}`).catch(() => null),
+            fetch(`./articles/vault.enc.json?t=${Date.now()}`).catch(() => null),
           ]);
           const data = await vidResp.json();
           state.catalog = data.videos || [];
-          if (artResp && artResp.ok) {
-            const artData = await artResp.json();
-            state.articles = artData.articles || [];
+          if (vaultResp && vaultResp.ok) {
+            state.vault = await vaultResp.json();
           }
 
           const params = new URL(window.location.href).searchParams;
@@ -1550,17 +1743,21 @@
 
           if (aid) {
             state.activeTab = "articles";
+            state.pendingArticleId = aid;
             tabVideosBtn.classList.remove("active");
             tabArticlesBtn.classList.add("active");
+          }
+
+          const savedPass = localStorage.getItem("ag_art_pass");
+          if (savedPass && state.vault) {
+            const ok = await tryUnlockArticles(savedPass, false);
+            if (!ok) localStorage.removeItem("ag_art_pass");
           }
 
           renderChannelBar();
           renderLibrary();
 
-          if (aid) {
-            const artMatch = state.articles.find((x) => x.id === aid);
-            if (artMatch) openArticle(artMatch);
-          } else if (vid) {
+          if (vid && !aid) {
             const match = state.catalog.find((x) => x.id === vid);
             if (match) openVideo(match);
           }

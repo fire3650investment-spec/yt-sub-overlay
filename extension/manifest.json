@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "YouTube 自訂雙語字幕 & 文章擷取 (Antigravity)",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "在 YouTube 播放器自動載入中英雙語字幕，並可在任意英文網頁一鍵擷取文章正文交給 Antigravity 翻譯至手機閱讀庫。",
   "permissions": ["storage", "activeTab", "scripting"],
   "host_permissions": ["https://www.youtube.com/*"],
