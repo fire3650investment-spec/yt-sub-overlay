@@ -210,6 +210,8 @@ def download_english_sub(url: str, video_id: str) -> Path:
         cmd = [
             "yt-dlp",
             "--no-update",
+            "--cookies-from-browser",
+            "chrome",
             "--skip-download",
             "--sub-format",
             "vtt/srt/best",

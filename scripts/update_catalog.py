@@ -27,6 +27,8 @@ def fetch_video_meta(video_id: str) -> dict:
     cmd = [
         "yt-dlp",
         "--no-update",
+        "--cookies-from-browser",
+        "chrome",
         "--skip-download",
         "--print",
         "%(title)s\t%(channel)s\t%(duration)s",
