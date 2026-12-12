@@ -1,0 +1,4219 @@
+1
+00:00:00,080 --> 00:00:03,350
+If you have heard of the Norwegian training method and thought, is this for
+
+2
+00:00:03,360 --> 00:00:07,430
+recreational runners or only for elite athletes? Then you will need to hear
+
+3
+00:00:07,440 --> 00:00:10,709
+this conversation. Double threshold is just two threshold sessions
+
+4
+00:00:10,719 --> 00:00:14,470
+on the same day, but really one long session with a long recovery in between.
+
+5
+00:00:14,480 --> 00:00:17,430
+It's nothing more complicated than that. You should not be afraid of
+
+6
+00:00:17,440 --> 00:00:20,470
+it. You're not doing like double the work that is difficult to hit
+
+7
+00:00:20,480 --> 00:00:24,710
+the correct intensity, but it's even more difficult to survive by doing it by
+
+8
+00:00:24,720 --> 00:00:28,710
+effort. You cannot over time expect your body to handle four or five
+
+9
+00:00:28,720 --> 00:00:30,630
+sessions a week where you go too hard.
+
+10
+00:00:30,640 --> 00:00:34,069
+Let's say there's an athlete who has a max heart rate of 180. And if we're
+
+11
+00:00:34,079 --> 00:00:38,950
+talking about 87% of max heart rate there, that's a top of the threshold of
+
+12
+00:00:38,960 --> 00:00:43,270
+157. There's quite a few people who would be doing their speed work at
+
+13
+00:00:43,280 --> 00:00:45,110
+165 and think that they're nailing it.
+
+14
+00:00:45,120 --> 00:00:49,190
+That's the natural intensity to go just a little bit too high. In terms
+
+15
+00:00:49,200 --> 00:00:53,910
+of this recovery window, we are I think underestimating how little training it
+
+16
+00:00:53,920 --> 00:00:58,310
+takes to flip over. Mario Bakan is a doctor in Norway and he has also
+
+17
+00:00:58,320 --> 00:01:03,670
+happened to have held the Norwegian record for the 5,000 m for 15 years. He
+
+18
+00:01:03,680 --> 00:01:08,310
+spent 25 years and more than 5,000 blood lectate test on one problem. How
+
+19
+00:01:08,320 --> 00:01:10,550
+to dial in the right training intensity.
+
+20
+00:01:10,560 --> 00:01:14,550
+Coming up, what the method actually is, how to dial in your right training
+
+21
+00:01:14,560 --> 00:01:17,990
+intensity without a lap, and how much of this can actually work on just
+
+22
+00:01:18,000 --> 00:01:20,230
+four to 6 hours of running per week.
+
+23
+00:01:20,240 --> 00:01:25,350
+What would be your approach to find that golden zone, the zone where you can make
+
+24
+00:01:25,360 --> 00:01:27,749
+those right adaptations without overtraining?
+
+25
+00:01:27,759 --> 00:01:32,390
+I would start by if you enjoy these type of conversation, it would mean a lot to
+
+26
+00:01:32,400 --> 00:01:36,630
+me if you can hit the like and subscribe button, even say hi in the comments. It
+
+27
+00:01:36,640 --> 00:01:41,749
+really helps me get better guests and sponsors on this podcast. Thanks so much
+
+28
+00:01:41,759 --> 00:01:45,510
+in advance. Thank you to Precision Fuel and Hydration for sponsoring this
+
+29
+00:01:45,520 --> 00:01:50,230
+episode. I've been using Precision and Hydration for all of my race day gels
+
+30
+00:01:50,240 --> 00:01:54,710
+and for my electrolyte needs on race day for many years now. I've completed the
+
+31
+00:01:54,720 --> 00:01:59,670
+world major marathons and several ultra running adventures with it. The gels are
+
+32
+00:01:59,680 --> 00:02:04,630
+very thin, so I can take a gel and a salt pill at once without needing water
+
+33
+00:02:04,640 --> 00:02:08,949
+from an aid station. So, even if I'm in between eight stations, I can really go
+
+34
+00:02:08,959 --> 00:02:13,510
+take in my carbohydrates on a timely schedule instead of having to rely
+
+35
+00:02:13,520 --> 00:02:17,910
+specifically on eight stations. You can get 15% off your first order with code
+
+36
+00:02:17,920 --> 00:02:22,309
+flow 26 at precision fuel andhydration.com.
+
+37
+00:02:22,319 --> 00:02:27,750
+That is the code flow fellow. The numbers 26 at precision fuel
+
+38
+00:02:27,760 --> 00:02:29,670
+andhydration.com.
+
+39
+00:02:29,680 --> 00:02:31,910
+See also the link in the description.
+
+40
+00:02:31,920 --> 00:02:36,390
+Hope you enjoy my conversation with Mario Bakan. Where I want to start is
+
+41
+00:02:36,400 --> 00:02:41,509
+the Norwegian method. The the terminology has come up many times,
+
+42
+00:02:41,519 --> 00:02:45,030
+especially in recent years, but there might be people listening who
+
+43
+00:02:45,040 --> 00:02:49,270
+have heard of it, but who might not necessarily know what it exactly means.
+
+44
+00:02:49,280 --> 00:02:52,869
+Can you give us a broad overview of the Norwegian method? I mean I think we're
+
+45
+00:02:52,879 --> 00:02:58,070
+talking about a framework of training uh where you have some specifics in it and
+
+46
+00:02:58,080 --> 00:03:03,430
+uh you know the most uh important one of course is control over training that
+
+47
+00:03:03,440 --> 00:03:06,710
+you're uh you know strict within certain
+
+48
+00:03:06,720 --> 00:03:12,070
+type of intensities and you're you know trying to control that as best as
+
+49
+00:03:12,080 --> 00:03:15,910
+possible. uh you know in my case it was with a lactate meter but it could also
+
+50
+00:03:15,920 --> 00:03:19,509
+be with a heart rate and you're respecting that uh type of
+
+51
+00:03:19,519 --> 00:03:24,790
+intensity control and you also combine it with high volume of aerobic training.
+
+52
+00:03:24,800 --> 00:03:30,630
+So we have a you know very I would say strict aerobic focus and also a focus on
+
+53
+00:03:30,640 --> 00:03:35,190
+precision and then you can add to that of course the concept of double
+
+54
+00:03:35,200 --> 00:03:39,750
+threshold for example on an elite level and you have different things
+
+55
+00:03:39,760 --> 00:03:43,990
+that are broadening the concept but you have a core uh like I would say
+
+56
+00:03:44,000 --> 00:03:49,030
+philosophy or or framework that sits in the middle that is uh based on
+
+57
+00:03:49,040 --> 00:03:52,869
+intensity control and uh a structure uh
+
+58
+00:03:52,879 --> 00:03:57,270
+that is predictable week at the week. It is so interesting because you're talking
+
+59
+00:03:57,280 --> 00:04:01,190
+about intensity control and before we started recording,
+
+60
+00:04:01,200 --> 00:04:03,830
+we're talking about how many fascinating
+
+61
+00:04:03,840 --> 00:04:07,990
+athletes and coaches and experts live in
+
+62
+00:04:08,000 --> 00:04:12,869
+Norway and that you and Dr. Steven Syler live only one mile away from each other.
+
+63
+00:04:12,879 --> 00:04:18,789
+Yeah. Yeah. One US mile. So, it's it's just uh a fun fact.
+
+64
+00:04:18,799 --> 00:04:22,469
+That's awesome. I mean, both of you guys have talked about intensity control and
+
+65
+00:04:22,479 --> 00:04:27,990
+intensity discipline quite a bit. Uh, so when in what sort of way can we make
+
+66
+00:04:28,000 --> 00:04:31,909
+this applicable to the recreational runner? Like to someone listening here
+
+67
+00:04:31,919 --> 00:04:37,909
+and who's like, okay, there's there's a lot of different things that apply here about low
+
+68
+00:04:37,919 --> 00:04:43,110
+inensity training, about threshold training, so at a higher intensity, but not overdoing it.
+
+69
+00:04:43,120 --> 00:04:43,430
+Yeah.
+
+70
+00:04:43,440 --> 00:04:47,590
+What sort of way would this apply to a recreational runner? I mean uh first of
+
+71
+00:04:47,600 --> 00:04:50,790
+all I would say this if you are only
+
+72
+00:04:50,800 --> 00:04:56,230
+running by effort uh it's very difficult and not to go into overtraining or
+
+73
+00:04:56,240 --> 00:05:01,350
+injuries it's very very demanding and this you know even goes for runners
+
+74
+00:05:01,360 --> 00:05:06,950
+doing uh you know four or five sessions a week you know I I work as a doctor now
+
+75
+00:05:06,960 --> 00:05:12,150
+and you know I see these patients all the time and uh I uh I
+
+76
+00:05:12,160 --> 00:05:17,029
+see what is happening if you do too uh hard of an intense training training
+
+77
+00:05:17,039 --> 00:05:21,909
+three times a week with some easy running and it's uh it's uh the road to
+
+78
+00:05:21,919 --> 00:05:24,870
+uh trouble. Uh with the intensity
+
+79
+00:05:24,880 --> 00:05:30,629
+control uh you get a more predictable uh recovery window which means that every
+
+80
+00:05:30,639 --> 00:05:33,189
+session will lead into the next session
+
+81
+00:05:33,199 --> 00:05:36,950
+uh with fairly the same u control of the
+
+82
+00:05:36,960 --> 00:05:39,670
+muscular system. So you don't accumulate
+
+83
+00:05:39,680 --> 00:05:43,110
+week after week uh the load. Uh I think
+
+84
+00:05:43,120 --> 00:05:48,070
+that's the main thing to be aware of that running by effort is very
+
+85
+00:05:48,080 --> 00:05:51,909
+difficult. You can say that it's difficult to hit the correct intensity
+
+86
+00:05:51,919 --> 00:05:55,909
+but it's even more difficult to to survive by doing it by effort.
+
+87
+00:05:55,919 --> 00:05:59,909
+And when you're talking about by effort, are you talking about perceived effort?
+
+88
+00:05:59,919 --> 00:06:04,390
+Are you talking about um specific heart rate numbers? I know you're you're very
+
+89
+00:06:04,400 --> 00:06:06,230
+much into the lactate measurement.
+
+90
+00:06:06,240 --> 00:06:10,309
+Yeah, of course. you know that's uh I mean like with elected meter you get uh
+
+91
+00:06:10,319 --> 00:06:14,950
+you know as close as we can I think to what you how hard you're actually
+
+92
+00:06:14,960 --> 00:06:19,350
+training but uh what I mean by effort is that you will go out and you would feel
+
+93
+00:06:19,360 --> 00:06:23,110
+good one day and it will run harder and then you you'll feel a little bit uh
+
+94
+00:06:23,120 --> 00:06:27,670
+heavy next day then you do a little bit uh easy running um and it's
+
+95
+00:06:27,680 --> 00:06:32,230
+very difficult because usually what happens is that the hard training days
+
+96
+00:06:32,240 --> 00:06:36,469
+they get a little bit too hard and the easy days get a little bit too hard also
+
+97
+00:06:36,479 --> 00:06:40,469
+And then you get the accumulated stress over time and you don't even notice it.
+
+98
+00:06:40,479 --> 00:06:45,510
+It just happens week after week and then you start hitting more and more heavy.
+
+99
+00:06:45,520 --> 00:06:49,270
+You know, it can lead to injuries. What happens with um the the
+
+100
+00:06:49,280 --> 00:06:53,270
+Norwegian system or Norwegian method that I talk about in the book is that
+
+101
+00:06:53,280 --> 00:06:58,070
+you know you will um in many cases improve your training but you will also
+
+102
+00:06:58,080 --> 00:07:03,189
+feel better like more spring in the legs from session to session and that's due
+
+103
+00:07:03,199 --> 00:07:07,350
+to that uh predictable recovery window that you're getting.
+
+104
+00:07:07,360 --> 00:07:12,230
+So many different directions we can go from here. I know
+
+105
+00:07:12,240 --> 00:07:16,390
+one one of the main one that I want to make is applicable to to those who might
+
+106
+00:07:16,400 --> 00:07:21,589
+not necessarily have a have a lactate monitor either. By the way, just
+
+107
+00:07:21,599 --> 00:07:26,629
+reading that you have performed 5 and a half thousand lactate measurements
+
+108
+00:07:26,639 --> 00:07:30,950
+either on yourself or different athletes and runners that you have worked with.
+
+109
+00:07:30,960 --> 00:07:35,110
+That is that is a lot of data that you have noticed right there.
+
+110
+00:07:35,120 --> 00:07:35,589
+Yeah.
+
+111
+00:07:35,599 --> 00:07:39,749
+What are some of the common mistakes that you have come across there? I mean
+
+112
+00:07:39,759 --> 00:07:44,309
+like earlier you mentioned low intensity still doing too high and the high
+
+113
+00:07:44,319 --> 00:07:47,510
+intensity like possibly doing it too high.
+
+114
+00:07:47,520 --> 00:07:52,710
+I I would say uh you know a couple of things. Uh the first one is that if
+
+115
+00:07:52,720 --> 00:07:57,029
+you're doing the easy runs a little bit too hard you know I talk in the book
+
+116
+00:07:57,039 --> 00:08:01,430
+about uh you know you should try to do it under 70% of maximum heart rate like
+
+117
+00:08:01,440 --> 00:08:05,430
+it's a general rule. You know what I saw in my own training through all the
+
+118
+00:08:05,440 --> 00:08:10,550
+testing all the data uh was that you know if I were to do the
+
+119
+00:08:10,560 --> 00:08:16,550
+easy runs a little bit harder 75% 77% which is quite common uh it will it
+
+120
+00:08:16,560 --> 00:08:22,070
+would influence uh the next harder session quite a bit. So uh it will
+
+121
+00:08:22,080 --> 00:08:27,189
+influence the actual recovery more than you would think which is why I'm being
+
+122
+00:08:27,199 --> 00:08:32,310
+so strict and running easy on the easy runs. Um, and the other thing is on the
+
+123
+00:08:32,320 --> 00:08:37,509
+harder sessions, like I say, if you run on effort, usually you will go a little
+
+124
+00:08:37,519 --> 00:08:40,790
+bit too hard. On the threshold sessions,
+
+125
+00:08:40,800 --> 00:08:43,990
+um, it's difficult to to hit it correct.
+
+126
+00:08:44,000 --> 00:08:46,630
+If you're using heart rate, for example, it makes it easier.
+
+127
+00:08:46,640 --> 00:08:51,670
+And if you're using estimated pace, it also makes it easier. Uh, the trouble is
+
+128
+00:08:51,680 --> 00:08:56,230
+with effort. With effort, you usually go a little bit too hard and it leads into
+
+129
+00:08:56,240 --> 00:09:01,509
+trouble uh long term. One of the I made a note over here. I thought this was a
+
+130
+00:09:01,519 --> 00:09:06,230
+very fascinating one. On page 216 of your book,
+
+131
+00:09:06,240 --> 00:09:10,470
+you talked about the stare test and I thought this was a fascinating one.
+
+132
+00:09:10,480 --> 00:09:15,750
+So basically like the early detection of overload through muscular feel.
+
+133
+00:09:15,760 --> 00:09:16,070
+Yeah.
+
+134
+00:09:16,080 --> 00:09:18,310
+And there's the overload progression.
+
+135
+00:09:18,320 --> 00:09:21,829
+Tell me a little bit more about this tear test. And this is a tear test
+
+136
+00:09:21,839 --> 00:09:25,110
+during training. This is not after you've just ran a hard race and you try
+
+137
+00:09:25,120 --> 00:09:27,990
+this in the morning. Yeah, I mean you wake up in the morning and and you would
+
+138
+00:09:28,000 --> 00:09:30,470
+walk up the stairs and you know ask any
+
+139
+00:09:30,480 --> 00:09:34,070
+runner uh that has been overtrained or
+
+140
+00:09:34,080 --> 00:09:39,509
+had a a you know difficult uh you know weeks to months of the of their training
+
+141
+00:09:39,519 --> 00:09:44,550
+with lack of performance and they will say the stairs felt heavy
+
+142
+00:09:44,560 --> 00:09:48,070
+and that's due to muscle tone. You know I I talk in the book two chapters about
+
+143
+00:09:48,080 --> 00:09:52,630
+muscle tone. You know, I wrote a Norwegian version first and my editor
+
+144
+00:09:52,640 --> 00:09:55,590
+said, "You cannot uh, you know, keep this in the book. It's too technical."
+
+145
+00:09:55,600 --> 00:09:59,590
+So, I had to put it in the appendix like on the far behind of it. And then in
+
+146
+00:09:59,600 --> 00:10:03,829
+English book, I said, "Okay, I'm I'm doing two chapters." So, um, the stair
+
+147
+00:10:03,839 --> 00:10:08,790
+test is due to high muscle tone. Uh, so that like the tension in the muscle is
+
+148
+00:10:08,800 --> 00:10:14,550
+too high and you will feel it going up the stairs. It's a really good way of uh
+
+149
+00:10:14,560 --> 00:10:17,990
+you know kind of um uh have an overview
+
+150
+00:10:18,000 --> 00:10:23,190
+of how the muscles are responding to training and if it's leading into the
+
+151
+00:10:23,200 --> 00:10:24,150
+wrong direction.
+
+152
+00:10:24,160 --> 00:10:28,870
+All I remember is usually after I ran a world major marathon and I would try to
+
+153
+00:10:28,880 --> 00:10:33,190
+come out of the hotel in the morning and the stairs would feel absolutely
+
+154
+00:10:33,200 --> 00:10:37,269
+miserable but then then you know that that's that's definitely on
+
+155
+00:10:37,279 --> 00:10:41,990
+the on the far extreme side because obviously that's a race and that's not training.
+
+156
+00:10:42,000 --> 00:10:47,269
+Um, but when we're talking about that feeling of the legs are heavy, I feel
+
+157
+00:10:47,279 --> 00:10:51,670
+this is one of those subjective cases as well, right? It's the same as like being
+
+158
+00:10:51,680 --> 00:10:55,030
+able to comfortable breathe. Okay. What is comfortable breathing, right? And I
+
+159
+00:10:55,040 --> 00:10:59,350
+think even with the heaviness of the legs, some people describe it as a two out of
+
+160
+00:10:59,360 --> 00:11:03,430
+10 discomfort, whereas others describe it as a four out of 10. Do you have any
+
+161
+00:11:03,440 --> 00:11:04,470
+additional thoughts there?
+
+162
+00:11:04,480 --> 00:11:09,509
+No, I mean you you are correct. uh it is um a little bit individual how much
+
+163
+00:11:09,519 --> 00:11:13,990
+we're monitoring our body you know I see it as a doctor you know you know some
+
+164
+00:11:14,000 --> 00:11:16,870
+patients I know they they come with with
+
+165
+00:11:16,880 --> 00:11:22,150
+trouble that you know uh the next patient would be in the hospital because
+
+166
+00:11:22,160 --> 00:11:27,430
+of so it is relative uh at the same time you know the general feeling of not
+
+167
+00:11:27,440 --> 00:11:32,230
+having the response in the quads or in the legs you know it it's something that
+
+168
+00:11:32,240 --> 00:11:37,350
+most runners can relate to um and and usually If you palpate their legs,
+
+169
+00:11:37,360 --> 00:11:42,790
+you'll uh get the you know the same same kind of feeling of fullness uh that
+
+170
+00:11:42,800 --> 00:11:48,310
+they're feeling heavy. Um, so it is uh subjective, but it also is it's sort of
+
+171
+00:11:48,320 --> 00:11:54,150
+the same thing going on. And like I say, most will relate to being heavy and
+
+172
+00:11:54,160 --> 00:11:58,150
+being really, you know, springy or feeling really great on some workouts,
+
+173
+00:11:58,160 --> 00:12:02,949
+you know, and what you see in a training week is how much it can fluctuate. And
+
+174
+00:12:02,959 --> 00:12:07,110
+that's usually almost exclusively due to muscle tone.
+
+175
+00:12:07,120 --> 00:12:10,230
+Spot on. What were some of the other signs to keep an eye for?
+
+176
+00:12:10,240 --> 00:12:13,430
+No, I talk a little bit about it in the book. You know, you have the stair test.
+
+177
+00:12:13,440 --> 00:12:17,750
+The other thing is uh early wake up you know you will wake up at 4:00 or 5 in
+
+178
+00:12:17,760 --> 00:12:20,803
+the morning. We see the same with depression or and burnout you know
+
+179
+00:12:20,813 --> 00:12:25,509
+and I I think that is it's a signal from the body that it's not safe
+
+180
+00:12:25,519 --> 00:12:29,509
+to sleep you know we're uh when we're sleeping we're not able to protect
+
+181
+00:12:29,519 --> 00:12:34,629
+oursel we cannot hunt anything you know it's just one of those situation you have to be safe
+
+182
+00:12:34,639 --> 00:12:38,629
+and if you're going into overtraining like the same with depression with
+
+183
+00:12:38,639 --> 00:12:43,750
+burnout you're in an unsafe condition and the body is trying to protect you
+
+184
+00:12:43,760 --> 00:12:49,350
+and you not don't sleep that um that deep you have some hormonal changes also
+
+185
+00:12:49,360 --> 00:12:53,750
+but I think it's just like a a signal that now we have to be careful because I
+
+186
+00:12:53,760 --> 00:12:56,870
+cannot handle this enough so uh the
+
+187
+00:12:56,880 --> 00:13:02,870
+stair test the early wake up and also um the feeling of being less motivated for
+
+188
+00:13:02,880 --> 00:13:05,829
+things not just running but other things you know you're feeling kind of like
+
+189
+00:13:05,839 --> 00:13:09,110
+dragged and we see this in studies also
+
+190
+00:13:09,120 --> 00:13:14,069
+uh for athletes before they start to um get into peak shape like four or five
+
+191
+00:13:14,079 --> 00:13:18,870
+weeks before there's studies to look on their like mental condition or uh how
+
+192
+00:13:18,880 --> 00:13:23,910
+they're feeling motivated and is down uh before they start to peak for a marathon
+
+193
+00:13:23,920 --> 00:13:28,790
+for example. So there's something going on there as well. Uh so we have those
+
+194
+00:13:28,800 --> 00:13:34,069
+small things and it's it's uh important to be aware of so that you don't flip over
+
+195
+00:13:34,079 --> 00:13:39,430
+and this is where journaling and paying attention to not just the data but even
+
+196
+00:13:39,440 --> 00:13:45,110
+the the actual sensations and the feelings in the body right um become so important there too.
+
+197
+00:13:45,120 --> 00:13:49,590
+Yeah. and trying to distinguish uh what is natural training load because you
+
+198
+00:13:49,600 --> 00:13:54,310
+need to be tired a lot of the time you know but and but what is the point when
+
+199
+00:13:54,320 --> 00:13:58,230
+things start flipping over and I think that if you're feeling you know heavy on
+
+200
+00:13:58,240 --> 00:14:03,829
+the stairs you know several days in a row and you have the early wake up is
+
+201
+00:14:03,839 --> 00:14:09,030
+coming you also can look at resting heart rate and HRV and I use it and I I
+
+202
+00:14:09,040 --> 00:14:13,590
+monitor it and if that is also you know going the wrong direction then you have
+
+203
+00:14:13,600 --> 00:14:17,750
+several factors So uh I would say you know try to uh
+
+204
+00:14:17,760 --> 00:14:22,069
+monitor u recovery and load at the same
+
+205
+00:14:22,079 --> 00:14:26,150
+uh way that you're trying to monitor intensity. Use several things at the
+
+206
+00:14:26,160 --> 00:14:30,629
+same time and you're trying to see if several things are correlating. Then you
+
+207
+00:14:30,639 --> 00:14:31,509
+have to be aware.
+
+208
+00:14:31,519 --> 00:14:36,310
+I do think we live in a society right now where stress levels are very high
+
+209
+00:14:36,320 --> 00:14:41,509
+with a lot of the recreational runners having busy lives. They're constantly on mode and
+
+210
+00:14:41,519 --> 00:14:44,389
+on top of that they're stacking X amount of running.
+
+211
+00:14:44,399 --> 00:14:49,509
+Y and here it even becomes more of a fine line, right? When we're talking before
+
+212
+00:14:49,519 --> 00:14:54,310
+this about Yakopinga Britson, like yeah, he could train many different hours per
+
+213
+00:14:54,320 --> 00:14:58,069
+week and he can recover very well from that. Same with you in your in your
+
+214
+00:14:58,079 --> 00:15:03,189
+prime of running. You're running many times per week and that is your number one priority.
+
+215
+00:15:03,199 --> 00:15:08,629
+Yeah. And so it's this is where it's the whole e and flow with how much is the
+
+216
+00:15:08,639 --> 00:15:12,389
+stress from daily life impacting our recovery and how much training load we
+
+217
+00:15:12,399 --> 00:15:17,750
+can have. And that's what I've come across many times now on the podcast that
+
+218
+00:15:17,760 --> 00:15:23,189
+some of these elite athletes have very simplified lives purely to be able to
+
+219
+00:15:23,199 --> 00:15:24,790
+handle more training load.
+
+220
+00:15:24,800 --> 00:15:27,910
+Yeah, that's correct. You know, you can rest a lot.
+
+221
+00:15:27,920 --> 00:15:32,710
+Um and you know, I I spent uh quite a bit of time in Kenya. I was there for a
+
+222
+00:15:32,720 --> 00:15:36,949
+couple of years in total and you know I could see the same thing going on there.
+
+223
+00:15:36,959 --> 00:15:41,750
+You know, I even talk in the in the in the book a little bit about in the in an
+
+224
+00:15:41,760 --> 00:15:47,030
+ideal world, I think that a week or two before you go into absolute peak
+
+225
+00:15:47,040 --> 00:15:51,430
+shape, you should just, you know, just rest as much as possible. You know,
+
+226
+00:15:51,440 --> 00:15:55,749
+limit the walking. Just do the training and do the eating and the sleeping and
+
+227
+00:15:55,759 --> 00:16:00,550
+then you you likely perform better, you know, because it's uh you know, look on
+
+228
+00:16:00,560 --> 00:16:02,470
+the animals, what are they doing?
+
+229
+00:16:02,480 --> 00:16:07,189
+They're running fast and they're sleeping, you know, so the cat or dog, you know, see what
+
+230
+00:16:07,199 --> 00:16:12,069
+they're doing. They're even, you know, doing the hunting or they doing the sleeping.
+
+231
+00:16:12,079 --> 00:16:16,629
+So, I think that's that's probably what we're, you know, made to do in a way.
+
+232
+00:16:16,639 --> 00:16:20,710
+And with our life now, of course, is is quite different. But I would say this
+
+233
+00:16:20,720 --> 00:16:25,430
+though, you know, um nothing beats um uh
+
+234
+00:16:25,440 --> 00:16:30,470
+really good structured training in terms of intensity control.
+
+235
+00:16:30,480 --> 00:16:36,256
+um you know you cannot beat that. So uh you can
+
+236
+00:16:36,266 --> 00:16:41,509
+get away with um a lot of things but you cannot get away with
+
+237
+00:16:41,519 --> 00:16:43,350
+trouble with intensity control.
+
+238
+00:16:43,360 --> 00:16:46,389
+Absolutely. So for someone listening to
+
+239
+00:16:46,399 --> 00:16:50,150
+this right now who wants to implement
+
+240
+00:16:50,160 --> 00:16:55,269
+this intensity control and in particular trying to identify not how
+
+241
+00:16:55,279 --> 00:16:59,990
+low to run that low intensity but mostly like the the threshold.
+
+242
+00:17:00,000 --> 00:17:00,790
+Yeah.
+
+243
+00:17:00,800 --> 00:17:06,150
+What would be your approach to find that golden zone the zone where you can make
+
+244
+00:17:06,160 --> 00:17:08,549
+those right adaptations without overtraining?
+
+245
+00:17:08,559 --> 00:17:13,429
+No I I would uh start by actually running easier on the easier day. So I
+
+246
+00:17:13,439 --> 00:17:16,630
+would start with saying you know you got to start it on the right spot. I would
+
+247
+00:17:16,640 --> 00:17:20,949
+first of all say [gasps] at least for now run under 70% of max heart rate on
+
+248
+00:17:20,959 --> 00:17:25,110
+the east runs you start there and then you start to experiment with threshold
+
+249
+00:17:25,120 --> 00:17:28,950
+training and let's say you have five sessions a week you would
+
+250
+00:17:28,960 --> 00:17:33,669
+say two of those sessions you know I would start doing threshold training uh
+
+251
+00:17:33,679 --> 00:17:39,110
+if you're well trained you can do it by uh heart rate uh if the conditions are
+
+252
+00:17:39,120 --> 00:17:43,669
+you know 15 to 20° Celsius you know
+
+253
+00:17:43,679 --> 00:17:49,029
+like 15 to 20 Right. Yeah. Like normal temperature, you know, uh that heart
+
+254
+00:17:49,039 --> 00:17:53,830
+rate will be somewhere usually uh between 8 and 87% on
+
+255
+00:17:53,840 --> 00:17:57,830
+uh on the what I call sub threshold that you're not hitting over the threshold,
+
+256
+00:17:57,840 --> 00:18:00,070
+but you're just below the threshold.
+
+257
+00:18:00,080 --> 00:18:04,789
+Uh and that's sorry I I just want to clarify that I heard you correct between
+
+258
+00:18:04,799 --> 00:18:06,630
+80 and 87%.
+
+259
+00:18:06,640 --> 00:18:09,990
+Yeah. Yeah. Somewhere if you're well trained, you know, it's individual, but
+
+260
+00:18:10,000 --> 00:18:12,630
+somewhere around there, you know, it's a little bit slower than half
+
+261
+00:18:12,640 --> 00:18:15,669
+marathon pace for most most. So you do
+
+262
+00:18:15,679 --> 00:18:21,029
+that uh twice a week. Uh one longer repeat, six minute repeat, the other one
+
+263
+00:18:21,039 --> 00:18:25,350
+shorter repeat, one minute repeat for example. Then a third uh session you can
+
+264
+00:18:25,360 --> 00:18:30,789
+go harder um where you go uh above the threshold, you know, once a week. If you
+
+265
+00:18:30,799 --> 00:18:35,270
+start doing that and you're starting to experiment with the threshold sessions
+
+266
+00:18:35,280 --> 00:18:39,110
+in terms of hitting the intensity better and better, more and more control and
+
+267
+00:18:39,120 --> 00:18:44,070
+you do that over time, you are, you know, in the core of this type of
+
+268
+00:18:44,080 --> 00:18:47,990
+training and then you expand. You can, you know, put in all these other things,
+
+269
+00:18:48,000 --> 00:18:52,150
+but you start with that starting point.
+
+270
+00:18:52,160 --> 00:18:55,830
+It is so fascinating to me how much
+
+271
+00:18:55,840 --> 00:19:01,830
+longer the recovery time takes once you start going over 90 90
+
+272
+00:19:01,840 --> 00:19:05,350
+to 94% of max heart rate versus like
+
+273
+00:19:05,360 --> 00:19:09,029
+trying to stick to the to the like 87
+
+274
+00:19:09,039 --> 00:19:14,390
+like that that difference right there it's very noticeable in how many hours
+
+275
+00:19:14,400 --> 00:19:16,630
+of a recovery time it has taken for me.
+
+276
+00:19:16,640 --> 00:19:21,590
+Yeah. I mean it's not only that it takes more time, it's that it varies so much.
+
+277
+00:19:21,600 --> 00:19:25,350
+That's the main thing. You know, sometimes it can take a day, sometimes
+
+278
+00:19:25,360 --> 00:19:28,870
+it can take three days. And I talk about that in the book, you know, that you're
+
+279
+00:19:28,880 --> 00:19:33,990
+going into the recovery period with with like a uh with something that is
+
+280
+00:19:34,000 --> 00:19:39,190
+difficult to control and is difficult to predict. So if you're doing a a session
+
+281
+00:19:39,200 --> 00:19:42,950
+where you go 90 92% 93%.
+
+282
+00:19:42,960 --> 00:19:47,430
+you know, you cannot really plan the next hard session knowing that you're in
+
+283
+00:19:47,440 --> 00:19:52,150
+balance. And that's some of the beauty with threshold training. Over time, you
+
+284
+00:19:52,160 --> 00:19:57,350
+have a predictable window where you time after time know that you're on the right
+
+285
+00:19:57,360 --> 00:20:00,630
+side of the load. Maybe not ideal every
+
+286
+00:20:00,640 --> 00:20:04,870
+time, you know, but uh it's safer most of the time.
+
+287
+00:20:04,880 --> 00:20:08,870
+It is interesting though because even hearing you say this, right, I want to
+
+288
+00:20:08,880 --> 00:20:14,070
+just put some numbers to this. So let's say there's an athlete who has a max heart rate of 180.
+
+289
+00:20:14,080 --> 00:20:19,669
+Y and if we're talking about 87% of a max heart rate there, that's a that's a top
+
+290
+00:20:19,679 --> 00:20:23,990
+of the threshold of 156.6 or 157.
+
+291
+00:20:24,000 --> 00:20:24,950
+Yeah.
+
+292
+00:20:24,960 --> 00:20:30,230
+There's quite a few people who would be doing their speed work at 165 and think
+
+293
+00:20:30,240 --> 00:20:31,590
+that they're nailing it.
+
+294
+00:20:31,600 --> 00:20:37,110
+Exactly. And that's you know like I said the natural intensity to go at is just a
+
+295
+00:20:37,120 --> 00:20:41,750
+little bit too high in terms of this recovery window and you know and I talk
+
+296
+00:20:41,760 --> 00:20:46,549
+in the book about uh you know why this is an effective zone is effective
+
+297
+00:20:46,559 --> 00:20:49,590
+because it's just fast enough to get
+
+298
+00:20:49,600 --> 00:20:53,270
+specific enough to running fast but it's
+
+299
+00:20:53,280 --> 00:20:57,990
+at the same time not too fast in terms of recovery. So you're hitting just like
+
+300
+00:20:58,000 --> 00:21:03,270
+you're balancing things uh the recovery and the specificity. So you're getting
+
+301
+00:21:03,280 --> 00:21:08,630
+both of them at the same time and that's difficult thing um uh with most other
+
+302
+00:21:08,640 --> 00:21:13,430
+intensities and then you add to that once a week something around there where
+
+303
+00:21:13,440 --> 00:21:17,510
+you go harder and you know and then you build from there and you can do all
+
+304
+00:21:17,520 --> 00:21:20,630
+those things like I talk about in the book like double threshold which is a
+
+305
+00:21:20,640 --> 00:21:26,549
+very very effective way of putting in more training the same day. Um and then
+
+306
+00:21:26,559 --> 00:21:31,029
+you have all all these other things you can you can do but you start uh with a
+
+307
+00:21:31,039 --> 00:21:33,669
+very very simple outline I would say.
+
+308
+00:21:33,679 --> 00:21:39,669
+So describe to me a recreational athlete listening to this who's training 6 hours
+
+309
+00:21:39,679 --> 00:21:40,549
+per week.
+
+310
+00:21:40,559 --> 00:21:41,750
+Yeah.
+
+311
+00:21:41,760 --> 00:21:46,870
+Do you recommend at that point already doing a double threshold day or would
+
+312
+00:21:46,880 --> 00:21:49,990
+you say it's better to spread them out
+
+313
+00:21:50,000 --> 00:21:54,710
+um given the amount of training hours and days that you have? Now, it depends.
+
+314
+00:21:54,720 --> 00:22:00,549
+I would say the most uh important thing is this. It depends on how your um your
+
+315
+00:22:00,559 --> 00:22:06,149
+general load during the week is. Uh let's say that you're working um with
+
+316
+00:22:06,159 --> 00:22:11,909
+something that is physical and demanding during the week. You know, it's uh it's
+
+317
+00:22:11,919 --> 00:22:16,789
+better for for some of of those to do a double threshold on a Saturday where you
+
+318
+00:22:16,799 --> 00:22:18,230
+can rest, you can be with your family.
+
+319
+00:22:18,240 --> 00:22:21,190
+It's just a it's an easier day for you.
+
+320
+00:22:21,200 --> 00:22:25,590
+And double threshold is just two threshold sessions on the same day, but
+
+321
+00:22:25,600 --> 00:22:29,990
+really one long session with a long recovery in between. So it's just like a
+
+322
+00:22:30,000 --> 00:22:34,470
+it's a long set of repeats with a long serial break in the middle. It's nothing
+
+323
+00:22:34,480 --> 00:22:38,870
+more complicated than that. And I've seen it time after time. Recreational
+
+324
+00:22:38,880 --> 00:22:42,950
+runners can, you know, have great success with it as long as they have
+
+325
+00:22:42,960 --> 00:22:46,149
+control over intensity and they know what they're doing and they're doing it
+
+326
+00:22:46,159 --> 00:22:50,549
+when they rested during the day. That is such a key element from it because I can
+
+327
+00:22:50,559 --> 00:22:54,149
+imagine indeed if it's a busy workday.
+
+328
+00:22:54,159 --> 00:22:54,789
+Yeah.
+
+329
+00:22:54,799 --> 00:22:59,830
+Just the mental load already and then on top of that the double workout it can
+
+330
+00:22:59,840 --> 00:23:03,990
+feel like a system overload versus the weekends there's geneneral
+
+331
+00:23:04,000 --> 00:23:07,669
+and also like you know the the muscles you know uh one of the beauties with
+
+332
+00:23:07,679 --> 00:23:13,029
+double threshold is that you get the the muscles are primed from the morning you
+
+333
+00:23:13,039 --> 00:23:17,590
+know towards the evening. If you have a very physical and demanding job, you
+
+334
+00:23:17,600 --> 00:23:20,390
+will not get the same effect in the evening. You know, you'll get worn down
+
+335
+00:23:20,400 --> 00:23:23,990
+during the day. So, you not get the priming effect from the morning. So, you
+
+336
+00:23:24,000 --> 00:23:27,350
+know, some of the point, you know, it's is not there anymore. So, I would say
+
+337
+00:23:27,360 --> 00:23:30,070
+you need to be aware of the work day.
+
+338
+00:23:30,080 --> 00:23:34,549
+So, your book describes a variety of different workouts and different examples.
+
+339
+00:23:34,559 --> 00:23:35,590
+Yeah.
+
+340
+00:23:35,600 --> 00:23:40,149
+For for like this recreational athletes training six hours a week, what would a
+
+341
+00:23:40,159 --> 00:23:43,830
+double threshold workout on a Saturday look like? Describe to me the morning
+
+342
+00:23:43,840 --> 00:23:47,909
+session, the amount of time in between and the evening session in an ideal world.
+
+343
+00:23:47,919 --> 00:23:51,350
+Yeah, like for an athlete 6 hours a week, I would say something in the
+
+344
+00:23:51,360 --> 00:23:55,110
+morning uh some longer repeats uh 5* 6
+
+345
+00:23:55,120 --> 00:23:59,990
+minutes where you go um you know a little bit lower intensity maybe that
+
+346
+00:24:00,000 --> 00:24:04,070
+you would normally do just to safe it you know you staying on the safe side.
+
+347
+00:24:04,080 --> 00:24:10,070
+Uh so let's say in the morning you hit around 80% 83% of max heart rate. you go
+
+348
+00:24:10,080 --> 00:24:14,789
+on conservative just to be safe and then in the evening you do 25 times 1 minute
+
+349
+00:24:14,799 --> 00:24:19,830
+and you can push harder. Uh for my experience um on the shorter repeats if
+
+350
+00:24:19,840 --> 00:24:23,590
+you're not hitting exactly the threshold it's not that important compared to the
+
+351
+00:24:23,600 --> 00:24:27,430
+longer repeats and in the morning. So you want to be a little bit safer in the
+
+352
+00:24:27,440 --> 00:24:31,510
+morning than in the evening. And what most people experience is they feel
+
+353
+00:24:31,520 --> 00:24:35,669
+really good in the evening doing those one minute repeats. So somewhere around
+
+354
+00:24:35,679 --> 00:24:40,230
+30 minutes in the morning, 25 in the evening for that level is perfect. And
+
+355
+00:24:40,240 --> 00:24:43,110
+like I said, you know, you should not be afraid of it. It's not it's not some
+
+356
+00:24:43,120 --> 00:24:44,789
+you're not doing like double the work.
+
+357
+00:24:44,799 --> 00:24:49,750
+You're doing, you know, um a concentrated load during the same day,
+
+358
+00:24:49,760 --> 00:24:53,590
+but you need to do it easy the next days. You cannot be pushing the body on
+
+359
+00:24:53,600 --> 00:24:57,590
+the easy day uh afterwards, then usually get into trouble.
+
+360
+00:24:57,600 --> 00:25:00,230
+This is so fascinating. It really is.
+
+361
+00:25:00,240 --> 00:25:03,830
+And I think there's there's a variety of different ways to train.
+
+362
+00:25:03,840 --> 00:25:09,110
+Yeah. But the key lesson once again, you're doing
+
+363
+00:25:09,120 --> 00:25:13,830
+basically a session and the actual intensity even here in this case, if
+
+364
+00:25:13,840 --> 00:25:18,950
+you're a 180 heart rate athlete with a max heart rate and you're doing even 83%
+
+365
+00:25:18,960 --> 00:25:22,310
+of max heart rate, you're talking about 149 heart rate.
+
+366
+00:25:22,320 --> 00:25:23,190
+Exactly.
+
+367
+00:25:23,200 --> 00:25:28,149
+And exactly to many people that might not even feel like an interval session or that might
+
+368
+00:25:28,159 --> 00:25:31,990
+not even feel like they're they're getting those benefits or those
+
+369
+00:25:32,000 --> 00:25:36,950
+adaptations. Whereas you were saying, you actually have to lower it just so you can stack the
+
+370
+00:25:36,960 --> 00:25:38,070
+overall volume. Right.
+
+371
+00:25:38,080 --> 00:25:41,590
+Exactly. That's the thing, you know, and that's uh that's one of the surprises
+
+372
+00:25:41,600 --> 00:25:45,909
+when I was an athlete myself, you know, I could I could see that um by doing
+
+373
+00:25:45,919 --> 00:25:51,590
+this type of training, I can put uh in more and more volume uh and the effect
+
+374
+00:25:51,600 --> 00:25:55,830
+would be almost the same as sessions that I would, you know, have so much
+
+375
+00:25:55,840 --> 00:26:00,950
+longer recoveries from. So uh week after week I will get in better and better and
+
+376
+00:26:00,960 --> 00:26:05,430
+better shape and it would just continue over such long time compared to the
+
+377
+00:26:05,440 --> 00:26:09,190
+traditional way of training you know I spent years in the US you know training
+
+378
+00:26:09,200 --> 00:26:13,110
+there so I I I I've been through all the traditional type of training you know I
+
+379
+00:26:13,120 --> 00:26:18,789
+I've tried it all um and it's just fascinating how you can just kind of
+
+380
+00:26:18,799 --> 00:26:23,669
+like add to the training week after week by doing it this way and I
+
+381
+00:26:23,679 --> 00:26:27,510
+think again that I think two things are happening
+
+382
+00:26:27,520 --> 00:26:30,789
+Um uh I think we're underestimating the
+
+383
+00:26:30,799 --> 00:26:36,789
+Arabic ceiling or the Arabic um like top level of an individual and we're
+
+384
+00:26:36,799 --> 00:26:40,950
+underesting mating the risk overtraining. That is what's happening
+
+385
+00:26:40,960 --> 00:26:42,710
+and you have to take care of both.
+
+386
+00:26:42,720 --> 00:26:46,950
+You spend long stretches in Kenya you mentioned.
+
+387
+00:26:46,960 --> 00:26:50,230
+What was one of the key things that surprised you while you're out there?
+
+388
+00:26:50,240 --> 00:26:55,430
+Yeah, I I think the main thing was that the intensity was lower on most of the
+
+389
+00:26:55,440 --> 00:26:59,669
+sessions in terms of lactate and I would expect you know I would take the my
+
+390
+00:26:59,679 --> 00:27:04,070
+meter and I would you know draw some blood and you know get some results and
+
+391
+00:27:04,080 --> 00:27:08,390
+I could see you know okay they are here and I'm there and that's the that's the
+
+392
+00:27:08,400 --> 00:27:12,310
+good thing about uh you know like something objective you can actually
+
+393
+00:27:12,320 --> 00:27:15,590
+measure it um and that would tell me
+
+394
+00:27:15,600 --> 00:27:21,350
+that um most at the time at least of the western runners were doing uh their
+
+395
+00:27:21,360 --> 00:27:26,149
+sessions too hard, too often. Like I say, you know, you need to have some
+
+396
+00:27:26,159 --> 00:27:31,909
+more intense sessions at least on a higher level uh to get anywhere, but
+
+397
+00:27:31,919 --> 00:27:34,870
+once a week is usually enough for most.
+
+398
+00:27:34,880 --> 00:27:39,269
+Several years ago, I went to a medical lab and I did a lactate threshold test
+
+399
+00:27:39,279 --> 00:27:45,029
+and we were warming up well and then we started doing the blood pokes every 5
+
+400
+00:27:45,039 --> 00:27:49,269
+minutes and the intensity in increased and towards the end it was
+
+401
+00:27:49,279 --> 00:27:54,149
+running as hard as I could and it became fairly uncomfortable and he said until
+
+402
+00:27:54,159 --> 00:27:57,750
+the moment you can't go anymore like just let me know and then we'll take the
+
+403
+00:27:57,760 --> 00:28:03,350
+last measurement and and so we did and the very first time I did this test I
+
+404
+00:28:03,360 --> 00:28:08,230
+tapped out around I think it was a 9 mill mole 9.5 mill mole and just felt
+
+405
+00:28:08,240 --> 00:28:10,310
+very uncomfortable and I was over it.
+
+406
+00:28:10,320 --> 00:28:10,710
+Yeah.
+
+407
+00:28:10,720 --> 00:28:15,590
+And then I did more low inensity training and I did more higher intensity
+
+408
+00:28:15,600 --> 00:28:20,710
+training and I I ended up ramping up the training volume 60 70 80 miles a week.
+
+409
+00:28:20,720 --> 00:28:21,110
+Yeah.
+
+410
+00:28:21,120 --> 00:28:26,630
+Then I did another test and we started measuring. We did the same thing again
+
+411
+00:28:26,640 --> 00:28:30,870
+and the second time I was able to go much higher lactate levels.
+
+412
+00:28:30,880 --> 00:28:35,830
+Yeah. I was able to go to I think it was 14.9 before I ended up tapping out.
+
+413
+00:28:35,840 --> 00:28:40,710
+Y what happened? Is that that you just become better with the lactate shovel
+
+414
+00:28:40,720 --> 00:28:44,870
+that you're able to like get rid of some of that lactate in a more efficient way?
+
+415
+00:28:44,880 --> 00:28:48,789
+Is it able that you build up more tolerance for discomfort? What is happening?
+
+416
+00:28:48,799 --> 00:28:53,269
+No, no. I think that it's uh it's it's probably just due to the like the
+
+417
+00:28:53,279 --> 00:28:56,630
+ability to like mechanically go uh
+
+418
+00:28:56,640 --> 00:28:59,830
+faster uh and mobilize more motoric
+
+419
+00:28:59,840 --> 00:29:05,350
+units at you know so you know you you can look at it two ways you have like I
+
+420
+00:29:05,360 --> 00:29:10,230
+would say like a genetic thing going on the muscle fiber profile you know in
+
+421
+00:29:10,240 --> 00:29:14,470
+particular that says something about how high you can go in in in lactate when
+
+422
+00:29:14,480 --> 00:29:19,029
+you're well trained and then you have the training itself so let's say you for
+
+423
+00:29:19,039 --> 00:29:25,029
+an 800 meter runner, for example, and your maximum potential level was 25, you
+
+424
+00:29:25,039 --> 00:29:29,669
+couldn't do that by doing uh just a little bit of training. It's the same if
+
+425
+00:29:29,679 --> 00:29:33,750
+I did, you know, a session on a bike, you know, I could I could barely, you
+
+426
+00:29:33,760 --> 00:29:38,149
+know, get over five mill moles in lactate because I was such a poor
+
+427
+00:29:38,159 --> 00:29:41,029
+cyclist, you know, and it's the same thing going on. you have to have the
+
+428
+00:29:41,039 --> 00:29:45,510
+specific um uh like uh stimuli of the
+
+429
+00:29:45,520 --> 00:29:50,549
+muscles to mobilize enough and then you have to have the genetic profile to get
+
+430
+00:29:50,559 --> 00:29:54,310
+there. So it's a combination and what you're seeing there is you get actually
+
+431
+00:29:54,320 --> 00:29:59,110
+getting trained uh for long enough to get up there. If you continue to train
+
+432
+00:29:59,120 --> 00:30:04,389
+over time, usually to go down again, you know,
+
+433
+00:30:04,399 --> 00:30:09,990
+like I talk in the book about I talk about um you know um for most athletes
+
+434
+00:30:10,000 --> 00:30:15,909
+is good to put the uh level of lactate that you're training at uh from those
+
+435
+00:30:15,919 --> 00:30:20,549
+tests a little bit uh down in the beginning and then over time it will
+
+436
+00:30:20,559 --> 00:30:25,029
+naturally adapt quicker to a lower lactate level at the threshold. This is
+
+437
+00:30:25,039 --> 00:30:30,230
+technical, so you know, my apologies, but it's it's a it's the same thing
+
+438
+00:30:30,240 --> 00:30:31,350
+going on there.
+
+439
+00:30:31,360 --> 00:30:35,430
+One thing that stood out to me is that you mentioned somewhere
+
+440
+00:30:35,440 --> 00:30:40,789
+that elected meter and doing elected metering is about the same cost as a
+
+441
+00:30:40,799 --> 00:30:41,830
+pair of running shoes.
+
+442
+00:30:41,840 --> 00:30:43,190
+Yeah.
+
+443
+00:30:43,200 --> 00:30:47,190
+Were you talking about going to a medical lab and doing it or owning your
+
+444
+00:30:47,200 --> 00:30:48,630
+own device at that point?
+
+445
+00:30:48,640 --> 00:30:53,269
+No, I mean my my point is this. Uh these days, you know, you have all this uh
+
+446
+00:30:53,279 --> 00:30:57,590
+equipment going on. when you have the expensive shoes on the watches and
+
+447
+00:30:57,600 --> 00:31:00,230
+everything. Uh and I
+
+448
+00:31:00,240 --> 00:31:04,149
+think one of my um uh reasons for
+
+449
+00:31:04,159 --> 00:31:09,669
+mentioning it is that uh with a lactate meter just a few measurements of that uh
+
+450
+00:31:09,679 --> 00:31:14,470
+will give you so much information about how hard you're actually training and
+
+451
+00:31:14,480 --> 00:31:19,110
+it's helpful. Uh and I'm not talking about doing the me having the meter with
+
+452
+00:31:19,120 --> 00:31:23,909
+you on all sessions all the time. uh but it does give you some very valuable
+
+453
+00:31:23,919 --> 00:31:28,389
+information and you can cross test it with your pace and with your heart rate
+
+454
+00:31:28,399 --> 00:31:33,590
+and with your actual perceived effort and it makes it easier to train better.
+
+455
+00:31:33,600 --> 00:31:39,509
+Um and again one of the reasons uh for doing that is it's easier to stay
+
+456
+00:31:39,519 --> 00:31:43,669
+injury-free if you have better control over the intensity. So it's just like a
+
+457
+00:31:43,679 --> 00:31:47,830
+long-term perspective. That's why I'm bringing it up not to be technical, not
+
+458
+00:31:47,840 --> 00:31:51,350
+saying that you know everybody should be doing this. It's just I see the
+
+459
+00:31:51,360 --> 00:31:55,909
+injuries. I see the trouble and I know that it can be avoided with intensity
+
+460
+00:31:55,919 --> 00:32:00,950
+control. And nothing is better than doing the lactate meter. Most runners
+
+461
+00:32:00,960 --> 00:32:04,230
+never discover what they're truly capable of doing because they're trying
+
+462
+00:32:04,240 --> 00:32:07,750
+to figure everything out alone. Over the past decade, I've coached hundreds of
+
+463
+00:32:07,760 --> 00:32:11,430
+runners inside the personal best program. What I can provide is a proven
+
+464
+00:32:11,440 --> 00:32:15,430
+system, clear directions, and real support. Stop guessing and train with
+
+465
+00:32:15,440 --> 00:32:19,110
+confidence within 60 days or get your money back. I would love to welcome you
+
+466
+00:32:19,120 --> 00:32:23,669
+in the personal best program. Tell me more because let's say I want to buy a
+
+467
+00:32:23,679 --> 00:32:27,190
+lactate meter and I want to start training this way.
+
+468
+00:32:27,200 --> 00:32:27,509
+Yeah.
+
+469
+00:32:27,519 --> 00:32:31,669
+How do how do I go about it? Do you have any recommendations for what meter to
+
+470
+00:32:31,679 --> 00:32:36,149
+buy? I'm sure that there's very cheap unreliable ones. There's
+
+471
+00:32:36,159 --> 00:32:40,549
+probably better ones that perform better. But I mean I I used the Lactate Pro when I
+
+472
+00:32:40,559 --> 00:32:43,590
+was an athlete, you know, and I did my five and a half thousand on that and
+
+473
+00:32:43,600 --> 00:32:47,029
+it's still out in the market as one of the mo bestselling ones. So, I just know
+
+474
+00:32:47,039 --> 00:32:52,710
+that that's a good one. Uh, but uh you know um it's actually an an easy way to
+
+475
+00:32:52,720 --> 00:32:58,310
+do this. You get a meter and then you start uh doing the workouts. And you
+
+476
+00:32:58,320 --> 00:33:02,630
+know, in general, uh, if you're not a very explosive, like if you're not, uh,
+
+477
+00:33:02,640 --> 00:33:05,830
+you always been quick and you're just poor at running long distances, you
+
+478
+00:33:05,840 --> 00:33:10,389
+know, if you're just like an, um, somebody that is that is, uh, I would
+
+479
+00:33:10,399 --> 00:33:15,190
+say prone to running longer or doing endurance work, you know, if you start
+
+480
+00:33:15,200 --> 00:33:19,509
+by doing that intensity at, let's say, 3 and a half millles and you start to
+
+481
+00:33:19,519 --> 00:33:23,029
+experiment with that, you're you're probably not that far off. And
+
+482
+00:33:23,039 --> 00:33:27,350
+then over time, it usually a little bit lower and 3.0 though for most most
+
+483
+00:33:27,360 --> 00:33:30,230
+athletes and then you start to try to
+
+484
+00:33:30,240 --> 00:33:34,310
+see where am I at that intensity you can
+
+485
+00:33:34,320 --> 00:33:39,029
+go in and do a step test as a treadmill uh trouble with that is uh it's indoors
+
+486
+00:33:39,039 --> 00:33:44,870
+it's a treadmill uh it's not always uh that accurate in terms of outdoors so
+
+487
+00:33:44,880 --> 00:33:49,509
+the best thing is just to get a meter start you know experiment with it try to
+
+488
+00:33:49,519 --> 00:33:54,070
+also you know see what happens those days that you're heavier what happens if
+
+489
+00:33:54,080 --> 00:33:58,310
+you do a hill workout on a Saturday and you do a hard session again on the
+
+490
+00:33:58,320 --> 00:34:02,549
+Monday. What happens to the lactate? And you will see the patterns. You will see
+
+491
+00:34:02,559 --> 00:34:07,669
+that this session made this pattern going on with the with the lactate. I
+
+492
+00:34:07,679 --> 00:34:12,389
+cannot run that hard. My heart rate is not going up. My lactate is high if I do
+
+493
+00:34:12,399 --> 00:34:15,030
+this before this. So you can see this
+
+494
+00:34:15,040 --> 00:34:18,470
+pattern going on. Um um and that's I
+
+495
+00:34:18,480 --> 00:34:23,430
+think the the main benefit of it. It gives you so much information. You
+
+496
+00:34:23,440 --> 00:34:26,869
+mentioned 3.5 and then you mentioned three.
+
+497
+00:34:26,879 --> 00:34:29,349
+Yeah. My point is this uh like in the
+
+498
+00:34:29,359 --> 00:34:33,909
+70s uh uh 4.0 was like the general level
+
+499
+00:34:33,919 --> 00:34:39,589
+that the lactic threshold was at you know uh in reality it's like more of
+
+500
+00:34:39,599 --> 00:34:43,589
+a zone. It's not like a set point. It's it's because this is an indirect
+
+501
+00:34:43,599 --> 00:34:49,109
+measurement of intensity. So it's not that even that accurate. uh what I saw
+
+502
+00:34:49,119 --> 00:34:53,109
+uh in my training and I've seen on all the other all the athletes is that over
+
+503
+00:34:53,119 --> 00:34:56,790
+time with endurance training um usually
+
+504
+00:34:56,800 --> 00:35:02,550
+it will go down and uh place itself around 3.0 old for a lot of athletes
+
+505
+00:35:02,560 --> 00:35:07,190
+over time. But if you're not that into that this type of training, you know,
+
+506
+00:35:07,200 --> 00:35:10,230
+usually you can start a little bit higher. Let's say up to three and a half
+
+507
+00:35:10,240 --> 00:35:15,109
+and then you will work yourself self uh down.
+
+508
+00:35:15,119 --> 00:35:17,990
+But what most will see is that they're at five, you know, when they start
+
+509
+00:35:18,000 --> 00:35:21,910
+training, you know, they're they're way off. They're not even close. That's the
+
+510
+00:35:21,920 --> 00:35:26,230
+most common. And this this is something we saw the Norian athletes also in the
+
+511
+00:35:26,240 --> 00:35:31,349
+late 90s and beginning of 2000s compared to the Kenyans. They were all over the place.
+
+512
+00:35:31,359 --> 00:35:37,349
+Uh so uh it instantly gives you more information that you can use long term I
+
+513
+00:35:37,359 --> 00:35:38,310
+would I would say.
+
+514
+00:35:38,320 --> 00:35:42,870
+So if someone is listening to this and is like excited to give this a go.
+
+515
+00:35:42,880 --> 00:35:43,349
+Yeah.
+
+516
+00:35:43,359 --> 00:35:47,349
+You can buy one of those devices. What is the cost of one of those devices?
+
+517
+00:35:47,359 --> 00:35:53,190
+Nice. It's a little bit uh you know variation but anywhere from three to $500.
+
+518
+00:35:53,200 --> 00:35:56,390
+Okay. And then you buy the strips, right? And there's a cost for the
+
+519
+00:35:56,400 --> 00:36:01,030
+strips. And then let's say you go to a running track,
+
+520
+00:36:01,040 --> 00:36:05,829
+you you warm up. Well, describe to me how you would go about measuring someone.
+
+521
+00:36:05,839 --> 00:36:09,750
+No, I mean uh like I say, you you can do a step test which means that you have a
+
+522
+00:36:09,760 --> 00:36:15,430
+certain pace and you will go um you know up on steps in that test to go faster
+
+523
+00:36:15,440 --> 00:36:19,829
+and faster and then you will try to find that point where the curve goes upwards.
+
+524
+00:36:19,839 --> 00:36:23,670
+It goes steeper. It's not like a flat curve upwards anymore and you can
+
+525
+00:36:23,680 --> 00:36:28,150
+estimate the threshold. But the other way around it is uh what I talk about
+
+526
+00:36:28,160 --> 00:36:32,870
+you go a little bit more freely. Uh you can do a step test just you know to see
+
+527
+00:36:32,880 --> 00:36:37,750
+where you are more to monitor where your level of fitness is but you can also
+
+528
+00:36:37,760 --> 00:36:43,030
+just start using it. I mean you start to monitoring start being curious you know
+
+529
+00:36:43,040 --> 00:36:46,950
+when I'm doing this what happens to the lactate what happens to the next session
+
+530
+00:36:46,960 --> 00:36:51,109
+when I do this session first you know that's the way to do it. you use it more
+
+531
+00:36:51,119 --> 00:36:55,750
+actively and you know um when I see discussions around the lactate meter you
+
+532
+00:36:55,760 --> 00:36:59,430
+know there's some frustration going on because you know some runners think is
+
+533
+00:36:59,440 --> 00:37:03,670
+it's difficult to use and that's because it's being used too technical you know
+
+534
+00:37:03,680 --> 00:37:07,910
+you use it like any other tool you look at it and you try to see the patterns
+
+535
+00:37:07,920 --> 00:37:10,950
+and it's just closer in terms of actual
+
+536
+00:37:10,960 --> 00:37:14,470
+load than pace and heart rate that's the point
+
+537
+00:37:14,480 --> 00:37:19,030
+what about the first threshold what are we looking at there from a lactate
+
+538
+00:37:19,040 --> 00:37:23,990
+perspective because there the the number 2.0 comes up frequently, but I'm also
+
+539
+00:37:24,000 --> 00:37:25,990
+hearing 1.8.
+
+540
+00:37:26,000 --> 00:37:28,230
+Where where is your thought process around that?
+
+541
+00:37:28,240 --> 00:37:33,430
+No, my thought process is that um uh and you can see that in my book also I
+
+542
+00:37:33,440 --> 00:37:39,270
+rarely talk about it because um it can have its place. Uh I just think that uh
+
+543
+00:37:39,280 --> 00:37:44,390
+going a little bit higher is just more effective and you're getting uh not that
+
+544
+00:37:44,400 --> 00:37:47,190
+much more load on the muscular system.
+
+545
+00:37:47,200 --> 00:37:52,150
+So you can just tick uh it a little bit higher. Um of course if you're doing the
+
+546
+00:37:52,160 --> 00:37:54,630
+marathon or half marathon is different.
+
+547
+00:37:54,640 --> 00:37:59,910
+Uh but uh from my experience for the five and the 10k you know you just go
+
+548
+00:37:59,920 --> 00:38:04,870
+sub threshold and you go easy and and that's the you know the way to to do
+
+549
+00:38:04,880 --> 00:38:10,710
+it um and then you add uh intense training to that. So it it it
+
+550
+00:38:10,720 --> 00:38:16,470
+can have its place, but um if you're trying to, you know, keep a core, uh
+
+551
+00:38:16,480 --> 00:38:20,069
+usually a little bit higher is is u is
+
+552
+00:38:20,079 --> 00:38:25,109
+better. So sometimes I come across athletes who do different types of
+
+553
+00:38:25,119 --> 00:38:28,950
+training volume. The one might be doing four hours of training a week and they
+
+554
+00:38:28,960 --> 00:38:33,349
+can do all of that low intensity runs towards the higher end of that zone, too.
+
+555
+00:38:33,359 --> 00:38:38,630
+Yeah. Y but then I come across athletes who are training 8 10 12 hours a week
+
+556
+00:38:38,640 --> 00:38:43,190
+that some of their workouts they want to start going more towards the zone one
+
+557
+00:38:43,200 --> 00:38:46,550
+because if they're doing everything at the top end of that zone two and they're
+
+558
+00:38:46,560 --> 00:38:51,349
+adding twice a week high intensity sessions it's too much load on their body right so
+
+559
+00:38:51,359 --> 00:38:56,230
+what are your thoughts on zone 2 training related to overall training volume there too
+
+560
+00:38:56,240 --> 00:39:00,870
+no I mean uh first of all we have to to you know uh to go into what we talk
+
+561
+00:39:00,880 --> 00:39:05,109
+about with zone 2 like in in zone system that I talk about in the
+
+562
+00:39:05,119 --> 00:39:09,349
+book. You know, zone 2 will usually be somewhere between 70 and 80% of max
+
+563
+00:39:09,359 --> 00:39:14,069
+heart rate just to have that clear first. So, it's u you know, the the
+
+564
+00:39:14,079 --> 00:39:18,630
+concept there has to be clear. Um no, my main point and this goes through my
+
+565
+00:39:18,640 --> 00:39:22,870
+whole book is that you have uh several or many different ways to be doing
+
+566
+00:39:22,880 --> 00:39:28,150
+training. The big question is what is the most effective? What is the safest
+
+567
+00:39:28,160 --> 00:39:31,750
+way to do it over a long period of time?
+
+568
+00:39:31,760 --> 00:39:35,430
+uh and that's the whole puzzle. I mean that's the big equation that we should
+
+569
+00:39:35,440 --> 00:39:38,790
+be looking at here. You know, not discussing if this is effective or this
+
+570
+00:39:38,800 --> 00:39:40,630
+is effective. The big question is what
+
+571
+00:39:40,640 --> 00:39:44,950
+is the most effective at the less risk?
+
+572
+00:39:44,960 --> 00:39:48,150
+Um and from my perspective for most
+
+573
+00:39:48,160 --> 00:39:52,069
+athletes um you know going strictly on a
+
+574
+00:39:52,079 --> 00:39:55,430
+certain number of intensity zones which
+
+575
+00:39:55,440 --> 00:39:59,109
+means very easy sub threshold and more
+
+576
+00:39:59,119 --> 00:40:03,750
+intense that uh you know for most athletes leads to better results than
+
+577
+00:40:03,760 --> 00:40:08,150
+going in the middle zones and that's you know I I'm being clear in the book about
+
+578
+00:40:08,160 --> 00:40:10,230
+it because I I think it is important.
+
+579
+00:40:10,240 --> 00:40:12,550
+Several years ago I spoke with Dr.
+
+580
+00:40:12,560 --> 00:40:17,990
+Steven Syler and I asked him what are you excited about in the coming years here with
+
+581
+00:40:18,000 --> 00:40:21,829
+technologies coming out and different areas that you're looking at and we had
+
+582
+00:40:21,839 --> 00:40:26,069
+initially talked about heart rate training we had talked about lectate and
+
+583
+00:40:26,079 --> 00:40:30,790
+he said one area I'm excited about is respiratory rate so breathing patterns
+
+584
+00:40:30,800 --> 00:40:36,710
+and breath rate I know that there's some more companies out now with like heart rate monitors
+
+585
+00:40:36,720 --> 00:40:42,310
+that have tied in respiratory rate do you have any thoughts from your and
+
+586
+00:40:42,320 --> 00:40:45,829
+on using breathing patterns as an input
+
+587
+00:40:45,839 --> 00:40:51,190
+of perceived exertion and and how this all fits into this approach.
+
+588
+00:40:51,200 --> 00:40:55,270
+No, I mean I just think in general now what we're seeing is you have so much
+
+589
+00:40:55,280 --> 00:41:00,230
+data coming in from different devices and different uh angles that it's just a
+
+590
+00:41:00,240 --> 00:41:05,910
+matter of time until we um get into a situation I think where we can monitor
+
+591
+00:41:05,920 --> 00:41:10,390
+actual load and actual recovery much more closely. Um so I'm not saying you
+
+592
+00:41:10,400 --> 00:41:15,829
+know that training that I I preach it's uh it's it's it's not uh uh the training
+
+593
+00:41:15,839 --> 00:41:20,790
+I think that we will see be dominating uh the field in in 10 years. What we'll
+
+594
+00:41:20,800 --> 00:41:24,710
+see then is much more individual approach because we will be able to
+
+595
+00:41:24,720 --> 00:41:30,150
+monitor those things much more uh accurately. So we're in like a I would
+
+596
+00:41:30,160 --> 00:41:33,589
+say um situation of data now that that
+
+597
+00:41:33,599 --> 00:41:38,309
+will change things um at least in terms of accuracy
+
+598
+00:41:38,319 --> 00:41:44,309
+and again uh we are I think underestimating uh how little training it takes to flip
+
+599
+00:41:44,319 --> 00:41:48,550
+over. I really think so.
+
+600
+00:41:48,560 --> 00:41:50,630
+What do what do you So you're a doctor.
+
+601
+00:41:50,640 --> 00:41:51,109
+Yeah.
+
+602
+00:41:51,119 --> 00:41:54,470
+What do you see in athletes that overtrain and and how can they dig
+
+603
+00:41:54,480 --> 00:41:59,190
+himself out of that hole in the safest way? No, I mean first of all it's uh for
+
+604
+00:41:59,200 --> 00:42:04,710
+most of them um the general like overtraining it it's a matter of the
+
+605
+00:42:04,720 --> 00:42:08,309
+muscular system being unelastic and much
+
+606
+00:42:08,319 --> 00:42:13,430
+too high in tone. So they get that and they can stay there for a long period of
+
+607
+00:42:13,440 --> 00:42:17,910
+time for before they go into what is traditionally called overtraining where
+
+608
+00:42:17,920 --> 00:42:23,270
+they have all the other symptoms also of depression and sleep disturbance. So you
+
+609
+00:42:23,280 --> 00:42:28,470
+have an a muscular overtraining that is very very common. The trouble with it is
+
+610
+00:42:28,480 --> 00:42:34,470
+that the high muscle tone uh easily leads to trouble in the insertion point.
+
+611
+00:42:34,480 --> 00:42:39,829
+So you get the insertional injuries with knee trouble and achilis trouble. uh and
+
+612
+00:42:39,839 --> 00:42:43,349
+that's usually why they come to me as a doctor of course and then I will palpate
+
+613
+00:42:43,359 --> 00:42:47,430
+their their muscles and I will you know I can instantly see the trouble from
+
+614
+00:42:47,440 --> 00:42:53,109
+there and then they go into the training and it's uh uh most often uh too intense
+
+615
+00:42:53,119 --> 00:42:56,870
+training over time and too little structure of the training. So, so
+
+616
+00:42:56,880 --> 00:43:01,430
+that's, you know, it's just a common pattern uh going on here. And I think
+
+617
+00:43:01,440 --> 00:43:04,309
+it's it's it's uh important to to bring
+
+618
+00:43:04,319 --> 00:43:09,829
+it across that you cannot uh over time expect your body to handle four or five
+
+619
+00:43:09,839 --> 00:43:11,750
+sessions a week where you go too hard.
+
+620
+00:43:11,760 --> 00:43:15,190
+And I come across that quite frequently.
+
+621
+00:43:15,200 --> 00:43:18,870
+The other part that I've come across several times with the overtraining is
+
+622
+00:43:18,880 --> 00:43:24,790
+athletes under fueling and throwing off the whole hormone balance, their entire
+
+623
+00:43:24,800 --> 00:43:29,750
+recovery. also waking up in the middle of the night and
+
+624
+00:43:29,760 --> 00:43:35,670
+it takes quite a while to get out of that. It's um the whole part of
+
+625
+00:43:35,680 --> 00:43:39,750
+completely dialing back training volume, training intensity, possibly even taking
+
+626
+00:43:39,760 --> 00:43:42,309
+an entire time off from training altogether.
+
+627
+00:43:42,319 --> 00:43:46,069
+Yeah, that's right. And I mean several aspects of it, but you know, you
+
+628
+00:43:46,079 --> 00:43:50,710
+have to consider our body. I think a lot of things are happening that are just
+
+629
+00:43:50,720 --> 00:43:55,510
+pure instincts. I mean, you're in a situation where you don't get enough food.
+
+630
+00:43:55,520 --> 00:44:00,870
+You know what you do? Do you do you push training or do you do everything you can
+
+631
+00:44:00,880 --> 00:44:05,030
+to get the rest going? I think that is what happening. You know, uh the body is
+
+632
+00:44:05,040 --> 00:44:07,990
+putting on the brakes and it's putting on the brakes and you don't listen and
+
+633
+00:44:08,000 --> 00:44:12,390
+putting on more and more breaks and maybe you listen
+
+634
+00:44:12,400 --> 00:44:17,270
+and you know that's one of the the the trouble with going um underfed
+
+635
+00:44:17,280 --> 00:44:21,030
+over time. Um, and you know, I just a
+
+636
+00:44:21,040 --> 00:44:25,510
+few weeks ago I had a talk with Tim No, the physiologist. You know, he was one
+
+637
+00:44:25,520 --> 00:44:29,990
+of my my childhood heroes. I grew up with the lore running next to my bed for
+
+638
+00:44:30,000 --> 00:44:34,870
+like 10 years and I finally Yeah. And I finally had a talk with him and just a
+
+639
+00:44:34,880 --> 00:44:39,510
+very very like lowkey podcast there. I think it's like 500 views on on YouTube
+
+640
+00:44:39,520 --> 00:44:43,990
+or something. Um but I think you know he's he's on to something in terms of a
+
+641
+00:44:44,000 --> 00:44:47,829
+central governor which means that the brain is actually controlling like a
+
+642
+00:44:47,839 --> 00:44:52,790
+safety margin in terms of how much load you can handle and that can be
+
+643
+00:44:52,800 --> 00:44:57,190
+several things and it can also be how much available fuel you have. So the
+
+644
+00:44:57,200 --> 00:45:01,190
+body will say okay I'm in a situation it's kind of dangerous what is going on
+
+645
+00:45:01,200 --> 00:45:05,750
+there I have to you know make this safe and it's checking in with you it's still
+
+646
+00:45:05,760 --> 00:45:09,589
+not safe let's make the margin greater and greater and greater you know you
+
+647
+00:45:09,599 --> 00:45:14,069
+cannot sleep you have to be ready for example with fasting for example if you
+
+648
+00:45:14,079 --> 00:45:18,150
+fast for you know a few days in a row you will start waking earlier and
+
+649
+00:45:18,160 --> 00:45:21,430
+earlier in the morning just to get ready to hunt you know
+
+650
+00:45:21,440 --> 00:45:25,990
+so you know something is going on there I think yeah it really is and I've even noticed
+
+651
+00:45:26,000 --> 00:45:29,349
+when I'm sleeping poorly the next day.
+
+652
+00:45:29,359 --> 00:45:35,030
+My my whole like I start getting hungrier much quicker and my whole Yeah,
+
+653
+00:45:35,040 --> 00:45:38,950
+it's it's fascinating how how it changes.
+
+654
+00:45:38,960 --> 00:45:44,710
+I want to talk about a few different things. One, you and I were speaking before this
+
+655
+00:45:44,720 --> 00:45:49,990
+about springy legs and about getting that pop in the legs, which is such a
+
+656
+00:45:50,000 --> 00:45:51,670
+nice feeling for runners to have.
+
+657
+00:45:51,680 --> 00:45:52,150
+It is.
+
+658
+00:45:52,160 --> 00:45:56,230
+And some people have it. Sometimes people have had it and they've lost it
+
+659
+00:45:56,240 --> 00:45:59,990
+and sometimes people are in the middle of it and they feel very very excited to
+
+660
+00:46:00,000 --> 00:46:01,510
+run and they're very springy.
+
+661
+00:46:01,520 --> 00:46:02,390
+Yeah.
+
+662
+00:46:02,400 --> 00:46:06,870
+Describe what's going on there and if people don't have it, are there any ways
+
+663
+00:46:06,880 --> 00:46:08,309
+to kind of improve that?
+
+664
+00:46:08,319 --> 00:46:12,870
+Yeah. Um I mean if you look in on the body as a whole, you know, most of the
+
+665
+00:46:12,880 --> 00:46:17,910
+system are slow to change because you know they're trying to protect us. So,
+
+666
+00:46:17,920 --> 00:46:21,510
+you know, the the heart and the blood and the hormones, you know, it takes
+
+667
+00:46:21,520 --> 00:46:26,309
+time to really do any, you know, rapid change. Uh, with the muscles is
+
+668
+00:46:26,319 --> 00:46:30,470
+different. I mean, you can just test yourself, you know, do a few deep jumps
+
+669
+00:46:30,480 --> 00:46:34,470
+and then you can feel how the legs are different afterwards. It's just a little
+
+670
+00:46:34,480 --> 00:46:39,270
+bit of stimuli and then you have a a change in something. And that is also
+
+671
+00:46:39,280 --> 00:46:43,510
+what is happening in terms of of of running when you have the day-to-day
+
+672
+00:46:43,520 --> 00:46:46,550
+variation is the muscular system that is
+
+673
+00:46:46,560 --> 00:46:51,510
+uh doing the variation and I talk in the book about muscle tone which is very
+
+674
+00:46:51,520 --> 00:46:55,030
+central to this uh you know um
+
+675
+00:46:55,040 --> 00:46:59,750
+muscle tone is not that um uh of um
+
+676
+00:46:59,760 --> 00:47:03,750
+unknown concept at all in medical in medicine for example you have the
+
+677
+00:47:03,760 --> 00:47:08,630
+patients with cerebable paly that have very very high tone and you know
+
+678
+00:47:08,640 --> 00:47:12,790
+the the trouble over the joints because it's so so stiff and the high tone is
+
+679
+00:47:12,800 --> 00:47:16,630
+going there and then the hypotone patients that cannot walk because the
+
+680
+00:47:16,640 --> 00:47:21,030
+muscles cannot hold them. Uh in running you know you see
+
+681
+00:47:21,040 --> 00:47:25,589
+um what is happening in the middle there uh where you have the variation from day
+
+682
+00:47:25,599 --> 00:47:29,030
+to day. Some days the muscles are
+
+683
+00:47:29,040 --> 00:47:34,390
+responding and they're springy and they're in a you know in a balanced
+
+684
+00:47:34,400 --> 00:47:38,470
+place and that is what happening when you're feeling really really good on a
+
+685
+00:47:38,480 --> 00:47:42,870
+given day. Uh so really what is happening is three things. You have the
+
+686
+00:47:42,880 --> 00:47:48,630
+tone which is the fullness of the muscle or I would say um uh the what we call
+
+687
+00:47:48,640 --> 00:47:52,870
+visco elastic properties and then you have the stiffness which is the force
+
+688
+00:47:52,880 --> 00:47:57,190
+needed to move something sideways and elasticity which is the recoil back and
+
+689
+00:47:57,200 --> 00:48:02,630
+these three are working you know from day to day going up and down and one of
+
+690
+00:48:02,640 --> 00:48:06,150
+the points with the like the Norwegian method is to optimize those things so
+
+691
+00:48:06,160 --> 00:48:09,349
+you can get a better feeling day after
+
+692
+00:48:09,359 --> 00:48:12,390
+day. Um, and you know, I do my running
+
+693
+00:48:12,400 --> 00:48:17,349
+six times a week these days and uh I still, you know, I feel good on my
+
+694
+00:48:17,359 --> 00:48:19,829
+sessions. I'm springy. I can run fast.
+
+695
+00:48:19,839 --> 00:48:22,710
+And it's it's because I take care of those things.
+
+696
+00:48:22,720 --> 00:48:28,549
+What What was your total training volume in your peak when you
+
+697
+00:48:28,559 --> 00:48:31,990
+I was around 880 kilometers, so like 120
+
+698
+00:48:32,000 --> 00:48:36,549
+miles. Yeah. So like uh no not not very
+
+699
+00:48:36,559 --> 00:48:39,589
+high but high enough.
+
+700
+00:48:39,599 --> 00:48:43,109
+You had a 5k record for quite a while
+
+701
+00:48:43,119 --> 00:48:48,470
+there and then it was in 2021 that Jakob finally 19 I think
+
+702
+00:48:48,480 --> 00:48:53,589
+20 2019 I think so. Yeah, I I don't remember that well uh those details but
+
+703
+00:48:53,599 --> 00:48:58,390
+I think so. Yeah, that was Yeah, that was incredible. What was your what
+
+704
+00:48:58,400 --> 00:49:03,510
+was your very favorite workout? Was there anything that you truly enjoyed doing?
+
+705
+00:49:03,520 --> 00:49:08,870
+I mean the most special type of workouts were of course in Kenya uh you know at
+
+706
+00:49:08,880 --> 00:49:12,309
+um in the beginning of the morning when we were get up and you
+
+707
+00:49:12,319 --> 00:49:17,109
+have the sun coming up and you do the long really really tough long threshold
+
+708
+00:49:17,119 --> 00:49:21,750
+work in the morning uh those sessions you know you you you just couldn't match
+
+709
+00:49:21,760 --> 00:49:26,390
+it I think in terms of healing and uh you know it was also in the core of my
+
+710
+00:49:26,400 --> 00:49:29,910
+method you know the things that I would you know really believe in I would do
+
+711
+00:49:29,920 --> 00:49:35,109
+that at altitude there um no So I would enjoy the longer threshold
+
+712
+00:49:35,119 --> 00:49:39,430
+repeats where I can check the lactate, I can monitor the heart rate, I can get
+
+713
+00:49:39,440 --> 00:49:44,069
+all this like uh interesting information out of the session.
+
+714
+00:49:44,079 --> 00:49:47,670
+It is so high on my bucket list to go to
+
+715
+00:49:47,680 --> 00:49:52,309
+Kenya to join a running camp and like just as a recreational runners. I know
+
+716
+00:49:52,319 --> 00:49:57,109
+that they have some of these Kenya training camps as well, not just as elite athletes, but
+
+717
+00:49:57,119 --> 00:50:03,109
+feel like just being surrounded by that commodery and like-minded people who are
+
+718
+00:50:03,119 --> 00:50:07,990
+all like making running quite a priority there for the specific time in their
+
+719
+00:50:08,000 --> 00:50:12,390
+life. And so, yeah, I can imagine that that energy must be contagious while you're out
+
+720
+00:50:12,400 --> 00:50:13,349
+there as well.
+
+721
+00:50:13,359 --> 00:50:18,549
+Yeah, of course. And you know when I was uh doing my training back in the early
+
+722
+00:50:18,559 --> 00:50:22,630
+2000s and late 1990s um it's just they
+
+723
+00:50:22,640 --> 00:50:25,349
+were totally dominating the field. I
+
+724
+00:50:25,359 --> 00:50:30,710
+think I I I think I counted some uh uh
+
+725
+00:50:30,720 --> 00:50:36,470
+time during those years like like the 43 of the 50 top athletes were from Rift
+
+726
+00:50:36,480 --> 00:50:41,990
+Valley in the 5K, you know. So was just like total domination. So, and that was
+
+727
+00:50:42,000 --> 00:50:45,109
+also one of the reasons why I went down there, of course, to see what what was
+
+728
+00:50:45,119 --> 00:50:47,829
+going on. Now, it's different, you know, it's it's shifted and that's a good
+
+729
+00:50:47,839 --> 00:50:51,670
+thing for the sport, of course, because you have more nations, you know, trying
+
+730
+00:50:51,680 --> 00:50:56,630
+to to uh win the medals and and that's a good thing for the sport.
+
+731
+00:50:56,640 --> 00:51:00,790
+I saw the Americans were absolutely crushing it a few days ago in the 5K as
+
+732
+00:51:00,800 --> 00:51:01,670
+well. That was awesome.
+
+733
+00:51:01,680 --> 00:51:02,710
+Very nice.
+
+734
+00:51:02,720 --> 00:51:03,349
+Yeah.
+
+735
+00:51:03,359 --> 00:51:09,190
+But on the weekend first, of course. Of course. That was that was that was awesome to
+
+736
+00:51:09,200 --> 00:51:10,010
+see.
+
+737
+00:51:10,020 --> 00:51:15,990
+[gasps] Why why do you feel that is that like just looking across triathlons, iron
+
+738
+00:51:16,000 --> 00:51:19,750
+man, short distance, middle distance, long distance, why do you feel the
+
+739
+00:51:19,760 --> 00:51:22,549
+Norwegians are dominating in such a way?
+
+740
+00:51:22,559 --> 00:51:28,069
+I mean uh when you're talking about uh these like running or triathlon
+
+741
+00:51:28,079 --> 00:51:33,910
+distances you know most of the training is it's similar uh in terms of the
+
+742
+00:51:33,920 --> 00:51:38,470
+intensity control and in terms of the structure and then you of course have a
+
+743
+00:51:38,480 --> 00:51:43,030
+variation within that framework. U so it's individualized but it's it's uh
+
+744
+00:51:43,040 --> 00:51:47,589
+still the concept of controlling intensity with a lactate meter at a very
+
+745
+00:51:47,599 --> 00:51:52,069
+accurate way. you're doing the altitude training, you're doing the easy uh
+
+746
+00:51:52,079 --> 00:51:56,630
+running on the on the easy runs. So, it's you see the framework is very
+
+747
+00:51:56,640 --> 00:52:00,710
+similar and and and it's a safe and effective way of training. And I think
+
+748
+00:52:00,720 --> 00:52:05,430
+that's one of the benefits of a small country like Norway because it's, you
+
+749
+00:52:05,440 --> 00:52:09,589
+know, so few people. So, you actually know what is going on from one camp to
+
+750
+00:52:09,599 --> 00:52:14,150
+the other camp and you can copy it. You can try to do the same things quite
+
+751
+00:52:14,160 --> 00:52:16,950
+easily. And also it's easy to flip over
+
+752
+00:52:16,960 --> 00:52:20,950
+if a 101 uh camp is doing something
+
+753
+00:52:20,960 --> 00:52:24,710
+successful. It's easy to change. In the US for example, if you're in college,
+
+754
+00:52:24,720 --> 00:52:28,549
+you know, you may be stuck for 5 years even if it's not working, but you don't
+
+755
+00:52:28,559 --> 00:52:30,630
+have the choice to change it, you know.
+
+756
+00:52:30,640 --> 00:52:35,030
+And I think that's u that's one of the reasons why why Norway has done done
+
+757
+00:52:35,040 --> 00:52:38,390
+well in sports um uh lately.
+
+758
+00:52:38,400 --> 00:52:40,630
+What is your age right now, Marius?
+
+759
+00:52:40,640 --> 00:52:45,990
+I'm born in 78. So I'm 48. And you know, I' I've done my threshold session. I I
+
+760
+00:52:46,000 --> 00:52:50,390
+haven't missed a week uh at the since 96.
+
+761
+00:52:50,400 --> 00:52:53,109
+So, still still doing my workouts. Yeah.
+
+762
+00:52:53,119 --> 00:52:53,670
+Incredible.
+
+763
+00:52:53,680 --> 00:52:55,430
+So, I'm lucky.
+
+764
+00:52:55,440 --> 00:52:58,309
+I just um I just turned 44.
+
+765
+00:52:58,319 --> 00:52:59,109
+Ah, there you go.
+
+766
+00:52:59,119 --> 00:53:04,950
+And uh it's it's one of those moments in my life where I set some of my personal
+
+767
+00:53:04,960 --> 00:53:07,430
+best almost a decade ago in my running.
+
+768
+00:53:07,440 --> 00:53:10,790
+And there have been other priorities since with the amount of running volume
+
+769
+00:53:10,800 --> 00:53:15,430
+and whatnot. But deep inside there's still these questions of like I wonder
+
+770
+00:53:15,440 --> 00:53:20,390
+if I still have like a personal best in me or at least like see what given
+
+771
+00:53:20,400 --> 00:53:24,390
+today's circumstances Yeah. like things would be right like
+
+772
+00:53:24,400 --> 00:53:27,670
+how has your mindset changed over the
+
+773
+00:53:27,680 --> 00:53:30,790
+years because going from absolute elite
+
+774
+00:53:30,800 --> 00:53:35,510
+worldclass Olympian athlete to focusing
+
+775
+00:53:35,520 --> 00:53:37,270
+on other parts of your career.
+
+776
+00:53:37,280 --> 00:53:38,309
+Yeah.
+
+777
+00:53:38,319 --> 00:53:42,790
+How has that evolved even your viewpoint on running? Like I know you're you're
+
+778
+00:53:42,800 --> 00:53:46,390
+obviously training less, you're training in a different way, but describe a
+
+779
+00:53:46,400 --> 00:53:50,390
+little bit more that transition because I think there's quite a few people even listening
+
+780
+00:53:50,400 --> 00:53:53,109
+that are going through similar changes as well mentally.
+
+781
+00:53:53,119 --> 00:53:56,710
+I mean, I think first of all, you shouldn't underestimate the habit. You
+
+782
+00:53:56,720 --> 00:54:01,430
+know, running for me, it's uh is a habit. I go up in the morning every day
+
+783
+00:54:01,440 --> 00:54:05,589
+and I do my training and it's also part of of my identity. You know, it's
+
+784
+00:54:05,599 --> 00:54:10,950
+something that I actually do. Um and I think it's important to uh remember that
+
+785
+00:54:10,960 --> 00:54:15,670
+uh uh you can treat uh running and training as something that
+
+786
+00:54:15,680 --> 00:54:20,069
+you will you do every day because you think it's important and you're trying
+
+787
+00:54:20,079 --> 00:54:24,549
+to keep the habit going uh and not look for motivation. I talk to my patients
+
+788
+00:54:24,559 --> 00:54:27,430
+about that as well. You know, some of them say, "Oh, you're so lucky. You're
+
+789
+00:54:27,440 --> 00:54:31,990
+so motivated." And I don't uh think I'm motivated. I think I'm good at, you
+
+790
+00:54:32,000 --> 00:54:37,349
+know, doing my my thing every day. Uh so now you know uh running is part of my
+
+791
+00:54:37,359 --> 00:54:41,349
+life is part of being healthy you know taking care of my family and having the
+
+792
+00:54:41,359 --> 00:54:43,589
+energy to do my job all of those things.
+
+793
+00:54:43,599 --> 00:54:46,230
+So it's just a it's a just a it's a bigger thing.
+
+794
+00:54:46,240 --> 00:54:49,670
+It really does become part of a routine and a habit just like brushing your
+
+795
+00:54:49,680 --> 00:54:53,430
+teeth right when you know that it's a non-negotiable to be active in one way
+
+796
+00:54:53,440 --> 00:54:57,589
+or another in the morning. Get it out of the way and those benefits carry for the
+
+797
+00:54:57,599 --> 00:54:58,790
+rest of the day with you.
+
+798
+00:54:58,800 --> 00:55:02,870
+Yeah. And the rest of your life. So everything is just you know and and
+
+799
+00:55:02,880 --> 00:55:07,030
+again you know I've been in my my medical practice the same practice for
+
+800
+00:55:07,040 --> 00:55:11,510
+15 years now. So you know a lot of my patients they know they go gone from
+
+801
+00:55:11,520 --> 00:55:16,309
+being you know 55 60 when I started here and now they're in the 70s and I can see
+
+802
+00:55:16,319 --> 00:55:20,870
+the shift what is happening to those that have been active the whole time and
+
+803
+00:55:20,880 --> 00:55:24,870
+not been any doing any training and it's just
+
+804
+00:55:24,880 --> 00:55:30,150
+it's such a big difference uh and it it's it's I think it's a valuable uh
+
+805
+00:55:30,160 --> 00:55:34,230
+thing to take with you that what you're doing in terms of activity and training
+
+806
+00:55:34,240 --> 00:55:39,190
+doesn't even doesn't um just help you today but also for you know for the for
+
+807
+00:55:39,200 --> 00:55:40,630
+the years that are coming.
+
+808
+00:55:40,640 --> 00:55:43,910
+And for you, you are every day reminded
+
+809
+00:55:43,920 --> 00:55:48,549
+of that. Every day you see people who proactively
+
+810
+00:55:48,559 --> 00:55:52,950
+put in the work and there's people that are letting go or that have given up on
+
+811
+00:55:52,960 --> 00:55:54,549
+putting in consistent effort.
+
+812
+00:55:54,559 --> 00:55:55,349
+Exactly.
+
+813
+00:55:55,359 --> 00:55:58,549
+Let's say there's someone listening right now and it would be a patient in
+
+814
+00:55:58,559 --> 00:56:03,910
+your practice who's coming in and says, "I'm I'm struggling with getting out the
+
+815
+00:56:03,920 --> 00:56:07,829
+door. I'm struggling with getting motivated to go to a workout.
+
+816
+00:56:07,839 --> 00:56:08,150
+Yeah.
+
+817
+00:56:08,160 --> 00:56:11,430
+Do you have any thoughts or what would you say to someone like that?
+
+818
+00:56:11,440 --> 00:56:15,750
+Yeah. No, I would first of all ask them, you know, if you look on a p perspective
+
+819
+00:56:15,760 --> 00:56:18,630
+maybe five or 10 years, you know, from
+
+820
+00:56:18,640 --> 00:56:22,230
+now um uh in what way do you think you
+
+821
+00:56:22,240 --> 00:56:27,109
+can make a habit going that you can continue doing for that long of a time?
+
+822
+00:56:27,119 --> 00:56:31,190
+You need to have a long pers perspective and usually that's either you know
+
+823
+00:56:31,200 --> 00:56:35,349
+connected to something else getting up the morning or after work or in the
+
+824
+00:56:35,359 --> 00:56:39,190
+lunch or doing it together with somebody. So you start with kind of like
+
+825
+00:56:39,200 --> 00:56:43,670
+looking at some pattern and I would ask them in a curious way you know how do
+
+826
+00:56:43,680 --> 00:56:48,870
+you think that uh that can work and then I would teach them about how little you
+
+827
+00:56:48,880 --> 00:56:52,870
+need to you know climb up that curve in
+
+828
+00:56:52,880 --> 00:56:58,150
+terms of uh being in better shape. uh their studies three times four minutes
+
+829
+00:56:58,160 --> 00:57:03,430
+each week. I mean 12 minutes per week and it has a huge effect on your actual
+
+830
+00:57:03,440 --> 00:57:08,789
+physical shape. So I think we need to start uh with doing something like that
+
+831
+00:57:08,799 --> 00:57:14,630
+very very very uh little but doing it over time you
+
+832
+00:57:14,640 --> 00:57:19,589
+know and it's the the small things that start building up into momentum that gets the
+
+833
+00:57:19,599 --> 00:57:22,150
+snowball rolling that and then you get the habit and then you
+
+834
+00:57:22,160 --> 00:57:26,309
+get the identity and if you have habit and identity you're there
+
+835
+00:57:26,319 --> 00:57:32,309
+100%. There was one page in the book that I want to refer to. And first of
+
+836
+00:57:32,319 --> 00:57:33,910
+all, where where's your book available?
+
+837
+00:57:33,920 --> 00:57:35,349
+Where can people buy it?
+
+838
+00:57:35,359 --> 00:57:38,549
+No, you can buy it on Amazon. It's uh it's published there. You can get it on
+
+839
+00:57:38,559 --> 00:57:42,470
+pretty much any any Amazon store. And you that's one of the reasons why I
+
+840
+00:57:42,480 --> 00:57:48,470
+publish it there is just to get it uh you know, easily available all over. Um so, uh yeah,
+
+841
+00:57:48,480 --> 00:57:51,589
+there's a page in here 202. And this is
+
+842
+00:57:51,599 --> 00:57:55,109
+about the thermal dial. This is cold
+
+843
+00:57:55,119 --> 00:57:58,470
+after hard days and hot on easy days.
+
+844
+00:57:58,480 --> 00:58:03,829
+I'm a huge fan of cold exposure, of heat exposure, sauna training, all of them.
+
+845
+00:58:03,839 --> 00:58:08,230
+And here you talk about um a cold bath.
+
+846
+00:58:08,240 --> 00:58:09,990
+So cold exposure.
+
+847
+00:58:10,000 --> 00:58:10,470
+Yeah.
+
+848
+00:58:10,480 --> 00:58:15,990
+And you talk about a hot bath with a cold cold exposure being about 5 to 12
+
+849
+00:58:16,000 --> 00:58:19,750
+Celsius. So 41 to 54 Fahrenheit.
+
+850
+00:58:19,760 --> 00:58:23,910
+Y with a hot bath being 38 to 42 C. So
+
+851
+00:58:23,920 --> 00:58:26,390
+that's 100 to 108 Fahrenheit.
+
+852
+00:58:26,400 --> 00:58:26,870
+Yeah.
+
+853
+00:58:26,880 --> 00:58:31,670
+Talk to me about what you would do after what workout and in what sort of way.
+
+854
+00:58:31,680 --> 00:58:33,589
+I mean this goes into muscle tone again.
+
+855
+00:58:33,599 --> 00:58:38,710
+Uh how to bring the muscle tone in in as much balance as possible. And from my
+
+856
+00:58:38,720 --> 00:58:42,950
+experience again uh if you on the easy days do the hot baths, you will bring
+
+857
+00:58:42,960 --> 00:58:46,390
+the muscle tone down together with easy runs. So if you do easy running on the
+
+858
+00:58:46,400 --> 00:58:51,670
+easy days and you do the hot baths, you bring it down um you know in a very
+
+859
+00:58:51,680 --> 00:58:56,230
+effective way and get you itself ready for the next hard sessions. Uh on the
+
+860
+00:58:56,240 --> 00:59:00,150
+other hand, if you're doing the whole cold baths after the hard workout, that
+
+861
+00:59:00,160 --> 00:59:05,910
+will also help with that uh same um you know uh goal to get the muscle tone
+
+862
+00:59:05,920 --> 00:59:09,670
+ready. Um, you know, there's studies that, uh, you know, say that you
+
+863
+00:59:09,680 --> 00:59:13,750
+shouldn't be doing the cold baths after hard workout because it can interfere in
+
+864
+00:59:13,760 --> 00:59:18,549
+terms of of how the muscles are responding. Um, but, uh, I think that's
+
+865
+00:59:18,559 --> 00:59:22,950
+like that's a secondary thing here. Um, I'm, you know, talking about training
+
+866
+00:59:22,960 --> 00:59:26,150
+and training structure, uh, based on
+
+867
+00:59:26,160 --> 00:59:29,270
+muscle tone, muscle stress, and longtime
+
+868
+00:59:29,280 --> 00:59:32,870
+performance. So, um, that's at least the
+
+869
+00:59:32,880 --> 00:59:37,430
+experience I have. you have to uh think about where you do the different things
+
+870
+00:59:37,440 --> 00:59:42,789
+and hot baths on the easy days and cold on the hard days. That's a is a good way
+
+871
+00:59:42,799 --> 00:59:47,270
+to do it and it's not this is I would say small things but it's uh it's
+
+872
+00:59:47,280 --> 00:59:50,870
+something that can be really really beneficial especially when you're going
+
+873
+00:59:50,880 --> 00:59:56,309
+into peak season when you're trying to get you know the best legs possible.
+
+874
+00:59:56,319 --> 01:00:01,670
+Yes. And so in the cold bath, you're saying within 1 hour of the hard session
+
+875
+01:00:01,680 --> 01:00:07,510
+and then 10 to 15 minutes two to three times a week. Actually 10 to 15 minutes
+
+876
+01:00:07,520 --> 01:00:12,470
+is quite long. I would say like you I would probably want to go towards the 54
+
+877
+01:00:12,480 --> 01:00:18,230
+Fahrenheit because still I still do that now, you know. So it's not a problem. You have to get
+
+878
+01:00:18,240 --> 01:00:22,470
+used like it's just more if I would envision myself sitting at 41
+
+879
+01:00:22,480 --> 01:00:24,789
+Fahrenheit. So 5 Celsius for 10 15.
+
+880
+01:00:24,799 --> 01:00:29,670
+That's that's quite a quite a while indeed. But you you do get used to things over time. I do
+
+881
+01:00:29,680 --> 01:00:33,589
+and then then the hot bath about 15 to 20 minutes. The hot bath are just super
+
+882
+01:00:33,599 --> 01:00:38,069
+relaxing, right? It's I think it doesn't only help the muscle tone. Sometimes I
+
+883
+01:00:38,079 --> 01:00:39,829
+do like an absent salt bath.
+
+884
+01:00:39,839 --> 01:00:40,069
+Yeah.
+
+885
+01:00:40,079 --> 01:00:44,950
+And I just feel I can sleep so well after and I just feel so calm to the nervous system. So
+
+886
+01:00:44,960 --> 01:00:46,150
+Yeah. Exactly.
+
+887
+01:00:46,160 --> 01:00:50,470
+Yeah. Good. Um there's quite a
+
+888
+01:00:50,480 --> 01:00:56,150
+few runners listening that are looking to become a stronger, a healthier, a
+
+889
+01:00:56,160 --> 01:00:57,270
+happier athlete.
+
+890
+01:00:57,280 --> 01:00:57,990
+Yeah.
+
+891
+01:00:58,000 --> 01:01:01,990
+Do you have any advice to them? Anything that you feel like, hey, we've already
+
+892
+01:01:02,000 --> 01:01:05,510
+discussed quite a few things, but this is what I would keep in mind as well.
+
+893
+01:01:05,520 --> 01:01:08,870
+Yeah, I mean, um I think it's sort of in line with what we've
+
+894
+01:01:08,880 --> 01:01:12,710
+been discussing before. Um uh try to
+
+895
+01:01:12,720 --> 01:01:18,710
+think long term in in training and uh you know uh try to have a goal of uh
+
+896
+01:01:18,720 --> 01:01:24,710
+getting uh more sessions where you're feeling you know springy and uh running
+
+897
+01:01:24,720 --> 01:01:30,230
+with um I would say uh feeling a little bit left in the tank after the session
+
+898
+01:01:30,240 --> 01:01:34,870
+because uh from my experience it's motivating to feel good on training
+
+899
+01:01:34,880 --> 01:01:39,750
+sessions over time and you shouldn't again underestimate that. Um, so it
+
+900
+01:01:39,760 --> 01:01:45,270
+helps for motivation. You know, you have less risk of injuries. You know, you
+
+901
+01:01:45,280 --> 01:01:50,230
+mostly get better, but you also feel better doing the training. So instead of
+
+902
+01:01:50,240 --> 01:01:53,270
+putting all the effort down in one really hard session and then having
+
+903
+01:01:53,280 --> 01:01:57,190
+trouble the next week, you know, try to back a little bit off of training and
+
+904
+01:01:57,200 --> 01:01:59,349
+then build from there, you know.
+
+905
+01:01:59,359 --> 01:02:02,309
+So well said. You have a few different
+
+906
+01:02:02,319 --> 01:02:06,950
+thoughts on carbon plate shoes as well,
+
+907
+01:02:06,960 --> 01:02:11,750
+meaning you as a doctor see runners coming in
+
+908
+01:02:11,760 --> 01:02:16,470
+with running injuries. What have you noticed now that running carbon plated
+
+909
+01:02:16,480 --> 01:02:18,950
+shoes have been in the market for several several years?
+
+910
+01:02:18,960 --> 01:02:20,390
+Yeah, I talk about that in the book.
+
+911
+01:02:20,400 --> 01:02:25,670
+It's it's again since I've been in my practice here for for 15 years. You
+
+912
+01:02:25,680 --> 01:02:30,069
+know, I' I've seen the the change that is has happened. You know, when I
+
+913
+01:02:30,079 --> 01:02:34,710
+started my medical practice, I had zero patients in my practice. Now is 1270.
+
+914
+01:02:34,720 --> 01:02:38,789
+It's part of the public system. So I start with what's called like a zero
+
+915
+01:02:38,799 --> 01:02:42,549
+patient list. So what happens when I started I got all the runners you know
+
+916
+01:02:42,559 --> 01:02:44,950
+from from the area into my patient list.
+
+917
+01:02:44,960 --> 01:02:50,710
+So what I could see uh like from 201819 when you got the new shoes going the
+
+918
+01:02:50,720 --> 01:02:55,030
+carbon uh plate and late the foam uh I
+
+919
+01:02:55,040 --> 01:03:00,549
+mean the change in injuries is just is a great shift. you have so a little
+
+920
+01:03:00,559 --> 01:03:03,990
+Achilles trouble and knee trouble compared to before and so many more
+
+921
+01:03:04,000 --> 01:03:08,390
+patients can actually run. Uh so that's why when when patients come to my
+
+922
+01:03:08,400 --> 01:03:12,549
+practice with injuries I ask them what kind of shoes are you using and I ask
+
+923
+01:03:12,559 --> 01:03:16,470
+them you know switch brand you know get another type of shoes and switch the
+
+924
+01:03:16,480 --> 01:03:21,670
+brand around because it's so important and it's uh I never thought I would say
+
+925
+01:03:21,680 --> 01:03:26,150
+that because when I was running you know shoes I mean they they say this is this
+
+926
+01:03:26,160 --> 01:03:29,750
+is a good type of shoes with this kind of like system going but it didn't
+
+927
+01:03:29,760 --> 01:03:32,710
+really matter. Now it matters a lot. So
+
+928
+01:03:32,720 --> 01:03:36,470
+wild. But I will say though, the carbon
+
+929
+01:03:36,480 --> 01:03:41,589
+plated shoes would work for runners
+
+930
+01:03:41,599 --> 01:03:46,150
+more in a higher intensity kind of session versus you you probably wouldn't
+
+931
+01:03:46,160 --> 01:03:48,950
+want to do all of your low intensity runs in carblated.
+
+932
+01:03:48,960 --> 01:03:51,829
+No, of course not. No, you get some some good foam shoes. And you can also
+
+933
+01:03:51,839 --> 01:03:55,829
+discuss you know should be do you doing you know different type of training to
+
+934
+01:03:55,839 --> 01:04:01,190
+you know strengthen your your uh your legs a little bit by not having that
+
+935
+01:04:01,200 --> 01:04:06,230
+much of a help from the shoes you know uh but the situation where I'm coming
+
+936
+01:04:06,240 --> 01:04:11,349
+from I see you know what a high percentage of runners are actually under
+
+937
+01:04:11,359 --> 01:04:16,230
+muscular overload so my thinking is this most will benefit from whatever help
+
+938
+01:04:16,240 --> 01:04:19,190
+they can get to get the load off the system you know
+
+939
+01:04:19,200 --> 01:04:25,109
+I I I mean, the evidence is undeniable and and I think just the feeling of
+
+940
+01:04:25,119 --> 01:04:28,150
+running on carbon plated shoes versus non-carbon plated shoes.
+
+941
+01:04:28,160 --> 01:04:30,069
+Yeah, I know. It's good.
+
+942
+01:04:30,079 --> 01:04:34,150
+When you're well trained and you feel like I think carbon plated shoes is
+
+943
+01:04:34,160 --> 01:04:37,190
+icing on the cake, meaning you still want to put in the volume, you want to
+
+944
+01:04:37,200 --> 01:04:39,190
+sleep well, eat well, recover well.
+
+945
+01:04:39,200 --> 01:04:42,549
+Yeah. Then when the body is clicking and you have that springy feeling you're
+
+946
+01:04:42,559 --> 01:04:47,349
+talking about putting on a fresh pair of carbon plated shoes that have that nice
+
+947
+01:04:47,359 --> 01:04:49,750
+pop in it. It does feel wonderful.
+
+948
+01:04:49,760 --> 01:04:50,150
+Absolutely.
+
+949
+01:04:50,160 --> 01:04:53,190
+And it's it's good with age. You know, you can get better and better shoes and
+
+950
+01:04:53,200 --> 01:04:57,589
+they get older and older so you can run faster and faster. You know, it's is our
+
+951
+01:04:57,599 --> 01:05:01,190
+only hope.
+
+952
+01:05:01,200 --> 01:05:04,789
+What do you have any specific running goals from your end? Anything that
+
+953
+01:05:04,799 --> 01:05:09,910
+you're excited about? No, I mean my my goal is just to continue um you know
+
+954
+01:05:09,920 --> 01:05:14,870
+training and continue being able to train hard also. You know
+
+955
+01:05:14,880 --> 01:05:20,710
+once a week I run my 45 50 uh you know really really tough I would say and I
+
+956
+01:05:20,720 --> 01:05:25,190
+can still do that year after year and my goal is to just be able to do that uh
+
+957
+01:05:25,200 --> 01:05:30,150
+for as long as I can. So I'm still trying to control the training. I don't
+
+958
+01:05:30,160 --> 01:05:34,549
+do like that meter workouts anymore, you know. I I kind of know
+
+959
+01:05:34,559 --> 01:05:39,109
+where I am. So, but I'm doing the heart rate, I'm doing the the monitoring. So,
+
+960
+01:05:39,119 --> 01:05:44,390
+I'm just trying to, you know, use uh what I've been um writing about in my
+
+961
+01:05:44,400 --> 01:05:49,270
+own training as well. And, you know, that's um that's what I'm enjoying actually.
+
+962
+01:05:49,280 --> 01:05:53,190
+To those who are unfamiliar with the 4515, can you describe that?
+
+963
+01:05:53,200 --> 01:05:57,510
+It's a session where you do 45 seconds running on a 15-second recovery. It's
+
+964
+01:05:57,520 --> 01:06:01,910
+just a strange type of a session because from my experience you can go very hard
+
+965
+01:06:01,920 --> 01:06:06,230
+on it and you will not get that much of a negative effect in terms of muscle
+
+966
+01:06:06,240 --> 01:06:11,829
+tone afterwards. Uh I think it's due to the short recoveries and and the the the
+
+967
+01:06:11,839 --> 01:06:16,230
+time that you're actually pushing is is long enough that you actually get
+
+968
+01:06:16,240 --> 01:06:21,270
+some sustained stimuli on the on the actual run. So it's just like a a
+
+969
+01:06:21,280 --> 01:06:26,549
+session that is balancing the running length and the recovery in such a way
+
+970
+01:06:26,559 --> 01:06:31,029
+that uh recovery time is remarkably low even going over the
+
+971
+01:06:31,039 --> 01:06:36,549
+threshold. Um so that's why I'm using it of course still to to get into to or to
+
+972
+01:06:36,559 --> 01:06:41,670
+keep in shape and I see the same if you know coming back from uh illness for
+
+973
+01:06:41,680 --> 01:06:45,670
+example or if you you know you had time off you know use that session to bring
+
+974
+01:06:45,680 --> 01:06:51,670
+yourself into the normal condition again. So it's a fun session and it's a
+
+975
+01:06:51,680 --> 01:06:55,589
+very effective session and also the recoveries will protect you because you
+
+976
+01:06:55,599 --> 01:06:59,589
+know you have just so little time and I think also it has to do with muscle
+
+977
+01:06:59,599 --> 01:07:03,750
+tone. You get some muscle tone decrease in the small breaks
+
+978
+01:07:03,760 --> 01:07:06,390
+and is that a recovery jog or is that a walk?
+
+979
+01:07:06,400 --> 01:07:09,750
+Walk usually if you're doing the marathon you can do the jog but if
+
+980
+01:07:09,760 --> 01:07:13,349
+you're doing uh you know walk or standing still like on the side of the
+
+981
+01:07:13,359 --> 01:07:16,390
+treadmill that's the main point. Just you know you're off and you're on.
+
+982
+01:07:16,400 --> 01:07:19,990
+You're off and you're on. For a recreational runner listening to this,
+
+983
+01:07:20,000 --> 01:07:22,069
+how many of those would you do in a row?
+
+984
+01:07:22,079 --> 01:07:27,029
+Now, usually 20 to 30, you know, not not more than 30. I mean,
+
+985
+01:07:27,039 --> 01:07:31,670
+you can do 15, of course, also. Um, so yeah,
+
+986
+01:07:31,680 --> 01:07:36,309
+that is a solid session. It is but you know still you know if you look on the
+
+987
+01:07:36,319 --> 01:07:40,710
+number of of uh minutes you're actually running and if you look on the
+
+988
+01:07:40,720 --> 01:07:44,870
+limitation that the recovery will will put on you you know it's not that uh
+
+989
+01:07:44,880 --> 01:07:49,029
+that much of a a workload I would say.
+
+990
+01:07:49,039 --> 01:07:53,910
+What do you see or because you're saying you can go over your lactate or over
+
+991
+01:07:53,920 --> 01:07:58,870
+your lectate so over three and a half or four of course um and then
+
+992
+01:07:58,880 --> 01:08:02,309
+you have the 15 seconds to recover again. So you you'll probably at the
+
+993
+01:08:02,319 --> 01:08:06,069
+beginning start seeing your heart rate go up, recover a bit and then towards
+
+994
+01:08:06,079 --> 01:08:08,069
+the end it's just zigzagging.
+
+995
+01:08:08,079 --> 01:08:11,510
+It's not able to recover that much because you only got 15 seconds, right?
+
+996
+01:08:11,520 --> 01:08:14,390
+Yeah. And then even in terms of heart rate, even if you're doing at the
+
+997
+01:08:14,400 --> 01:08:17,510
+threshold, you will see that the heart rate is much higher than it normally
+
+998
+01:08:17,520 --> 01:08:23,189
+would. So you kind of you're driving the system without getting uh that much uh
+
+999
+01:08:23,199 --> 01:08:27,749
+of like mechanical load on the legs or you you know you're able to buffer
+
+1000
+01:08:27,759 --> 01:08:33,189
+things in the short recoveries while the heart is still going on a very very high
+
+1001
+01:08:33,199 --> 01:08:38,390
+uh frequency. So something is going on there and it's quite fascinating. I think
+
+1002
+01:08:38,400 --> 01:08:41,510
+we have so many more things to talk about Mario.
+
+1003
+01:08:41,520 --> 01:08:43,590
+Seriously maybe next time.
+
+1004
+01:08:43,600 --> 01:08:47,669
+No like I mentioned I'm I'm going to come visit you in Norway at some point.
+
+1005
+01:08:47,679 --> 01:08:48,229
+You're welcome.
+
+1006
+01:08:48,239 --> 01:08:51,510
+Um, yeah, I'm going to sit down with you in person. I'm going to sit down with
+
+1007
+01:08:51,520 --> 01:08:55,590
+Dr. Syler and I want to go run with Jacob and I want to like there's a
+
+1008
+01:08:55,600 --> 01:08:59,669
+variety of different athletes I want to um connect with. So, that will be that
+
+1009
+01:08:59,679 --> 01:09:04,149
+would be wonderful. Tell me um a little bit more where can people find more
+
+1010
+01:09:04,159 --> 01:09:08,870
+about your work um like your different social channels that you're active on?
+
+1011
+01:09:08,880 --> 01:09:14,709
+Yeah. No, I mean um most of my writing from prior is atmarisbuck.com. I started
+
+1012
+01:09:14,719 --> 01:09:19,749
+uh blogging there in 2000, so 26 years ago. And it's all the original articles
+
+1013
+01:09:19,759 --> 01:09:25,189
+are still at uh at my uh my website. So, so that's where I put out my my stuff
+
+1014
+01:09:25,199 --> 01:09:30,229
+and like you mentioned the book uh is at Amazon of course and uh uh
+
+1015
+01:09:30,239 --> 01:09:33,349
+those are my main uh main places.
+
+1016
+01:09:33,359 --> 01:09:37,990
+Absolutely loved reading the book. Very very well done. There's
+
+1017
+01:09:38,000 --> 01:09:41,749
+literally like we only went through onethird of the topics and the questions
+
+1018
+01:09:41,759 --> 01:09:45,430
+that we have talked about. So, there's going to be an second
+
+1019
+01:09:45,440 --> 01:09:50,149
+session. Uh, really looking forward to that and um yeah, wishing you all the
+
+1020
+01:09:50,159 --> 01:09:54,550
+best over here with the book and and with all of the
+
+1021
+01:09:54,560 --> 01:09:59,590
+sessions running. I'm I'm I'm totally going to do the 4515 session
+
+1022
+01:09:59,600 --> 01:10:04,390
+this week. I'm really looking forward to getting
+
+1023
+01:10:04,400 --> 01:10:06,550
+awesome. Thanks so much. We'll talk more soon again.
+
+1024
+01:10:06,560 --> 01:10:07,830
+Okay. Thank you so much.
+
+1025
+01:10:07,840 --> 01:10:08,709
+All right. Bye now.
+
+1026
+01:10:08,719 --> 01:10:12,790
+Bye. Thanks so much for listening. I've been having a lot of fun with some of
+
+1027
+01:10:12,800 --> 01:10:18,070
+the workouts that Mario has mentioned in this conversation. For example, the 4515
+
+1028
+01:10:18,080 --> 01:10:21,990
+workout. I've done it a few times right now. Plenty of different learnings. It's
+
+1029
+01:10:22,000 --> 01:10:27,430
+quite easy to overdo it on some of them, but that 15-second recovery after a 45se
+
+1030
+01:10:27,440 --> 01:10:31,510
+secondond push. It's wild how the heart rate starts coming down and then you
+
+1031
+01:10:31,520 --> 01:10:35,030
+feel like you can push it fairly hard again. That there's a lot to uncover
+
+1032
+01:10:35,040 --> 01:10:38,870
+there, but I would say that's one workout that I would challenge you to uh
+
+1033
+01:10:38,880 --> 01:10:40,709
+experiment with. It's a really fun one.
+
+1034
+01:10:40,719 --> 01:10:44,229
+I would love to hear from you. What was your favorite lesson, takeaway, or quote
+
+1035
+01:10:44,239 --> 01:10:48,149
+from this conversation? Please let me know in the comments below on YouTube.
+
+1036
+01:10:48,159 --> 01:10:53,110
+Last week, I released a podcast episode with Penny, the marathon runner, 75
+
+1037
+01:10:53,120 --> 01:10:57,189
+years old, who have made a lot of progress over the years, and I loved
+
+1038
+01:10:57,199 --> 01:11:01,430
+seeing the feedback on that conversation in particular. I think within a few days
+
+1039
+01:11:01,440 --> 01:11:05,270
+it already had 30,000 views on YouTube and the thing just keeps getting more
+
+1040
+01:11:05,280 --> 01:11:10,229
+people just sharing what kind of hope it gave them to like run their stronger
+
+1041
+01:11:10,239 --> 01:11:13,189
+years into their 50s 60s7s and beyond.
+
+1042
+01:11:13,199 --> 01:11:17,510
+So I would love to hear from you if you have any input on future guests. What
+
+1043
+01:11:17,520 --> 01:11:20,709
+type of guests would you like to see? I have a variety of different guests on my
+
+1044
+01:11:20,719 --> 01:11:25,189
+bucket list but it's not always like the most elite athlete or coach or
+
+1045
+01:11:25,199 --> 01:11:28,470
+worldclass expert. I think even recreational runners who have an
+
+1046
+01:11:28,480 --> 01:11:32,470
+interesting story to tell could be very fascinating to take a deep dive in. So,
+
+1047
+01:11:32,480 --> 01:11:35,590
+I would love to hear from you in the comments below about that as well. One
+
+1048
+01:11:35,600 --> 01:11:41,270
+of my upcoming races is going to be the CIM relay race, which is the first time
+
+1049
+01:11:41,280 --> 01:11:44,149
+I'm ever running a marathon relay. I'm going to be doing it together with a
+
+1050
+01:11:44,159 --> 01:11:47,669
+friend. So, one person is running the first half and then the other person is
+
+1051
+01:11:47,679 --> 01:11:50,709
+running the second half. It's going to be a blast. I'm going to be out there
+
+1052
+01:11:50,719 --> 01:11:54,550
+and we'll probably end up setting up some type of group run, some kind of
+
+1053
+01:11:54,560 --> 01:11:59,030
+shakeout, a coffee or whatnot. So, if anyone else is running CIM this year, I
+
+1054
+01:11:59,040 --> 01:12:02,390
+would love to see several of you guys out there. All right, have fun out there
+
+1055
+01:12:02,400 --> 01:12:06,360
+on your runs. Bye now.
