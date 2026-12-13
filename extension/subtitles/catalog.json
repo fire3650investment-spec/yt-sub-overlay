@@ -1,6 +1,24 @@
 {
-  "updatedAt": "2026-12-12T14:34:56.557062+00:00",
+  "updatedAt": "2026-12-13T07:42:23.295864+00:00",
   "videos": [
+    {
+      "id": "bzOv0KjMGdY",
+      "title": "Norwegian Method Masterclass - Marius Bakken: Double Threshold, Golden Zone, EYNTK!",
+      "channel": "Marathon Handbook",
+      "duration": 3433,
+      "hasEn": true,
+      "cueCount": 850,
+      "addedAt": "2026-12-13T07:42:08.247609+00:00"
+    },
+    {
+      "id": "1y7iuqpcUWg",
+      "title": "Norwegian Singles Training: Weekly Structure & Intensity Explained",
+      "channel": "Jimmy Runs",
+      "duration": 886,
+      "hasEn": true,
+      "cueCount": 215,
+      "addedAt": "2026-12-13T07:40:41.394860+00:00"
+    },
     {
       "id": "yYu4bAHjluI",
       "title": "The Norwegian Method for Recreational Runners | Dr. Marius Bakken",
