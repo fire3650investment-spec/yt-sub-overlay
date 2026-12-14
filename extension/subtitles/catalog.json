@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-12-14T02:42:40.072995+00:00",
+  "updatedAt": "2026-12-14T02:47:47.979754+00:00",
   "videos": [
+    {
+      "id": "CSv1JKQAW4Y",
+      "title": "The Genius Who Solved Endurance Training w/ Dr. Marius Bakken",
+      "channel": "Garage Strength",
+      "duration": 4313,
+      "hasEn": true,
+      "cueCount": 1042,
+      "addedAt": "2026-12-14T02:47:42.135125+00:00"
+    },
     {
       "id": "6dz5PF877FA",
       "title": "The Norwegian Method Applied for Marathoners Over 40",
