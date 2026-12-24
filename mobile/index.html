@@ -480,6 +480,18 @@
       overflow: hidden;
     }
 
+    .card-title-en {
+      font-size: 12px;
+      line-height: 1.3;
+      color: #93c5fd;
+      opacity: 0.85;
+      margin-top: 2px;
+      display: -webkit-box;
+      -webkit-line-clamp: 1;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
     .card-meta {
       font-size: 12px;
       color: var(--text-muted);
@@ -1232,7 +1244,11 @@
           const ch = (v.channel || "未分類").trim();
           if (state.selectedChannel !== "ALL" && ch !== state.selectedChannel) return false;
           if (!kw) return true;
-          return (v.title || "").toLowerCase().includes(kw) || ch.toLowerCase().includes(kw);
+          return (
+            (v.titleZh || "").toLowerCase().includes(kw) ||
+            (v.title || "").toLowerCase().includes(kw) ||
+            ch.toLowerCase().includes(kw)
+          );
         });
         videoCountEl.textContent = `${items.length} / ${state.catalog.length} 部`;
 
@@ -1254,7 +1270,10 @@
               ${pct > 0 ? `<div class="thumb-progress"><div class="thumb-progress-fill" style="width:${pct}%"></div></div>` : ""}
             </div>
             <div class="card-info">
-              <div class="card-title"></div>
+              <div>
+                <div class="card-title"></div>
+                ${v.titleZh ? `<div class="card-title-en"></div>` : ""}
+              </div>
               <div class="card-meta">
                 <span>${v.channel || "YouTube"}</span>
                 <span>· ${v.cueCount || 0} 句</span>
@@ -1262,7 +1281,10 @@
               </div>
             </div>
           `;
-          card.querySelector(".card-title").textContent = v.title;
+          card.querySelector(".card-title").textContent = v.titleZh || v.title;
+          if (v.titleZh) {
+            card.querySelector(".card-title-en").textContent = v.title;
+          }
           card.addEventListener("click", () => openVideo(v));
           videoListEl.appendChild(card);
         }
@@ -1464,7 +1486,7 @@
 
         libraryView.style.display = "none";
         playerView.classList.add("active");
-        playerTitleEl.textContent = video.title;
+        playerTitleEl.textContent = video.titleZh || video.title;
         liveSubBox.innerHTML = `<div class="live-empty">正在載入雙語字幕…</div>`;
         transcriptWrap.innerHTML = "";
 
