@@ -136,6 +136,48 @@
       font-weight: 600;
     }
 
+    .subcat-tag {
+      color: #34d399;
+      background: rgba(16, 185, 129, 0.16);
+      border: 1px solid rgba(52, 211, 153, 0.28);
+      padding: 1px 7px;
+      border-radius: 5px;
+      font-weight: 600;
+    }
+
+    .subcat-bar {
+      display: flex;
+      gap: 7px;
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: none;
+      margin: -6px 0 14px;
+      padding: 2px 0;
+    }
+
+    .subcat-bar::-webkit-scrollbar {
+      display: none;
+    }
+
+    .subcat-pill {
+      flex-shrink: 0;
+      border: 1px solid rgba(52, 211, 153, 0.35);
+      background: rgba(16, 185, 129, 0.08);
+      color: #a7f3d0;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+    }
+
+    .subcat-pill.active {
+      background: #059669;
+      border-color: #34d399;
+      color: #ffffff;
+    }
+
     /* 雙語文章閱讀頁 */
     #article-view {
       display: none;
@@ -817,6 +859,7 @@
     </div>
     <input class="search-box" id="search-input" type="search" placeholder="搜尋標題、頻道或媒體..." />
     <div class="channel-bar" id="channel-bar"></div>
+    <div class="subcat-bar" id="subcat-bar" style="display:none;"></div>
     <div class="video-list" id="video-list"></div>
   </div>
 
@@ -893,7 +936,8 @@
         articlesUnlocked: false,
         pendingArticleId: null,
         selectedChannel: "ALL",
-        selectedSource: "ALL",
+        selectedCategory: "ALL",
+        selectedSubcategory: "ALL",
         currentVideo: null,
         currentArticle: null,
         cues: [], // [{ start, end, zh, en }]
@@ -917,6 +961,7 @@
       const tabArticlesBtn = document.getElementById("tab-articles");
       const videoStage = document.querySelector(".video-stage");
       const channelBarEl = document.getElementById("channel-bar");
+      const subcatBarEl = document.getElementById("subcat-bar");
       const videoListEl = document.getElementById("video-list");
       const videoCountEl = document.getElementById("video-count");
       const searchInput = document.getElementById("search-input");
@@ -1094,34 +1139,67 @@
 
       function renderChannelBar() {
         channelBarEl.innerHTML = "";
+        subcatBarEl.innerHTML = "";
+        subcatBarEl.style.display = "none";
         if (state.activeTab === "articles") {
           if (!state.articlesUnlocked) return;
-          const counts = new Map();
+          const catCounts = new Map();
           for (const a of state.articles) {
-            const src = (a.source || "其他").trim();
-            counts.set(src, (counts.get(src) || 0) + 1);
+            const cat = (a.category || "未分類").trim();
+            catCounts.set(cat, (catCounts.get(cat) || 0) + 1);
           }
-          const sources = Array.from(counts.entries()).sort((a, b) => b[1] - a[1]);
+          const categories = Array.from(catCounts.entries()).sort((a, b) => b[1] - a[1]);
           const makeBtn = (key, label) => {
             const btn = document.createElement("button");
-            btn.className = "channel-pill" + (state.selectedSource === key ? " active" : "");
+            btn.className = "channel-pill" + (state.selectedCategory === key ? " active" : "");
             btn.textContent = label;
             btn.addEventListener("click", () => {
-              state.selectedSource = key;
+              state.selectedCategory = key;
+              state.selectedSubcategory = "ALL";
               renderChannelBar();
               renderLibrary(searchInput.value);
             });
             return btn;
           };
           channelBarEl.appendChild(makeBtn("ALL", `全部 (${state.articles.length})`));
-          for (const [src, cnt] of sources) {
-            channelBarEl.appendChild(makeBtn(src, `${src} (${cnt})`));
+          for (const [cat, cnt] of categories) {
+            const icon = cat === "跑鞋測試" ? "👟 " : "";
+            channelBarEl.appendChild(makeBtn(cat, `${icon}${cat} (${cnt})`));
           }
           const lockBtn = document.createElement("button");
           lockBtn.className = "channel-pill";
           lockBtn.textContent = "🔒 上鎖";
           lockBtn.addEventListener("click", lockArticles);
           channelBarEl.appendChild(lockBtn);
+
+          // 第二層次分類（例如「跑鞋測試」下的鞋款分類：Adidas Boston 12 / 13 / Adios Pro 4）
+          const scoped = state.selectedCategory === "ALL"
+            ? []
+            : state.articles.filter((a) => (a.category || "未分類").trim() === state.selectedCategory);
+          const subCounts = new Map();
+          for (const a of scoped) {
+            const sub = (a.subcategory || "").trim();
+            if (sub) subCounts.set(sub, (subCounts.get(sub) || 0) + 1);
+          }
+          if (subCounts.size > 0) {
+            subcatBarEl.style.display = "flex";
+            const subs = Array.from(subCounts.entries()).sort((a, b) => a[0].localeCompare(b[0]));
+            const makeSubBtn = (key, label) => {
+              const btn = document.createElement("button");
+              btn.className = "subcat-pill" + (state.selectedSubcategory === key ? " active" : "");
+              btn.textContent = label;
+              btn.addEventListener("click", () => {
+                state.selectedSubcategory = key;
+                renderChannelBar();
+                renderLibrary(searchInput.value);
+              });
+              return btn;
+            };
+            subcatBarEl.appendChild(makeSubBtn("ALL", `全部 (${scoped.length})`));
+            for (const [sub, cnt] of subs) {
+              subcatBarEl.appendChild(makeSubBtn(sub, `${sub} (${cnt})`));
+            }
+          }
           return;
         }
 
@@ -1202,13 +1280,18 @@
           }
 
           const items = state.articles.filter((a) => {
+            const cat = (a.category || "未分類").trim();
+            const sub = (a.subcategory || "").trim();
             const src = (a.source || "其他").trim();
-            if (state.selectedSource !== "ALL" && src !== state.selectedSource) return false;
+            if (state.selectedCategory !== "ALL" && cat !== state.selectedCategory) return false;
+            if (state.selectedSubcategory !== "ALL" && sub !== state.selectedSubcategory) return false;
             if (!kw) return true;
             return (
               (a.titleZh || "").toLowerCase().includes(kw) ||
               (a.title || "").toLowerCase().includes(kw) ||
-              src.toLowerCase().includes(kw)
+              src.toLowerCase().includes(kw) ||
+              cat.toLowerCase().includes(kw) ||
+              sub.toLowerCase().includes(kw)
             );
           });
           videoCountEl.textContent = `${items.length} / ${state.articles.length} 篇`;
@@ -1225,6 +1308,7 @@
               <div class="article-card-zh"></div>
               <div class="article-card-en"></div>
               <div class="article-card-meta">
+                ${a.subcategory ? `<span class="subcat-tag">👟 ${a.subcategory}</span>` : ""}
                 <span class="source-tag">${a.source || "Web"}</span>
                 <span>${a.publishedAt || ""}</span>
                 <span>· 約 ${a.readMinutes || 3} 分鐘</span>
@@ -1549,7 +1633,7 @@
 
         const metaRow = document.createElement("div");
         metaRow.className = "article-meta-row";
-        metaRow.innerHTML = `<span class="source-tag">${art.source || "Web"}</span><span>${art.publishedAt || ""}</span>`;
+        metaRow.innerHTML = `${art.subcategory ? `<span class="subcat-tag">👟 ${art.subcategory}</span>` : ""}<span class="source-tag">${art.source || "Web"}</span><span>${art.publishedAt || ""}</span>`;
         articleScroll.appendChild(metaRow);
 
         if (art.titleZh) {
