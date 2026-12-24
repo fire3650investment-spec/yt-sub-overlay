@@ -1,0 +1,4863 @@
+1
+00:00:00,000 --> 00:00:05,670
+Right, so welcome back to another podcast. Episode 4 and the main man is
+
+2
+00:00:05,680 --> 00:00:10,150
+back. I hesitate to call this thing the podcast, although everyone's telling me
+
+3
+00:00:10,160 --> 00:00:15,150
+to. In particular for tonight, it's got to be Sir Pod. That was a big request
+
+4
+00:00:15,160 --> 00:00:19,310
+after the first one. So welcome back to the podcast, mate. How are you?
+
+5
+00:00:19,320 --> 00:00:24,150
+I'm all right. How are you after after yesterday? That's That's the big question.
+
+6
+00:00:24,160 --> 00:00:27,070
+I'm good. I'm way better than I thought I'd be.
+
+7
+00:00:27,080 --> 00:00:29,750
+buzzing. Still buzzing. Cloud nine.
+
+8
+00:00:29,760 --> 00:00:33,230
+Never Never experienced anything like it like it, mate.
+
+9
+00:00:33,240 --> 00:00:36,590
+My hero of the weekend. Let's Let's go.
+
+10
+00:00:36,600 --> 00:00:39,910
+Hey, do you know what? If I've impressed you, I'll take that all day long. I'm
+
+11
+00:00:39,920 --> 00:00:45,030
+really excited for today's episode because I think when we did the episode with
+
+12
+00:00:45,040 --> 00:00:48,630
+Jimmy, that was fantastic. And then obviously it took us a while to get
+
+13
+00:00:48,640 --> 00:00:52,030
+episode two done, but very grateful that you're giving up your time so that we
+
+14
+00:00:52,040 --> 00:00:54,710
+can try and do this on a monthly basis.
+
+15
+00:00:54,720 --> 00:00:58,150
+I think a lot of people were super keen.
+
+16
+00:00:58,160 --> 00:01:00,030
+The YouTube video went down really well.
+
+17
+00:01:00,040 --> 00:01:03,310
+So that's a great point for me to say just before we go any further. If you're
+
+18
+00:01:03,320 --> 00:01:05,790
+listening on Spotify and other platforms, very grateful for your
+
+19
+00:01:05,800 --> 00:01:10,670
+listening. There is a YouTube video on the channel so you can see our insanely
+
+20
+00:01:10,680 --> 00:01:16,230
+gorgeous faces if you want to. And see this chat play out. A lot of people
+
+21
+00:01:16,240 --> 00:01:19,990
+tuned into the last one. So So that was great. Very grateful
+
+22
+00:01:20,000 --> 00:01:24,390
+good Did you get good What do they call it in the industry? Good
+
+23
+00:01:24,400 --> 00:01:28,590
+No, what what is it like? Oh, you get likes and subscribes and stuff, you
+
+24
+00:01:28,600 --> 00:01:32,230
+mean? Do you not Yeah, is that Yeah, subscribers. I don't know. You know I
+
+25
+00:01:32,240 --> 00:01:33,710
+don't know about any of this stuff.
+
+26
+00:01:33,720 --> 00:01:36,750
+I know, mate. It's It's all right. I know you unsubscribe from me as well cuz
+
+27
+00:01:36,760 --> 00:01:40,510
+I give you too many notifications. I saw that coming up last I'm not I'm not going to lie, it's
+
+28
+00:01:40,520 --> 00:01:45,910
+ridiculous. The You know, [gasps] I pump them out, mate. I pump them out.
+
+29
+00:01:45,920 --> 00:01:50,030
+to watch a perfectly legal football stream on my phone. It's obviously
+
+30
+00:01:50,040 --> 00:01:54,070
+legal, of course. And then I've got you popping up with some video about some
+
+31
+00:01:54,080 --> 00:01:56,030
+Chinese shoes that I've already got.
+
+32
+00:01:56,040 --> 00:01:59,030
+Yeah, I was going to say that Well, that's all your fault, mate. I take no
+
+33
+00:01:59,040 --> 00:02:04,270
+responsibility for that whatsoever. But let's get into it. We have a bit of a
+
+34
+00:02:04,280 --> 00:02:07,910
+rough schedule today. So yeah, as I was saying, great podcast last time. Excited
+
+35
+00:02:07,920 --> 00:02:10,230
+to get back to this regularly.
+
+36
+00:02:10,240 --> 00:02:16,190
+And we potentially might be back on next week as well, but we'll talk about that at the end.
+
+37
+00:02:16,200 --> 00:02:20,110
+Um Let's go through. So what I want to focus today on is we had some good
+
+38
+00:02:20,120 --> 00:02:23,350
+questions from the last podcast. I'm not even looking at the bloody camera.
+
+39
+00:02:23,360 --> 00:02:24,990
+Here's the camera.
+
+40
+00:02:25,000 --> 00:02:28,310
+We had some great questions from the last one. So we'll try and cover some of
+
+41
+00:02:28,320 --> 00:02:31,790
+those. And then obviously any that we get from this one we'll try and cover in
+
+42
+00:02:31,800 --> 00:02:35,230
+the next one. In particular, I think it's going to be double threshold
+
+43
+00:02:35,240 --> 00:02:38,830
+tonight. And in particular cross training with double threshold. Load
+
+44
+00:02:38,840 --> 00:02:42,470
+management, all of that stuff cuz that is the crux of it. Some of the
+
+45
+00:02:42,480 --> 00:02:44,710
+questions, but we'll briefly talk about
+
+46
+00:02:44,720 --> 00:02:48,510
+London because I feel like we
+
+47
+00:02:48,520 --> 00:02:51,830
+We both had similar experiences.
+
+48
+00:02:51,840 --> 00:02:55,270
+Um albeit nine minutes different, but
+
+49
+00:02:55,280 --> 00:03:00,110
+the way that the race panned out, I feel there was a lot of similarities. And
+
+50
+00:03:00,120 --> 00:03:02,390
+that was my 13th marathon.
+
+51
+00:03:02,400 --> 00:03:07,110
+Um And I have to say I had some reservations approaching this build. I
+
+52
+00:03:07,120 --> 00:03:12,390
+had obviously tinkered with it in the last build last year for Abingdon.
+
+53
+00:03:12,400 --> 00:03:16,510
+I had taken a lot of the principles, which is you know, made me more
+
+54
+00:03:16,520 --> 00:03:20,950
+confident I suppose going into this one, but I fully committed it to
+
+55
+00:03:20,960 --> 00:03:24,110
+this. I did put a few little twists on there, which we've talked about already,
+
+56
+00:03:24,120 --> 00:03:28,630
+but I do want to talk about some of the reservations, but can I just say in
+
+57
+00:03:28,640 --> 00:03:34,590
+terms of like how the day went. My day wasn't anywhere near as hot as you.
+
+58
+00:03:34,600 --> 00:03:39,350
+Nowhere near. We were many degrees lower, but it was on the slightly warmer
+
+59
+00:03:39,360 --> 00:03:42,910
+side, not ideal. And I feel like
+
+60
+00:03:42,920 --> 00:03:48,590
+the way you described your race last year, which it still blows my mind.
+
+61
+00:03:48,600 --> 00:03:52,710
+It's kind of how mine played out to a degree. And I think that's a really
+
+62
+00:03:52,720 --> 00:03:56,550
+important thing. So and I've actually got a question for you.
+
+63
+00:03:56,560 --> 00:03:59,990
+And I don't know if you can answer this or not. Hopefully we'll be able to.
+
+64
+00:04:00,000 --> 00:04:04,590
+So before we get into it, how long Do you remember how long did you
+
+65
+00:04:04,600 --> 00:04:08,430
+keep your heart rate sub threshold in that marathon? Did you
+
+66
+00:04:08,440 --> 00:04:11,150
+even track your heart rate during it?
+
+67
+00:04:11,160 --> 00:04:17,069
+Yeah, I was having a look on it. So kind of You know it's going to go nuclear by the
+
+68
+00:04:17,079 --> 00:04:23,070
+end. So you you've got a rough idea of where you might be
+
+69
+00:04:23,080 --> 00:04:27,070
+based on that. I think it's probably sub threshold. But once
+
+70
+00:04:27,080 --> 00:04:32,550
+you get past about halfway, it's sort of it starts it can start to get it can get
+
+71
+00:04:32,560 --> 00:04:37,590
+a little bit scary when you're looking at it. I think I was looking just to keep it sort of
+
+72
+00:04:37,600 --> 00:04:43,470
+164 165, which for me is well under threshold for sort of the first half.
+
+73
+00:04:43,480 --> 00:04:47,470
+And if I was keeping it sort of in that range, I knew I was going to be good,
+
+74
+00:04:47,480 --> 00:04:51,230
+but obviously one of the problems with Seville, which I spoke about as well, my
+
+75
+00:04:51,240 --> 00:04:54,310
+heart rate was quite high quite early.
+
+76
+00:04:54,320 --> 00:04:57,830
+I wouldn't even if I'd managed to have finished that one, I know I wouldn't
+
+77
+00:04:57,840 --> 00:05:00,990
+have finished it strong because you're going to get to that point where it gets
+
+78
+00:05:01,000 --> 00:05:05,190
+out of control. But I think I looked at your heart rate graph and you basically
+
+79
+00:05:05,200 --> 00:05:09,190
+it was just textbook. You ran a textbook marathon, really. Where you're
+
+80
+00:05:09,200 --> 00:05:13,870
+completely under control. Probably gets a bit nasty by about half half Well, not
+
+81
+00:05:13,880 --> 00:05:18,350
+nasty. You start to feel it. You probably start to feel it around halfway
+
+82
+00:05:18,360 --> 00:05:22,630
+that you're really in a race. And then obviously the last 10K is just it's
+
+83
+00:05:22,640 --> 00:05:26,470
+lights out. You don't know what's going on and you're just hoping to survive it.
+
+84
+00:05:26,480 --> 00:05:30,470
+But I think that's the same for anyone, really. But obviously if you get to that
+
+85
+00:05:30,480 --> 00:05:34,070
+point and you've already burned a lot of those matches, you're obviously you're
+
+86
+00:05:34,080 --> 00:05:38,710
+in you're in a world of pain, aren't you? So I think that's the first one that you've
+
+87
+00:05:38,720 --> 00:05:44,110
+run where you've really been under control. Yeah, absolutely.
+
+88
+00:05:44,120 --> 00:05:46,950
+No question.
+
+89
+00:05:46,960 --> 00:05:51,670
+What I want to say is and why I feel like they were quite similar is you
+
+90
+00:05:51,680 --> 00:05:55,870
+talked a lot in the in the previous podcast about how you took a lot of
+
+91
+00:05:55,880 --> 00:06:00,270
+people. So I just want to say like here's here's a stat that I looked at
+
+92
+00:06:00,280 --> 00:06:03,310
+today that I didn't pay any attention to.
+
+93
+00:06:03,320 --> 00:06:09,030
+But I started in 673rd place. And then every 5K split it gives
+
+94
+00:06:09,040 --> 00:06:11,910
+you your places. And I went 673
+
+95
+00:06:11,920 --> 00:06:15,830
+after 5K, 654 after 10K, 667 so I lost a
+
+96
+00:06:15,840 --> 00:06:18,590
+couple. 15,
+
+97
+00:06:18,600 --> 00:06:23,070
+651. 20K halfway, sorry. I'm at now 643.
+
+98
+00:06:23,080 --> 00:06:25,150
+This is where it gets interesting.
+
+99
+00:06:25,160 --> 00:06:30,630
+So I went over 25K, 619. 30K, 568.
+
+100
+00:06:30,640 --> 00:06:33,310
+35K, 473rd.
+
+101
+00:06:33,320 --> 00:06:35,910
+40K, 418th.
+
+102
+00:06:35,920 --> 00:06:41,550
+Finished 402nd. So I went from 673rd
+
+103
+00:06:41,560 --> 00:06:45,950
+to in that final 15K. Yeah. I think I
+
+104
+00:06:45,960 --> 00:06:50,070
+basically took Well, sorry. Final 20K, I
+
+105
+00:06:50,080 --> 00:06:55,550
+went from 619th to 402nd so over 200 people. I can't begin Like you you would
+
+106
+00:06:55,560 --> 00:06:58,790
+have felt it as well. This is why I feel it was similar because you can't
+
+107
+00:06:58,800 --> 00:07:03,310
+describe that feeling to someone.
+
+108
+00:07:03,320 --> 00:07:07,670
+No way. So we started off and it was there was no cloud coverage. We were
+
+109
+00:07:07,680 --> 00:07:11,070
+warm standing there. We were looking around. A lot of us were just going, "Do
+
+110
+00:07:11,080 --> 00:07:15,590
+you know what? We've got to readjust slightly." So rather than going three
+
+111
+00:07:15,600 --> 00:07:20,950
+234 start, squeezing it down to 230 to 232. That was the original goal.
+
+112
+00:07:20,960 --> 00:07:23,670
+I was like 236, squeeze it down to 234.
+
+113
+00:07:23,680 --> 00:07:27,430
+Just be precaution like be cautious, but give yourself
+
+114
+00:07:27,440 --> 00:07:31,870
+room. So we roll through. Me and my mate Rob We were running together.
+
+115
+00:07:31,880 --> 00:07:34,950
+We were both just keeping an eye on our heart rate. And I was trying to keep in
+
+116
+00:07:34,960 --> 00:07:40,150
+my mind my heart rate was flirting in the one low 160s already, which is where
+
+117
+00:07:40,160 --> 00:07:43,350
+I keep my sub threshold reps. And I think what I was just trying to tell
+
+118
+00:07:43,360 --> 00:07:47,590
+myself is it feels fine. On race day, your heart rate is going to be higher
+
+119
+00:07:47,600 --> 00:07:52,910
+anyway. And this is you know, fresh you're fresher. So it's going to be heart higher.
+
+120
+00:07:52,920 --> 00:07:56,190
+And I was like, "Don't let it go over 164." And there were a few occasions in
+
+121
+00:07:56,200 --> 00:07:59,750
+that mile north to Tower Bridge for Tower Bridge where there were a couple
+
+122
+00:07:59,760 --> 00:08:03,790
+of little spikes to 168, 170. And I was like, "Come on. Don't." So me and Rob
+
+123
+00:08:03,800 --> 00:08:09,030
+were kind of like just 10 seconds ahead, 10 seconds behind as we were just adjusting.
+
+124
+00:08:09,040 --> 00:08:11,670
+Got over Tower Bridge. Crossed halfway.
+
+125
+00:08:11,680 --> 00:08:16,750
+And I was like, "I feel fine." But
+
+126
+00:08:16,760 --> 00:08:22,710
+two years ago I kicked on at halfway and I blew it 18. So I was like, "I'm not
+
+127
+00:08:22,720 --> 00:08:26,710
+budging." And then that allowed a bit of cardiac drift to my heart rate just to
+
+128
+00:08:26,720 --> 00:08:30,750
+creep. And then I stayed in the ranges of 165 to 168, which would be danger
+
+129
+00:08:30,760 --> 00:08:34,110
+territory if I was in training. And I could never hold that. But again, I felt
+
+130
+00:08:34,120 --> 00:08:38,870
+fine. And I knew that I was just outside the the time I needed. And
+
+131
+00:08:38,880 --> 00:08:40,630
+I hit 20.
+
+132
+00:08:40,640 --> 00:08:44,230
+And we got out of Canary Wharf and we got back onto the main road. And I just
+
+133
+00:08:44,240 --> 00:08:48,550
+went, "It's go time. I don't have a choice. If I don't go now, I'm not going
+
+134
+00:08:48,560 --> 00:08:54,550
+to make it." And my goodness, I
+
+135
+00:08:54,560 --> 00:09:00,390
+felt like I was flying at that point. I honestly from mile 20 to 24, I felt like
+
+136
+00:09:00,400 --> 00:09:04,950
+I was flying. I don't know. And we'll talk about carb loading stuff, fueling.
+
+137
+00:09:04,960 --> 00:09:10,110
+That was incredible. But it felt It was the most insane feel surreal out body.
+
+138
+00:09:10,120 --> 00:09:14,470
+And then I hit 24 and a half. I was back on the embankment. I could start to see Big
+
+139
+00:09:14,480 --> 00:09:20,350
+Ben. And my right calf just started sparking at me in the back of my knee.
+
+140
+00:09:20,360 --> 00:09:22,750
+And it was just threatening to cramp.
+
+141
+00:09:22,760 --> 00:09:25,590
+And I was like, I'd gone from 5:55 per
+
+142
+00:09:25,600 --> 00:09:31,230
+mile down to 5:45, 5:42. And I was like, "If I keep pressing this,
+
+143
+00:09:31,240 --> 00:09:35,790
+my calf is going to go." So I just had to ease back to that pace.
+
+144
+00:09:35,800 --> 00:09:40,110
+And just maintain what I was maintaining. And I started to hobble a
+
+145
+00:09:40,120 --> 00:09:42,590
+bit for about a mile. And then it eased.
+
+146
+00:09:42,600 --> 00:09:45,270
+And I was like, "Okay, right. Let's crank it now for the last half mile." I
+
+147
+00:09:45,280 --> 00:09:50,230
+think I got back down to like low 5:50s, but it was it was an an insane
+
+148
+00:09:50,240 --> 00:09:53,270
+experience. And that last couple of miles was tough. I won't lie. But for
+
+149
+00:09:53,280 --> 00:09:56,670
+the most part, it was I've never experienced anything like it. And I
+
+150
+00:09:56,680 --> 00:10:01,350
+think that will lead us very similar experience to you.
+
+151
+00:10:01,360 --> 00:10:06,590
+Yeah, well, really, basically, what you've done, you just you just you just you were just fit
+
+152
+00:10:06,600 --> 00:10:11,150
+for it. You knew where you were roughly as well. You obviously spoke about carb
+
+153
+00:10:11,160 --> 00:10:15,110
+loading. That's probably the first time you've really properly fueled. I mean,
+
+154
+00:10:15,120 --> 00:10:19,150
+at the end of the day, you're a unit as well. Like, there's a lot to fuel. You
+
+155
+00:10:19,160 --> 00:10:23,310
+know, you are what, you 90 kilos, something like that, isn't it? Something
+
+156
+00:10:23,320 --> 00:10:27,910
+I'm just shy of 87. Yeah, that's a lot of That is a lot to fuel. Maybe Maybe
+
+157
+00:10:27,920 --> 00:10:31,070
+when I was talking to you and we were talking about what for you to go for as
+
+158
+00:10:31,080 --> 00:10:35,150
+well, probably wasn't appreciating as well how much you've got to carry around
+
+159
+00:10:35,160 --> 00:10:40,070
+a marathon. Like, you can probably knock a percentage off sort of like your half
+
+160
+00:10:40,080 --> 00:10:43,630
+conversion just from what you're having to carry around, what you're having to
+
+161
+00:10:43,640 --> 00:10:46,310
+fuel, etc., etc.
+
+162
+00:10:46,320 --> 00:10:50,950
+So, I I just basically think you run pretty much the best race you can on the
+
+163
+00:10:50,960 --> 00:10:55,110
+day. And like you said, like when I was running last year,
+
+164
+00:10:55,120 --> 00:10:59,790
+I had my plan. When I was basically in the holding pen, I basically changed it
+
+165
+00:10:59,800 --> 00:11:03,710
+there and then cuz it was way again, it was way hotter than it was supposed to
+
+166
+00:11:03,720 --> 00:11:07,829
+be clouds, the sun was out, it was way hotter. And you've got to make that
+
+167
+00:11:07,839 --> 00:11:11,470
+split-second decision. Maybe if you hadn't made that like I did last year,
+
+168
+00:11:11,480 --> 00:11:15,670
+maybe if you hadn't made that, you'd have been in all kinds of trouble.
+
+169
+00:11:15,680 --> 00:11:19,190
+If you'd even gone out a little bit quicker. There's such a fine margin in
+
+170
+00:11:19,200 --> 00:11:22,790
+the marathon. There's not much to play around with. Like,
+
+171
+00:11:22,800 --> 00:11:26,590
+you know, if you'd gone out, you know, maybe even at a minute quicker pace like
+
+172
+00:11:26,600 --> 00:11:31,990
+for 2:34, that might have been enough that cramp comes early, you blow up way
+
+173
+00:11:32,000 --> 00:11:35,510
+before Big Ben, and you're not even collecting your Puma money. Do you know
+
+174
+00:11:35,520 --> 00:11:39,990
+what I mean? Like, it's sud- suddenly it becomes a completely different story.
+
+175
+00:11:40,000 --> 00:11:43,030
+So, those margins are so fine. Yeah.
+
+176
+00:11:43,040 --> 00:11:46,910
+And, you know, making those decisions on the fly is understanding what the
+
+177
+00:11:46,920 --> 00:11:51,630
+decisions are to make is such a big part of a marathon, really. It's the It's the
+
+178
+00:11:51,640 --> 00:11:56,750
+one distance you can't get away with even the littlest error. And,
+
+179
+00:11:56,760 --> 00:12:00,990
+you know, maybe you've made some small ones before, some bigger ones before,
+
+180
+00:12:01,000 --> 00:12:05,990
+but I think you made all the right decisions you could on the day, beforehand,
+
+181
+00:12:06,000 --> 00:12:10,990
+going into it, fueling. You You just run a cracking I I genuinely don't think you
+
+182
+00:12:11,000 --> 00:12:13,510
+could have done much more. And obviously, you were saying like when
+
+183
+00:12:13,520 --> 00:12:16,590
+you're passing people, I talked about in this book quite a lot. I think the
+
+184
+00:12:16,600 --> 00:12:19,150
+psychological aspect of that as well.
+
+185
+00:12:19,160 --> 00:12:23,070
+When you're just picking off people almost for fun, I do think it keeps you
+
+186
+00:12:23,080 --> 00:12:27,470
+ticking over and motivated. Maybe that little bit more than if you look around
+
+187
+00:12:27,480 --> 00:12:30,670
+and then there was 10 geasers coming past you. And then Do you know what I
+
+188
+00:12:30,680 --> 00:12:32,790
+mean? That That's the opposite feeling.
+
+189
+00:12:32,800 --> 00:12:38,190
+That's the demotivating feeling. And all those little things, I think, probably
+
+190
+00:12:38,200 --> 00:12:43,030
+added up to what for you is basically it's the best marathon you've run. I
+
+191
+00:12:43,040 --> 00:12:46,110
+don't think it's the best one you'll ever run cuz I think you can run quite a
+
+192
+00:12:46,120 --> 00:12:50,870
+bit faster than that in the context of, you know, 5 minutes
+
+193
+00:12:50,880 --> 00:12:53,670
+being quite a bit faster at this level.
+
+194
+00:12:53,680 --> 00:12:57,510
+But, Yeah, I don't really looking back on it, I don't think there's anything
+
+195
+00:12:57,520 --> 00:13:01,030
+more you could have done. I think it's basically the perfect race, and you
+
+196
+00:13:01,040 --> 00:13:03,710
+should be absolutely chuffed with it, really.
+
+197
+00:13:03,720 --> 00:13:08,990
+I I honestly, I'm very I'm very grateful to hear that, mate. And I I agree. Like,
+
+198
+00:13:09,000 --> 00:13:12,190
+I'm I'm super chuffed. And obviously, our conversations over the months have
+
+199
+00:13:12,200 --> 00:13:16,070
+been invaluable to that. Just getting some advice here and there and just kind
+
+200
+00:13:16,080 --> 00:13:19,350
+of talking through everything and maybe talking me out of certain things. That's
+
+201
+00:13:19,360 --> 00:13:22,829
+what I want to come on to. In particular, that big final workout. That
+
+202
+00:13:22,839 --> 00:13:27,070
+was something that I think you really helped me with. I'll give a bit
+
+203
+00:13:27,080 --> 00:13:32,550
+more context to that, but we'll roll into that section. I want to talk about
+
+204
+00:13:32,560 --> 00:13:36,110
+I want to start off by saying this strapline, less is more. I think that's
+
+205
+00:13:36,120 --> 00:13:39,750
+really important to recognize. So, I've done multiple blocks now, and I've
+
+206
+00:13:39,760 --> 00:13:45,670
+really hammered myself. And I did a video before um London talking about some of the
+
+207
+00:13:45,680 --> 00:13:50,030
+threshold sessions that I'd done. And in fact, actually, in 1 week leading up
+
+208
+00:13:50,040 --> 00:13:55,070
+into Abingdon, actually, last year, I did 59k worth of threshold, which
+
+209
+00:13:55,080 --> 00:14:00,470
+is is a lot of threshold work. And um my body can handle it, but it's not
+
+210
+00:14:00,480 --> 00:14:02,950
+something it could have That's the type of thing that makes you crash and burn
+
+211
+00:14:02,960 --> 00:14:08,950
+if you do it multiple times. So, this block in particular, what I want to just kind of touch on
+
+212
+00:14:08,960 --> 00:14:14,270
+with the book, uh what the book book explains is is basically trusting the
+
+213
+00:14:14,280 --> 00:14:18,230
+process, banking that regular threshold every week, peaking it at the right
+
+214
+00:14:18,240 --> 00:14:22,670
+points, and talking a little bit about that late taper as well. So, the one big
+
+215
+00:14:22,680 --> 00:14:27,910
+session that I uh really want to highlight here is that 5x5k. So, for me,
+
+216
+00:14:27,920 --> 00:14:33,350
+um and we'll talk about this uh in our conversation that we had. So, for me, I
+
+217
+00:14:33,360 --> 00:14:37,590
+was building up to that point. As in the book, there's a lot of 3k reps, 2k reps,
+
+218
+00:14:37,600 --> 00:14:41,150
+1k reps, and you move into that 5k rep phase where you just extend things a
+
+219
+00:14:41,160 --> 00:14:45,470
+bit. Trust the process, add a bit more load. And then you get to that sort of
+
+220
+00:14:45,480 --> 00:14:48,030
+you do 4x5k, and then you get to 5x5k.
+
+221
+00:14:48,040 --> 00:14:53,750
+Now, that was pivotable pivotal for me cuz that's 25k worth of volume. Now, I
+
+222
+00:14:53,760 --> 00:14:58,430
+have a session that I have always done, which is 8k, 7k, 5k at marathon effort,
+
+223
+00:14:58,440 --> 00:15:04,030
+3k, 2k, 1k faster. So, that's 20k at marathon effort, 6k faster. And you were
+
+224
+00:15:04,040 --> 00:15:09,069
+like, do you need to do it? And I was like, well, maybe it's just because like I've
+
+225
+00:15:09,079 --> 00:15:14,990
+literally followed the book at almost not almost to the T. I made my adaptations, but
+
+226
+00:15:15,000 --> 00:15:18,470
+Yeah, of course. That was to fit your volume day. And I was like Yeah,
+
+227
+00:15:18,480 --> 00:15:22,990
+exactly. And I was like, maybe I just want one workout in there that's going
+
+228
+00:15:23,000 --> 00:15:26,790
+to give me the confidence cuz right now, I'm trusting this.
+
+229
+00:15:26,800 --> 00:15:30,829
+And like, I feel fit. My race results are showing.
+
+230
+00:15:30,839 --> 00:15:34,550
+But, do I just want to get one of my old sessions in there? And
+
+231
+00:15:34,560 --> 00:15:39,030
+you were like, honestly, mate, you don't need to bother. You just just just do the 5x5k.
+
+232
+00:15:39,040 --> 00:15:41,310
+And you kind of talked me down from that.
+
+233
+00:15:41,320 --> 00:15:46,270
+And I did it. And I I'd wazzed myself up for that 5x5k cuz it is a big old
+
+234
+00:15:46,280 --> 00:15:48,910
+session on paper. But, I just made it impressive.
+
+235
+00:15:48,920 --> 00:15:50,150
+late.
+
+236
+00:15:50,160 --> 00:15:51,990
+It's late, and it's big.
+
+237
+00:15:52,000 --> 00:15:53,470
+as well.
+
+238
+00:15:53,480 --> 00:15:56,910
+Yeah, and that's the key.
+
+239
+00:15:56,920 --> 00:16:00,550
+Yeah, well, I mean, that that's the thing. It It's definitely goes against
+
+240
+00:16:00,560 --> 00:16:04,069
+what you would find in conventional plans. But, then again, so does the
+
+241
+00:16:04,079 --> 00:16:09,710
+taper. Mhm. Are you getting It's such For me and a lot of people I know have
+
+242
+00:16:09,720 --> 00:16:14,790
+done it now, it's such a big confidence builder because I basically let you know
+
+243
+00:16:14,800 --> 00:16:20,230
+that you are going to If you can handle that after doing the half or, you know,
+
+244
+00:16:20,240 --> 00:16:24,030
+one of the other sessions. There's quite a lot of work around that time. If you
+
+245
+00:16:24,040 --> 00:16:26,829
+can handle that, you are good to go, Mhm.
+
+246
+00:16:26,839 --> 00:16:29,310
+I think it basically con- confirms
+
+247
+00:16:29,320 --> 00:16:34,750
+fitness alongside of just checking on, you know, that for you. When you When
+
+248
+00:16:34,760 --> 00:16:38,949
+you showed me that workout, basically knew what you were going to run within,
+
+249
+00:16:38,959 --> 00:16:43,190
+you know, four or five minute range because the fitness is there. That you
+
+250
+00:16:43,200 --> 00:16:47,630
+can't hide from that session. There's nothing you can do to to get away with
+
+251
+00:16:47,640 --> 00:16:52,430
+it. And psychologically, it just gives you that little bit of
+
+252
+00:16:52,440 --> 00:16:56,510
+you know, what you might have forgotten from because it is probably an easier
+
+253
+00:16:56,520 --> 00:17:00,470
+build than you've experienced before. It was just putting putting your body into
+
+254
+00:17:00,480 --> 00:17:03,910
+a situation where you're a bit uncomfortable. Obviously, nothing can
+
+255
+00:17:03,920 --> 00:17:08,590
+replicate that last 10k in the marathon, that last 5k. But, it's just
+
+256
+00:17:08,600 --> 00:17:10,590
+that little fresh reminder in your mind.
+
+257
+00:17:10,600 --> 00:17:14,150
+That little bit of specificity that everyone thinks that I hate, but you
+
+258
+00:17:14,160 --> 00:17:17,870
+definitely need, I think, for the marathon of just to put you in that
+
+259
+00:17:17,880 --> 00:17:22,429
+uncomfortable spot. Not for too long, not for like week after week, month
+
+260
+00:17:22,439 --> 00:17:25,150
+after month, you know, 10 weeks out.
+
+261
+00:17:25,160 --> 00:17:29,590
+But, and it just helps build that confidence, I think, right at the end.
+
+262
+00:17:29,600 --> 00:17:32,110
+And then obviously, you're sort of coming down, and there's a couple of
+
+263
+00:17:32,120 --> 00:17:35,470
+other workouts after that. But, it sort of progressively gets a little bit
+
+264
+00:17:35,480 --> 00:17:40,350
+easier and sort of slowly tapers off from that to the true taper, which is
+
+265
+00:17:40,360 --> 00:17:43,310
+sort of just that just that last week where you're just sort of fannying
+
+266
+00:17:43,320 --> 00:17:45,710
+around, really, aren't you?
+
+267
+00:17:45,720 --> 00:17:50,390
+It is like I Yeah, you hit the nail on the head. It's It's been the easiest
+
+268
+00:17:50,400 --> 00:17:53,390
+build that I've had, and I genuinely didn't feel fatigue in that building
+
+269
+00:17:53,400 --> 00:17:56,510
+till the last 3 weeks. And that's just cuz I took my own mileage up, and I just
+
+270
+00:17:56,520 --> 00:17:59,870
+took it to a point where I just took it to a new peak, and that was it. And
+
+271
+00:17:59,880 --> 00:18:03,070
+normally, I'd feel that level of fatigue 8 weeks out, 7 weeks out. And it was
+
+272
+00:18:03,080 --> 00:18:06,030
+what I was like, 4 weeks out when I was like, oh man, that's my first 90-mile
+
+273
+00:18:06,040 --> 00:18:09,270
+week. I've got two more, and I'll be I had one more at that point. I'd be fine.
+
+274
+00:18:09,280 --> 00:18:13,190
+And And that was it. I literally felt the fatigue for that. I didn't
+
+275
+00:18:13,200 --> 00:18:16,710
+It was mad. The taper is the next one.
+
+276
+00:18:16,720 --> 00:18:19,950
+I had a I had a comment. I'm sure a lot of people were thinking it, and that's
+
+277
+00:18:19,960 --> 00:18:24,550
+fine. I respect that. And I had a comment on Strava. Surprise I only got one, to be fair.
+
+278
+00:18:24,560 --> 00:18:28,510
+But, yeah, obviously, that that um uh
+
+279
+00:18:28,520 --> 00:18:31,990
+8k, 8k, 8k, 12 days out. What a magic
+
+280
+00:18:32,000 --> 00:18:35,070
+run that is. That That was probably one
+
+281
+00:18:35,080 --> 00:18:38,950
+of my favorite runs. So, Yeah. Um so
+
+282
+00:18:38,960 --> 00:18:44,510
+relaxing. Not Okay, no, wrong word. Not relaxing, but such a just a flow state
+
+283
+00:18:44,520 --> 00:18:49,830
+feeling. By the time I got to that final 8k, it was just like, I'm I'm done
+
+284
+00:18:49,840 --> 00:18:54,830
+already. Like, this is This is This was a warm up. This was great. I loved it. I
+
+285
+00:18:54,840 --> 00:18:56,909
+loved it.
+
+286
+00:18:56,919 --> 00:19:01,070
+Again, I think that's just that's just another one. That's sort sort of in
+
+287
+00:19:01,080 --> 00:19:05,430
+there again just for a little bit of specificity. That last 8k is at marathon
+
+288
+00:19:05,440 --> 00:19:11,149
+pace. So, you know, you've had 16k beforehand, it's all continuous. Again,
+
+289
+00:19:11,159 --> 00:19:14,310
+if that feels reasonably comfortable, you're roughly going to know where
+
+290
+00:19:14,320 --> 00:19:18,550
+you're at. And then it's just a question of again, just cashing in that
+
+291
+00:19:18,560 --> 00:19:23,350
+that taper and cashing in that fitness and trading in trading the
+
+292
+00:19:23,360 --> 00:19:25,909
+fatigue in for the fitness on the day.
+
+293
+00:19:25,919 --> 00:19:26,190
+Yeah.
+
+294
+00:19:26,200 --> 00:19:30,310
+And really, that's all it is. It It's pretty simple. It's not rocket science.
+
+295
+00:19:30,320 --> 00:19:33,909
+The difference being again, you know, I know sound like a broken record in this.
+
+296
+00:19:33,919 --> 00:19:39,149
+I just think virtually all sort of plans for the average runner,
+
+297
+00:19:39,159 --> 00:19:43,430
+for, you know, hobby joggers, for whatever we are, I just think the taper
+
+298
+00:19:43,440 --> 00:19:48,590
+is just far too long. And you just you're just going far too early and far
+
+299
+00:19:48,600 --> 00:19:51,630
+too long. And if you were doing, you
+
+300
+00:19:51,640 --> 00:19:56,310
+know, 180 mile weeks and crazy stuff like that, obviously you'd start
+
+301
+00:19:56,320 --> 00:20:00,950
+tapering down earlier, but I think you know, the load or the mileage or
+
+302
+00:20:00,960 --> 00:20:06,550
+however the hours, however you look into it, I think it's basically the taper needs
+
+303
+00:20:06,560 --> 00:20:10,070
+to be some sort of proportional to what you've done. And we're probably
+
+304
+00:20:10,080 --> 00:20:15,030
+somewhere in the middle, so we're probably looking at, you know, maybe starting to
+
+305
+00:20:15,040 --> 00:20:20,230
+sort of dial it down maybe 10 7 days. If we were doing even less mileage, you'd
+
+306
+00:20:20,240 --> 00:20:22,550
+want an even shorter taper.
+
+307
+00:20:22,560 --> 00:20:27,470
+Obviously, like I say, if you were doing crazy mileage like some of these nutters
+
+308
+00:20:27,480 --> 00:20:31,590
+out there are running like 180 mile weeks, then obviously you'd probably
+
+309
+00:20:31,600 --> 00:20:33,670
+need a longer taper.
+
+310
+00:20:33,680 --> 00:20:39,230
+Because your fitness is going to decline at a slower rate than the the freshness
+
+311
+00:20:39,240 --> 00:20:42,950
+that you're cashing in. That's sort of gone into in the book. That's a very
+
+312
+00:20:42,960 --> 00:20:46,990
+simple way of looking at it, but I think in general it tends to be how it how it
+
+313
+00:20:47,000 --> 00:20:49,470
+plays out to be honest.
+
+314
+00:20:49,480 --> 00:20:54,990
+But I Again, if it's brave for you, it's brave for you because you're
+
+315
+00:20:55,000 --> 00:21:00,750
+a seasoned runner, you're a much more experienced runner than me. I've ran one
+
+316
+00:21:00,760 --> 00:21:03,830
+marathon and then tried to blag my way through another one, which was an
+
+317
+00:21:03,840 --> 00:21:09,350
+absolute disaster. So, it takes a lot probably. It's quite brave of you really
+
+318
+00:21:09,360 --> 00:21:13,830
+to buy into it, but I hope for you that you feel like
+
+319
+00:21:13,840 --> 00:21:17,550
+you know, I didn't really talk you off a ledge for that workout, but it was just
+
+320
+00:21:17,560 --> 00:21:21,270
+asking the right questions really. It's just having someone to sort of chat to.
+
+321
+00:21:21,280 --> 00:21:25,750
+It's not coaching, is it? It's just having someone to just say
+
+322
+00:21:25,760 --> 00:21:28,790
+why you doing that? Do you need to do that?
+
+323
+00:21:28,800 --> 00:21:33,550
+Why you doing Is this just habit? Have Even if this is habit for you, have
+
+324
+00:21:33,560 --> 00:21:35,830
+those habits paid off in the past?
+
+325
+00:21:35,840 --> 00:21:39,430
+Probably not or not the way you would like them to.
+
+326
+00:21:39,440 --> 00:21:45,110
+So, you've you've done something different and I do think that's ballsy
+
+327
+00:21:45,120 --> 00:21:50,830
+because you've got, you know, 12 marathons, 13 marathons behind you.
+
+328
+00:21:50,840 --> 00:21:55,590
+And I've got 4 years, 5 years, not even that of running behind me and you've
+
+329
+00:21:55,600 --> 00:22:01,510
+sort of just dove in head first and you're like just going to give it a go.
+
+330
+00:22:01,520 --> 00:22:05,870
+But the results are there for you and it's I think that's I think I think it
+
+331
+00:22:05,880 --> 00:22:09,669
+was worth it and I think you can do more as well. I don't think this
+
+332
+00:22:09,679 --> 00:22:14,350
+hopefully not not to give you, you know, people anything crazy. You don't want to
+
+333
+00:22:14,360 --> 00:22:18,790
+make crazy claims, but I still think you can run a marathon faster than that. And
+
+334
+00:22:18,800 --> 00:22:23,830
+I think that was within the range of what I thought you would do on the day,
+
+335
+00:22:23,840 --> 00:22:28,630
+but I think you can do more and I think you've got more in you as well
+
+336
+00:22:28,640 --> 00:22:33,310
+and without going completely nuts, if that makes sense.
+
+337
+00:22:33,320 --> 00:22:36,630
+It's given me a lot of confidence, I won't lie, but I think the reason I
+
+338
+00:22:36,640 --> 00:22:40,550
+dived head first in is basically
+
+339
+00:22:40,560 --> 00:22:44,750
+um I've been before obviously
+
+340
+00:22:44,760 --> 00:22:49,070
+I knew of your methodology and that sort of thing. I was already in the world of
+
+341
+00:22:49,080 --> 00:22:54,710
+threshold like double threshold work and just understanding with my body as an
+
+342
+00:22:54,720 --> 00:22:58,630
+older runner that threshold work works better for me
+
+343
+00:22:58,640 --> 00:23:02,550
+than VO2 max workouts and critical velocity workouts or whatever you want
+
+344
+00:23:02,560 --> 00:23:07,190
+to say them, you know, the the top end stuff. And I was having more success and
+
+345
+00:23:07,200 --> 00:23:12,790
+allow and my body was tolerating more threshold load than it would if I was to
+
+346
+00:23:12,800 --> 00:23:17,750
+do, let's say, a standard plan. So, before the single threshold sort of
+
+347
+00:23:17,760 --> 00:23:22,230
+style came to my attention, I was already kind of dipping my toe in the
+
+348
+00:23:22,240 --> 00:23:25,590
+water and I kind of saw it as this kind of
+
+349
+00:23:25,600 --> 00:23:28,950
+oh, okay, maybe I could try it that way.
+
+350
+00:23:28,960 --> 00:23:34,470
+And I'm going to be completely honest with you, if someone said to me right now
+
+351
+00:23:34,480 --> 00:23:38,070
+if you could change anything for the next block, what would you change? I
+
+352
+00:23:38,080 --> 00:23:43,430
+would actually say nothing. I would say absolutely nothing. I would rinse and
+
+353
+00:23:43,440 --> 00:23:45,910
+repeat exactly what I've just done.
+
+354
+00:23:45,920 --> 00:23:50,070
+Yeah. Everything worked well. There is another thing that I would like to say
+
+355
+00:23:50,080 --> 00:23:55,110
+and that's when I've condensed it into my sort of 5 days. And that is that I
+
+356
+00:23:55,120 --> 00:23:57,710
+did, to be fair,
+
+357
+00:23:57,720 --> 00:24:01,710
+love the look of your easy long runs
+
+358
+00:24:01,720 --> 00:24:05,870
+um Mhm. but didn't really know how to fit them into my own schedule.
+
+359
+00:24:05,880 --> 00:24:08,550
+No, I don't I don't I don't think you could, mate. I don't think it was an
+
+360
+00:24:08,560 --> 00:24:11,830
+option for you. If you're If you're only going to run five, I think you've done
+
+361
+00:24:11,840 --> 00:24:16,790
+the best way of doing it. Ideally, I think
+
+362
+00:24:16,800 --> 00:24:21,990
+7 days over that is probably I don't think there's much in it, but I think it
+
+363
+00:24:22,000 --> 00:24:26,590
+probably spreads the load over the 7 days and minimizes the risk. But if
+
+364
+00:24:26,600 --> 00:24:30,630
+you're only going to run 5 days, if anyone's out there and they only want to
+
+365
+00:24:30,640 --> 00:24:34,430
+run 5 days, I would just do what you did. And it's probably the same amount
+
+366
+00:24:34,440 --> 00:24:38,230
+just crammed into the 5 days really.
+
+367
+00:24:38,240 --> 00:24:41,190
+It is and also the So, what I did on the
+
+368
+00:24:41,200 --> 00:24:45,350
+Monday for my easy run is I just kind of
+
+369
+00:24:45,360 --> 00:24:49,910
+gently took that up over the build and I actually got just for 3 weeks, not
+
+370
+00:24:49,920 --> 00:24:53,310
+for long, but just for 3 weeks, I actually got that to 2 hours easy on the
+
+371
+00:24:53,320 --> 00:24:57,350
+Monday before my first session. But that started at 90, so it was just kind of a
+
+372
+00:24:57,360 --> 00:25:00,950
+longer easy run. And it was certainly wasn't to the degree that you hit your
+
+373
+00:25:00,960 --> 00:25:06,230
+easy runs. But I I I think in my mind I'm underplaying how much of an
+
+374
+00:25:06,240 --> 00:25:10,270
+important part that played as well. Just having the resilience to run 2 hours
+
+375
+00:25:10,280 --> 00:25:13,830
+easy on the Monday and it was easy.
+
+376
+00:25:13,840 --> 00:25:17,669
+But then to roll into a decent size session on the Tuesday. As I said, I was
+
+377
+00:25:17,679 --> 00:25:21,990
+never able to replicate the length of your easy long runs. I I translated that
+
+378
+00:25:22,000 --> 00:25:26,350
+into one of the sessions on the Thursday, but that was cool to do.
+
+379
+00:25:26,360 --> 00:25:30,350
+But I think my biggest takeaway for for
+
+380
+00:25:30,360 --> 00:25:34,190
+anyone is this method can be adapted
+
+381
+00:25:34,200 --> 00:25:38,790
+and it can be changed to your, you know, your own fit your own style,
+
+382
+00:25:38,800 --> 00:25:43,870
+but like you always hammer home and like I'm really starting to hammer into my
+
+383
+00:25:43,880 --> 00:25:47,790
+own head and with my own athletes I suppose as well is load management. Like
+
+384
+00:25:47,800 --> 00:25:52,310
+that's all it comes down to. So, I'm my previous two blocks and I was like, how
+
+385
+00:25:52,320 --> 00:25:56,350
+much threshold was I taking in a week? I was doing this. I was doing this. I did
+
+386
+00:25:56,360 --> 00:26:01,550
+less in this block than I did in Abingdon in the peak weeks, but the difference was is that
+
+387
+00:26:01,560 --> 00:26:06,750
+I'd literally stacked I don't know, what was it like? 12, 16
+
+388
+00:26:06,760 --> 00:26:12,430
+weeks of 30 to 34k before getting into the specific phase. It was just that
+
+389
+00:26:12,440 --> 00:26:17,150
+continual bam bam bam. And that's the key to it. You got to think of it if
+
+390
+00:26:17,160 --> 00:26:20,710
+you've come into this of doing this, you got to think of it of just not what
+
+391
+00:26:20,720 --> 00:26:26,669
+you've done for the marathon like over 6 months. Low, you know, working out how
+
+392
+00:26:26,679 --> 00:26:30,990
+much running, how much load, however you want to look at it, you know, again like
+
+393
+00:26:31,000 --> 00:26:34,470
+in in a classic sense of your training
+
+394
+00:26:34,480 --> 00:26:39,750
+load or mileage or thing, how much have I stacked in that 6 months versus the 6
+
+395
+00:26:39,760 --> 00:26:43,790
+months I did before. You've probably just done more. And if you haven't done
+
+396
+00:26:43,800 --> 00:26:47,110
+more, you've done the same. What you've probably done is you've been able to
+
+397
+00:26:47,120 --> 00:26:51,470
+absorb or use that load more because your fatigue's been less. Mhm. You've
+
+398
+00:26:51,480 --> 00:26:53,630
+not You've not been sort of having that
+
+399
+00:26:53,640 --> 00:26:59,390
+feeling of always it's a slog. It's like that's that feeling of you're not
+
+400
+00:26:59,400 --> 00:27:04,910
+absorbing all of that load as well. It's just
+
+401
+00:27:04,920 --> 00:27:07,910
+it's just a safe way and I know you're talking We'll talk about it in a bit,
+
+402
+00:27:07,920 --> 00:27:11,470
+but that's where the ramp rate's really important that comes into it and a lot
+
+403
+00:27:11,480 --> 00:27:16,630
+of people have asked me lately some questions about that. So, maybe we'll come into that later.
+
+404
+00:27:16,640 --> 00:27:19,910
+Yeah, we will. It's on my list here. I think you've got to look outside of what
+
+405
+00:27:19,920 --> 00:27:24,070
+you've just done in this you know, 15, 16 weeks building to
+
+406
+00:27:24,080 --> 00:27:28,630
+London. It's what you've done before that as well. You were still stacking
+
+407
+00:27:28,640 --> 00:27:32,790
+those weeks and weeks and weeks and weeks on top of that. So, really you've
+
+408
+00:27:32,800 --> 00:27:36,310
+only You haven't really trained for a marathon. You've like topped up your
+
+409
+00:27:36,320 --> 00:27:41,430
+fitness to add the marathon onto the end of it. It's not really been a specific
+
+410
+00:27:41,440 --> 00:27:46,110
+block, but it goes back to whenever you started training like this and you've
+
+411
+00:27:46,120 --> 00:27:50,510
+not really done you've not really had any downtime in
+
+412
+00:27:50,520 --> 00:27:55,230
+that time if you think about it like that and that's the difference. It's And
+
+413
+00:27:55,240 --> 00:27:59,550
+you said to me today you're not feeling too bad, so you might even be back
+
+414
+00:27:59,560 --> 00:28:01,750
+training quicker.
+
+415
+00:28:01,760 --> 00:28:05,870
+It's It's mental to think that I didn't hit
+
+416
+00:28:05,880 --> 00:28:08,230
+any big workout until like, what was it?
+
+417
+00:28:08,240 --> 00:28:12,310
+6 weeks out when we you start putting into like 3 by 5k. Like it was just
+
+418
+00:28:12,320 --> 00:28:17,870
+permanently doing the threes, twos and ones up to but it it it blows my mind
+
+419
+00:28:17,880 --> 00:28:21,070
+and that I agree with you. The late taper, let me just finally say one more
+
+420
+00:28:21,080 --> 00:28:23,990
+thing about that before we move on to the questions and the ramp rates and the
+
+421
+00:28:24,000 --> 00:28:25,830
+double threshold.
+
+422
+00:28:25,840 --> 00:28:31,630
+The late taper, for anyone that is if you follow I guess a similar structure to me, but
+
+423
+00:28:31,640 --> 00:28:35,230
+you've adapted it and James and have adapted it to your style and you haven't
+
+424
+00:28:35,240 --> 00:28:41,110
+felt that fatigue and you've built up really well, trust the late taper. Trust me when I
+
+425
+00:28:41,120 --> 00:28:45,390
+say it. Trust the late taper. Obviously, it works James, works for a lot of people.
+
+426
+00:28:45,400 --> 00:28:49,270
+People think like I've all I said to James actually, for people listening, in
+
+427
+00:28:49,280 --> 00:28:52,750
+my Abingdon build, even though I wasn't following it to the T at that point, I
+
+428
+00:28:52,760 --> 00:28:56,070
+even felt by like the Wednesday of Abingdon race week, I was ready to race
+
+429
+00:28:56,080 --> 00:28:58,590
+and the last 4 days were a nightmare.
+
+430
+00:28:58,600 --> 00:29:01,669
+And I did a 2-week taper, so I was like 12 days, it's going to be perfect. Now,
+
+431
+00:29:01,679 --> 00:29:05,030
+the one difference I did do is I did race a 5k on the Saturday. I have always
+
+432
+00:29:05,040 --> 00:29:09,510
+traditionally liked to do a harder shorter effort in the build
+
+433
+00:29:09,520 --> 00:29:13,310
+up just to hit something a lot faster than marathon effort. And again,
+
+434
+00:29:13,320 --> 00:29:18,870
+absolutely fine, worked well. I got out of it what I wanted to. It's just a 5k.
+
+435
+00:29:18,880 --> 00:29:23,510
+It's just a 5k and it's like on the weekend I was so ready to go. I was so
+
+436
+00:29:23,520 --> 00:29:27,350
+fresh. It was just like 12 days taper.
+
+437
+00:29:27,360 --> 00:29:32,310
+It's It's mad to think that I used to do 3-week tapers and 2-week tapers and
+
+438
+00:29:32,320 --> 00:29:37,030
+I had people commenting saying, "You do realize it's the taper, Andy?" And I'm like,
+
+439
+00:29:37,040 --> 00:29:40,030
+yeah, not for me, mate. Not for me.
+
+440
+00:29:40,040 --> 00:29:42,070
+So, it's trust it. It's amazing.
+
+441
+00:29:42,080 --> 00:29:46,510
+Again again for you it it's a I'll respect it cuz it's a bold move cuz
+
+442
+00:29:46,520 --> 00:29:51,270
+again, it probably goes against what's ingrained into you from, you know,
+
+443
+00:29:51,280 --> 00:29:56,310
+previous plans, any coaching you've had, or whatever. It is Like I say, you know,
+
+444
+00:29:56,320 --> 00:30:00,510
+this is This Yeah,
+
+445
+00:30:00,520 --> 00:30:04,830
+and I do respect that people have put their trust in me for stuff like this
+
+446
+00:30:04,840 --> 00:30:09,630
+because it is big, you know, you could have wasted this whole This could have
+
+447
+00:30:09,640 --> 00:30:14,190
+been a disaster or whatever, but you sort of I think enough people have done
+
+448
+00:30:14,200 --> 00:30:18,630
+the marathon build now, enough people have run good marathons that I think
+
+449
+00:30:18,640 --> 00:30:22,990
+it's not just cuz I know people were worried for quite a while it was
+
+450
+00:30:23,000 --> 00:30:26,150
+like just I'm not even the like, you know, Games the fastest one who's run a
+
+451
+00:30:26,160 --> 00:30:32,150
+marathon. He's run two, you know, he's run two two under 2:30, so and he's done
+
+452
+00:30:32,160 --> 00:30:37,630
+He did the same the second time exactly as he did the first time, and he ran 2:23
+
+453
+00:30:37,640 --> 00:30:40,950
+the second time from two Well, to be fair, the first one was better even
+
+454
+00:30:40,960 --> 00:30:43,430
+though it was slower, but that's a different story. But, you know what I
+
+455
+00:30:43,440 --> 00:30:48,390
+mean? So, he's he's done the same again, and he's he's run two really excellent
+
+456
+00:30:48,400 --> 00:30:53,750
+marathons off it, so For anyone listening, that's Grandma's guy on you would
+
+457
+00:30:53,760 --> 00:30:57,430
+Hey, what's that? Sorry, mate. For anyone listening, that's Grandma's guy
+
+458
+00:30:57,440 --> 00:31:01,550
+on Let's Run. Oh, yeah. Oh, yeah. Sorry, I've just I've just doxxed him, haven't
+
+459
+00:31:01,560 --> 00:31:06,550
+I? But, I'm sure he'll get some extra followers out of it or something.
+
+460
+00:31:06,560 --> 00:31:08,790
+Yeah, he's he's he's incredible athlete.
+
+461
+00:31:08,800 --> 00:31:13,350
+His Like Grandma's race that he did, that weather I saw I watched a couple of
+
+462
+00:31:13,360 --> 00:31:15,630
+YouTube videos, it was mental.
+
+463
+00:31:15,640 --> 00:31:21,390
+That is the best even though he ran it around 2:28, I keep telling him this,
+
+464
+00:31:21,400 --> 00:31:25,870
+this that is the best marathon that anyone's run off this plan by far. Like,
+
+465
+00:31:25,880 --> 00:31:31,270
+he ran 2:23, but the 2:28 was That just shows you time kind of doesn't tell the
+
+466
+00:31:31,280 --> 00:31:35,790
+whole story because that was just savage that day. It was a headwind most of the
+
+467
+00:31:35,800 --> 00:31:41,430
+way. It was horrible weather. How he ran 2:28, I don't know.
+
+468
+00:31:41,440 --> 00:31:45,830
+He did He did incredible, mate. And is I read a lot of the success stories in
+
+469
+00:31:45,840 --> 00:31:49,470
+Let's Run on the Reddit. Let's get on to some questions. There were a couple that
+
+470
+00:31:49,480 --> 00:31:54,750
+really stood out from the last pod. Double threshold, cross training. I
+
+471
+00:31:54,760 --> 00:31:58,830
+think those are the two that really stood out to me, and I want to
+
+472
+00:31:58,840 --> 00:32:03,550
+talk about your current setup and a couple of the lads that
+
+473
+00:32:03,560 --> 00:32:08,390
+kind of in a in a WhatsApp group with us talking about this sort of stuff
+
+474
+00:32:08,400 --> 00:32:13,030
+quite regularly about morning run, evening cycle, or
+
+475
+00:32:13,040 --> 00:32:16,390
+morning cycle, evening run. Which way round's better, that sort of thing. So,
+
+476
+00:32:16,400 --> 00:32:21,510
+for people listening, double threshold is a hot topic, and
+
+477
+00:32:21,520 --> 00:32:25,270
+I think people in general just want to get your opinion on that cuz obviously
+
+478
+00:32:25,280 --> 00:32:30,910
+Backen talks about that quite a lot, but also how they implement the cross training
+
+479
+00:32:30,920 --> 00:32:34,830
+with it. A lot of people saying I'm getting older, injuries are higher.
+
+480
+00:32:34,840 --> 00:32:37,470
+What's the best way to do it?
+
+481
+00:32:37,480 --> 00:32:43,270
+Well, we'll go into the stuff with Marius at a later point. Um
+
+482
+00:32:43,280 --> 00:32:48,590
+That That could That Basically, he's really covered that. So, I don't really
+
+483
+00:32:48,600 --> 00:32:52,350
+need to cover it for running other than that the absolute basics of that is
+
+484
+00:32:52,360 --> 00:32:56,830
+obviously the morning session is going to be quite a bit easier. So, I think
+
+485
+00:32:56,840 --> 00:33:00,950
+some people don't If you're going to run the doubles, I don't think some people
+
+486
+00:33:00,960 --> 00:33:06,550
+realize how easy or comparatively easy that morning one is. Now, the advantage
+
+487
+00:33:06,560 --> 00:33:11,990
+with cross training is you can maybe just push the boat out a little bit more
+
+488
+00:33:12,000 --> 00:33:15,630
+on that morning session because the
+
+489
+00:33:15,640 --> 00:33:21,070
+fatigue cost or the recovery cost from it is probably
+
+490
+00:33:21,080 --> 00:33:22,870
+Well, it's it's significantly easier.
+
+491
+00:33:22,880 --> 00:33:25,710
+It's not a little bit easier. It's probably significantly easier,
+
+492
+00:33:25,720 --> 00:33:29,390
+especially if you've got your body into being a a little bit adapted to the
+
+493
+00:33:29,400 --> 00:33:34,630
+bike. And I'm only riding 1 and 1/2 2 hours a week, so I'm not really,
+
+494
+00:33:34,640 --> 00:33:38,070
+you know, even go back to the old days, I'm not really adapted to the bike yet.
+
+495
+00:33:38,080 --> 00:33:44,070
+Yet, the recovery for it is really it's almost a free hit. So, I think a
+
+496
+00:33:44,080 --> 00:33:49,750
+quite a few of us have started to realize that we can probably remove some of the risk
+
+497
+00:33:49,760 --> 00:33:54,990
+of running by adding in a bit of the cross training, and the cross training we can
+
+498
+00:33:55,000 --> 00:33:59,830
+up the intensity little bit more, just push the boat out more, probably still
+
+499
+00:33:59,840 --> 00:34:04,150
+around that aerobic threshold, LT1, or whatever we want to call it these days,
+
+500
+00:34:04,160 --> 00:34:09,310
+but just maybe a little bit more, and even by sort of lunchtime, even when I'm
+
+501
+00:34:09,320 --> 00:34:12,470
+at work, I'm really the recovery cost is
+
+502
+00:34:12,480 --> 00:34:16,190
+almost zero by that point.
+
+503
+00:34:16,200 --> 00:34:21,110
+So, it's kind of a free hit in a sense that if you've got that access to maybe
+
+504
+00:34:21,120 --> 00:34:26,270
+an elliptical or a bike or something like that, you could really get away And
+
+505
+00:34:26,280 --> 00:34:31,830
+a a lot of pros are starting to realize this that, you know, 3 4 5 hours of
+
+506
+00:34:31,840 --> 00:34:35,190
+their week might even be dedicated to cross train. I'm not saying go crazy
+
+507
+00:34:35,200 --> 00:34:39,830
+like that cuz again, I'm I'm quite time crunched, so really 2 3 hours if I'm
+
+508
+00:34:39,840 --> 00:34:44,990
+going to run six or seven is is as much as I'm willing to commit. But, I do
+
+509
+00:34:45,000 --> 00:34:49,869
+think it's probably it's definitely the first gateway to if
+
+510
+00:34:49,879 --> 00:34:55,630
+you're going to try and run doubles. I certainly I've primed myself to try and run
+
+511
+00:34:55,640 --> 00:34:59,830
+doubles, but I'm struggling with it because I'm just not My body just
+
+512
+00:34:59,840 --> 00:35:04,230
+doesn't feel ready. I've tried running in the morning, and then I thought, "Right, I'll be
+
+513
+00:35:04,240 --> 00:35:07,870
+ready for the usual afternoon session." And I've had to pull the plug on it and
+
+514
+00:35:07,880 --> 00:35:11,430
+get on the bike. So, what I've What I've basically done is get into a cycle of
+
+515
+00:35:11,440 --> 00:35:16,190
+just do something slightly harder than what you would do for the morning run on
+
+516
+00:35:16,200 --> 00:35:20,550
+the bike in the morning, Yeah. go to work, forget about it, and then just do
+
+517
+00:35:20,560 --> 00:35:24,590
+my usual run as if I were as if I was doing the singles method or whatever you
+
+518
+00:35:24,600 --> 00:35:27,470
+want to call it, the Norwegian singles method.
+
+519
+00:35:27,480 --> 00:35:32,070
+Basically, just do that, but just tag on a Tuesday and a Thursday bike in the
+
+520
+00:35:32,080 --> 00:35:37,470
+morning. That's basically what I've been doing in the hope that that just going
+
+521
+00:35:37,480 --> 00:35:42,470
+to means I can maybe just take the foot off the gas a little bit on the running,
+
+522
+00:35:42,480 --> 00:35:46,470
+so maybe I don't have to do quite as much easy running, which still is quite
+
+523
+00:35:46,480 --> 00:35:50,550
+impactful on the body. So, I can maybe ditch a little bit of that and just
+
+524
+00:35:50,560 --> 00:35:55,110
+shift it over towards a bit more intensity on the bike, and just see if
+
+525
+00:35:55,120 --> 00:35:59,750
+over time that will just give me that little wedge to maybe
+
+526
+00:35:59,760 --> 00:36:03,990
+conquer a few goals at some shorter distances. It's not really going to do
+
+527
+00:36:04,000 --> 00:36:07,349
+much for the marathon. If you're going to do a marathon, you're going to have to do
+
+528
+00:36:07,359 --> 00:36:12,150
+what I did for London or something like that. I think it might be sort of not a
+
+529
+00:36:12,160 --> 00:36:17,030
+shortcut, but just taking the risk slightly off running for, you know, 5K,
+
+530
+00:36:17,040 --> 00:36:22,030
+10K, potentially even up to a half. I think I'm about as fit as I I've been
+
+531
+00:36:22,040 --> 00:36:27,110
+before for the shorter stuff. Yeah. You know, what I I ran virtually the same. I
+
+532
+00:36:27,120 --> 00:36:33,110
+seem to be like 15:01, 15:02, 15:04 no matter what for like So, I'm around
+
+533
+00:36:33,120 --> 00:36:38,349
+about that again, I assume, and I am doing less running. Yeah. Whether that's
+
+534
+00:36:38,359 --> 00:36:40,230
+working well, though.
+
+535
+00:36:40,240 --> 00:36:44,950
+Yeah, I think so. I think so. I feel like I feel a little bit fresher
+
+536
+00:36:44,960 --> 00:36:50,830
+just because I'm managing maybe running a little bit less. So, I'm just taking Running's
+
+537
+00:36:50,840 --> 00:36:55,750
+hard. Right, mate, running is hard. It is hard on the body, and other things
+
+538
+00:36:55,760 --> 00:36:59,950
+just aren't as hard on the body. And if you can maybe find that balance where
+
+539
+00:36:59,960 --> 00:37:05,349
+you can just just take your foot off the pedal from running a little bit and add something in,
+
+540
+00:37:05,359 --> 00:37:10,270
+I think that's a relatively risk-free strategy. Now, what I would say is I
+
+541
+00:37:10,280 --> 00:37:14,070
+think you should probably use those cross training sessions for some sort of
+
+542
+00:37:14,080 --> 00:37:19,349
+intensity unless you've got like all day, and you don't have to go to work,
+
+543
+00:37:19,359 --> 00:37:23,190
+then I would just sit on a bike and pedal for 4 hours a day, and you'd get
+
+544
+00:37:23,200 --> 00:37:25,750
+really fit. And you know, I've done that before. I talked about it in the book
+
+545
+00:37:25,760 --> 00:37:30,110
+how I've I've done that before when I was off work with an injury.
+
+546
+00:37:30,120 --> 00:37:33,030
+But, if you're talking about sort of, you know, getting the best bang for your
+
+547
+00:37:33,040 --> 00:37:37,790
+buck for training and time crunched, Yeah. there's probably a halfway house
+
+548
+00:37:37,800 --> 00:37:40,550
+where you don't need to run all the time.
+
+549
+00:37:40,560 --> 00:37:41,670
+Yeah.
+
+550
+00:37:41,680 --> 00:37:45,950
+But, you definitely recommend a morning bike, evening run.
+
+551
+00:37:45,960 --> 00:37:50,310
+Yeah, it's definitely the best way to do it. I think enough of I think enough people have been
+
+552
+00:37:50,320 --> 00:37:54,470
+experimenting with it now. There's a couple of guys who were just not sure,
+
+553
+00:37:54,480 --> 00:37:58,190
+and they've all done it now, and they're all like, "That's the way." I think that
+
+554
+00:37:58,200 --> 00:38:03,430
+is the way because it It's because it doesn't It doesn't impact There might be
+
+555
+00:38:03,440 --> 00:38:06,470
+a few people exceptions out there who really struggle with the bike, but in
+
+556
+00:38:06,480 --> 00:38:09,470
+general, most people are saying that by the time they get to sort of
+
+557
+00:38:09,480 --> 00:38:13,310
+mid-afternoon, they might be doing their run at like 4:00, 5:00, 6:00 in the
+
+558
+00:38:13,320 --> 00:38:15,270
+evening after work.
+
+559
+00:38:15,280 --> 00:38:19,030
+It's as if you haven't really done anything in the morning, but there's
+
+560
+00:38:19,040 --> 00:38:24,190
+probably some sort of training stimulus that's impacting you in some way, but
+
+561
+00:38:24,200 --> 00:38:28,349
+you haven't got that feeling of, "Oh, I don't know. The body, do I really want
+
+562
+00:38:28,359 --> 00:38:32,110
+to do a second workout of the day?" Yeah. You can't flip it obviously the
+
+563
+00:38:32,120 --> 00:38:34,910
+other way around. You're probably not going to get injured doing the bike in
+
+564
+00:38:34,920 --> 00:38:39,190
+the morning, but I'm I'm feeling it sort of It's almost priming the body ready to
+
+565
+00:38:39,200 --> 00:38:44,510
+go like in a way. I actually think now the evening session
+
+566
+00:38:44,520 --> 00:38:49,470
+on a Tuesday and Thursday, maybe it's completely a placebo or psychological,
+
+567
+00:38:49,480 --> 00:38:54,430
+but I actually feel a little bit better in those runs in the evening having done
+
+568
+00:38:54,440 --> 00:38:56,270
+the bike in the morning.
+
+569
+00:38:56,280 --> 00:39:01,750
+Like I say, I'm potentially there's something in that, potentially it's a bit of a trick of the
+
+570
+00:39:01,760 --> 00:39:05,349
+mind. Yeah. But, I do think there might be something in it. It's just getting
+
+571
+00:39:05,359 --> 00:39:09,630
+that It's getting your body ready. And I think when I was cycling and I was doing
+
+572
+00:39:09,640 --> 00:39:13,910
+doubles when I was cycling back in the day, actually looking back, even I've
+
+573
+00:39:13,920 --> 00:39:18,870
+trebled sometimes. I've trebled at one point on the bike. That third it
+
+574
+00:39:18,880 --> 00:39:22,870
+It's, you know, cuz I was commuting in the morning, tempoing, tempo home, and
+
+575
+00:39:22,880 --> 00:39:27,830
+then sometimes doing a session in the evening. Actually, I it felt all right,
+
+576
+00:39:27,840 --> 00:39:33,590
+but for me, running, I don't think I can handle two runs a
+
+577
+00:39:33,600 --> 00:39:39,550
+day of the appropriate intensity to make a double threshold session or classic
+
+578
+00:39:39,560 --> 00:39:45,510
+double threshold session worth it. I can run two easy like easy runs a day. I've
+
+579
+00:39:45,520 --> 00:39:50,790
+done that today. That's not too bad, but I just can't Other people are going to
+
+580
+00:39:50,800 --> 00:39:53,750
+be different. That's not to put anyone off.
+
+581
+00:39:53,760 --> 00:39:57,950
+You know, I've got a job where I'm on my feet most of the
+
+582
+00:39:57,960 --> 00:40:01,230
+day. You know, I might get a break here and there.
+
+583
+00:40:01,240 --> 00:40:04,750
+If maybe I had a job where I wasn't on my feet all day, you know, I'm doing
+
+584
+00:40:04,760 --> 00:40:09,470
+10,000 steps at work every day. That's a factor for me as well. That might not be
+
+585
+00:40:09,480 --> 00:40:11,590
+a factor for someone else.
+
+586
+00:40:11,600 --> 00:40:14,950
+But I do think it's probably a nice gateway into if you're going to try
+
+587
+00:40:14,960 --> 00:40:20,070
+doubling, you know, if you've got access to a bike, an elliptical, anything like
+
+588
+00:40:20,080 --> 00:40:24,350
+that, and you've got some sort of way you can measure roughly your intensity
+
+589
+00:40:24,360 --> 00:40:28,190
+on it. I think it's probably a good starting point. I think people are I say
+
+590
+00:40:28,200 --> 00:40:31,710
+I I think pro pros are starting to come on to that as well. Like, you know, I
+
+591
+00:40:31,720 --> 00:40:37,670
+saw I don't really do social media, but actually a a post randomly come up on my
+
+592
+00:40:37,680 --> 00:40:41,270
+Facebook feed of Jakob was saying that he'd done
+
+593
+00:40:41,280 --> 00:40:46,510
+160 km last week and 4 hours cross-training or whatever. So,
+
+594
+00:40:46,520 --> 00:40:51,550
+pros are also starting to see the benefit you can kind of top up your load
+
+595
+00:40:51,560 --> 00:40:55,070
+or however you want to look at it almost for free, really. It's kind of a free
+
+596
+00:40:55,080 --> 00:40:58,630
+hit cuz it's not going to injure you, and it definitely doesn't create the
+
+597
+00:40:58,640 --> 00:41:02,830
+same amount of fatigue that running does. Run Running's hard. That's where
+
+598
+00:41:02,840 --> 00:41:06,470
+running is That's where people always think running is special. It is special
+
+599
+00:41:06,480 --> 00:41:10,390
+in the sense you just can't do as much of it cuz it's just harder.
+
+600
+00:41:10,400 --> 00:41:13,550
+But the same training principles apply.
+
+601
+00:41:13,560 --> 00:41:17,510
+Yeah, you Yeah, I mean, you've you've hit the nail on the head perfectly. It
+
+602
+00:41:17,520 --> 00:41:22,750
+beats up the body for sure. And I think just for anyone curious then, if you are
+
+603
+00:41:22,760 --> 00:41:26,310
+delving into the world of double T and as you said, like with Marius covers
+
+604
+00:41:26,320 --> 00:41:30,910
+this well, but when you're doing double threshold, you are with the singles
+
+605
+00:41:30,920 --> 00:41:35,310
+method, it's subthreshold work. Bam, bam, bam. With double threshold, you're
+
+606
+00:41:35,320 --> 00:41:41,310
+looking to go closer to LT1. And then for the evening, it's more a case of
+
+607
+00:41:41,320 --> 00:41:45,950
+subthreshold, but then also allowing yourself to pretend Some people allow
+
+608
+00:41:45,960 --> 00:41:47,230
+themselves to creep up to threshold.
+
+609
+00:41:47,240 --> 00:41:49,630
+Some people like to stay subthreshold.
+
+610
+00:41:49,640 --> 00:41:51,870
+It's whatever works for you.
+
+611
+00:41:51,880 --> 00:41:55,870
+Um It it's It blows my mind, honestly,
+
+612
+00:41:55,880 --> 00:42:00,030
+talking about all of this stuff, but ramp rate, that's another thing. So,
+
+613
+00:42:00,040 --> 00:42:04,350
+obviously, for anyone that Well, like it Okay, now, I'll hand
+
+614
+00:42:04,360 --> 00:42:07,670
+it to you because you've been asked the questions. I'm assuming people have
+
+615
+00:42:07,680 --> 00:42:11,710
+asked you these questions, like when do they start increasing?
+
+616
+00:42:11,720 --> 00:42:14,190
+Yeah, people keep asking me that a lot.
+
+617
+00:42:14,200 --> 00:42:19,230
+There's different ways to measure it, but really, it's like the easiest way to
+
+618
+00:42:19,240 --> 00:42:22,510
+describe it if you're not measuring, you know, using intervals or something like
+
+619
+00:42:22,520 --> 00:42:27,870
+that to measure your load or training peaks or whatever, is just to think it's
+
+620
+00:42:27,880 --> 00:42:33,150
+so incremental the week to week, the ramp load that you want to put on. It's
+
+621
+00:42:33,160 --> 00:42:38,190
+I see quite a lot of people doing massive jumps, and we can all probably
+
+622
+00:42:38,200 --> 00:42:43,310
+like if I if if you said to me, you know, I'm running maybe 90 100 km a week
+
+623
+00:42:43,320 --> 00:42:47,990
+or whatever I'm doing at the moment. If you said to me, "Can I run 130k next
+
+624
+00:42:48,000 --> 00:42:53,550
+week?" I can obviously run 130k next week, but what I can't do is then
+
+625
+00:42:53,560 --> 00:42:59,110
+sustain that 130k in the same way. And you're just ramping up too quickly.
+
+626
+00:42:59,120 --> 00:43:04,310
+Yeah. And it's just understanding that really the whole principle of what I've
+
+627
+00:43:04,320 --> 00:43:08,670
+done is about load management, but it's that incremental
+
+628
+00:43:08,680 --> 00:43:14,590
+adding of load. So, it might be like you know, um let's just think of an example. You
+
+629
+00:43:14,600 --> 00:43:20,070
+might add 2 minutes subthreshold on for next week.
+
+630
+00:43:20,080 --> 00:43:24,750
+And then keep that 2 minutes for the next 3 weeks, 4 weeks, 5 weeks, and then
+
+631
+00:43:24,760 --> 00:43:29,470
+maybe add another 2 minutes on or maybe add 5 minutes on to your long run and
+
+632
+00:43:29,480 --> 00:43:33,350
+then compound that for 2 3 4 weeks. It's
+
+633
+00:43:33,360 --> 00:43:38,070
+really minimal. It's not like, you know, I see some people I do worry. I see some
+
+634
+00:43:38,080 --> 00:43:41,790
+people going from they're doing 80k weeks and then 3 weeks later they're
+
+635
+00:43:41,800 --> 00:43:44,950
+doing 110k weeks.
+
+636
+00:43:44,960 --> 00:43:49,190
+That's going back towards that sort of cycle again that I talked about in the
+
+637
+00:43:49,200 --> 00:43:54,790
+book of where Yeah, you can obviously get away with it. You can obviously do that in blocks,
+
+638
+00:43:54,800 --> 00:43:59,710
+but it will come to a point where you need 2 3 weeks where you might need to
+
+639
+00:43:59,720 --> 00:44:03,990
+you know, deload or you might need just rest or however you want to look at it,
+
+640
+00:44:04,000 --> 00:44:08,110
+and you're not getting that it it's like I said to you earlier, it's that it's
+
+641
+00:44:08,120 --> 00:44:13,950
+that thinking of a long point in time, and you're just doing slightly more week
+
+642
+00:44:13,960 --> 00:44:17,790
+on week. Well, not even week on week, month on month over a long period of
+
+643
+00:44:17,800 --> 00:44:23,710
+time. If you go too crazy with the ramp rate, you try and build it up too quickly too soon.
+
+644
+00:44:23,720 --> 00:44:28,550
+That tends to be tends to be where I see most people sort of getting a bit
+
+645
+00:44:28,560 --> 00:44:31,510
+carried away cuz you get excited. You think, "Oh, this is manageable. It's
+
+646
+00:44:31,520 --> 00:44:35,030
+really manageable." The next thing you know, you've done
+
+647
+00:44:35,040 --> 00:44:39,230
+you're going from 5-hour weeks to 6 and 1/2-hour weeks to 7-hour weeks in the
+
+648
+00:44:39,240 --> 00:44:43,790
+sort of the space of 6 to 8 weeks. And then you're sort of going back towards
+
+649
+00:44:43,800 --> 00:44:47,510
+just what's going to be more traditional blocks, which will get you fit. There's
+
+650
+00:44:47,520 --> 00:44:50,110
+different ways to train. Don't get me wrong. There's There's many
+
+651
+00:44:50,120 --> 00:44:54,310
+different ways to train that will get you fit for a race. You've got to kind of
+
+652
+00:44:54,320 --> 00:44:56,750
+think about the training stretched out
+
+653
+00:44:56,760 --> 00:45:00,550
+over a much longer point of A to B.
+
+654
+00:45:00,560 --> 00:45:05,390
+And you're just It's almost minuscule what you're doing week on week
+
+655
+00:45:05,400 --> 00:45:08,790
+is almost minuscule, and it might be the same as the week before and the week
+
+656
+00:45:08,800 --> 00:45:14,470
+before that, and it might be you go 7 hours, 7 hours, 7 hours, 10, 7
+
+657
+00:45:14,480 --> 00:45:19,030
+hours, 10, 7 hours, 20. And that's the sort of thing I'm talking
+
+658
+00:45:19,040 --> 00:45:23,310
+about. Obviously, if you if you do load management and you believe in using,
+
+659
+00:45:23,320 --> 00:45:28,670
+like I say, intervals, training peaks, whatever. I think Strava can manage your load and
+
+660
+00:45:28,680 --> 00:45:32,550
+all sorts now. But it would be that you're just incrementally
+
+661
+00:45:32,560 --> 00:45:37,110
+increasing it week on week. I get quite a lot of questions of when should you do
+
+662
+00:45:37,120 --> 00:45:41,310
+it? And it's like, "Well, don't get excited. Don't get carried
+
+663
+00:45:41,320 --> 00:45:47,230
+away. Just stick to Like I say, I think I put it in the It's in the book, like it might just be
+
+664
+00:45:47,240 --> 00:45:50,910
+compound what you've done for a month and then add 5 minutes on of
+
+665
+00:45:50,920 --> 00:45:56,390
+subthreshold work. You know, until you might get up to that 90 95, maybe 100
+
+666
+00:45:56,400 --> 00:46:01,349
+minutes max a week. And that's it, really. If But if you think I'll go back
+
+667
+00:46:01,359 --> 00:46:05,750
+to to to my training, and if you think about it, it took me years literally
+
+668
+00:46:05,760 --> 00:46:10,310
+years to get to 5 hours a week to 8 and 1/2 hours a week of what I was running
+
+669
+00:46:10,320 --> 00:46:14,990
+at London. And I don't think I could have done as much training as I did in
+
+670
+00:46:15,000 --> 00:46:20,110
+that linear time of point A to B if I'd done it any other way. Cuz I could have
+
+671
+00:46:20,120 --> 00:46:25,910
+obviously gone from, you know, Like I say, I could easily run 140k next week.
+
+672
+00:46:25,920 --> 00:46:30,710
+And I could probably run 140k the next week, but quite quickly
+
+673
+00:46:30,720 --> 00:46:35,710
+Yeah. I'll have a week where I don't do 80k or 70k, and then you look at it over
+
+674
+00:46:35,720 --> 00:46:39,590
+that period of time between A and B, and I've actually done less than I would
+
+675
+00:46:39,600 --> 00:46:44,310
+have done if I'd just done pretty linear with that incremental build that's very
+
+676
+00:46:44,320 --> 00:46:48,630
+slow. And that's really how this training works. We're just stacking
+
+677
+00:46:48,640 --> 00:46:53,150
+loads slowly over time, staying fit, staying consistent.
+
+678
+00:46:53,160 --> 00:46:56,590
+You're just getting fit fitter, and you're just shifting You're just
+
+679
+00:46:56,600 --> 00:47:00,750
+shifting that really slowly. You're shifting your lactate curve to the
+
+680
+00:47:00,760 --> 00:47:04,070
+right, and that's all really getting fitter is. You're just shifting your
+
+681
+00:47:04,080 --> 00:47:09,750
+lactate curve to the right that you can run a faster speed for the same
+
+682
+00:47:09,760 --> 00:47:14,470
+physiological cost, but it takes really long time to get that, and it doesn't
+
+683
+00:47:14,480 --> 00:47:18,630
+necessarily happen overnight to train like this.
+
+684
+00:47:18,640 --> 00:47:21,230
+That's a bit of a rant, actually, but it's probably the question I get the
+
+685
+00:47:21,240 --> 00:47:24,750
+most, mate, to be honest, of when should I do more?
+
+686
+00:47:24,760 --> 00:47:28,750
+It's fine, and I think there's a lot of Okay, there's a couple of my takes on
+
+687
+00:47:28,760 --> 00:47:31,870
+that. Number one, social media makes people impatient. They see a lot of
+
+688
+00:47:31,880 --> 00:47:36,310
+people do high load. They want to get there quickly. That's one thing.
+
+689
+00:47:36,320 --> 00:47:41,550
+I want to echo what you've said about training blocks. I probably about 3
+
+690
+00:47:41,560 --> 00:47:45,550
+years ago I started seeing my training as, "Do you know what? How did I look
+
+691
+00:47:45,560 --> 00:47:50,230
+365 days ago?" Not Not what happens in because I think what happens for a lot
+
+692
+00:47:50,240 --> 00:47:53,670
+of people, out of a lot of people's control as well, is you can train for 12
+
+693
+00:47:53,680 --> 00:47:56,270
+weeks, 16 weeks. There's a race here.
+
+694
+00:47:56,280 --> 00:48:01,950
+You can do everything you can do to get into that shape. Weather, illness,
+
+695
+00:48:01,960 --> 00:48:06,070
+something might happen. You might feel really dejected. And I think it it kind
+
+696
+00:48:06,080 --> 00:48:10,870
+of knocks people off their perch a little bit, and it shouldn't because I think what some
+
+697
+00:48:10,880 --> 00:48:15,270
+people forget is that you've just put 12 weeks of incredible training in, and
+
+698
+00:48:15,280 --> 00:48:19,053
+that does not go to waste, and it doesn't go anywhere. And so, you've
+
+699
+00:48:19,063 --> 00:48:24,910
+got to start look stop looking at this kind of able to get, you know, small sections
+
+700
+00:48:24,920 --> 00:48:29,150
+done in a year and start, you know, kind of almost planning a year, planning your
+
+701
+00:48:29,160 --> 00:48:33,110
+training as a whole. And And that can just be like for me and people that are
+
+702
+00:48:33,120 --> 00:48:37,150
+parents and stuff, I have to have down time within half term, so I can never
+
+703
+00:48:37,160 --> 00:48:42,830
+have that beautiful kind of upward trend graph. But I tend to kind of just, you
+
+704
+00:48:42,840 --> 00:48:47,150
+know, aim to in the weeks that aren't half terms and terms, just have that
+
+705
+00:48:47,160 --> 00:48:51,270
+steady increase or that just that steady build the whole time. Stop worrying
+
+706
+00:48:51,280 --> 00:48:54,390
+about what I'm going to look like in 12 weeks. What's it going to look like in
+
+707
+00:48:54,400 --> 00:48:58,430
+six Just think about the year, and then go go run that race you ran last year.
+
+708
+00:48:58,440 --> 00:49:00,550
+Compare it to the year before.
+
+709
+00:49:00,560 --> 00:49:05,270
+Hopefully, you'll see an improvement. Um I It's a It's a question that I see a
+
+710
+00:49:05,280 --> 00:49:09,990
+lot as well, and a lot of questions. I mean, you must be I mean, it's to anyone
+
+711
+00:49:10,000 --> 00:49:12,990
+listening, I don't mean this in a in a horrible way whatsoever, but there are a
+
+712
+00:49:13,000 --> 00:49:17,510
+lot of the same questions that I see on Let's Run and on Reddit
+
+713
+00:49:17,520 --> 00:49:21,550
+that are kind of regurgitated the same things over and over again. And And it
+
+714
+00:49:21,560 --> 00:49:25,990
+all, as you always say, it all comes back to load management. Like, what can
+
+715
+00:49:26,000 --> 00:49:30,750
+you handle in your life? You've just said it. Like, you are on your feet for
+
+716
+00:49:30,760 --> 00:49:35,750
+most of the day, so your circumstances are different to mine where I'm sat on
+
+717
+00:49:35,760 --> 00:49:39,990
+my backside all day in front of a computer. So, there are different reasons people can
+
+718
+00:49:40,000 --> 00:49:45,310
+do different things and you have to take your own uh life circumstances into
+
+719
+00:49:45,320 --> 00:49:49,950
+place. I I think just to finish on that point
+
+720
+00:49:49,960 --> 00:49:54,070
+I'll just to say just to finish on that point. Start thinking at the back end of
+
+721
+00:49:54,080 --> 00:49:58,710
+when I was cycling, people were starting to stop thinking of like seasons or
+
+722
+00:49:58,720 --> 00:50:00,110
+stuff like that.
+
+723
+00:50:00,120 --> 00:50:03,990
+It's that idea of year-round fitness and I think runners are starting to come
+
+724
+00:50:04,000 --> 00:50:06,510
+round to that idea as well a little bit.
+
+725
+00:50:06,520 --> 00:50:10,470
+Yeah. But actually it's not where you are x amount of time in the year.
+
+726
+00:50:10,480 --> 00:50:15,390
+Actually, keeping fit all year round say actually saves a lot of time cuz it
+
+727
+00:50:15,400 --> 00:50:19,510
+saves a lot of building back up from You know, I did it when I was cycling a few
+
+728
+00:50:19,520 --> 00:50:22,430
+times and it's silly it's stupid really.
+
+729
+00:50:22,440 --> 00:50:25,230
+You know, I'd have a month off and all you're really doing when you come back
+
+730
+00:50:25,240 --> 00:50:30,350
+is building up the fitness that you lost. But it's that idea of year-round fitness.
+
+731
+00:50:30,360 --> 00:50:34,270
+Um But again, it's quite hard for some
+
+732
+00:50:34,280 --> 00:50:39,510
+people to get their head around because it's not necessarily something that's
+
+733
+00:50:39,520 --> 00:50:43,190
+ingrained into them. It's like, well, I've got a race in 16 weeks. I'm going
+
+734
+00:50:43,200 --> 00:50:47,790
+to build to that race and start building to that race in 16 weeks. But like I
+
+735
+00:50:47,800 --> 00:50:52,470
+said, that the shift of what you can do to get fitter can come way before that.
+
+736
+00:50:52,480 --> 00:50:56,070
+You can do a lot of the donkey work and a lot of the groundwork way before.
+
+737
+00:50:56,080 --> 00:51:01,670
+Which coming back to your London thing what you you know I was trying to get you to realize
+
+738
+00:51:01,680 --> 00:51:07,630
+during it a lot of the hard work was done way before you even really started coming into this.
+
+739
+00:51:07,640 --> 00:51:11,630
+You know, you got you had such a good layer of fitness. But that's because you
+
+740
+00:51:11,640 --> 00:51:16,870
+just stuck to a consistent routine for x amount of time. And now we've got to
+
+741
+00:51:16,880 --> 00:51:21,110
+where we are. And now it's just a question of getting you back on that.
+
+742
+00:51:21,120 --> 00:51:25,470
+Yeah. Of the the trainings Get back on the horse. I
+
+743
+00:51:25,480 --> 00:51:30,870
+I never forget that first week where it went to 5k reps and I did 3 by 5k and
+
+744
+00:51:30,880 --> 00:51:36,390
+I went is that it? I I can't It still blows my mind to think about it. Because
+
+745
+00:51:36,400 --> 00:51:41,150
+again, when I was doing 5k reps before, it was just like you know, it was a big
+
+746
+00:51:41,160 --> 00:51:44,950
+deal. And first of all, it was kind of like that classic bigger jump. So
+
+747
+00:51:44,960 --> 00:51:49,110
+suddenly that load that we talk about was was a lot bigger. It was a bigger
+
+748
+00:51:49,120 --> 00:51:52,270
+shift. Whereas what had I done? I'd done
+
+749
+00:51:52,280 --> 00:51:55,390
+30 to 34k worth of work
+
+750
+00:51:55,400 --> 00:51:59,430
+for what? 12, 16, 18 weeks from November
+
+751
+00:51:59,440 --> 00:52:04,350
+right through to like February. So whatever it is. And then I just added in
+
+752
+00:52:04,360 --> 00:52:10,270
+6 extra k in that in that across the whole week in the form of adding you
+
+753
+00:52:10,280 --> 00:52:14,510
+know, um going from 4 by 3 So no, I added in
+
+754
+00:52:14,520 --> 00:52:20,150
+3k. So I was doing 4 by 3k and went 3 by 5k. So I added in 3k extra Again, even
+
+755
+00:52:20,160 --> 00:52:26,110
+that even that is designed in that it doesn't go nuts right away. You're slowly building up.
+
+756
+00:52:26,120 --> 00:52:30,270
+To be fair, that is where it's slightly different because the build and the ramp
+
+757
+00:52:30,280 --> 00:52:34,550
+in the marathon build is more aggressive and it has to be more aggressive because
+
+758
+00:52:34,560 --> 00:52:39,030
+you can't go from the basics of what's in the book to the to the marathon
+
+759
+00:52:39,040 --> 00:52:43,110
+without doing something slightly different. But you've still you're still
+
+760
+00:52:43,120 --> 00:52:48,350
+not going absolutely nuts on it. Like you're not your peak by week 10 or
+
+761
+00:52:48,360 --> 00:52:54,350
+whatever with 6 weeks left or 8 weeks left. Or sometimes I see marathon plans
+
+762
+00:52:54,360 --> 00:52:58,110
+and I just think, well, that's nuts. You you like your biggest week is about 9
+
+763
+00:52:58,120 --> 00:53:01,030
+weeks out or something crazy like that.
+
+764
+00:53:01,040 --> 00:53:02,750
+So It's insane.
+
+765
+00:53:02,760 --> 00:53:07,750
+Yeah, again, it's I think a lot of people struggle for like you say, like
+
+766
+00:53:07,760 --> 00:53:09,470
+it's like is that it?
+
+767
+00:53:09,480 --> 00:53:13,190
+Is that all you do? Well, yeah, that is it really and that is all that either of
+
+768
+00:53:13,200 --> 00:53:17,310
+us done to to run the marathons that we've had. And obviously if you've got
+
+769
+00:53:17,320 --> 00:53:21,790
+more time, if you've got 15 hours a week and you can handle 15 hours a week, then
+
+770
+00:53:21,800 --> 00:53:26,590
+you don't really need to be listening to us chatting a load of old rubbish now on
+
+771
+00:53:26,600 --> 00:53:32,390
+this because you can't but it's most people don't have that amount of time to
+
+772
+00:53:32,400 --> 00:53:38,230
+to commit to running. That is that is not most people and and it's separating
+
+773
+00:53:38,240 --> 00:53:41,950
+that from understanding of what a lot of training
+
+774
+00:53:41,960 --> 00:53:47,470
+plans are scaled down versions of absolute monster programs for people who
+
+775
+00:53:47,480 --> 00:53:52,790
+can handle an insane amount. But they've just scaled that program down.
+
+776
+00:53:52,800 --> 00:53:56,790
+Well, to be honest, what I've tried to do with everything I've done is sort of
+
+777
+00:53:56,800 --> 00:54:01,550
+start again when training wasn't working for me and think, right, how does this
+
+778
+00:54:01,560 --> 00:54:06,190
+how is this going to work for me? And I'm a pretty average person. I've got
+
+779
+00:54:06,200 --> 00:54:10,070
+some talent. I'm not incredible. I'm not terrible either.
+
+780
+00:54:10,080 --> 00:54:14,270
+I'm on my feet all day. I've got about 8 hours a day to train max.
+
+781
+00:54:14,280 --> 00:54:18,230
+Instead of scaling down something that works for
+
+782
+00:54:18,240 --> 00:54:22,670
+an elite who's Olympian, I've started from the bottom up and built the bricks
+
+783
+00:54:22,680 --> 00:54:27,670
+from the bottom upwards. And that's the difference, I think. And
+
+784
+00:54:27,680 --> 00:54:30,430
+that's maybe why it's caught on because
+
+785
+00:54:30,440 --> 00:54:35,670
+I think quite early in in this journey sort of thing, a lot of people were sort
+
+786
+00:54:35,680 --> 00:54:39,190
+of saying, oh, actually that's kind of me as well. This hasn't worked for me
+
+787
+00:54:39,200 --> 00:54:42,390
+before. Yeah. This seems slightly
+
+788
+00:54:42,400 --> 00:54:45,510
+different in it's aimed at me rather
+
+789
+00:54:45,520 --> 00:54:48,510
+than it's just adapted for me.
+
+790
+00:54:48,520 --> 00:54:52,990
+And maybe that's I don't know. I don't know cuz I don't know I still don't know
+
+791
+00:54:53,000 --> 00:54:57,910
+why this has gone as crazy as it has. I think But that might be one of the
+
+792
+00:54:57,920 --> 00:55:03,390
+reasons. That might be It is one of the reasons. The
+
+793
+00:55:03,400 --> 00:55:07,310
+You made me laugh then because I instantly went to when you said about
+
+794
+00:55:07,320 --> 00:55:13,070
+scaling workouts of elites down. You I in my head instantly went to
+
+795
+00:55:13,080 --> 00:55:15,590
+Petros who just ran the London Marathon.
+
+796
+00:55:15,600 --> 00:55:19,110
+Didn't have a great race sadly, but he in a pre-race interview someone said
+
+797
+00:55:19,120 --> 00:55:23,910
+like, what was the biggest workout you did uh in your build? And and I think Petros
+
+798
+00:55:23,920 --> 00:55:28,349
+is coached by Canova. But I think he said or I might be wrong, but I'm sure
+
+799
+00:55:28,359 --> 00:55:31,030
+he he has some connections.
+
+800
+00:55:31,040 --> 00:55:33,910
+One of his double days, I'm going to assume this is a special block, but he
+
+801
+00:55:33,920 --> 00:55:38,830
+did like 5 by 5k in the morning around 3 minutes per k. And then in the
+
+802
+00:55:38,840 --> 00:55:41,590
+evening, he did 10k steady at 3:30 and
+
+803
+00:55:41,600 --> 00:55:45,910
+then 10 by k at 2:50s. So or I think it
+
+804
+00:55:45,920 --> 00:55:50,430
+was 8 by k. 8 or 10. So he did 25k
+
+805
+00:55:50,440 --> 00:55:54,830
+in the morning. What volume of threshold? And
+
+806
+00:55:54,840 --> 00:55:58,470
+and did 10 steady in the evening plus 10
+
+807
+00:55:58,480 --> 00:56:03,550
+extra. So 35k in a day, which doesn't sound crazy. But when you look
+
+808
+00:56:03,560 --> 00:56:06,870
+at your book and you peak at 5 by 5k.
+
+809
+00:56:06,880 --> 00:56:09,590
+And as you say, it's just a reaffirmation of like what you can do
+
+810
+00:56:09,600 --> 00:56:13,750
+just give you a bit of confidence. And you look at what the elites are doing.
+
+811
+00:56:13,760 --> 00:56:17,710
+It's it's like you said, you've built it from the ground up. If people are trying
+
+812
+00:56:17,720 --> 00:56:20,390
+to scale something like that down, then they might say, right, let's try
+
+813
+00:56:20,400 --> 00:56:23,430
+something small like 3 by 5k in the morning and then like 5 by k in the
+
+814
+00:56:23,440 --> 00:56:26,110
+evening. But kind of like what benefit you're getting for that? Are you
+
+815
+00:56:26,120 --> 00:56:29,430
+generating too much fatigue there? You know what I mean? I'm I'm you're going
+
+816
+00:56:29,440 --> 00:56:31,030
+to have to carry me off on a stretcher
+
+817
+00:56:31,040 --> 00:56:36,750
+by the end of day three. So it's like
+
+818
+00:56:36,760 --> 00:56:41,470
+be honest, I've done stuff like that in the past and it's not pretty.
+
+819
+00:56:41,480 --> 00:56:46,910
+Well, listen, that's really bringing us back full
+
+820
+00:56:46,920 --> 00:56:50,349
+circle to what we're talking about at the start. That's why you're brave to
+
+821
+00:56:50,359 --> 00:56:54,310
+have done this and been like you don't you know, obviously we've become pretty
+
+822
+00:56:54,320 --> 00:56:57,870
+friendly since, but you didn't know me from Adam and you've just picked picked
+
+823
+00:56:57,880 --> 00:57:02,510
+it up and you've just gone all right, I'm going to I'm going to
+
+824
+00:57:02,520 --> 00:57:07,349
+dive into this and just see what happens. I'll say straight away. I'll go
+
+825
+00:57:07,359 --> 00:57:10,190
+on. Yeah, I was just to say hopefully you feel like the whole thing's been
+
+826
+00:57:10,200 --> 00:57:15,670
+worth it and whether it's just you know, us nattering on on a podcast for another
+
+827
+00:57:15,680 --> 00:57:19,510
+hour or whatever. But hopefully there might be other people out there who
+
+828
+00:57:19,520 --> 00:57:25,430
+think, you know what, maybe you know, not you know, maybe there's Book sales have proved it,
+
+829
+00:57:25,440 --> 00:57:26,630
+mate. Your book sales have proved it.
+
+830
+00:57:26,640 --> 00:57:31,224
+Someone made a great comment on the last podcast. We've seen James in 1080p is but
+
+831
+00:57:31,240 --> 00:57:33,430
+book sales must be doing great.
+
+832
+00:57:33,440 --> 00:57:35,110
+That proves it.
+
+833
+00:57:35,120 --> 00:57:38,390
+Oh, what? Because yeah, the the one I did with Jimmy, that was like that was
+
+834
+00:57:38,400 --> 00:57:42,670
+an 8-year-old laptop. You basically have bullied not only bullied me into this,
+
+835
+00:57:42,680 --> 00:57:44,830
+you've made me have to buy a new laptop.
+
+836
+00:57:44,840 --> 00:57:50,710
+I wrote that I wrote most of the with the help of Asher and Nathan, I wrote that the whole
+
+837
+00:57:50,720 --> 00:57:54,790
+book on about an 8-year-old laptop that would took 10 minutes to load up. So I
+
+838
+00:57:54,800 --> 00:57:57,470
+should have just bought one for when I was writing the book. I don't know why I
+
+839
+00:57:57,480 --> 00:58:02,750
+didn't really. Mental. It's it's so good, mate. No, it is it for it's it's
+
+840
+00:58:02,760 --> 00:58:06,830
+as I said, I bought into it because I knew I could see similarities in what I
+
+841
+00:58:06,840 --> 00:58:10,110
+was trying to do. This looked like it was something that I wanted to
+
+842
+00:58:10,120 --> 00:58:14,790
+tinker with. I had good early success. I spliced some of it into like last year
+
+843
+00:58:14,800 --> 00:58:19,390
+at the start, I started splicing in some of
+
+844
+00:58:19,400 --> 00:58:24,670
+kind of doing two singles a week. And then what with like a normal workout
+
+845
+00:58:24,680 --> 00:58:28,150
+that's saying and going, oh, my load feels a lot lighter, but I'm staying
+
+846
+00:58:28,160 --> 00:58:30,710
+fit. This is easier.
+
+847
+00:58:30,720 --> 00:58:35,270
+Being aware that my hamstring is not the best at you know,
+
+848
+00:58:35,280 --> 00:58:39,750
+nearly 39 now and and I'm aware of that every single year and that was something
+
+849
+00:58:39,760 --> 00:58:45,270
+that worried me going into this marathon. But you know, it's so much easier. Um
+
+850
+00:58:45,280 --> 00:58:49,190
+I have a couple of questions that I screenshotted from the last Okay.
+
+851
+00:58:49,200 --> 00:58:53,310
+I just want to ask these and see what you think of these cuz I thought these were quite good.
+
+852
+00:58:53,320 --> 00:58:58,470
+Uh so one chap says, I've been running alternate weeks of three easy two steady, uh
+
+853
+00:58:58,480 --> 00:59:02,190
+two sub T, and then two easy three sub T.
+
+854
+00:59:02,200 --> 00:59:08,070
+The percentage of the sub threshold alternates between 15 and 35 to give an average of 25.
+
+855
+00:59:08,080 --> 00:59:11,830
+I've been planning to move up to 6 days a week, but might stick at five for a
+
+856
+00:59:11,840 --> 00:59:14,590
+bit longer if James deems acceptable.
+
+857
+00:59:14,600 --> 00:59:19,910
+Yeah, I mean really Ideally, the hot the whole thing was
+
+858
+00:59:19,920 --> 00:59:24,070
+designed for me for for 7 days cuz I knew I could run 7 days if I wanted cuz
+
+859
+00:59:24,080 --> 00:59:25,870
+I could dedicate an hour a day to it.
+
+860
+00:59:25,880 --> 00:59:29,510
+But I've seen plenty of people if they can only run five. I think we touched on
+
+861
+00:59:29,520 --> 00:59:34,150
+it before But they seem to be getting even faster, the two the two girls,
+
+862
+00:59:34,160 --> 00:59:40,030
+Nicola and They're They're only running three easy, two sub-threshold workouts, and they're
+
+863
+00:59:40,040 --> 00:59:43,430
+absolutely flying. Like, pound for pound, they're probably better than me
+
+864
+00:59:43,440 --> 00:59:48,190
+when you take into like you know, gender differentials and stuff
+
+865
+00:59:48,200 --> 00:59:53,270
+like that. Yeah. If they could run more, I think they would probably run more,
+
+866
+00:59:53,280 --> 00:59:57,070
+but you if that's all the time they've got, then that's absolutely fine. And
+
+867
+00:59:57,080 --> 01:00:01,310
+they're probably two of the quickest female masters runners in the country
+
+868
+01:00:01,320 --> 01:00:03,790
+right now or got to be close to the top.
+
+869
+01:00:03,800 --> 01:00:04,670
+They're doing brilliantly.
+
+870
+01:00:04,680 --> 01:00:09,430
+So, there's no reason not to do it. There's no reason not to do it like that. If you
+
+871
+01:00:09,440 --> 01:00:14,110
+can run six, six is probably going to be better than five. If you could run seven
+
+872
+01:00:14,120 --> 01:00:18,910
+and you spread your five over seven, you might it might be a
+
+873
+01:00:18,920 --> 01:00:21,430
+little bit better, it might not be.
+
+874
+01:00:21,440 --> 01:00:24,550
+Seven's probably the best way to do it, but three and two's absolutely
+
+875
+01:00:24,560 --> 01:00:29,470
+fine. And then you could even throw in an extra day cross-training first if you
+
+876
+01:00:29,480 --> 01:00:34,270
+wanted to throw that in maybe for the sixth day just to see how it goes. Yeah.
+
+877
+01:00:34,280 --> 01:00:39,110
+Um Neal is very fast. He's been, you know,
+
+878
+01:00:39,120 --> 01:00:42,470
+he'd been doing cross-training for quite a while on the Monday, so he was doing
+
+879
+01:00:42,480 --> 01:00:48,270
+three and three and one cross-training way before I was. He's much faster than me.
+
+880
+01:00:48,280 --> 01:00:51,550
+It's worked for him absolutely fine.
+
+881
+01:00:51,560 --> 01:00:56,710
+There's a lot of ways to get At the end of the day, it all comes down to are you
+
+882
+01:00:56,720 --> 01:01:00,350
+recovering from the sessions to be able
+
+883
+01:01:00,360 --> 01:01:06,030
+to run the next session? Yeah. Are you increasing time on feet? Are you
+
+884
+01:01:06,040 --> 01:01:10,590
+increasing load? Or however you want to look at it to be able to build week on
+
+885
+01:01:10,600 --> 01:01:15,630
+week, week on week? If he's managing to do that week on week, he's better off running
+
+886
+01:01:15,640 --> 01:01:21,630
+two sub-threshold workouts and three easy runs. If he can do that every week to eternity,
+
+887
+01:01:21,640 --> 01:01:25,510
+that's going to keep him pretty fit. If he can add on an extra day, brilliant.
+
+888
+01:01:25,520 --> 01:01:29,990
+But if you can only do three and two, only do three and two. Yeah. Is it Is he
+
+889
+01:01:30,000 --> 01:01:33,590
+obviously doing well with it, to be fair? I think yeah, it was it was the
+
+890
+01:01:33,600 --> 01:01:38,110
+It It sounds an interesting way of doing it, alternating, but I think again
+
+891
+01:01:38,120 --> 01:01:40,630
+I'm going to chip in with something here.
+
+892
+01:01:40,640 --> 01:01:42,550
+Um
+
+893
+01:01:42,560 --> 01:01:48,070
+what I try and explain to people and it's something that people struggle to
+
+894
+01:01:48,080 --> 01:01:50,910
+get their head around, especially with the way I do it. It's like, "Oh, you
+
+895
+01:01:50,920 --> 01:01:56,510
+seven runs, five days." I'm like, "Imagine like all I've done is take your
+
+896
+01:01:56,520 --> 01:02:01,270
+load and condensed it into my days. If you spread it all out, I'm doing the
+
+897
+01:02:01,280 --> 01:02:05,870
+same training hours as what you've done or what I'm trying to say is you can take
+
+898
+01:02:05,880 --> 01:02:11,030
+the same load that someone does over seven days and sensibly put it into five. It's a double.
+
+899
+01:02:11,040 --> 01:02:14,790
+Um and and that's all this chap's doing basically by alternating. But it just
+
+900
+01:02:14,800 --> 01:02:17,310
+But what you've got to do is look at it on a two-week schedule rather than
+
+901
+01:02:17,320 --> 01:02:20,510
+Yeah, I mean, that's the thing. You can look at it Again, the only reason I've
+
+902
+01:02:20,520 --> 01:02:24,910
+looked at it seven days really is because I work a working week, so I've
+
+903
+01:02:24,920 --> 01:02:28,430
+got weekends. The weekends was always easier to do the long run. A lot of
+
+904
+01:02:28,440 --> 01:02:34,190
+people schedule that, but you can I've seen people do nine-day rolling cycles.
+
+905
+01:02:34,200 --> 01:02:39,710
+I've seen 10-day cycles. I've seen
+
+906
+01:02:39,720 --> 01:02:44,150
+I think I've seen one that looked quite good where someone was doing
+
+907
+01:02:44,160 --> 01:02:47,590
+They were shifting the long run a day each time. I can't remember how it
+
+908
+01:02:47,600 --> 01:02:53,590
+worked out, but it meant they were doing eight days, I think, and managing to do
+
+909
+01:02:53,600 --> 01:02:57,190
+Okay. four sub-thresholds.
+
+910
+01:02:57,200 --> 01:03:01,070
+Yeah. Maybe it was I can't remember exactly, but I remember seeing plenty of
+
+911
+01:03:01,080 --> 01:03:05,310
+these adaptations and thinking, "They all seem reasonable, but at the heart of
+
+912
+01:03:05,320 --> 01:03:09,270
+it is you can do another workout in two
+
+913
+01:03:09,280 --> 01:03:12,510
+days or you're not
+
+914
+01:03:12,520 --> 01:03:17,550
+crushed for a week and it's just it again, going back to it's really
+
+915
+01:03:17,560 --> 01:03:21,390
+boring, but it's just going back to the fact you can do Think of what Think
+
+916
+01:03:21,400 --> 01:03:26,270
+about Am what I'm doing now, can I do it next week? Yeah. Can I do it the week
+
+917
+01:03:26,280 --> 01:03:28,670
+after that? And the week after that?
+
+918
+01:03:28,680 --> 01:03:32,590
+That's the sort of starting point. If you can't If you can't do that, you're
+
+919
+01:03:32,600 --> 01:03:37,150
+doing too much. If you can do that and then you do it for the four weeks, then
+
+920
+01:03:37,160 --> 01:03:40,790
+maybe you can consider doing a little bit more. And you'll eventually reach a
+
+921
+01:03:40,800 --> 01:03:42,790
+tipping point anyway.
+
+922
+01:03:42,800 --> 01:03:46,190
+You know, I got there when I was experimenting. I talked about it in the
+
+923
+01:03:46,200 --> 01:03:50,630
+book when I was doing it, what I could handle and what I couldn't handle.
+
+924
+01:03:50,640 --> 01:03:54,670
+And really only anyone's, you know, it seems to have worked actually quite well
+
+925
+01:03:54,680 --> 01:03:59,710
+for a pretty broad sense of the population. Mhm. You've got to remember,
+
+926
+01:03:59,720 --> 01:04:02,990
+I designed this training for me. I had
+
+927
+01:04:03,000 --> 01:04:07,910
+zero idea that anyone in the world was going to be interested in it. I just
+
+928
+01:04:07,920 --> 01:04:13,510
+wanted a way out of breaking my cycle of training which wasn't working for me at
+
+929
+01:04:13,520 --> 01:04:15,030
+that time.
+
+930
+01:04:15,040 --> 01:04:19,830
+It's only later that everyone sort of started to be like, "Mhm, he's gone from sort of
+
+931
+01:04:19,840 --> 01:04:24,349
+you know, when he When I first started posting, it was like 17:30 and then it
+
+932
+01:04:24,359 --> 01:04:28,710
+was getting quicker and quicker. And then it sort of snowballed. But it is
+
+933
+01:04:28,720 --> 01:04:32,910
+worth remembering that for anyone out there that I originally designed this
+
+934
+01:04:32,920 --> 01:04:37,070
+for me. Yeah. Yeah. And I had no idea
+
+935
+01:04:37,080 --> 01:04:41,510
+whatsoever. It happens that a lot of people I'm quite average, like I said
+
+936
+01:04:41,520 --> 01:04:45,510
+earlier, a lot of people's lives sort of fit into the same pattern of me as me
+
+937
+01:04:45,520 --> 01:04:48,630
+where they work Monday to Friday, they've got other responsibilities,
+
+938
+01:04:48,640 --> 01:04:52,070
+they've got other hobbies, they've only got a certain amount of time, so it does
+
+939
+01:04:52,080 --> 01:04:57,110
+tend to fit a large or broad selection of the population,
+
+940
+01:04:57,120 --> 01:05:01,790
+but it really only was designed for me and designed from what I already knew
+
+941
+01:05:01,800 --> 01:05:07,150
+and applied to my own cycling. And I only did that because nothing What What
+
+942
+01:05:07,160 --> 01:05:08,910
+I was doing had stopped working.
+
+943
+01:05:08,920 --> 01:05:13,430
+That's a lie, cuz it worked for a little bit, but it stopped It stopped working.
+
+944
+01:05:13,440 --> 01:05:16,230
+So, take When people are asking that,
+
+945
+01:05:16,240 --> 01:05:19,990
+basically anything works Yeah. as long
+
+946
+01:05:20,000 --> 01:05:25,230
+as you're recovering, as long as you can do it for X amount of time. Is that Is
+
+947
+01:05:25,240 --> 01:05:29,430
+that That's a bit of a ramble again, but the trouble is we we could do these
+
+948
+01:05:29,440 --> 01:05:33,870
+questions forever, mate. I said this to you the other day cuz I get so many.
+
+949
+01:05:33,880 --> 01:05:34,030
+Yeah.
+
+950
+01:05:34,040 --> 01:05:38,150
+We could do an episode on this, an episode on that, and it'd just end up us
+
+951
+01:05:38,160 --> 01:05:40,870
+rambling on and talking a lot of shite.
+
+952
+01:05:40,880 --> 01:05:44,990
+rea- the reason it's The reason it's successful is because
+
+953
+01:05:45,000 --> 01:05:50,670
+you've used logic and logic prevails always.
+
+954
+01:05:50,680 --> 01:05:55,870
+Um and yeah, let me read this last one to you. This is good. Um
+
+955
+01:05:55,880 --> 01:06:00,950
+The cross-training is a very interesting idea. Would you say that a 160k week of
+
+956
+01:06:00,960 --> 01:06:06,870
+pure running is better than say a 120k week but a bike ride or
+
+957
+01:06:06,880 --> 01:06:09,710
+two that brings this training stress
+
+958
+01:06:09,720 --> 01:06:15,230
+equivalent to a 160k week? There's There is something to this. I just don't know
+
+959
+01:06:15,240 --> 01:06:19,270
+how to unpack it. Yeah, that's a very good question, and I'm sort of
+
+960
+01:06:19,280 --> 01:06:23,110
+experimenting with that. So, Yeah.
+
+961
+01:06:23,120 --> 01:06:25,390
+This is of touched on that with what you're doing.
+
+962
+01:06:25,400 --> 01:06:29,190
+This is This is an hour episode in itself, this one. So, I'm going to try
+
+963
+01:06:29,200 --> 01:06:33,990
+and think of how to It sort of I would say Mhm.
+
+964
+01:06:34,000 --> 01:06:36,950
+in that scenario, I prefer
+
+965
+01:06:36,960 --> 01:06:40,470
+for someone who's working, who needs to
+
+966
+01:06:40,480 --> 01:06:45,510
+recover, I prefer the 120k week with the cycling.
+
+967
+01:06:45,520 --> 01:06:46,470
+Yeah.
+
+968
+01:06:46,480 --> 01:06:52,110
+Uh but I think the difference is you've got to work out what that cycling is worth. And
+
+969
+01:06:52,120 --> 01:06:56,710
+I don't think there's a I haven't quite cracked of what So, I don't So, if I do
+
+970
+01:06:56,720 --> 01:07:01,550
+an hour's cycle, Uh-huh. it's not the equivalent of an hour's run. Right, we
+
+971
+01:07:01,560 --> 01:07:06,430
+know that. That's just That's just logic. But how much How much of even an
+
+972
+01:07:06,440 --> 01:07:11,510
+hour's 20 cycle, which or an hour's 30, how much is that contributing to your
+
+973
+01:07:11,520 --> 01:07:15,190
+running? Now, I don't know the exact equation on that, but I'm sort of
+
+974
+01:07:15,200 --> 01:07:17,470
+working on the schedule for me at the
+
+975
+01:07:17,480 --> 01:07:22,910
+moment that say I do a complete all hour all out on the bike.
+
+976
+01:07:22,920 --> 01:07:26,030
+Yeah. So, that's a TSS That's a training
+
+977
+01:07:26,040 --> 01:07:29,510
+stress score of 100. Uh-huh. For me, I
+
+978
+01:07:29,520 --> 01:07:34,310
+would give myself to for what contributes towards my running, it seems
+
+979
+01:07:34,320 --> 01:07:39,830
+maybe about 70 of that. So, you can discard about 30% of it. So, you're not
+
+980
+01:07:39,840 --> 01:07:43,550
+taking all of it. Mhm. Now, there's also This is where it gets really
+
+981
+01:07:43,560 --> 01:07:48,349
+complicated. I also think there's an amount of running you have to be doing
+
+982
+01:07:48,359 --> 01:07:53,270
+as like a ground zero, like your floor of running. So, you can't obviously just
+
+983
+01:07:53,280 --> 01:07:57,470
+go and cycle 12 hours a week and run. That's
+
+984
+01:07:57,480 --> 01:08:00,790
+just stupid. So, there has to be like
+
+985
+01:08:00,800 --> 01:08:03,950
+a value in there somewhere. Somewhere.
+
+986
+01:08:03,960 --> 01:08:07,910
+And I think probably for like people on our amount of hours, you probably need
+
+987
+01:08:07,920 --> 01:08:13,430
+to be doing at least 60, 65, 70% of your running, and you can maybe top it up
+
+988
+01:08:13,440 --> 01:08:16,110
+with the equivalent load of Yeah.
+
+989
+01:08:16,120 --> 01:08:20,670
+30% cross-training. But I think there has to be There's got to be a floor and
+
+990
+01:08:20,680 --> 01:08:23,910
+a floor somewhere of you need this
+
+991
+01:08:23,920 --> 01:08:28,670
+amount of running to keep your things like your running strength, your running
+
+992
+01:08:28,680 --> 01:08:33,630
+economy before you tip too far the other way. Now,
+
+993
+01:08:33,640 --> 01:08:37,910
+there's a Scott, who you know a little bit in the group. Now, he has played
+
+994
+01:08:37,920 --> 01:08:39,990
+around with this a lot.
+
+995
+01:08:40,000 --> 01:08:45,349
+So, he won't mind me saying this. He just took the piss, basically.
+
+996
+01:08:45,359 --> 01:08:51,110
+And he just cycled too much and didn't run enough. Once he went below about
+
+997
+01:08:51,120 --> 01:08:56,950
+60/40 in favor of running, and he was doing 40/60 in favor of
+
+998
+01:08:56,960 --> 01:09:00,430
+40 running, 60 cycle 60% cycling, he
+
+999
+01:09:00,440 --> 01:09:03,709
+just got he got awful. He just dropped
+
+1000
+01:09:03,719 --> 01:09:09,270
+off a cliff. Okay. I think So, say you were doing, I don't know,
+
+1001
+01:09:09,280 --> 01:09:14,150
+what, 120k So, say you were doing 12 hours a week running, 13 hours a week.
+
+1002
+01:09:14,160 --> 01:09:18,510
+That's what maybe a reasonable person can do. That's what, 160k?
+
+1003
+01:09:18,520 --> 01:09:19,430
+That's about right.
+
+1004
+01:09:19,440 --> 01:09:20,670
+Yeah.
+
+1005
+01:09:20,680 --> 01:09:23,789
+I'd want nine of that still running.
+
+1006
+01:09:23,799 --> 01:09:24,910
+Okay.
+
+1007
+01:09:24,920 --> 01:09:27,230
+10, maybe.
+
+1008
+01:09:27,240 --> 01:09:30,950
+Like, I wouldn't want to You wouldn't want to do much more than that if
+
+1009
+01:09:30,960 --> 01:09:34,870
+running's your priority. If you're doing tris, duathlons, that's a completely
+
+1010
+01:09:34,880 --> 01:09:40,030
+different ballgame. Yeah, yeah, of course. I'm only doing two I really
+
+1011
+01:09:40,040 --> 01:09:43,110
+not to say I don't care about cycling cuz it's been quite nice to get good,
+
+1012
+01:09:43,120 --> 01:09:48,789
+but I only still have really running focused goals in mind.
+
+1013
+01:09:48,799 --> 01:09:52,950
+So, I'm just topping up the mileage. I'm not going overkill on the bike. Running
+
+1014
+01:09:52,960 --> 01:09:56,110
+is still the priority. Yeah.
+
+1015
+01:09:56,120 --> 01:10:01,950
+160k to 120k, you can probably shed quite a lot of fatigue from that Yeah.
+
+1016
+01:10:01,960 --> 01:10:06,510
+by doing the cross-training and still basically getting you you know your
+
+1017
+01:10:06,520 --> 01:10:08,310
+running economy's going to be maxed out.
+
+1018
+01:10:08,320 --> 01:10:12,350
+All the running gains are going to be maxed out. Yeah. So, you can probably
+
+1019
+01:10:12,360 --> 01:10:16,310
+trade in that extra 40k for some cross-training that's going to create
+
+1020
+01:10:16,320 --> 01:10:21,950
+less fatigue Yeah. and probably benefit you more in the long
+
+1021
+01:10:21,960 --> 01:10:23,830
+run. That's such a long-winded answer.
+
+1022
+01:10:23,840 --> 01:10:27,150
+That's such a crap answer to that. But, that is No, it's
+
+1023
+01:10:27,160 --> 01:10:31,190
+such That's such a minefield and something I've been trying to think
+
+1024
+01:10:31,200 --> 01:10:36,150
+about and play around with myself. For me, it's sort of
+
+1025
+01:10:36,160 --> 01:10:41,710
+I'm running maybe if If I could maybe get back to 8 hours,
+
+1026
+01:10:41,720 --> 01:10:46,950
+2 hours cycling, that's about That's it. and still have just running
+
+1027
+01:10:46,960 --> 01:10:50,270
+goals in mind, that's about the percentage.
+
+1028
+01:10:50,280 --> 01:10:52,230
+So, Okay.
+
+1029
+01:10:52,240 --> 01:10:56,590
+know. I'm going to gold day, mate. It's like
+
+1030
+01:10:56,600 --> 01:11:02,230
+we don't I want to throw I'm going to give you a final question, but this one comes from
+
+1031
+01:11:02,240 --> 01:11:06,030
+me now. So, those are the couple that I really wanted to to ask and obviously
+
+1032
+01:11:06,040 --> 01:11:10,750
+we'll see what questions we get off the back of this one, but let's say someone
+
+1033
+01:11:10,760 --> 01:11:13,550
+is looking to go the other way, right?
+
+1034
+01:11:13,560 --> 01:11:17,110
+So, they So, the average person is doing
+
+1035
+01:11:17,120 --> 01:11:22,070
+between that 6 to 8 to 10 hour range, okay?
+
+1036
+01:11:22,080 --> 01:11:26,710
+If they were if they were trying to notch things up,
+
+1037
+01:11:26,720 --> 01:11:32,310
+if they were a 100 to 110 mile
+
+1038
+01:11:32,320 --> 01:11:36,550
+runner, okay? And they are more in the realms of
+
+1039
+01:11:36,560 --> 01:11:42,030
+12 to 14 hours training. Just just let's throw that number out there. 12 to 14 hours.
+
+1040
+01:11:42,040 --> 01:11:46,830
+So, they're a level above what this or your methodology has
+
+1041
+01:11:46,840 --> 01:11:48,190
+catered for.
+
+1042
+01:11:48,200 --> 01:11:51,750
+How would you extrapolate it up in this
+
+1043
+01:11:51,760 --> 01:11:55,670
+in in the exactly the same I'm not going to talk about a ramp rate here. We're
+
+1044
+01:11:55,680 --> 01:11:59,030
+not talking about going from that up to that and then how to plan it. I'm
+
+1045
+01:11:59,040 --> 01:12:03,790
+talking about how does someone at that level integrate this system? Do they
+
+1046
+01:12:03,800 --> 01:12:08,230
+just take it as it is? Do they prioritize more easy, a bit less
+
+1047
+01:12:08,240 --> 01:12:13,390
+threshold because of the volume, or do they just keep it exactly the same? They
+
+1048
+01:12:13,400 --> 01:12:16,794
+buy Marius Bakken's book.
+
+1049
+01:12:16,804 --> 01:12:18,190
+[gasps] That's your recommendation.
+
+1050
+01:12:18,200 --> 01:12:22,710
+That's my recommendation. Because he's he's covered all this. This is This
+
+1051
+01:12:22,720 --> 01:12:24,830
+is all covered.
+
+1052
+01:12:24,840 --> 01:12:29,070
+And that's genuinely my answer to that, by the way. Like, that's what I would
+
+1053
+01:12:29,080 --> 01:12:34,950
+do. If you can handle 14 hour weeks, 12 14 hour weeks, you do not need my
+
+1054
+01:12:34,960 --> 01:12:39,510
+advice. You do need You do not need my help with training. You can take some of
+
+1055
+01:12:39,520 --> 01:12:43,710
+the stuff, but when you sort of scale it up, you'll just end up with something
+
+1056
+01:12:43,720 --> 01:12:49,190
+that looks like what Marius has already come up with anyway and just go
+
+1057
+01:12:49,200 --> 01:12:54,590
+and buy his book. Get him a few beers instead of me like with the money and
+
+1058
+01:12:54,600 --> 01:12:58,270
+that will help that and that will do the job.
+
+1059
+01:12:58,280 --> 01:13:02,430
+So, genuinely that's my answer to that, but one thing I would say is as you
+
+1060
+01:13:02,440 --> 01:13:06,950
+scale things up, even on this method, probably not when you get that far, the
+
+1061
+01:13:06,960 --> 01:13:11,270
+easy proportion of easy running becomes a lot higher. Now, I'll cover that in
+
+1062
+01:13:11,280 --> 01:13:14,830
+the book and I think a lot of people don't realize that. At the lower end,
+
+1063
+01:13:14,840 --> 01:13:19,990
+you're squeezing maybe even near 30% of your volume,
+
+1064
+01:13:20,000 --> 01:13:24,390
+maybe you could probably push to consistently sub-threshold, but you
+
+1065
+01:13:24,400 --> 01:13:27,910
+can't extrapolate that and expand that
+
+1066
+01:13:27,920 --> 01:13:30,470
+out to when you go even go to 8 9 10
+
+1067
+01:13:30,480 --> 01:13:34,110
+hours, the easy volume gets higher as a
+
+1068
+01:13:34,120 --> 01:13:36,670
+percentage of what you're doing.
+
+1069
+01:13:36,680 --> 01:13:40,590
+Obviously, doubles If you were doing doubles and once you get up to doubles,
+
+1070
+01:13:40,600 --> 01:13:45,270
+that sort of changes again, but even when you're up at that big range of, you
+
+1071
+01:13:45,280 --> 01:13:50,790
+know, 14 15 hours a week, they're probably only doing 2 and 1/2 3 hours
+
+1072
+01:13:50,800 --> 01:13:55,430
+max of of sub-threshold or threshold work. It's still a really high
+
+1073
+01:13:55,440 --> 01:13:58,870
+percentage of easy running. Again, just
+
+1074
+01:13:58,880 --> 01:14:04,110
+in a controlled and the easy running probably becomes even easier than what
+
+1075
+01:14:04,120 --> 01:14:08,590
+you might do at the, you know, the top end of the easy range
+
+1076
+01:14:08,600 --> 01:14:10,350
+that I suggest.
+
+1077
+01:14:10,360 --> 01:14:15,910
+But, that isn't most people. Again, coming back to maybe why this is this is caught
+
+1078
+01:14:15,920 --> 01:14:20,030
+on and maybe why we'll never get in we'll be in an endless loop of doing
+
+1079
+01:14:20,040 --> 01:14:25,990
+videos and questions and all of that is probably because most people
+
+1080
+01:14:26,000 --> 01:14:30,270
+want to train better or want to get better at running, but they don't have
+
+1081
+01:14:30,280 --> 01:14:33,710
+the time to put in 12 14 hours a week.
+
+1082
+01:14:33,720 --> 01:14:37,190
+But, like I say, if you do, you really you definitely don't need my help. Go
+
+1083
+01:14:37,200 --> 01:14:39,990
+and buy Marius's book.
+
+1084
+01:14:40,000 --> 01:14:45,110
+Maybe we'll Maybe we'll talk about that sometime very time soon.
+
+1085
+01:14:45,120 --> 01:14:46,670
+Yeah, that'd be great.
+
+1086
+01:14:46,680 --> 01:14:49,470
+A lot of it's built on the same principles. Like, you know, I've spoken
+
+1087
+01:14:49,480 --> 01:14:52,110
+to Marius about this quite a lot.
+
+1088
+01:14:52,120 --> 01:14:57,030
+Just we've come to the same conclusions from different points of view. He's
+
+1089
+01:14:57,040 --> 01:15:00,750
+coming to it from getting absolutely as much as a
+
+1090
+01:15:00,760 --> 01:15:04,710
+full-time athlete and I'm looking at it for the completely different
+
+1091
+01:15:04,720 --> 01:15:09,590
+perspective, but getting as much as I can out of training from very much not a
+
+1092
+01:15:09,600 --> 01:15:12,470
+full-time athlete and just a regular
+
+1093
+01:15:12,480 --> 01:15:15,910
+average, unfortunately now, 42-year-old
+
+1094
+01:15:15,920 --> 01:15:18,990
+who's got a job in the morning and Yeah.
+
+1095
+01:15:19,000 --> 01:15:24,110
+uh stuff to do when I get home and all of that. So, it's the same It's the same
+
+1096
+01:15:24,120 --> 01:15:29,150
+principles of intensity controlled and load management. It's just coming at it
+
+1097
+01:15:29,160 --> 01:15:33,830
+from a completely different starting point. Not even in the same sport. My
+
+1098
+01:15:33,840 --> 01:15:37,270
+starting point is cycling, his is running.
+
+1099
+01:15:37,280 --> 01:15:42,230
+You know, we will get into this. I'm sure there'll be Yeah. something We'll have We'll have to
+
+1100
+01:15:42,240 --> 01:15:47,390
+We'll have to, mate, because I've I'm most of the way through Marius's
+
+1101
+01:15:47,400 --> 01:15:51,270
+book now and obviously they are, like you said, approaching from completely
+
+1102
+01:15:51,280 --> 01:15:56,670
+different angles, but he talks about the golden the golden zone, let's say, in his book.
+
+1103
+01:15:56,680 --> 01:16:00,950
+You talk about sub-threshold. They are the same thing.
+
+1104
+01:16:00,960 --> 01:16:06,350
+They They are He talks about your lactate threshold 2 and just dropping it
+
+1105
+01:16:06,360 --> 01:16:07,710
+down a bit.
+
+1106
+01:16:07,720 --> 01:16:11,230
+Sub-threshold is That is what sub-threshold is. As I said, you have
+
+1107
+01:16:11,240 --> 01:16:15,230
+you've approached it from two very different angles and come together with
+
+1108
+01:16:15,240 --> 01:16:20,830
+exactly the same golden zone that people should be training in. So, we will
+
+1109
+01:16:20,840 --> 01:16:26,790
+definitely uncover that in a future episode, but yeah, I've got to say, two
+
+1110
+01:16:26,800 --> 01:16:31,870
+great books and uh Go and buy Marius's book. Do you
+
+1111
+01:16:31,880 --> 01:16:37,710
+know what? Tell people to go and buy Marius's. Go on, shill Buy Marius's. Buy James's. Buy them
+
+1112
+01:16:37,720 --> 01:16:41,510
+both. Put them together cuz they're actually really interesting together.
+
+1113
+01:16:41,520 --> 01:16:44,750
+And actually, do you know what? That'd be a good topic for the next one. If
+
+1114
+01:16:44,760 --> 01:16:49,510
+you've got any questions about that, please do drop them in the comments on
+
+1115
+01:16:49,520 --> 01:16:54,470
+Spotify or YouTube or whatever. If you've got any particular questions, um
+
+1116
+01:16:54,480 --> 01:16:58,270
+if you have read both the books about how they connect or if you've got
+
+1117
+01:16:58,280 --> 01:17:01,750
+anything that you want to kind of just pick apart, we'll see if we can get
+
+1118
+01:17:01,760 --> 01:17:06,310
+those answered in the next episode. I think that'll do for the for the for
+
+1119
+01:17:06,320 --> 01:17:10,630
+this one. Hopefully we can round it off with a
+
+1120
+01:17:10,640 --> 01:17:13,790
+a magic guest next time.
+
+1121
+01:17:13,800 --> 01:17:18,150
+That'd be really good. That would be really damn good. But,
+
+1122
+01:17:18,160 --> 01:17:22,350
+also, I just want to say as well, talking of magic guests,
+
+1123
+01:17:22,360 --> 01:17:28,310
+uh you've mentioned Neil. Uh he will be a great guest to get on as well at some
+
+1124
+01:17:28,320 --> 01:17:32,790
+point in the future. Again, he's a Let's Run. I won't give away his username, but
+
+1125
+01:17:32,800 --> 01:17:37,950
+he's an original one. I see people talk about him a lot on there. So, it'd be
+
+1126
+01:17:37,960 --> 01:17:41,830
+interesting to get him on cuz he's going to hate it, but I'm going to
+
+1127
+01:17:41,840 --> 01:17:46,110
+because you've basically made me do this. Yeah. I'm going to make him come
+
+1128
+01:17:46,120 --> 01:17:48,630
+on as well as a punishment for you
+
+1129
+01:17:48,640 --> 01:17:54,550
+holding me like hostage for this. So, we'll do Yeah, we'll do that at some
+
+1130
+01:17:54,560 --> 01:17:59,750
+point because he's got a lot He's got so much running experience and it'd be interesting
+
+1131
+01:17:59,760 --> 01:18:03,110
+Tinman plus other coaches as well, so it'd be great to see
+
+1132
+01:18:03,120 --> 01:18:08,830
+if he will genuinely come on to be for him to maybe talk about how this is
+
+1133
+01:18:08,840 --> 01:18:11,430
+completely different to really anything
+
+1134
+01:18:11,440 --> 01:18:16,910
+he experienced at as a pretty high level runner in a previous life. He's just
+
+1135
+01:18:16,920 --> 01:18:22,030
+like us now, you know, it's it's it's a hobby, but he was really fast in his day.
+
+1136
+01:18:22,040 --> 01:18:25,670
+still though, mate. Really fast times still. What did he run the other day? A
+
+1137
+01:18:25,680 --> 01:18:27,950
+1500 meters at altitude at what was it?
+
+1138
+01:18:27,960 --> 01:18:33,390
+Like low fours, 4:05 or something stupid. So, he's
+
+1139
+01:18:33,400 --> 01:18:36,270
+and a 4:15 20 mile or something as well.
+
+1140
+01:18:36,280 --> 01:18:37,910
+It's just ridiculous.
+
+1141
+01:18:37,920 --> 01:18:41,110
+Yeah, he'll be he'll be a great guest And he's older than me, so it's someone
+
+1142
+01:18:41,120 --> 01:18:44,670
+to just take the mick out of him for being actually older than me.
+
+1143
+01:18:44,680 --> 01:18:48,910
+There's some There's a few people that I would love to get on as we go through the year,
+
+1144
+01:18:48,920 --> 01:18:52,190
+but yeah, mate, it's been a pleasure as always. I think we'll wrap it up there.
+
+1145
+01:18:52,200 --> 01:18:55,350
+just I've got something to to add to you, you know.
+
+1146
+01:18:55,360 --> 01:18:56,190
+Yeah.
+
+1147
+01:18:56,200 --> 01:18:59,350
+You We did I have text proof of this.
+
+1148
+01:18:59,360 --> 01:19:04,910
+You basically said you'd happily run a crap race if Spurs stayed up. So,
+
+1149
+01:19:04,920 --> 01:19:08,150
+basically, that means Spurs are going down.
+
+1150
+01:19:08,160 --> 01:19:11,790
+You can't have both, so that basically means Spurs are going down, which is why
+
+1151
+01:19:11,800 --> 01:19:16,910
+I've worn my retro Pompey shirt just to let you know you are coming to Fratton
+
+1152
+01:19:16,920 --> 01:19:22,070
+Park next season because You know what we're got your free grand. You've done your
+
+1153
+01:19:22,080 --> 01:19:26,470
+good race. You can't have it all. It means Spurs are going down.
+
+1154
+01:19:26,480 --> 01:19:31,670
+We have got very unfavorable fixtures in these last four. We're going down. I was
+
+1155
+01:19:31,680 --> 01:19:34,510
+actually saying I can't believe you said that. I thought you'd take the run, by
+
+1156
+01:19:34,520 --> 01:19:39,590
+the way. I thought you'd rather have the run than Spurs. No, I would rather Spurs
+
+1157
+01:19:39,600 --> 01:19:40,990
+stay in the Premier League to be honest with you.
+
+1158
+01:19:41,000 --> 01:19:42,670
+happening now. You've done it now.
+
+1159
+01:19:42,680 --> 01:19:44,590
+You've had your choice.
+
+1160
+01:19:44,600 --> 01:19:45,470
+them.
+
+1161
+01:19:45,480 --> 01:19:47,750
+We've got We've got um got Villa away.
+
+1162
+01:19:47,760 --> 01:19:50,630
+We won't talk about it cuz this is a running podcast. We've got Villa away uh
+
+1163
+01:19:50,640 --> 01:19:54,830
+which we're going to lose and we've got Chelsea away which we're going to lose
+
+1164
+01:19:54,840 --> 01:19:58,030
+and West Ham have got better fixtures.
+
+1165
+01:19:58,040 --> 01:20:03,390
+The only one they've got Arsenal at home, but I was talking to an Arsenal fan on the way home
+
+1166
+01:20:03,400 --> 01:20:06,430
+from London. I overheard them talking and they were talking about Spurs and I
+
+1167
+01:20:06,440 --> 01:20:09,510
+just poked my head up and I went and they were saying they were actually
+
+1168
+01:20:09,520 --> 01:20:12,710
+being quite complimentary. It wasn't like a They weren't trashing us, but
+
+1169
+01:20:12,720 --> 01:20:15,950
+they were like, "Oh, they were going to miss the North London Derby." And I was
+
+1170
+01:20:15,960 --> 01:20:19,150
+like, "To be honest with you, mate, I'm a Spurs fan." And I said we're going
+
+1171
+01:20:19,160 --> 01:20:25,070
+down. I said I said the only one you have to worry about is West Ham at home because they are
+
+1172
+01:20:25,080 --> 01:20:29,070
+fired up and we are not and we scraped something against Wolves and they're
+
+1173
+01:20:29,080 --> 01:20:32,710
+bottom of the league if you know, we won't get anything. We are going down
+
+1174
+01:20:32,720 --> 01:20:38,190
+now. It's It's pretty much cemented, but we'll save that chat for another time
+
+1175
+01:20:38,200 --> 01:20:41,630
+cuz I know there's a whole lot of Arsenal fans that listen. But yeah, I
+
+1176
+01:20:41,640 --> 01:20:45,390
+did say that. Yep, Spurs are going down and we're getting the magic wizard from
+
+1177
+01:20:45,400 --> 01:20:48,270
+Let's Run on next week.
+
+1178
+01:20:48,280 --> 01:20:51,710
+That magic wizard. What a guy. He's amazing.
+
+1179
+01:20:51,720 --> 01:20:56,550
+in. The wizard is coming on next week.
+
+1180
+01:20:56,560 --> 01:20:58,830
+Can you imagine if that actually happened? That would be insane.
+
+1181
+01:20:58,840 --> 01:20:59,830
+it up.
+
+1182
+01:20:59,840 --> 01:21:01,510
+Yeah.
+
+1183
+01:21:01,520 --> 01:21:05,470
+Right, so I'm getting an email soon and I'm going to get his details.
+
+1184
+01:21:05,480 --> 01:21:08,590
+Oh god, right. Okay, let's leave it there. It's been a pleasure, guys. So,
+
+1185
+01:21:08,600 --> 01:21:14,030
+yeah, that's been an 80-minute chat, mate. Absolute pleasure. Is that what it's been? God, I'm
+
+1186
+01:21:14,040 --> 01:21:17,910
+sorry for anyone who has to listen to all that. That's a long time. It's mad,
+
+1187
+01:21:17,920 --> 01:21:21,310
+isn't it? It's It's But But you know what, mate? You're full of knowledge. Do
+
+1188
+01:21:21,320 --> 01:21:25,670
+you know what? There's one thing that I want to I'm going to leave it on this
+
+1189
+01:21:25,680 --> 01:21:28,110
+and you're just going to have to bear with me for 1 second cuz I want to pull
+
+1190
+01:21:28,120 --> 01:21:34,070
+up the old video, but this summed up You say that, but this summed up uh the last
+
+1191
+01:21:34,080 --> 01:21:39,470
+chat. I did actually send you uh a screenshot of the comment. Here it
+
+1192
+01:21:39,480 --> 01:21:43,110
+is. Right, I'm just loading up the video.
+
+1193
+01:21:43,120 --> 01:21:46,990
+It says Uh
+
+1194
+01:21:47,000 --> 01:21:51,710
+where is it? James drops gold and thinks he's saying dog Others uh pretend
+
+1195
+01:21:51,720 --> 01:21:55,230
+to drop gold and actually give you dog We appreciate you, James. And that
+
+1196
+01:21:55,240 --> 01:21:58,830
+is exactly why people listen because you say, you know, you feel like you're a
+
+1197
+01:21:58,840 --> 01:22:04,110
+broken record, blah, blah, blah, but actually the reason it works is cuz it's logical.
+
+1198
+01:22:04,120 --> 01:22:07,830
+The reason I jumped in and just went for it is cuz it's logical. It makes sense.
+
+1199
+01:22:07,840 --> 01:22:12,430
+It works for people. So, don't downplay the impact, mate. It honestly all you've
+
+1200
+01:22:12,440 --> 01:22:15,670
+done It might seem normal to you, but all you've done is apply your logical
+
+1201
+01:22:15,680 --> 01:22:19,550
+brain from cycling into running. How can I get the most out of myself? How can I
+
+1202
+01:22:19,560 --> 01:22:21,150
+get the most out of it?
+
+1203
+01:22:21,160 --> 01:22:24,870
+And it has helped so many people. There will be people it doesn't work for, just
+
+1204
+01:22:24,880 --> 01:22:30,590
+like every methodology, but for the majority of people, this is a real kind
+
+1205
+01:22:30,600 --> 01:22:35,510
+of foolproof way of training that's just going to get them results. So,
+
+1206
+01:22:35,520 --> 01:22:38,310
+I'll leave it on that positive note. We won't talk about Spurs.
+
+1207
+01:22:38,320 --> 01:22:39,510
+See you next week.
+
+1208
+01:22:39,520 --> 01:22:42,590
+Not at all. Right, we'll leave it there, guys. Thanks so much for listening. So,
+
+1209
+01:22:42,600 --> 01:22:46,990
+this should be available on all uh audio platforms and uh yeah, we'll be
+
+1210
+01:22:47,000 --> 01:22:50,550
+back Me and you will be back on hopefully next week. We'll get that
+
+1211
+01:22:50,560 --> 01:22:54,630
+confirmed. With the wizard. Don't forget the With the wizard. With the wizard.
+
+1212
+01:22:54,640 --> 01:22:59,190
+Remember that. The wizard is coming. The wizard. Right, okay. How do I end this
+
+1213
+01:22:59,200 --> 01:23:00,310
+thing? It's down here. Right, okay.
+
+1214
+01:23:00,320 --> 01:23:03,670
+Guys, thanks so much end. End this. Just press end. Right,
+
+1215
+01:23:03,680 --> 01:23:07,430
+thanks, guys. Like and subscribe, all of that stuff and uh yeah, see you in the
+
+1216
+01:23:07,440 --> 01:23:09,920
+next one.
