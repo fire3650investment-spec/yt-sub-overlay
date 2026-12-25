@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-25T13:50:15.936784+00:00",
+  "updatedAt": "2026-12-25T14:07:16.014252+00:00",
   "videos": [
+    {
+      "id": "PlyvXT3IuSI",
+      "title": "We DEBATE Every Recovery Tool for Runners",
+      "channel": "Doctors of Running",
+      "duration": 4082,
+      "hasEn": true,
+      "cueCount": 1049,
+      "addedAt": "2026-12-25T14:07:09.734893+00:00",
+      "titleZh": "跑者必看！物理治療博士實證大辯論：所有熱門恢復工具真的有用嗎？｜Doctors of Running"
+    },
     {
       "id": "DP3ckCYeS3U",
       "title": "ASICS Novablast 5 vs Superblast 2 | Which to Choose?",

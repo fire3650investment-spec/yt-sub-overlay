@@ -1,0 +1,4195 @@
+1
+00:00:00,400 --> 00:00:04,070
+Hey everyone, welcome to the Doctors of Running podcast where we, a group of
+
+2
+00:00:04,080 --> 00:00:07,190
+doctors of physical therapy, talk about the art and the science of things that
+
+3
+00:00:07,200 --> 00:00:11,990
+we're putting on our feet. Today it is Dr. Meyers and myself, Matt Klein. We
+
+4
+00:00:12,000 --> 00:00:15,430
+are going to tackle some recovery stuff because people won't stop asking us
+
+5
+00:00:15,440 --> 00:00:20,310
+about, hey, this that's mean, but we get a lot of questions about, hey, all these
+
+6
+00:00:20,320 --> 00:00:25,029
+extra recovery tools and we totally understand because now more than ever,
+
+7
+00:00:25,039 --> 00:00:28,390
+you know, our algorithms, people are getting hit by advertisements super
+
+8
+00:00:28,400 --> 00:00:31,589
+hard. companies are really trying to sell product. But we're going to be very
+
+9
+00:00:31,599 --> 00:00:34,709
+honest with you about what clinically our experiences are and what the
+
+10
+00:00:34,719 --> 00:00:38,069
+evidence is also showing so that you can make evidence informed decisions about
+
+11
+00:00:38,079 --> 00:00:42,389
+what's really best for you and where you can really focus your time, which is
+
+12
+00:00:42,399 --> 00:00:45,750
+probably not where you think it is if you're listening to those
+
+13
+00:00:45,760 --> 00:00:49,590
+advertisements, but we're going to talk about that. So, our we're going to first
+
+14
+00:00:49,600 --> 00:00:52,709
+are we really really thankful for the podcast sponsor Rabbit. They've been
+
+15
+00:00:52,719 --> 00:00:55,750
+really amazing. You can get uh 10% off
+
+16
+00:00:55,760 --> 00:00:59,110
+your uh order of $50 or more. Um using
+
+17
+00:00:59,120 --> 00:01:03,189
+the code spooky docs10, all capitals, no
+
+18
+00:01:03,199 --> 00:01:06,469
+spaces. Um do we need to spell that out?
+
+19
+00:01:06,479 --> 00:01:10,550
+S P O O K Y D O Cs10.
+
+20
+00:01:10,560 --> 00:01:14,469
+Uh for again 10 bucks off uh $50 or more. And I've been really enjoying the
+
+21
+00:01:14,479 --> 00:01:18,789
+stuff. I just got a couple more pairs of socks cuz I really love their trail
+
+22
+00:01:18,799 --> 00:01:21,910
+socks. The normal ones are just a little bit too compressive for me. We'll talk
+
+23
+00:01:21,920 --> 00:01:26,310
+about compression stuff in just a second, but for me having the Achilles,
+
+24
+00:01:26,320 --> 00:01:29,749
+which is getting better, those really significant compression doesn't do as
+
+25
+00:01:29,759 --> 00:01:33,670
+well. The trail socks have just the right hold and they're super comfortable
+
+26
+00:01:33,680 --> 00:01:37,190
+and they have really, really great colors. They have a uh buy two get one
+
+27
+00:01:37,200 --> 00:01:40,069
+free sale, which of course I went and
+
+28
+00:01:40,079 --> 00:01:44,789
+bought four and now six pairs of. So really, really enjoying the stuff and of
+
+29
+00:01:44,799 --> 00:01:47,749
+course we're I'm still enjoying the Doctor of Running apparel that they
+
+30
+00:01:47,759 --> 00:01:50,630
+have. Andrea, any stuff that you're really enjoying from them? Um,
+
+31
+00:01:50,640 --> 00:01:54,310
+I love all these easy TE's we got, which is Mine is the same as yours, just
+
+32
+00:01:54,320 --> 00:01:59,429
+doesn't have the DR logo. My favorite rabbit stuff is definitely their um,
+
+33
+00:01:59,439 --> 00:02:04,550
+short tights. So, I love their speed leggies, the 2 in and 4 in. I have a
+
+34
+00:02:04,560 --> 00:02:08,869
+couple pairs that are probably 5 years old at this point, and I wear them every
+
+35
+00:02:08,879 --> 00:02:10,869
+week and they're still in great shape.
+
+36
+00:02:10,879 --> 00:02:13,589
+So, definitely great value there. I love
+
+37
+00:02:13,599 --> 00:02:17,190
+their crop tops. The racing crop that we
+
+38
+00:02:17,200 --> 00:02:21,430
+got, Dior branded this year, is probably my favorite one they've made because
+
+39
+00:02:21,440 --> 00:02:25,830
+it's not too tight around the rib cage, so it doesn't inhibit your breathing at
+
+40
+00:02:25,840 --> 00:02:28,869
+all. Um, their jackets are really great.
+
+41
+00:02:28,879 --> 00:02:32,309
+They sent I forget what it's called, but it's just like a wind jacket without a
+
+42
+00:02:32,319 --> 00:02:37,990
+hood, which it's nice having one that is hoodless for when it's just cool, but
+
+43
+00:02:38,000 --> 00:02:43,030
+it's not raining and you don't need that hood. Um, that one's really nice. So, I
+
+44
+00:02:43,040 --> 00:02:48,229
+pretty much love all rabbit clothing, although I can't say. I think I have one
+
+45
+00:02:48,239 --> 00:02:52,470
+pair of their socks. I like really thin socks, so they're probably not my
+
+46
+00:02:52,480 --> 00:02:56,630
+favorite. But basically everything else they make I really love.
+
+47
+00:02:56,640 --> 00:03:00,390
+Yeah, I got tired of buying like other companies socks that kept like
+
+48
+00:03:00,400 --> 00:03:03,990
+they were the nice super thin ones, but they just wouldn't last cuz I'm so hard
+
+49
+00:03:04,000 --> 00:03:06,550
+on them. The rabbit socks have been really good and have held up really
+
+50
+00:03:06,560 --> 00:03:09,830
+well. The other thing I really am enjoying right now is I have several
+
+51
+00:03:09,840 --> 00:03:15,270
+pairs of the the tight the half tights the speedsters but the low light version
+
+52
+00:03:15,280 --> 00:03:19,030
+it is very helpful most Monday Wednesday
+
+53
+00:03:19,040 --> 00:03:23,670
+I'm in rural Newberg running around there in the early morning before I
+
+54
+00:03:23,680 --> 00:03:26,710
+teach and there's not a lot of lights those are great I've had several
+
+55
+00:03:26,720 --> 00:03:30,630
+students go wow I can see you from like a mile away with headlamps because they
+
+56
+00:03:30,640 --> 00:03:35,270
+really reflect so definitely low light super helpful for staying sus although I
+
+57
+00:03:35,280 --> 00:03:38,229
+need to stay on safer roads which is also my problem. Anyway,
+
+58
+00:03:38,239 --> 00:03:43,190
+I got a pair of the low light uh speed leggy 4 in and the short sleeve that
+
+59
+00:03:43,200 --> 00:03:46,630
+goes with it and it is crazy how reflective those are.
+
+60
+00:03:46,640 --> 00:03:51,990
+Yeah, even when it's not dark out, it just any amount of light, it just makes you
+
+61
+00:03:52,000 --> 00:03:55,430
+more visible. So, I've really enjoyed those. And the fit of the shorts is the
+
+62
+00:03:55,440 --> 00:03:58,070
+same as the other ones, which is great.
+
+63
+00:03:58,080 --> 00:04:00,390
+If you're trying to take photos though, they're not great because they will
+
+64
+00:04:00,400 --> 00:04:03,429
+literally obscure the camera. I think Nathan was having a heck of a time
+
+65
+00:04:03,439 --> 00:04:08,550
+trying to get photos for that and he's like I I literally can't any flash just
+
+66
+00:04:08,560 --> 00:04:10,149
+I can't do it.
+
+67
+00:04:10,159 --> 00:04:13,350
+So yeah, that is um who main sponsor.
+
+68
+00:04:13,360 --> 00:04:16,789
+We're going to go in for our info testing which is sponsored by Scratch
+
+69
+00:04:16,799 --> 00:04:20,870
+Labs which as always again their discount 20% off your first order is
+
+70
+00:04:20,880 --> 00:04:23,030
+doctors of running all capital letters.
+
+71
+00:04:23,040 --> 00:04:27,430
+But Andrea, what do you have for in for testing? All right, so I just got this
+
+72
+00:04:27,440 --> 00:04:31,270
+shoe in and after David got to run in it, I'm super excited to test it. And
+
+73
+00:04:31,280 --> 00:04:36,629
+that is the Sketchers Aero Elite. Um, I haven't gotten any miles on it yet, but
+
+74
+00:04:36,639 --> 00:04:39,909
+just trying it on, walking around, I think it's going to be a shoe that I
+
+75
+00:04:39,919 --> 00:04:42,629
+like. The fit is nice. This shoe is
+
+76
+00:04:42,639 --> 00:04:46,629
+super light. It's 5.9 O for a men's 9.
+
+77
+00:04:46,639 --> 00:04:49,830
+Uh, 40 mm in the heel, 36 in the
+
+78
+00:04:49,840 --> 00:04:55,510
+forefoot, 4 mm drop. The forefoot is just wide enough that it feels pretty
+
+79
+00:04:55,520 --> 00:04:59,909
+comfortable for me. And then the midfoot and rear foot are nice and secure. So, I
+
+80
+00:04:59,919 --> 00:05:03,990
+think the fit's going to work. I like the feel of the midsole. So, excited to
+
+81
+00:05:04,000 --> 00:05:07,670
+start getting some miles on it this week. Have you run in your pair yet?
+
+82
+00:05:07,680 --> 00:05:11,830
+Yeah, I've actually got 25 30 miles on my pair. I really like what they've
+
+83
+00:05:11,840 --> 00:05:16,629
+done. The ATPU foam. It's not the most responsive thing on the market. it. I
+
+84
+00:05:16,639 --> 00:05:21,749
+think it's got this nice resilient bounce to it where it holds on and it
+
+85
+00:05:21,759 --> 00:05:26,310
+hasn't lost any of that. But ATPU foams typically do that. It feels really good
+
+86
+00:05:26,320 --> 00:05:30,870
+at like half marathon 10k pace, which is not what I expected. I thought I was
+
+87
+00:05:30,880 --> 00:05:34,230
+like, "Oh, it's going to be like a 5K, 10K," which is always what I think of
+
+88
+00:05:34,240 --> 00:05:38,710
+everything and then I'm like, "Oh." Um, what I again the fit is like just right
+
+89
+00:05:38,720 --> 00:05:41,670
+where I didn't think I was going to I thought, "Oh, it's going to be too
+
+90
+00:05:41,680 --> 00:05:45,350
+nimble, too." But no, it actually holds very nice. There's a surprising amount
+
+91
+00:05:45,360 --> 00:05:48,870
+of room in the forefoot. Um, the only thing I don't like is what a lot of
+
+92
+00:05:48,880 --> 00:05:52,310
+companies are doing where this the heel kind of comes and pivots in and that is
+
+93
+00:05:52,320 --> 00:05:56,390
+putting a little extra pressure on my Achilles, but heel counter is more flexible
+
+94
+00:05:56,400 --> 00:05:59,430
+than other stuff. The other thing that I'm having trouble with, it's a great
+
+95
+00:05:59,440 --> 00:06:02,870
+shoe if you're landing farther forward and if you have neutral mechanics, that
+
+96
+00:06:02,880 --> 00:06:07,029
+heel is a little bit wobbly. So, Andrew, you're not going to have trouble with
+
+97
+00:06:07,039 --> 00:06:11,110
+that. Um, I am having a little trouble with that. I've done some 8 to 10 mile
+
+98
+00:06:11,120 --> 00:06:14,469
+uh workouts in it. And while I do en enjoy the shoe, I think you're going to
+
+99
+00:06:14,479 --> 00:06:18,309
+need to have more stable mechanics to really get the best out of the shoe. But
+
+100
+00:06:18,319 --> 00:06:22,870
+I will say the way they've designed the plate, which you can actually see, it's
+
+101
+00:06:22,880 --> 00:06:25,990
+not full width. They were really intelligent for trying to reduce rate
+
+102
+00:06:26,000 --> 00:06:29,590
+and weight and trying to go, hey, where can we put holes? It's still stiff. And
+
+103
+00:06:29,600 --> 00:06:33,350
+again, when I went to go push it for 5k effort, it did respond. Is it
+
+104
+00:06:33,360 --> 00:06:37,110
+necessarily the shoe I would choose for that? I'm not sure about that. For like,
+
+105
+00:06:37,120 --> 00:06:41,189
+but for 10k half marathon, great. If you have neutral mechanics, I think there's
+
+106
+00:06:41,199 --> 00:06:44,950
+enough cushioning here that you could take this for a marathon if you are that
+
+107
+00:06:44,960 --> 00:06:48,070
+kind of faster runner that wants that kind of thing. But for a lot of us,
+
+108
+00:06:48,080 --> 00:06:51,749
+it's pretty aggressive. Good job, Sketchers. I am for
+
+109
+00:06:51,759 --> 00:06:56,710
+taking out the first true super I mean, is it the first one?
+
+110
+00:06:56,720 --> 00:07:01,350
+We had like the what is it? The Speed Beast, the um
+
+111
+00:07:01,360 --> 00:07:04,070
+Speed Elite. Do those not count?
+
+112
+00:07:04,080 --> 00:07:06,950
+I don't know. I feel like this one is in a different league though.
+
+113
+00:07:06,960 --> 00:07:11,270
+Yeah, the ATPU phone. This is a totally different one. This is the year of the
+
+114
+00:07:11,280 --> 00:07:15,350
+underdog. Not to say, but this is the like, hey, like I'm really loving the
+
+115
+00:07:15,360 --> 00:07:19,510
+Valkyrie Elite 2, which I'll talk about in a second. These Puma continues to
+
+116
+00:07:19,520 --> 00:07:23,749
+make some really big pushes. It's like, wow, y'all. This is the underdog year of
+
+117
+00:07:23,759 --> 00:07:26,710
+racing shoes. There's been some really cool stuff. So, yeah,
+
+118
+00:07:26,720 --> 00:07:30,629
+Spect Yeah, Spectre Elite would be like the number one underdog racing shoe for me.
+
+119
+00:07:30,639 --> 00:07:34,550
+Sorry, I forgot to mention Tempo. Yeah, that would be like the number one for
+
+120
+00:07:34,560 --> 00:07:38,550
+sure. Like first attempt, boom, out of the gate. Um, I did have to wear heel
+
+121
+00:07:38,560 --> 00:07:42,790
+lifts with these cuz the 4 mill drop feels very It feels almost zero in
+
+122
+00:07:42,800 --> 00:07:44,629
+these. So, if that's what you like, great.
+
+123
+00:07:44,639 --> 00:07:46,710
+I needed the heel lift cuz I couldn't handle it.
+
+124
+00:07:46,720 --> 00:07:50,710
+Oh, I've got to say one more thing about it. So, often the arch fit of other
+
+125
+00:07:50,720 --> 00:07:54,790
+Sketchro shoes does not work for me. It feels too high. This shoe doesn't have
+
+126
+00:07:54,800 --> 00:07:59,830
+it. There's pretty much no arch support in there. So, it feels great for people
+
+127
+00:07:59,840 --> 00:08:04,869
+like me who do not like significant arch support. So, one more good thing
+
+128
+00:08:04,879 --> 00:08:06,309
+Sketchers did in this shoe.
+
+129
+00:08:06,319 --> 00:08:10,150
+Yeah. Which is I'm struggling, but you know, different things for different folks. That's fine.
+
+130
+00:08:10,160 --> 00:08:10,790
+Sorry, Matt.
+
+131
+00:08:10,800 --> 00:08:11,270
+It's okay.
+
+132
+00:08:11,280 --> 00:08:14,790
+And then the other shoe that came I'm kind of in like a transition period with
+
+133
+00:08:14,800 --> 00:08:19,430
+shoe testing where I have gotten several new shoes. One of which I can't talk
+
+134
+00:08:19,440 --> 00:08:24,790
+about. Channeling David here. Um the embargo on it is January, but it is a
+
+135
+00:08:24,800 --> 00:08:29,749
+very different shoe. I can't wait for us to uh be able to talk about it. But this
+
+136
+00:08:29,759 --> 00:08:32,550
+shoe came in last week. It's the Ultra
+
+137
+00:08:32,560 --> 00:08:38,070
+Vanish Tempo 2. I think it has promise, but I'm not running in this one
+
+138
+00:08:38,080 --> 00:08:40,949
+because it fits really short in my usual
+
+139
+00:08:40,959 --> 00:08:45,350
+women's 9.5. So, if Altra sends me a 10,
+
+140
+00:08:45,360 --> 00:08:49,670
+I hope to get some miles on it, but there is no way I can run in this shoe,
+
+141
+00:08:49,680 --> 00:08:53,910
+but I know you've been uh suffering um not suffering too much.
+
+142
+00:08:53,920 --> 00:08:57,910
+Not suffering. Yeah. Yeah. No, it's been a good shoe. I think I actually like
+
+143
+00:08:57,920 --> 00:09:01,350
+this and appreciate it more than the Vanish carbon 3 which I think is a solid
+
+144
+00:09:01,360 --> 00:09:04,389
+shoe. This one the foam even though I
+
+145
+00:09:04,399 --> 00:09:07,509
+don't know what fast turn exactly is. It
+
+146
+00:09:07,519 --> 00:09:11,350
+feels like a TPU midsole. Maybe what is it?
+
+147
+00:09:11,360 --> 00:09:12,230
+It's pee.
+
+148
+00:09:12,240 --> 00:09:12,949
+It is pea.
+
+149
+00:09:12,959 --> 00:09:15,910
+Everything in the shoe is pea the plate and the foam.
+
+150
+00:09:15,920 --> 00:09:18,150
+Okay. Well, it feels great underf foot.
+
+151
+00:09:18,160 --> 00:09:22,310
+I've done some faster workouts where I totally lost control and went too fast.
+
+152
+00:09:22,320 --> 00:09:26,630
+Um, I've done a lot of long runs in this shoe and it feels great underfoot. Very
+
+153
+00:09:26,640 --> 00:09:31,350
+resilient foam, bouncy without having that full like it's not too stiff. Like,
+
+154
+00:09:31,360 --> 00:09:35,110
+yes, there's a peback plate, but there's some flexibility which feels nice,
+
+155
+00:09:35,120 --> 00:09:38,230
+especially for uptempo long runs, which I just did this morning. It's just
+
+156
+00:09:38,240 --> 00:09:41,110
+smooth underfoot ride. Um, I will say
+
+157
+00:09:41,120 --> 00:09:46,070
+with the Pebbo, it does it's supposedly for if you're an ultra fan and you want
+
+158
+00:09:46,080 --> 00:09:49,430
+that zero, it feels like a zero drop shoe. So, again, another one. I did have
+
+159
+00:09:49,440 --> 00:09:54,310
+to put a heel lift in it, but that has been fine. Uh, durability's also been
+
+160
+00:09:54,320 --> 00:09:58,070
+fairly good, which has been a struggle for Ultra, and I think the full length
+
+161
+00:09:58,080 --> 00:10:01,990
+outsole rubber has been really, really nice for that. But yeah, the midsole,
+
+162
+00:10:02,000 --> 00:10:04,150
+Swiping Pea, it's not losing its bounce.
+
+163
+00:10:04,160 --> 00:10:08,070
+It's holding really well. But yes, the upper is where I'm having a teeny bit of
+
+164
+00:10:08,080 --> 00:10:12,710
+trouble. It's very wide, so it's not Altra's like racing last. at least
+
+165
+00:10:12,720 --> 00:10:15,750
+doesn't feel like it where and you've had trouble with that where like the
+
+166
+00:10:15,760 --> 00:10:20,069
+forefoot's just a little bit too narrow is weird like right at where like the
+
+167
+00:10:20,079 --> 00:10:24,069
+throat of the shoe is it's been kind of odd but like for me I've had the
+
+168
+00:10:24,079 --> 00:10:28,870
+opposite where it's very wide and I've definitely on turns like I kind of slide
+
+169
+00:10:28,880 --> 00:10:33,590
+it and even when I'm trying to lock down the um upper which the tongue is not
+
+170
+00:10:33,600 --> 00:10:39,190
+gusseted so that will move a little bit but also the same thing where the toebox
+
+171
+00:10:39,200 --> 00:10:44,470
+volume just tapers so quickly that it does feel short. I fortunately haven't
+
+172
+00:10:44,480 --> 00:10:47,590
+had any blistering. I've taken this up to 12 miles and haven't had that. But
+
+173
+00:10:47,600 --> 00:10:52,389
+walking around, I can feel that pressure on my toes. So, half marathon, like a
+
+174
+00:10:52,399 --> 00:10:57,110
+normal long run for most people, like not a like a marathon long run, but like
+
+175
+00:10:57,120 --> 00:11:00,310
+a normal long run, that's probably going to be the max I'd worry about getting
+
+176
+00:11:00,320 --> 00:11:03,030
+some blistering there, unless you want a half size up. But
+
+177
+00:11:03,040 --> 00:11:08,150
+I also wouldn't want this a half size up cuz I feel like that's just going to make like it flex
+
+178
+00:11:08,160 --> 00:11:13,750
+in the wrong place, personally. So, I go in half size, true to size. Sorry. Um,
+
+179
+00:11:13,760 --> 00:11:17,509
+but if that's really bothering you, I I totally get it. So, yeah.
+
+180
+00:11:17,519 --> 00:11:21,750
+Yeah, I think most of our team members felt that it fits too short.
+
+181
+00:11:21,760 --> 00:11:25,670
+Yeah, I am the only one. What was the other shoe? Just like the Endorphin
+
+182
+00:11:25,680 --> 00:11:29,269
+Speed where I'm just the odd one out that either it's like feels different or
+
+183
+00:11:29,279 --> 00:11:31,430
+it's having it work.
+
+184
+00:11:31,440 --> 00:11:34,310
+Maybe that's cuz I'm just losing sensation in my feet. I'm like, I don't feel anything. So,
+
+185
+00:11:34,320 --> 00:11:35,430
+yeah, that's f.
+
+186
+00:11:35,440 --> 00:11:38,310
+Yeah, just so much pain in the Achilles tendon. That's all I feel. I'm just
+
+187
+00:11:38,320 --> 00:11:43,190
+kidding. I'll agree with you. Ultra is doing a lot better with their outsole rubber.
+
+188
+00:11:43,200 --> 00:11:48,470
+Um the Torin was better. The um Vanish
+
+189
+00:11:48,480 --> 00:11:53,670
+Carbon 3 was better. So I think hopefully from an outsole durability
+
+190
+00:11:53,680 --> 00:11:57,590
+standpoint, we'll be seeing Altra making some strides there.
+
+191
+00:11:57,600 --> 00:12:01,910
+Yeah. Yeah. Good pun. I will also say I do like the versatility of this shoe.
+
+192
+00:12:01,920 --> 00:12:05,670
+Like it can handle daily training. That wouldn't be my biggest thing that I
+
+193
+00:12:05,680 --> 00:12:10,069
+would use it for. It's much better as like an uptempo workout. And I think
+
+194
+00:12:10,079 --> 00:12:13,430
+there are going to be people that could totally race long distances in the shoe.
+
+195
+00:12:13,440 --> 00:12:17,110
+It can move it. If you push it, it will go fast. And I was kind of surprised at
+
+196
+00:12:17,120 --> 00:12:21,590
+that. But yeah, definitely some big, like you said, big strides forwards for Altra.
+
+197
+00:12:21,600 --> 00:12:22,550
+Yeah.
+
+198
+00:12:22,560 --> 00:12:23,509
+What else you got?
+
+199
+00:12:23,519 --> 00:12:26,629
+That's all I've got that I can talk about. What have you gotten?
+
+200
+00:12:26,639 --> 00:12:29,590
+Okay, so the other shoes, some old news.
+
+201
+00:12:29,600 --> 00:12:33,990
+I'm still really enjoying the Valkyrie Elite 2 from Tier. Very impressed by
+
+202
+00:12:34,000 --> 00:12:38,629
+this. I think if I finally find a weekend off, I might go race in this
+
+203
+00:12:38,639 --> 00:12:41,110
+just to see what happen. I got a lot of shoes backed up that I need to race in.
+
+204
+00:12:41,120 --> 00:12:45,269
+I just don't I work so much doing a cute on the weekends. I don't usually have time, but
+
+205
+00:12:45,279 --> 00:12:49,509
+if I did and maybe obviously this going to be a Thanksgiving turkey trot shoe
+
+206
+00:12:49,519 --> 00:12:52,230
+for sure, but really enjoying this. Yes.
+
+207
+00:12:52,240 --> 00:12:55,430
+And I think Andrew, you had some trouble with the fit, correct?
+
+208
+00:12:55,440 --> 00:12:59,990
+Yes. And if you show our listeners or the people on YouTube, you can see how
+
+209
+00:13:00,000 --> 00:13:05,350
+the upper is pretty see-through. I can see just how poor of a fit it is because
+
+210
+00:13:05,360 --> 00:13:10,389
+it's just squeezing my toes together significantly. So, it's too narrow. The
+
+211
+00:13:10,399 --> 00:13:14,389
+length is fine, but there's no way I can run in it.
+
+212
+00:13:14,399 --> 00:13:16,069
+Yeah, I've been able to tolerate that.
+
+213
+00:13:16,079 --> 00:13:19,990
+And it does as you wear it in does stretch a little bit. So, that hasn't
+
+214
+00:13:20,000 --> 00:13:24,230
+been as bad, but I think cuz I'm like, yeah, I'm just like it's it's I've been
+
+215
+00:13:24,240 --> 00:13:28,069
+able to survive it so far. I also really want to give a kudos to the fact that
+
+216
+00:13:28,079 --> 00:13:31,990
+yes, there's not really a heel counter and the very top has some little extra
+
+217
+00:13:32,000 --> 00:13:35,110
+stretch for the Achilles tendon, so it hasn't bothered me. However, another
+
+218
+00:13:35,120 --> 00:13:39,829
+shoe like again, they say 6 mm drop. It feels negative with how much the heel
+
+219
+00:13:39,839 --> 00:13:44,629
+compresses. So, surprise, another heel lift does fine. I've got 40 something miles
+
+220
+00:13:44,639 --> 00:13:48,069
+on my pair and the durability is actually doing okay.
+
+221
+00:13:48,079 --> 00:13:48,629
+Look at that.
+
+222
+00:13:48,639 --> 00:13:52,069
+So, yeah, it's actually handled it. Am I the biggest fan of this cutout right
+
+223
+00:13:52,079 --> 00:13:56,550
+here? I wish it was a little more full length, but it's working and I think if
+
+224
+00:13:56,560 --> 00:13:58,470
+somebody wants an aggressive shoe.
+
+225
+00:13:58,480 --> 00:14:02,870
+Oh, another thing. The uh sidewall on it is pretty noticeable. I feel like you
+
+226
+00:14:02,880 --> 00:14:06,550
+would not like that. I I'm liking it. It's more stable than I
+
+227
+00:14:06,560 --> 00:14:09,670
+expected. It's not stable neutral, but it's handled it well.
+
+228
+00:14:09,680 --> 00:14:13,590
+Um so, yeah, that's been good. Then the final one that I keep getting way more
+
+229
+00:14:13,600 --> 00:14:15,829
+miles on is the AS6 Slow Cush.
+
+230
+00:14:15,839 --> 00:14:16,470
+Oh, yeah.
+
+231
+00:14:16,480 --> 00:14:20,230
+Which I did not think I was going to like this. Outsole is still intact at a
+
+232
+00:14:20,240 --> 00:14:24,310
+little over 100 km. Um, it doesn't feel
+
+233
+00:14:24,320 --> 00:14:29,750
+as mushy as they were saying. However, the like upper super comfortable, lots
+
+234
+00:14:29,760 --> 00:14:34,550
+of room, a little bit of wider. I will say at about 60ish miles, the midsole is
+
+235
+00:14:34,560 --> 00:14:37,430
+starting to lose a little bit of that bounce that it had and it's starting to
+
+236
+00:14:37,440 --> 00:14:42,230
+get a little bit more mushy and doesn't turn over nearly as it it's still a
+
+237
+00:14:42,240 --> 00:14:45,990
+great shoe. It's it's but it's really becoming more of that slow cush the
+
+238
+00:14:46,000 --> 00:14:51,269
+longer it goes. So, there's some pop early on. I am kind of losing that at 60
+
+239
+00:14:51,279 --> 00:14:56,629
+miles. So, we'll keep running in it and uh keep reporting back. But outside of
+
+240
+00:14:56,639 --> 00:15:00,389
+that, the way geometry super smooth if you want tons and tons of cushioning
+
+241
+00:15:00,399 --> 00:15:02,790
+under foot. The rocker is really nice.
+
+242
+00:15:02,800 --> 00:15:07,590
+Like it's just in the right spot where it actually totally unloads my Achilles tendon. But
+
+243
+00:15:07,600 --> 00:15:08,550
+excellent.
+
+244
+00:15:08,560 --> 00:15:14,150
+Yeah, I guess I could briefly update our listeners on a couple 206 shoes that
+
+245
+00:15:14,160 --> 00:15:19,430
+I've been getting more miles on. Um, the Topo Fly Light 6 has definitely become
+
+246
+00:15:19,440 --> 00:15:22,629
+my favorite sprint shoe. So, I've been using that for a lot of my speed
+
+247
+00:15:22,639 --> 00:15:25,670
+workouts, but I've also used the Mazuno
+
+248
+00:15:25,680 --> 00:15:31,670
+Hyperwarp Pure for a number of track workouts. I hadn't taken it below mile
+
+249
+00:15:31,680 --> 00:15:33,990
+pace before, but I've used it for some
+
+250
+00:15:34,000 --> 00:15:39,670
+like 800 pace to slightly faster than 800 pace workouts, and it's actually
+
+251
+00:15:39,680 --> 00:15:45,509
+doing great. So, not that I would race an 800 in it, but like on days where,
+
+252
+00:15:45,519 --> 00:15:49,269
+you know, I need a little more protection underfoot than my usual uh
+
+253
+00:15:49,279 --> 00:15:54,710
+tobo cyclones for that type of workout, I've really enjoyed using the Pure for
+
+254
+00:15:54,720 --> 00:15:59,350
+it, which I know you did not get along with that shoe.
+
+255
+00:15:59,360 --> 00:16:04,949
+Again, the heel drop was way too low, but I mean, I could I No, I actually raced in that shoe
+
+256
+00:16:04,959 --> 00:16:08,790
+and it did fine. I did a uh I did uh
+
+257
+00:16:08,800 --> 00:16:13,110
+George Fox had a Uganda 5K to uh raise
+
+258
+00:16:13,120 --> 00:16:18,310
+money for their mission trip uh to go over there for their PT students. And I
+
+259
+00:16:18,320 --> 00:16:20,710
+raced in that shoe on a hilly course with a stroller and I actually did
+
+260
+00:16:20,720 --> 00:16:24,150
+pretty well. I my Achilles got flared up afterwards obviously, but
+
+261
+00:16:24,160 --> 00:16:28,150
+that was that was like December last year and it actually did pretty I could
+
+262
+00:16:28,160 --> 00:16:31,430
+appreciate it. It didn't have I don't think I could push it as much as I
+
+263
+00:16:31,440 --> 00:16:35,670
+wanted, but anybody else like especially with your mechanics, I can totally see
+
+264
+00:16:35,680 --> 00:16:39,829
+it's fast. Another company that's like, wow. Like,
+
+265
+00:16:39,839 --> 00:16:43,910
+and Mazuno hasn't been sleeping. Like, they've been doing some insane stuff the
+
+266
+00:16:43,920 --> 00:16:46,310
+last like the Rebellion Pro is was wild.
+
+267
+00:16:46,320 --> 00:16:51,269
+Every version was wild. Um, before that though, they were they didn't really
+
+268
+00:16:51,279 --> 00:16:54,790
+have a significant racing shoe for years and then all of a sudden
+
+269
+00:16:54,800 --> 00:16:57,670
+like, oh, we're just going to pop out some of the wildest stuff. Like, we're
+
+270
+00:16:57,680 --> 00:17:01,509
+going to throw three models out of nowhere and then now we're going to make the
+
+271
+00:17:01,519 --> 00:17:06,309
+lightest racing shoe ever at 96. What's the shoe? What is it called? 96 g is
+
+272
+00:17:06,319 --> 00:17:08,390
+just the Mazuno.
+
+273
+00:17:08,400 --> 00:17:13,750
+Yeah, I forget what it's called, but yeah, it's 96 g. It's got a one piece upper, right?
+
+274
+00:17:13,760 --> 00:17:18,870
+Yeah, we have not tested I hope that we get it because Yeah, that looks insane.
+
+275
+00:17:18,880 --> 00:17:23,350
+It looks insane. I'm willing to sacrifice my Achilles tendon to try that shoe for sure.
+
+276
+00:17:23,360 --> 00:17:25,829
+Your sacrifice is appreciated by many.
+
+277
+00:17:25,839 --> 00:17:30,230
+I'll see if I can stick a heel lift in the Probably can't, but it's fine.
+
+278
+00:17:30,240 --> 00:17:34,150
+You turn it into a 200 g shoe with your heel lifts in there.
+
+279
+00:17:34,160 --> 00:17:38,150
+Hey, whatever. It's the same as every other one. It's fine. All right. So, as
+
+280
+00:17:38,160 --> 00:17:41,669
+mentioned, uh our info testing is sponsored by Scratch Labs. You can use
+
+281
+00:17:41,679 --> 00:17:46,470
+the code doctors are running to get 20% off your first order, which uh no longer
+
+282
+00:17:46,480 --> 00:17:49,270
+works for me cuz my first order was a very very long time ago, but really
+
+283
+00:17:49,280 --> 00:17:52,950
+enjoying the nutrition. Used a bunch of it this morning. Use it very frequently
+
+284
+00:17:52,960 --> 00:17:55,669
+for especially treadmill runs, which I'm starting to do more as things are
+
+285
+00:17:55,679 --> 00:17:57,990
+getting colder and more dreary. So
+
+286
+00:17:58,000 --> 00:18:03,750
+really, really good stuff. Um the secret flavor was vanilla cherry. I thought it
+
+287
+00:18:03,760 --> 00:18:08,789
+was it was okay. It wasn't quite as good as water watermelon, but I've also not
+
+288
+00:18:08,799 --> 00:18:13,830
+like the my favorite flavor right now is the orange um hydration.
+
+289
+00:18:13,840 --> 00:18:14,870
+So great. Yeah.
+
+290
+00:18:14,880 --> 00:18:17,190
+The blood orange or just the regular orange?
+
+291
+00:18:17,200 --> 00:18:22,950
+The regular orange. I The blood orange I appreciate, but the normal orange is is
+
+292
+00:18:22,960 --> 00:18:28,310
+great. I can't get behind mango. I've had it. It's okay. Nathan loves the
+
+293
+00:18:28,320 --> 00:18:30,549
+mango flavor. That's all he talks about.
+
+294
+00:18:30,559 --> 00:18:32,390
+But it's very refreshing.
+
+295
+00:18:32,400 --> 00:18:32,870
+Great.
+
+296
+00:18:32,880 --> 00:18:37,909
+Yeah. Scratch does a great job. Yeah, bring back watermelon please. Anyway, we
+
+297
+00:18:37,919 --> 00:18:41,750
+are going to get into our main segment and this is doing buy or sell for
+
+298
+00:18:41,760 --> 00:18:45,190
+recovery and as mentioned at the very beginning we get a lot of questions
+
+299
+00:18:45,200 --> 00:18:50,549
+about this not just on for the podcast not just for doctors running potentially
+
+300
+00:18:50,559 --> 00:18:53,750
+get the same thing I get a lot of questions from students from patients
+
+301
+00:18:53,760 --> 00:18:58,070
+going hey what's the best way to like recover from running we are getting into
+
+302
+00:18:58,080 --> 00:19:01,510
+marathon season as we're recording this the Portland marathon and half marathon
+
+303
+00:19:01,520 --> 00:19:04,870
+just happened today um which I'm very thankful I didn't do because I got to
+
+304
+00:19:04,880 --> 00:19:09,510
+sleep in which is nice Um, sorry. I should It's great, but lots of people,
+
+305
+00:19:09,520 --> 00:19:13,990
+hey, how do I recover faster? And I'm going to, maybe we shouldn't hit the
+
+306
+00:19:14,000 --> 00:19:18,070
+punch line first, but we at Doctor's Running are pretty adamant that the most
+
+307
+00:19:18,080 --> 00:19:23,510
+important things you can do is a train intelligently, b get enough sleep
+
+308
+00:19:23,520 --> 00:19:27,190
+because that's where you really recover, and then c make sure you have really
+
+309
+00:19:27,200 --> 00:19:32,390
+good appropriate nutrition. Those are the top three things. And so everything
+
+310
+00:19:32,400 --> 00:19:35,909
+else is after that. Do you agree or disagree on that?
+
+311
+00:19:35,919 --> 00:19:37,909
+Absolutely. I would say what you just
+
+312
+00:19:37,919 --> 00:19:43,830
+listed is 97% of recovery from training.
+
+313
+00:19:43,840 --> 00:19:48,070
+I might say 98, but I might say 99. I was trying to be
+
+314
+00:19:48,080 --> 00:19:53,190
+generous, but it's the vast majority of it. And then there's all these tools and
+
+315
+00:19:53,200 --> 00:19:57,110
+you know, we do get questions sometime obviously about training
+
+316
+00:19:57,120 --> 00:20:01,669
+and nutrition. not as many questions about sleep because it's hard to help
+
+317
+00:20:01,679 --> 00:20:05,510
+people with sleep if you know you've got a little baby keeping you up or a little
+
+318
+00:20:05,520 --> 00:20:10,870
+dog or whatever. Um but all of these things you can buy
+
+319
+00:20:10,880 --> 00:20:16,070
+which sound like oh if I buy this and use this it's going to make me recover faster.
+
+320
+00:20:16,080 --> 00:20:20,549
+Well that's very good advertising but it is not always true.
+
+321
+00:20:20,559 --> 00:20:26,230
+So when you talk about recovery from training you also have to ask yourself
+
+322
+00:20:26,240 --> 00:20:31,909
+what your goal is. So, a lot of these tools, whether it's cold plunge,
+
+323
+00:20:31,919 --> 00:20:37,190
+massage tools like a thera gun or a scraper, um, compression boots like the
+
+324
+00:20:37,200 --> 00:20:42,630
+Normatech boots, uh, compression stockings or compression leggings,
+
+325
+00:20:42,640 --> 00:20:48,470
+whatever, whether you're like in the middle of just normal training or if for some
+
+326
+00:20:48,480 --> 00:20:52,310
+reason you're competing backtoback days, like let's say you're a track and field
+
+327
+00:20:52,320 --> 00:20:56,470
+athlete and you have a multi-day meet, maybe you've got, you know, prelims in
+
+328
+00:20:56,480 --> 00:21:02,310
+the 1500 and then finals the following day. Your recovery goals are going to be
+
+329
+00:21:02,320 --> 00:21:07,750
+different. Um for cyclists, you know, you watch the tour to France and you see
+
+330
+00:21:07,760 --> 00:21:11,350
+what these guys are doing. A lot of them are doing cold plunges between stages,
+
+331
+00:21:11,360 --> 00:21:17,190
+but the goal of that is to help them feel best for the next day. Whereas when
+
+332
+00:21:17,200 --> 00:21:19,270
+you're in the middle of say a marathon
+
+333
+00:21:19,280 --> 00:21:23,510
+training block, your goal is to stack
+
+334
+00:21:23,520 --> 00:21:27,079
+training so you get fitter and faster.
+
+335
+00:21:27,089 --> 00:21:32,549
+So what you do for recovery should be different because I'm going to
+
+336
+00:21:32,559 --> 00:21:36,310
+say probably the most important thing that we can talk about when it comes to
+
+337
+00:21:36,320 --> 00:21:39,029
+recovery is that inflammation from
+
+338
+00:21:39,039 --> 00:21:42,470
+training is actually good. That is what
+
+339
+00:21:42,480 --> 00:21:47,990
+makes you stronger. So, when you do like a really hard running workout and your
+
+340
+00:21:48,000 --> 00:21:52,710
+muscles are sore the next day or 2 days later, that is because you cause some
+
+341
+00:21:52,720 --> 00:21:58,470
+muscle breakdown and inflammation. And it's that inflammatory process that
+
+342
+00:21:58,480 --> 00:22:03,990
+stimulates your body to build back stronger. If we blunt that inflammatory
+
+343
+00:22:04,000 --> 00:22:07,270
+response by doing a cold plunge after
+
+344
+00:22:07,280 --> 00:22:12,149
+every run, you're not going to get the benefits from the training you did the
+
+345
+00:22:12,159 --> 00:22:17,590
+way you would if you let that inflammatory process take place. So for
+
+346
+00:22:17,600 --> 00:22:22,070
+most runners, unless you are a track and field athlete, we're not racing back to
+
+347
+00:22:22,080 --> 00:22:26,070
+back. We don't have races that are like the Tour to France. I mean, so there are
+
+348
+00:22:26,080 --> 00:22:30,870
+some ultras where you have backto-back races, but for the most part, you race a
+
+349
+00:22:30,880 --> 00:22:35,110
+5K, you're probably not going to race again for at least another week. You
+
+350
+00:22:35,120 --> 00:22:38,789
+race a marathon, you're probably not going to race again for a while,
+
+351
+00:22:38,799 --> 00:22:42,630
+hopefully. So, the training leading up
+
+352
+00:22:42,640 --> 00:22:45,990
+to those races, you actually want to
+
+353
+00:22:46,000 --> 00:22:48,950
+allow the inflammatory process to take
+
+354
+00:22:48,960 --> 00:22:52,870
+place. And that also includes not using
+
+355
+00:22:52,880 --> 00:22:58,789
+incaids like a leave or Advil to blunt that inflammatory response
+
+356
+00:22:58,799 --> 00:23:03,590
+because it is going to affect how your body responds to training.
+
+357
+00:23:03,600 --> 00:23:07,510
+I will say there there might be two exceptions to this some of that.
+
+358
+00:23:07,520 --> 00:23:11,990
+Absolutely. Yes. The exception is some of those um why am I relay races maybe
+
+359
+00:23:12,000 --> 00:23:15,350
+something get given those are getting popular hood to coast just happened not
+
+360
+00:23:15,360 --> 00:23:20,310
+too long ago here in Oregon. So for those people that are, you know, running,
+
+361
+00:23:20,320 --> 00:23:24,789
+you know, six, seven times in the span of 20, 40 prior, that actually may be
+
+362
+00:23:24,799 --> 00:23:28,070
+appropriate because that's that's where it is. Just know you're not going to get
+
+363
+00:23:28,080 --> 00:23:31,270
+faster from that because you're doing so much tissue damage. Your job is to just
+
+364
+00:23:31,280 --> 00:23:35,990
+get to like basically distract yourself enough to be able to get to the next leg
+
+365
+00:23:36,000 --> 00:23:39,110
+and feel a little bit better. But are you stacking that? Is that training
+
+366
+00:23:39,120 --> 00:23:40,789
+stacking together and making it? No.
+
+367
+00:23:40,799 --> 00:23:42,070
+Right? You're breaking yourself down.
+
+368
+00:23:42,080 --> 00:23:44,630
+You're just trying to get through that performance. And that's why you need to
+
+369
+00:23:44,640 --> 00:23:48,390
+realize that lots of performances aren't necessarily making you better. They are
+
+370
+00:23:48,400 --> 00:23:52,070
+breaking you down so much because it's so intense that that's where you
+
+371
+00:23:52,080 --> 00:23:57,590
+perform, right? You don't perform like that on training cuz training is less so
+
+372
+00:23:57,600 --> 00:24:02,390
+you can stack it and improve your capacity. Um the other except the mild
+
+373
+00:24:02,400 --> 00:24:05,590
+exception to that and this is kind of outside of our scope as PTS because we
+
+374
+00:24:05,600 --> 00:24:09,029
+don't normally prescribe medication unless you're military. Um unless
+
+375
+00:24:09,039 --> 00:24:13,990
+there's a new law on one of the states that I'm not aware of. um at least in
+
+376
+00:24:14,000 --> 00:24:18,390
+the United States is that if you have some kind of injury and if the
+
+377
+00:24:18,400 --> 00:24:23,350
+inflammatory process is so bad you cannot sleep. A you need to interrupt
+
+378
+00:24:23,360 --> 00:24:28,710
+your training or race or whatever it is, right? B some anti-inflammatories may be
+
+379
+00:24:28,720 --> 00:24:31,430
+helpful because if you can't sleep, that's one of the most potent
+
+380
+00:24:31,440 --> 00:24:35,350
+anti-inflammatories out there. So that may be where medication, a physician
+
+381
+00:24:35,360 --> 00:24:37,669
+prescription may be helpful for that.
+
+382
+00:24:37,679 --> 00:24:42,549
+But outside of that, if you can avoid taking those things, right, like muscle
+
+383
+00:24:42,559 --> 00:24:46,950
+aches, that's your body way of saying, "Hey, dude, slow down so we can adapt to
+
+384
+00:24:46,960 --> 00:24:50,789
+this, right?" So, you do need to listen and try sometimes trying to blunt that
+
+385
+00:24:50,799 --> 00:24:53,110
+response.
+
+386
+00:24:53,120 --> 00:24:56,549
+Body's trying to tell you something. And I would say I see a lot of athletes and
+
+387
+00:24:56,559 --> 00:25:00,390
+my my my caution with many of the things that we're going to talk about is I see
+
+388
+00:25:00,400 --> 00:25:05,110
+a lot of athletes trying to blunt that response and then they're not listening
+
+389
+00:25:05,120 --> 00:25:08,470
+and then they get hurt because not because they have some weird
+
+390
+00:25:08,480 --> 00:25:13,909
+biomechanical thing, not because they didn't get enough nutrition or didn't
+
+391
+00:25:13,919 --> 00:25:17,269
+sleep enough. It's because they're just overextending and they're not letting
+
+392
+00:25:17,279 --> 00:25:21,430
+their body recover enough. You can't rush that. That's how it goes,
+
+393
+00:25:21,440 --> 00:25:26,470
+right? And I think, you know, you're not neither of us are 25 years old anymore,
+
+394
+00:25:26,480 --> 00:25:30,310
+but I think it's such a tendency to think that you can train the same way
+
+395
+00:25:30,320 --> 00:25:35,430
+you did when you were in high school or college or postcolgate. And you can't.
+
+396
+00:25:35,440 --> 00:25:39,830
+You might need 3 days between hard workouts, whereas in the, you know, when
+
+397
+00:25:39,840 --> 00:25:41,990
+you were younger, you only needed two.
+
+398
+00:25:42,000 --> 00:25:46,710
+And you can try to fight that for a while, but that usually just leads to
+
+399
+00:25:46,720 --> 00:25:52,710
+frustration or injury or burnout or all of those things. So,
+
+400
+00:25:52,720 --> 00:25:58,390
+you know, some pain is part of training, not injury pain, but your muscles are
+
+401
+00:25:58,400 --> 00:26:01,750
+going to be sore. You're going to be a little bit tired. Like, that's that's
+
+402
+00:26:01,760 --> 00:26:06,470
+what you're signed up for. If your goal is to get better, there is going to be
+
+403
+00:26:06,480 --> 00:26:11,510
+some muscle soreness involved. Now, does that mean that you should be so sore
+
+404
+00:26:11,520 --> 00:26:15,590
+every day that you can't walk down your stairs? Absolutely not. That's a sign
+
+405
+00:26:15,600 --> 00:26:20,470
+that you're overdoing it. But if you do your long run in part of marathon
+
+406
+00:26:20,480 --> 00:26:24,870
+training, are you going to be a little sore and tired the next day? Absolutely.
+
+407
+00:26:24,880 --> 00:26:28,390
+That's kind of the point. So, the goal
+
+408
+00:26:28,400 --> 00:26:31,909
+here is not to avoid any bad feelings
+
+409
+00:26:31,919 --> 00:26:35,029
+associated with training. It's to learn
+
+410
+00:26:35,039 --> 00:26:40,390
+how to adequately manage your load and learn more about your body and how you
+
+411
+00:26:40,400 --> 00:26:45,510
+respond to training and what works best for you to meet your running goals. And
+
+412
+00:26:45,520 --> 00:26:48,149
+people's goals are different, too.
+
+413
+00:26:48,159 --> 00:26:50,390
+So, you ready for the buy or sell?
+
+414
+00:26:50,400 --> 00:26:51,029
+Yes.
+
+415
+00:26:51,039 --> 00:26:55,110
+All right. So, I'm going to start us off. So, our first buy and sell is going
+
+416
+00:26:55,120 --> 00:26:57,990
+to be We're going to get controversial here. We're going to get in trouble for
+
+417
+00:26:58,000 --> 00:27:00,549
+this, but that's okay. That's what we do. So, our first buy or sell for
+
+418
+00:27:00,559 --> 00:27:05,990
+recovery is muscle scrapers. So, you see these advertised all over social media
+
+419
+00:27:06,000 --> 00:27:06,870
+right now.
+
+420
+00:27:06,880 --> 00:27:09,269
+Andrea, are you a buy or a sell on these?
+
+421
+00:27:09,279 --> 00:27:10,870
+I am a major sell.
+
+422
+00:27:10,880 --> 00:27:15,669
+Okay. So why the whole mechanism of action of these
+
+423
+00:27:15,679 --> 00:27:19,510
+scrapers? And when we say scrapers, we're basically just talking about
+
+424
+00:27:19,520 --> 00:27:23,510
+what's usually a metal instrument. Some of them are plastic, but most of them
+
+425
+00:27:23,520 --> 00:27:27,269
+are metal. Used to assist in soft tissue
+
+426
+00:27:27,279 --> 00:27:29,990
+massage. And why do you use them?
+
+427
+00:27:30,000 --> 00:27:34,630
+Because it's easier to apply greater force to the tissue with this instrument
+
+428
+00:27:34,640 --> 00:27:39,510
+than using your hands. You can apply greater force. It's less fatiguing for
+
+429
+00:27:39,520 --> 00:27:43,269
+either yourself if you're treating yourself or if you're seeing a PT or
+
+430
+00:27:43,279 --> 00:27:47,909
+another practitioner. Doesn't take as much work from their hands if you're
+
+431
+00:27:47,919 --> 00:27:53,669
+using an instrument. But anyway, the point of using that instrument is to
+
+432
+00:27:53,679 --> 00:27:56,950
+stimulate inflammation. So, it can be
+
+433
+00:27:56,960 --> 00:28:00,230
+helpful for certain types of injuries.
+
+434
+00:28:00,240 --> 00:28:04,789
+And you know, we could have a whole podcast on what the evidence says about
+
+435
+00:28:04,799 --> 00:28:10,230
+Achilles tenopathy versus patellar tendinopathy, but the point is scraping
+
+436
+00:28:10,240 --> 00:28:13,269
+has some evidence for some types of
+
+437
+00:28:13,279 --> 00:28:19,190
+tendon disorders. There's less evidence for muscle disorders and even less
+
+438
+00:28:19,200 --> 00:28:24,389
+evidence for ligamentous disorders. But the whole point is the evidence that
+
+439
+00:28:24,399 --> 00:28:29,830
+exists is for people who are injured, not for a healthy runner who just has a
+
+440
+00:28:29,840 --> 00:28:34,950
+little bit of soreness because they did a track workout yesterday. So do not use
+
+441
+00:28:34,960 --> 00:28:38,950
+your scraper after every hard workout
+
+442
+00:28:38,960 --> 00:28:44,950
+because you're sore because it will create more inflammation and make you more sore.
+
+443
+00:28:44,960 --> 00:28:48,389
+I will say that you also need to be very careful about where you put this for
+
+444
+00:28:48,399 --> 00:28:51,990
+certain tenopathies. So the clinical practice guidelines for physical therapy
+
+445
+00:28:52,000 --> 00:28:55,110
+for Achilles tenopathy and patellotenopathy actually suggests that
+
+446
+00:28:55,120 --> 00:29:00,549
+you do not use manual therapy on the tenonopathies because it actually tends
+
+447
+00:29:00,559 --> 00:29:05,350
+to make things worse. There's and again it's not necessarily that you need to
+
+448
+00:29:05,360 --> 00:29:10,310
+help the tendon re the tendons don't remodel the same way with scraping. They
+
+449
+00:29:10,320 --> 00:29:15,190
+tend to remodel best in response to load. Right? That's and that type of
+
+450
+00:29:15,200 --> 00:29:19,590
+load is doesn't tend to help them. they respond better to tensile type loads
+
+451
+00:29:19,600 --> 00:29:24,710
+which is how they really function. So there's example of where it's like
+
+452
+00:29:24,720 --> 00:29:29,909
+actually don't use this for hamstring for lateral elbow tenopathy is actually
+
+453
+00:29:29,919 --> 00:29:33,430
+some okay stuff that's like okay yeah if you're injured and this is really
+
+454
+00:29:33,440 --> 00:29:36,389
+bothering you this has been going on too long you might be able to use this to
+
+455
+00:29:36,399 --> 00:29:41,029
+kind of kickstart a inflammatory process because a lot of times the tenonopathies
+
+456
+00:29:41,039 --> 00:29:44,149
+people think oh I should take they're inflammatory a lot of them the
+
+457
+00:29:44,159 --> 00:29:47,669
+inflammation is actually pretty minor and it's not a major factor so
+
+458
+00:29:47,679 --> 00:29:52,470
+restarting that cuz it's chronic for some people may be helpful in regards to
+
+459
+00:29:52,480 --> 00:29:55,669
+muscle. I would say this is no different than massage. If you're someone that
+
+460
+00:29:55,679 --> 00:29:58,549
+does super well, if you're just a little sore and you're like, "Oh, something
+
+461
+00:29:58,559 --> 00:30:01,190
+feels a little bit tight and I know that like it feels a little bit better after
+
+462
+00:30:01,200 --> 00:30:05,110
+massaging." Cool. But that's not helping you recover any better. That's just
+
+463
+00:30:05,120 --> 00:30:09,909
+changing the tone, right? The guarding the the tone is the resistance to
+
+464
+00:30:09,919 --> 00:30:14,310
+stretch in muscle, not tendon, not other stuff in the muscle. So pushing on it,
+
+465
+00:30:14,320 --> 00:30:17,590
+if you're someone that has sensitive hands and maybe not the best hand
+
+466
+00:30:17,600 --> 00:30:21,510
+strength or maybe you're hyper mobile, a scraper might be totally fine if that
+
+467
+00:30:21,520 --> 00:30:26,470
+helps reduce some soreness. It's not helping you adapt to training any
+
+468
+00:30:26,480 --> 00:30:28,710
+quicker. It you are pushing on things.
+
+469
+00:30:28,720 --> 00:30:32,549
+You are causing more of an inflammatory process that's not going to make you
+
+470
+00:30:32,559 --> 00:30:36,789
+recover any faster. So I'm a sell on this for recovery, but there are lots of
+
+471
+00:30:36,799 --> 00:30:40,149
+people who, hey, I feel better afterwards. Cool. It's not helping you
+
+472
+00:30:40,159 --> 00:30:45,350
+recover faster. It is helping you feel better, which are two separate things.
+
+473
+00:30:45,360 --> 00:30:48,630
+Not saying it's wrong to use it, just saying you know what's actually
+
+474
+00:30:48,640 --> 00:30:51,909
+happening.
+
+475
+00:30:51,919 --> 00:30:53,350
+Ready to move on?
+
+476
+00:30:53,360 --> 00:30:54,630
+Next topic.
+
+477
+00:30:54,640 --> 00:31:00,149
+All right. Compression clothes. Buy or sell? This is so sad.
+
+478
+00:31:00,159 --> 00:31:01,830
+Um,
+
+479
+00:31:01,840 --> 00:31:06,230
+sell. So again, well, I'll put it this
+
+480
+00:31:06,240 --> 00:31:11,590
+way. Compression clothes can help reduce swelling. Let's say you ran a marathon
+
+481
+00:31:11,600 --> 00:31:14,070
+and you're flying back the next day.
+
+482
+00:31:14,080 --> 00:31:19,269
+Wearing like medical grade compression stockings is actually a good idea to
+
+483
+00:31:19,279 --> 00:31:25,190
+reduce the risk of blood clots and reduce just some people are more likely to swell when
+
+484
+00:31:25,200 --> 00:31:28,630
+they sit on a plane for a long time or sit in a car for a long time. So those
+
+485
+00:31:28,640 --> 00:31:31,990
+stockings can certainly help.
+
+486
+00:31:32,000 --> 00:31:35,590
+They can because they reduce swelling.
+
+487
+00:31:35,600 --> 00:31:41,190
+They can help reduce delayed onset muscle soreness as a result of the edema
+
+488
+00:31:41,200 --> 00:31:46,310
+that happens with delayed onset muscle soreness. But again, do they help you
+
+489
+00:31:46,320 --> 00:31:50,310
+recover between sessions? No. They're
+
+490
+00:31:50,320 --> 00:31:54,630
+better after a race where your goal
+
+491
+00:31:54,640 --> 00:31:59,909
+really isn't, okay, I need to recover for this next session, but I need to
+
+492
+00:31:59,919 --> 00:32:04,149
+feel better because I'm going to be very sore the next day.
+
+493
+00:32:04,159 --> 00:32:08,149
+So I'm also a cell that I think we and this has probably been advertised the
+
+494
+00:32:08,159 --> 00:32:12,389
+wrong way and we're looking at the wrong system with this. So compression
+
+495
+00:32:12,399 --> 00:32:16,149
+garments have been used for years for things called lympadeema. That's a
+
+496
+00:32:16,159 --> 00:32:19,350
+problem with your lymphatic system which most people don't know about. You have
+
+497
+00:32:19,360 --> 00:32:23,430
+your arteries carry blood flow away from the heart. Veins bring it back. There's
+
+498
+00:32:23,440 --> 00:32:27,269
+a whole another system called your lymphatic system that helps move fluid
+
+499
+00:32:27,279 --> 00:32:31,110
+and actually some other materials throughout your body. that system if
+
+500
+00:32:31,120 --> 00:32:34,230
+it's not functioning well you can get additional swelling and so that's what
+
+501
+00:32:34,240 --> 00:32:37,750
+lympadeema is. If you've ever seen somebody post breast cancer where they
+
+502
+00:32:37,760 --> 00:32:40,389
+remove some of the lymph nodes which are also part of your immune system where
+
+503
+00:32:40,399 --> 00:32:43,269
+you can get excessive swelling in the arm. You may have seen someone with legs
+
+504
+00:32:43,279 --> 00:32:45,990
+that seem very very swollen abnormally.
+
+505
+00:32:46,000 --> 00:32:49,909
+That can be lympadeema. There's a couple other things that may cause that. But
+
+506
+00:32:49,919 --> 00:32:53,110
+compression garments have been shown to be very effective at helping reducing
+
+507
+00:32:53,120 --> 00:32:57,509
+the volume of fluid in the area because normally the veins and the muscles the
+
+508
+00:32:57,519 --> 00:33:00,870
+smooth muscles help pump that stuff out of there. Those aren't working. Yeah.
+
+509
+00:33:00,880 --> 00:33:05,990
+So, compression garments, great for reducing swelling. Very good evidence on
+
+510
+00:33:06,000 --> 00:33:09,990
+planes are reducing redu uh reducing the risk of DVT. So, I have compression
+
+511
+00:33:10,000 --> 00:33:13,029
+stockings all the time just because I tend to swell for some reason. That's
+
+512
+00:33:13,039 --> 00:33:15,269
+just a problem with my lymphatic system.
+
+513
+00:33:15,279 --> 00:33:19,509
+But in terms of facilitating recovery of muscle,
+
+514
+00:33:19,519 --> 00:33:23,029
+no, it really hasn't been shown to be that effective. There's been a study
+
+515
+00:33:23,039 --> 00:33:26,149
+here and there that were very poorly done that were had a lot of bias because
+
+516
+00:33:26,159 --> 00:33:28,710
+it was sponsored by the company. is like, oh, but then when they do larger
+
+517
+00:33:28,720 --> 00:33:32,789
+scale stud studies that are very well done, randomized control tri, it just
+
+518
+00:33:32,799 --> 00:33:36,149
+doesn't come out. So, another thing that, hey, it there's a lot of people
+
+519
+00:33:36,159 --> 00:33:39,830
+go, I feel a lot better with this. And yeah, having some compression may make
+
+520
+00:33:39,840 --> 00:33:42,230
+you feel better, but that's not your muscles, that's your nervous system
+
+521
+00:33:42,240 --> 00:33:46,470
+going, ah, I like this like squeeze or going, hey, if you're someone that has a
+
+522
+00:33:46,480 --> 00:33:50,230
+little extra swelling that occurs, they're great tools to reduce that
+
+523
+00:33:50,240 --> 00:33:52,310
+because it can keep mobility going.
+
+524
+00:33:52,320 --> 00:33:55,190
+There are a lot of people who use them in races. If you're someone that swells,
+
+525
+00:33:55,200 --> 00:33:56,630
+it helps them feel a little bit better.
+
+526
+00:33:56,640 --> 00:34:01,110
+It provides a little extra pressure to keep things moving, but facilitating
+
+527
+00:34:01,120 --> 00:34:05,350
+recovery and faster recovery. Sell, right?
+
+528
+00:34:05,360 --> 00:34:05,669
+Yeah.
+
+529
+00:34:05,679 --> 00:34:09,109
+You touched a little bit on this, but compression garments and it could be
+
+530
+00:34:09,119 --> 00:34:13,589
+like a full, you know, a compression stocking or even just like a compression
+
+531
+00:34:13,599 --> 00:34:15,349
+sleeve for your knee.
+
+532
+00:34:15,359 --> 00:34:18,710
+Compression has been shown to reduce pain. That's
+
+533
+00:34:18,720 --> 00:34:23,990
+why those basic knee sleeves can make people with knee arthritis feel better.
+
+534
+00:34:24,000 --> 00:34:28,550
+Not because it's making your arthritis any better, but because the sensory
+
+535
+00:34:28,560 --> 00:34:33,109
+input of the compression helps block some of the pain signal
+
+536
+00:34:33,119 --> 00:34:38,790
+coming from your knee. So again, if you did a your long run and your legs are
+
+537
+00:34:38,800 --> 00:34:43,270
+sore, putting on like compression tights might make you feel better,
+
+538
+00:34:43,280 --> 00:34:46,389
+but not helping you recover faster.
+
+539
+00:34:46,399 --> 00:34:51,430
+Right. Although it actually might help facilitate you doing something that
+
+540
+00:34:51,440 --> 00:34:53,190
+might help a little bit of recovery.
+
+541
+00:34:53,200 --> 00:34:54,069
+That's true.
+
+542
+00:34:54,079 --> 00:34:57,750
+Actually goes into our next thing. So if it reduces pain a little bit and allows
+
+543
+00:34:57,760 --> 00:35:02,230
+you to do this next thing, that may be okay. So buy or sell
+
+544
+00:35:02,240 --> 00:35:04,630
+recovery runs.
+
+545
+00:35:04,640 --> 00:35:09,829
+Buy. Although I will refer back to the episode David and I recorded a couple
+
+546
+00:35:09,839 --> 00:35:12,870
+weeks ago. One of the topics was
+
+547
+00:35:12,880 --> 00:35:16,230
+recovery runs or recovery walks. So
+
+548
+00:35:16,240 --> 00:35:21,589
+depending on your fitness level, a recovery run might not actually be
+
+549
+00:35:21,599 --> 00:35:24,630
+recovery. So, like if your normal easy
+
+550
+00:35:24,640 --> 00:35:28,550
+run pace is like 10 to 11 minute miles
+
+551
+00:35:28,560 --> 00:35:32,710
+to actually run slow enough where your heart rate is low enough where it's
+
+552
+00:35:32,720 --> 00:35:37,670
+recovery, you'd actually be better off walking. And what's the purpose of a
+
+553
+00:35:37,680 --> 00:35:42,230
+recovery run or active recovery? It's to get you moving, to get blood flow to
+
+554
+00:35:42,240 --> 00:35:47,829
+your muscles, loosen up your joints, but to not stimulate your cardiovascular
+
+555
+00:35:47,839 --> 00:35:53,270
+system so much that it's increasing your training load. So if your normal easy
+
+556
+00:35:53,280 --> 00:35:56,310
+run pace is an 8minute mile, then you
+
+557
+00:35:56,320 --> 00:36:01,190
+could go do a recovery run at 9:30 to 10-minute pace and that really is going
+
+558
+00:36:01,200 --> 00:36:05,349
+to be a recovery for you. But it is pace
+
+559
+00:36:05,359 --> 00:36:08,150
+dependent. A recovery walk can be just
+
+560
+00:36:08,160 --> 00:36:11,670
+as good for slower runners, but
+
+561
+00:36:11,680 --> 00:36:17,030
+absolutely active recovery is a good way to recover from a hard session. And
+
+562
+00:36:17,040 --> 00:36:20,870
+there are a lot of elite runners that have found uh that even recover like too
+
+563
+00:36:20,880 --> 00:36:23,670
+much mileage for them just they can't handle it. There's certain people can
+
+564
+00:36:23,680 --> 00:36:26,150
+handle certain things and other people can't. So there's a lot of people will
+
+565
+00:36:26,160 --> 00:36:30,310
+go hey instead of recovery run crossraining might be better. Getting on
+
+566
+00:36:30,320 --> 00:36:32,470
+the bike getting in the pool. We know
+
+567
+00:36:32,480 --> 00:36:37,030
+that appropriate like low lowle activity
+
+568
+00:36:37,040 --> 00:36:40,870
+does get good blood flow. It does actually tend to help recovery. It just
+
+569
+00:36:40,880 --> 00:36:45,670
+again I am also a buy on this but I'm a buy asterisk sign with how you do them.
+
+570
+00:36:45,680 --> 00:36:50,710
+If you're running your recovery run hard or you go do a long recovery run, that's
+
+571
+00:36:50,720 --> 00:36:53,270
+not that's not a recovery run, right?
+
+572
+00:36:53,280 --> 00:36:58,230
+That's a long run, right? So that and that has its own stimulus that
+
+573
+00:36:58,240 --> 00:37:01,990
+you're then blunting the appropriate recovery response from. You can't
+
+574
+00:37:02,000 --> 00:37:05,910
+there's only so much you can stack before you exceed your body's ability to
+
+575
+00:37:05,920 --> 00:37:10,069
+recover. So if you're doing them the right way, great. And I told this story
+
+576
+00:37:10,079 --> 00:37:14,470
+before, but before I left for college, um when I was before I left for PT
+
+577
+00:37:14,480 --> 00:37:17,510
+school, when I finished college, there was a bunch of really awesome Kenny
+
+578
+00:37:17,520 --> 00:37:21,190
+Ethiopians that let me join them in downtown Portland for easy runs, uh and
+
+579
+00:37:21,200 --> 00:37:24,790
+workouts where they crush me. But coming off college, they always made fun of me
+
+580
+00:37:24,800 --> 00:37:27,270
+cuz a they were like, "Dude, slow down.
+
+581
+00:37:27,280 --> 00:37:32,470
+We'd be running 10, 12, these are like 205, 206 marathoners. They'd be running
+
+582
+00:37:32,480 --> 00:37:36,630
+10-minute miles." And I'm like, "Dude, I don't run slower than like 7:30. I don't
+
+583
+00:37:36,640 --> 00:37:40,310
+know what's wrong with And they said, "You need to chill out." And then they
+
+584
+00:37:40,320 --> 00:37:43,349
+would they by the end of the run, they would be every run was a progression
+
+585
+00:37:43,359 --> 00:37:48,230
+run. Start out 10 11 minute pace, progress in and we'd be going 7:30, 6:30
+
+586
+00:37:48,240 --> 00:37:51,510
+by the the end. But they were very cautious with that. But then
+
+587
+00:37:51,520 --> 00:37:56,950
+every the runs were so slow and then the workouts were so fast and I was like,
+
+588
+00:37:56,960 --> 00:38:01,030
+"Oh, it took me a couple weeks and I finally figured it out." And I'm like, "Yeah."
+
+589
+00:38:01,040 --> 00:38:04,870
+So how you do it is really key and probably a lot of people run the
+
+590
+00:38:04,880 --> 00:38:07,109
+recovery runs too fast. Absolutely.
+
+591
+00:38:07,119 --> 00:38:12,950
+Yeah. And I would also be a buy for recovery cross trainining. I use cycling
+
+592
+00:38:12,960 --> 00:38:18,150
+as a big part of my recovery from my hard workouts. And if you are
+
+593
+00:38:18,160 --> 00:38:22,230
+comfortable on a bike or if you enjoy riding a stationary bike, cycling is
+
+594
+00:38:22,240 --> 00:38:27,190
+just such nice recovery from running because it's low impact. If you're sore,
+
+595
+00:38:27,200 --> 00:38:30,230
+you don't get that pounding. I find a 30
+
+596
+00:38:30,240 --> 00:38:35,829
+minute easy ride fixes a lot of soreness for me from harder runs.
+
+597
+00:38:35,839 --> 00:38:40,310
+Yeah. So, we finally had a buy even though we had an aster sign. So, it's fine.
+
+598
+00:38:40,320 --> 00:38:43,589
+So, buy or sell foam rolling or roll
+
+599
+00:38:43,599 --> 00:38:47,670
+recovery type devices.
+
+600
+00:38:47,680 --> 00:38:50,870
+I'm a sell because what we're really
+
+601
+00:38:50,880 --> 00:38:53,910
+talking about here is does this tool
+
+602
+00:38:53,920 --> 00:38:57,030
+help you recover? And it does not. Now,
+
+603
+00:38:57,040 --> 00:39:02,630
+do I foam roll after some hard workouts to feel better? Absolutely. If I'm sore
+
+604
+00:39:02,640 --> 00:39:08,069
+and I go foam roll for 5 minutes, I feel better afterwards. But did that speed
+
+605
+00:39:08,079 --> 00:39:13,910
+along my recovery process? No. It just made me feel better. So, there you're
+
+606
+00:39:13,920 --> 00:39:17,750
+kind hopefully our listeners are starting to see a pattern here. There's
+
+607
+00:39:17,760 --> 00:39:22,310
+a lot of things that can make you feel better temporarily and there's nothing
+
+608
+00:39:22,320 --> 00:39:27,589
+wrong with that, but they don't actually speed up the recovery process. There are
+
+609
+00:39:27,599 --> 00:39:32,310
+some things that can't be rushed and recovery from hard training is actually
+
+610
+00:39:32,320 --> 00:39:34,230
+one of them.
+
+611
+00:39:34,240 --> 00:39:37,670
+I definitely agree that I'm also a cell and for the same reasons going, "Yeah,
+
+612
+00:39:37,680 --> 00:39:40,310
+there's a lot of people that do very well. It's like the muscle scrapes,
+
+613
+00:39:40,320 --> 00:39:44,390
+right? They do very well and they feel a lot better after massage. Some people
+
+614
+00:39:44,400 --> 00:39:47,990
+feel awful, right? they don't like being touched, right? Other people, they
+
+615
+00:39:48,000 --> 00:39:51,910
+really like that that in that sensory input of the pressure, things like that,
+
+616
+00:39:51,920 --> 00:39:57,829
+and it tends to help things relax and but it's not making you recover any
+
+617
+00:39:57,839 --> 00:39:58,870
+better.
+
+618
+00:39:58,880 --> 00:40:03,109
+And where I would really do caution is if you're using foam rolling or muscle
+
+619
+00:40:03,119 --> 00:40:07,589
+scrapers so you can go run hard again when you should be recovering, then it's
+
+620
+00:40:07,599 --> 00:40:11,589
+like a double cell. You can use it to feel better, but you still need to
+
+621
+00:40:11,599 --> 00:40:15,349
+respect your body and you can't rush that time. It takes a certain amount of
+
+622
+00:40:15,359 --> 00:40:19,190
+time for injuries, for tissues to heal.
+
+623
+00:40:19,200 --> 00:40:23,109
+You can't rush that. That's just the way it goes. There are some things you can
+
+624
+00:40:23,119 --> 00:40:28,710
+do to facilitate it that we're going to talk about, but that again for recovery,
+
+625
+00:40:28,720 --> 00:40:33,750
+no. For feeling better, yeah, absolutely. Those are great, but not for recovery.
+
+626
+00:40:33,760 --> 00:40:39,270
+On the same vein, buy or sell the gun and percussion massagers?
+
+627
+00:40:39,280 --> 00:40:44,950
+Same thing. Sell. I use my the gun every day before my runs. I just feel like it
+
+628
+00:40:44,960 --> 00:40:49,990
+helps me loosen up slightly, especially my calves, which tend to be tight. But
+
+629
+00:40:50,000 --> 00:40:52,310
+again, did it help me recover?
+
+630
+00:40:52,320 --> 00:40:57,030
+Absolutely none. But for me, that percussion just does something to my
+
+631
+00:40:57,040 --> 00:41:00,950
+soft tissue and makes me feel better before I go running. So, I use it, but
+
+632
+00:41:00,960 --> 00:41:02,950
+it has nothing to do with recovering.
+
+633
+00:41:02,960 --> 00:41:06,470
+Yep. Same thing. I am also a cell. It will definitely make you feel better,
+
+634
+00:41:06,480 --> 00:41:10,790
+but is it going to facilitate tissue recovery and allow you to do more? No.
+
+635
+00:41:10,800 --> 00:41:12,710
+And so, you got to be very careful.
+
+636
+00:41:12,720 --> 00:41:16,950
+There are also some people that do not respond very well to vibration and
+
+637
+00:41:16,960 --> 00:41:21,829
+that's kind of there. Your sensory system has several different types of
+
+638
+00:41:21,839 --> 00:41:26,790
+things that come into it. So light touch, deep pressure, vibration,
+
+639
+00:41:26,800 --> 00:41:30,390
+temperature, those are all different pathways and nerves that like some
+
+640
+00:41:30,400 --> 00:41:34,710
+people respond very very well to and other people don't. So don't take this
+
+641
+00:41:34,720 --> 00:41:38,069
+as a one-sizefits-all. It's a hey, this
+
+642
+00:41:38,079 --> 00:41:43,190
+typically can make you feel better. But again, smacking your muscle repeatedly
+
+643
+00:41:43,200 --> 00:41:48,870
+is not actually going to heal the tissue damage of training any faster. It will
+
+644
+00:41:48,880 --> 00:41:52,390
+make your brain go, "Oh, this doesn't hurt as much." But that doesn't mean
+
+645
+00:41:52,400 --> 00:41:56,230
+things have healed. So, we're not trying to freak you out just going, "You can't
+
+646
+00:41:56,240 --> 00:42:00,630
+beat time." You definitely can't beat sleep, nutrition, and appropriate training,
+
+647
+00:42:00,640 --> 00:42:04,470
+right? Yeah. I think I think at this point in our conversation, it's
+
+648
+00:42:04,480 --> 00:42:07,750
+important. So, people are probably like, "Okay, they've sold on almost
+
+649
+00:42:07,760 --> 00:42:11,349
+everything. Well, what actually does help with the recovery?
+
+650
+00:42:11,359 --> 00:42:11,750
+Yeah,
+
+651
+00:42:11,760 --> 00:42:23,589
+the big things. Sleep.
+
+652
+00:42:23,599 --> 00:42:27,750
+So, what actually does help with recovery? The big three things. Sleep,
+
+653
+00:42:27,760 --> 00:42:33,510
+proper nutrition, and a well-designed training plan that is flexible with your
+
+654
+00:42:33,520 --> 00:42:39,109
+life. So, you know, you can lay out your training for your next race, whether
+
+655
+00:42:39,119 --> 00:42:42,630
+it's a 5K, half marathon, marathon.
+
+656
+00:42:42,640 --> 00:42:45,750
+Life is going to get in the way. Stuff's going to happen.
+
+657
+00:42:45,760 --> 00:42:49,670
+And the best athletes are the best at
+
+658
+00:42:49,680 --> 00:42:54,550
+not rigidly sticking to a training plan just because that's what you wrote down
+
+659
+00:42:54,560 --> 00:42:59,510
+3 months ago. You've got to roll with the punches and know like if you slept
+
+660
+00:42:59,520 --> 00:43:04,470
+an hour last night, today is probably not the day to go do your 18 mile long
+
+661
+00:43:04,480 --> 00:43:09,910
+run. Like push that off until you're a little in a better state of u
+
+662
+00:43:09,920 --> 00:43:11,030
+preparation.
+
+663
+00:43:11,040 --> 00:43:15,990
+Yeah. If you have that flexibility there, a lot of people or skip it. Yeah.
+
+664
+00:43:16,000 --> 00:43:21,109
+Skip it and move on to the next one because especially when it comes to marathon
+
+665
+00:43:21,119 --> 00:43:27,109
+training, there's very little room for error. Like if you overdo it one week,
+
+666
+00:43:27,119 --> 00:43:30,230
+unless your next week adapts and
+
+667
+00:43:30,240 --> 00:43:36,150
+decreases to reflect the increased unplanned load, then you're probably
+
+668
+00:43:36,160 --> 00:43:39,510
+just going to set yourself up for an injury or getting sick.
+
+669
+00:43:39,520 --> 00:43:42,790
+Yep. Now, I know we've been beating on this, but we actually mentioned this
+
+670
+00:43:42,800 --> 00:43:46,390
+earlier. You talked about this. How about ice baths?
+
+671
+00:43:46,400 --> 00:43:51,190
+H Okay. So like in the example of uh the
+
+672
+00:43:51,200 --> 00:43:55,750
+tour to France or what is the race in Oregon called?
+
+673
+00:43:55,760 --> 00:43:56,550
+Oh, hood to coast.
+
+674
+00:43:56,560 --> 00:43:57,910
+Hood to coast. Yeah.
+
+675
+00:43:57,920 --> 00:44:03,190
+So where you're running multiple you know either you're racing every day for
+
+676
+00:44:03,200 --> 00:44:08,309
+several days or you're doing several run segment over the course of several days
+
+677
+00:44:08,319 --> 00:44:13,349
+or you're a track athlete and you've got prelims and finals and whatnot.
+
+678
+00:44:13,359 --> 00:44:18,390
+An ice bath can absolutely help reduce inflammation so that you're ready to
+
+679
+00:44:18,400 --> 00:44:21,829
+race the next day. So in that sense of
+
+680
+00:44:21,839 --> 00:44:25,829
+recovery, yes, they are very effective.
+
+681
+00:44:25,839 --> 00:44:29,190
+But if you're not trying to perform
+
+682
+00:44:29,200 --> 00:44:33,990
+backtoback days, if you just again using like a marathon training block example,
+
+683
+00:44:34,000 --> 00:44:38,069
+if you do your long run and do an ice bath cuz you don't want to be sore the
+
+684
+00:44:38,079 --> 00:44:42,550
+next day, it will help with your soreness, but it will also blunt the
+
+685
+00:44:42,560 --> 00:44:45,190
+inflammatory response that was meant to
+
+686
+00:44:45,200 --> 00:44:48,790
+help you get stronger. So in that sense,
+
+687
+00:44:48,800 --> 00:44:52,870
+you should not use an ice bath in regular training because you are
+
+688
+00:44:52,880 --> 00:44:57,589
+blunting the training effect. Yeah, I have to comment on this. Social media
+
+689
+00:44:57,599 --> 00:45:01,349
+and just people in general have given inflammation a bad name. Like if
+
+690
+00:45:01,359 --> 00:45:04,950
+somebody's like, "Oh, you're just inflamed." You they're probably a
+
+691
+00:45:04,960 --> 00:45:09,109
+to be honest. Like there inflammation happens naturally. That's your body's
+
+692
+00:45:09,119 --> 00:45:13,670
+response to tissue injuries or something going on. If you wanted no inflammation,
+
+693
+00:45:13,680 --> 00:45:18,950
+you would die because a you would not have an immune response. B your body
+
+694
+00:45:18,960 --> 00:45:21,910
+would not adapt to the things that you the stresses you placed upon it from a
+
+695
+00:45:21,920 --> 00:45:25,270
+physiological or muscular skeleal standpoint. That's part of the process.
+
+696
+00:45:25,280 --> 00:45:30,069
+Inflammation is not bad. When it starts to get in the way of things, like you're
+
+697
+00:45:30,079 --> 00:45:33,990
+so like inflamed up, you can't move at all. Your body's trying to tell you go,
+
+698
+00:45:34,000 --> 00:45:36,710
+"Hey, maybe this should move." And there's some exceptions that like ankle
+
+699
+00:45:36,720 --> 00:45:38,710
+sprain. Some people will swell up a ton.
+
+700
+00:45:38,720 --> 00:45:41,829
+If you can get some of that out of there and keep them moving, yes, but that
+
+701
+00:45:41,839 --> 00:45:44,710
+doesn't mean you can just return back to sport with a grade three ankle sprain.
+
+702
+00:45:44,720 --> 00:45:46,550
+That means, dude, you broke that thing.
+
+703
+00:45:46,560 --> 00:45:50,069
+Your ankle's swollen for a reason. We can try to get some of that down to help
+
+704
+00:45:50,079 --> 00:45:53,510
+you move a little better, but no, you're not returning to run. You got to wait.
+
+705
+00:45:53,520 --> 00:45:57,750
+You got to let the tissue heal. Like we're going to help you feel better, but
+
+706
+00:45:57,760 --> 00:46:02,550
+there are limits. So the ice baths, yes, are very, very effective that. But they
+
+707
+00:46:02,560 --> 00:46:06,230
+can blunt training responses and when used for performance in the middle of
+
+708
+00:46:06,240 --> 00:46:10,550
+like repeated racing, yes. But everybody is getting on board with like the coal
+
+709
+00:46:10,560 --> 00:46:14,309
+plunges, stuff like that. You have to realize that is for something completely
+
+710
+00:46:14,319 --> 00:46:17,589
+different. And that can get in the way of adaptations, especially if you're
+
+711
+00:46:17,599 --> 00:46:23,589
+training really hard for ongoing training, not racing, but
+
+712
+00:46:23,599 --> 00:46:26,790
+training to get better. That can get in the way. So, you have to ask yourself
+
+713
+00:46:26,800 --> 00:46:30,470
+which of these physiological things are most important to me. And balance that
+
+714
+00:46:30,480 --> 00:46:33,190
+out. You can't get everything you want.
+
+715
+00:46:33,200 --> 00:46:37,990
+You have to make concessions somewhere, right? And I think another good point to
+
+716
+00:46:38,000 --> 00:46:42,550
+make here is some people might say, "Oh, well, the only way I can get through a
+
+717
+00:46:42,560 --> 00:46:48,230
+marathon training block is to cold plunge or go to a recovery place and do cryo."
+
+718
+00:46:48,240 --> 00:46:48,790
+Great.
+
+719
+00:46:48,800 --> 00:46:52,470
+That might be so one runners tend to
+
+720
+00:46:52,480 --> 00:46:56,550
+overdo their training. Like in any type of training, you can talk
+
+721
+00:46:56,560 --> 00:47:01,990
+about like the minimal effective dose, right? If your goal is to run a three-hour
+
+722
+00:47:02,000 --> 00:47:07,750
+marathon, well, what's the minimal effective dose of mileage intensity that
+
+723
+00:47:07,760 --> 00:47:09,670
+you need to do to achieve that goal?
+
+724
+00:47:09,680 --> 00:47:14,870
+That's what you should do because that will reduce your risk of getting injured
+
+725
+00:47:14,880 --> 00:47:18,390
+and ill. No matter what you're training
+
+726
+00:47:18,400 --> 00:47:22,950
+for, your goals, you probably need to do, and I mean there are some
+
+727
+00:47:22,960 --> 00:47:26,069
+exceptions. There are some people who are massively undertrained for what
+
+728
+00:47:26,079 --> 00:47:29,270
+they're trying to do, but I'm not talking about them.
+
+729
+00:47:29,280 --> 00:47:34,470
+Like, you can get sick and miss a week of training and still be perfectly on
+
+730
+00:47:34,480 --> 00:47:35,990
+track for your goals.
+
+731
+00:47:36,000 --> 00:47:41,510
+If you have pain and you have to take a few days off running and cross train,
+
+732
+00:47:41,520 --> 00:47:46,470
+you are still going to be perfectly on track with your goals. So, if you find
+
+733
+00:47:46,480 --> 00:47:51,829
+that your level, the training you're doing is leaving you so sore all the
+
+734
+00:47:51,839 --> 00:47:57,589
+time that you feel like you need to use all of these recovery modalities,
+
+735
+00:47:57,599 --> 00:48:03,430
+it might be a sign to look at your training plan, also your sleep, also
+
+736
+00:48:03,440 --> 00:48:06,390
+your nutrition, because you shouldn't be
+
+737
+00:48:06,400 --> 00:48:10,230
+in severe pain most days of the week
+
+738
+00:48:10,240 --> 00:48:15,349
+with a proper training, nutrition, and sleep regimen.
+
+739
+00:48:15,359 --> 00:48:19,030
+You know, I got to shout out Chris Johnson, who is an amazing PT up at
+
+740
+00:48:19,040 --> 00:48:22,230
+Washington that I've looked up to for a long time. I got to meet him at CSM last
+
+741
+00:48:22,240 --> 00:48:25,670
+year. He was awesome and I need to contact him and get him on the podcast
+
+742
+00:48:25,680 --> 00:48:28,069
+here because we have so many good conversations.
+
+743
+00:48:28,079 --> 00:48:32,309
+Um, especially as a fellow Masters runner, but he put up a thing on
+
+744
+00:48:32,319 --> 00:48:37,510
+Instagram the other day that was looking at like fitness and health.
+
+745
+00:48:37,520 --> 00:48:38,150
+Yes.
+
+746
+00:48:38,160 --> 00:48:42,150
+And I thought that was so great where it was like low fitness, low health, right?
+
+747
+00:48:42,160 --> 00:48:45,190
+That's one thing. But a lot of people when they start getting really high
+
+748
+00:48:45,200 --> 00:48:49,109
+fitness, they often have really poor health at the same time. Usually they're
+
+749
+00:48:49,119 --> 00:48:50,950
+overtraining. They're not getting enough. They're not sleeping enough.
+
+750
+00:48:50,960 --> 00:48:54,950
+They're not eating enough. And you don't want to be there. You want to be in the
+
+751
+00:48:54,960 --> 00:48:58,870
+optimal the the high performance or high
+
+752
+00:48:58,880 --> 00:49:03,349
+yeah high fitness, high health, which may not seem as sexy as the other one,
+
+753
+00:49:03,359 --> 00:49:07,750
+and you may not be like be crushing as crazy workouts, but in terms of your
+
+754
+00:49:07,760 --> 00:49:11,030
+longevity and actually improving and getting better over time without getting
+
+755
+00:49:11,040 --> 00:49:15,190
+interrupted by injury. Yeah. So, yeah, if you're so sore you can't, and there's
+
+756
+00:49:15,200 --> 00:49:18,710
+going to be exceptions, like ultramarathoners, like, you know, you're
+
+757
+00:49:18,720 --> 00:49:21,190
+going to be sore all the time because that's what you're doing to yourself.
+
+758
+00:49:21,200 --> 00:49:24,950
+Should you probably see if you can actually adapt to the training? Yeah. Is
+
+759
+00:49:24,960 --> 00:49:28,390
+it always fully possible? Maybe not. But a lot of a lot of athletes, like, if you
+
+760
+00:49:28,400 --> 00:49:33,589
+are that sore all the time, it's one workout doesn't make you better, right?
+
+761
+00:49:33,599 --> 00:49:38,470
+It's the stacking of weeks and weeks and weeks on on end healthy consistently,
+
+762
+00:49:38,480 --> 00:49:42,150
+that actually gets your body to adapt to what you're asking for. And it takes
+
+763
+00:49:42,160 --> 00:49:46,549
+time. It takes four to six 6 to 8 weeks, sometimes 8 to 12 weeks to actually see
+
+764
+00:49:46,559 --> 00:49:51,190
+some changes. It takes time. So if you rush that, you know, the next thing
+
+765
+00:49:51,200 --> 00:49:53,589
+we're going to I'm going to speed through this. Recovery slides, walking
+
+766
+00:49:53,599 --> 00:49:57,030
+shoes, the same thing. Those have never been shown to facilitate recovery.
+
+767
+00:49:57,040 --> 00:50:01,670
+They're comfortable as hell. Like it's like, oh, this is nice, right? They feel
+
+768
+00:50:01,680 --> 00:50:04,549
+great. Like they're a little they're a little overpriced sometimes. Do they
+
+769
+00:50:04,559 --> 00:50:07,910
+feel good? Are they comfortable? The nice rocker soul. That one. What is
+
+770
+00:50:07,920 --> 00:50:11,670
+that? That Nike the like sensory input one. I'm like I kind of want to try
+
+771
+00:50:11,680 --> 00:50:13,670
+that. Like I that feels interesting.
+
+772
+00:50:13,680 --> 00:50:15,109
+That's not going to facilitate recovery.
+
+773
+00:50:15,119 --> 00:50:18,309
+It's just going to provide a different stimulus to make you feel different or
+
+774
+00:50:18,319 --> 00:50:22,069
+feel better. That's fine. That's fine to feel better, but it doesn't mean it's
+
+775
+00:50:22,079 --> 00:50:24,630
+helping you recover faster. We're not telling you that you should feel like
+
+776
+00:50:24,640 --> 00:50:27,750
+crap all the time. Like, you can totally use this stuff, but you need to be
+
+777
+00:50:27,760 --> 00:50:31,190
+honest that it's not helping you recover faster.
+
+778
+00:50:31,200 --> 00:50:34,470
+If you think you're feeling better, that's when you might, if you haven't
+
+779
+00:50:34,480 --> 00:50:37,270
+actually recovered, that's where you can over push. And we're not telling you
+
+780
+00:50:37,280 --> 00:50:41,750
+don't ever push at all, but people generally tend to do too much there. And
+
+781
+00:50:41,760 --> 00:50:43,910
+andrew's totally right. There are lots of people who are definitely
+
+782
+00:50:43,920 --> 00:50:48,390
+undertrained. Like people haven't done enough to actually go run a marathon and
+
+783
+00:50:48,400 --> 00:50:52,549
+then they show up in our offices and I'm like, you're training like 15 miles a
+
+784
+00:50:52,559 --> 00:50:56,230
+week to go run a marathon like that. No, you can't you can't do that. Like unless
+
+785
+00:50:56,240 --> 00:51:00,230
+you're getting massive cross training that you didn't tell us about. Like no.
+
+786
+00:51:00,240 --> 00:51:04,710
+But most runners the sport tends to attract people that like to do a lot.
+
+787
+00:51:04,720 --> 00:51:09,510
+And so the minimal effective dosage, Jack Daniels talked about this all the
+
+788
+00:51:09,520 --> 00:51:12,630
+time, one of the most famous coaches out there would say, "Do the least amount
+
+789
+00:51:12,640 --> 00:51:18,390
+you need to get the most." Yep. Um, just one more comment along the
+
+790
+00:51:18,400 --> 00:51:21,109
+lines of, you know, the fitness and
+
+791
+00:51:21,119 --> 00:51:26,390
+health grid is another concept I read recently and I forget who posted it, it
+
+792
+00:51:26,400 --> 00:51:31,829
+might have been Chris Johnson, is that performance is not proof of health.
+
+793
+00:51:31,839 --> 00:51:36,710
+Yeah. Yeah, like and I think talking about red relative energy deficiency in
+
+794
+00:51:36,720 --> 00:51:41,750
+sport, you can be massively underfueled
+
+795
+00:51:41,760 --> 00:51:45,030
+and still perform the best that you ever
+
+796
+00:51:45,040 --> 00:51:50,790
+have for a while and then it is all going to come crashing down. So just
+
+797
+00:51:50,800 --> 00:51:54,950
+because you are running well is not a
+
+798
+00:51:54,960 --> 00:51:58,390
+sign that you are doing things right. So
+
+799
+00:51:58,400 --> 00:52:03,510
+that I I've heard it a lot from patients and just people I know like,
+
+800
+00:52:03,520 --> 00:52:08,630
+"Oh, I must be okay cuz I'm running fast." Well, that is not necessarily
+
+801
+00:52:08,640 --> 00:52:13,829
+true. If you're running fast, but you also lost 10 lbs over the course of
+
+802
+00:52:13,839 --> 00:52:17,270
+this, you know, marathon block, that
+
+803
+00:52:17,280 --> 00:52:21,589
+might be a problem brewing. Um, if
+
+804
+00:52:21,599 --> 00:52:26,150
+you're running fast but you're sore all the time and you're not sleeping again,
+
+805
+00:52:26,160 --> 00:52:29,990
+like you're running fast now, but that doesn't mean what you're doing is okay,
+
+806
+00:52:30,000 --> 00:52:35,109
+and it doesn't mean you're going to be okay a month from now. So, performance
+
+807
+00:52:35,119 --> 00:52:37,910
+is not a proof of health necessarily.
+
+808
+00:52:37,920 --> 00:52:42,790
+My my story on that is that in college, I did run pretty quick. My last year, my
+
+809
+00:52:42,800 --> 00:52:46,549
+junior year was great, won conference and all this stuff. My freshman year or
+
+810
+00:52:46,559 --> 00:52:49,190
+my my my fall of senior year did great.
+
+811
+00:52:49,200 --> 00:52:51,190
+made it to nationals for cross country.
+
+812
+00:52:51,200 --> 00:52:53,349
+Was very sick and didn't do well there.
+
+813
+00:52:53,359 --> 00:52:57,589
+Fine. Stayed up all night trying to do a final project. My
+
+814
+00:52:57,599 --> 00:53:02,230
+spring track of senior year just fell apart. I I was running 100 plus mile was
+
+815
+00:53:02,240 --> 00:53:05,829
+a week. I was trying to do everything I could. And it wasn't until like it just
+
+816
+00:53:05,839 --> 00:53:08,870
+fell apart. I didn't do well. I didn't hit the times I want. It wasn't until
+
+817
+00:53:08,880 --> 00:53:13,670
+that summer um post college where I actually was did a little bit less
+
+818
+00:53:13,680 --> 00:53:17,910
+mileage, was getting more sleep, was getting a little bit better qu like
+
+819
+00:53:17,920 --> 00:53:23,030
+balance in my quality that I actually ran my 5k PR during the summer ran 1445
+
+820
+00:53:23,040 --> 00:53:26,069
+and it was when I was least expecting cuz I'm like I'm not getting as much
+
+821
+00:53:26,079 --> 00:53:30,630
+miles in, you know, I'm, you know, working a little bit more. I'm just kind
+
+822
+00:53:30,640 --> 00:53:34,710
+of chilling out. And then that came out of nowhere and I went, "Oh,
+
+823
+00:53:34,720 --> 00:53:39,190
+like I thought I was performing well before, but it I was overreaching and
+
+824
+00:53:39,200 --> 00:53:42,390
+was trying to do too much." And again, do the least amount of knees you need to
+
+825
+00:53:42,400 --> 00:53:46,230
+get to get better and adapt to it. And so that that happened when I finally
+
+826
+00:53:46,240 --> 00:53:48,710
+backed off a little bit. I'm like, I should probably and then I didn't learn
+
+827
+00:53:48,720 --> 00:53:52,790
+and I it took me years after that to finally figure that again. Yeah. Now,
+
+828
+00:53:52,800 --> 00:53:58,549
+speaking of which, on the nutrition component, how about supplements? H
+
+829
+00:53:58,559 --> 00:54:04,150
+well, one, we did a great episode with Jen Giles, who's a sports RD and a
+
+830
+00:54:04,160 --> 00:54:07,430
+nutrition professor at Columbia. So, I would highly recommend checking that
+
+831
+00:54:07,440 --> 00:54:12,870
+out. Um, because obviously Matt and I are not dietitians, but
+
+832
+00:54:12,880 --> 00:54:16,069
+so I will leave supplements to that
+
+833
+00:54:16,079 --> 00:54:19,030
+episode, but as far as
+
+834
+00:54:19,040 --> 00:54:22,630
+recovery, you have to eat enough and you
+
+835
+00:54:22,640 --> 00:54:27,990
+have to eat enough at the right time. So there's obviously all endurance athletes
+
+836
+00:54:28,000 --> 00:54:32,230
+know the importance of carbohydrates, right? But interestingly the timing of
+
+837
+00:54:32,240 --> 00:54:35,270
+your carbohydrates after a workout
+
+838
+00:54:35,280 --> 00:54:39,030
+matters. So if you finish your workout
+
+839
+00:54:39,040 --> 00:54:44,470
+and then don't eat anything for 3 hours, but then catch up on that carbohydrate
+
+840
+00:54:44,480 --> 00:54:48,390
+intake, you will recover less well than
+
+841
+00:54:48,400 --> 00:54:52,470
+if you had taken in, you know,
+
+842
+00:54:52,480 --> 00:54:55,910
+200 calories of carbs in the first 30 to
+
+843
+00:54:55,920 --> 00:55:00,790
+60 minutes after your workout. So that's very interesting because a lot of pe you
+
+844
+00:55:00,800 --> 00:55:03,910
+know how many people have been told oh if you're just doing like a shorter easy
+
+845
+00:55:03,920 --> 00:55:07,990
+run you don't need to take nutrition in right away afterwards just wait until
+
+846
+00:55:08,000 --> 00:55:12,870
+your next meal. That's not true. It is actually helpful to get those
+
+847
+00:55:12,880 --> 00:55:18,309
+carbohydrates in immediately even if it was just you know a five or six mile
+
+848
+00:55:18,319 --> 00:55:21,510
+easy run. Now if you did a hard workout
+
+849
+00:55:21,520 --> 00:55:25,589
+you want to get carbs and you know 10 to
+
+850
+00:55:25,599 --> 00:55:30,630
+20 gram of protein. I always aim for the higher end of 20 because protein is what
+
+851
+00:55:30,640 --> 00:55:35,589
+is going to actually help you rebuild the muscle fibers that you just broke
+
+852
+00:55:35,599 --> 00:55:40,309
+down during your workout. So, the timing of carbs and protein post-workout are
+
+853
+00:55:40,319 --> 00:55:43,349
+very important. Um, your body actually
+
+854
+00:55:43,359 --> 00:55:48,950
+has a greater ability to take up glucose immediately after a workout as compared
+
+855
+00:55:48,960 --> 00:55:52,230
+to a few hours later. So the timing of
+
+856
+00:55:52,240 --> 00:55:57,430
+nutrition and the amount of nutrition are key for recovery.
+
+857
+00:55:57,440 --> 00:56:00,390
+So I'm also very much a buy where I kind of do the same thing. Well, it's like
+
+858
+00:56:00,400 --> 00:56:04,870
+anecdotally just like a 3 to one or what like or one to three for
+
+859
+00:56:04,880 --> 00:56:08,630
+um protein to carbs or what I'm just looking to get something in. So for me,
+
+860
+00:56:08,640 --> 00:56:12,789
+chocolate milk is a really easy thing post run that I'll even on a short eat
+
+861
+00:56:12,799 --> 00:56:16,069
+like two like three mile easy run. I'll still knock out one of these things just
+
+862
+00:56:16,079 --> 00:56:19,109
+cuz I know it's actually helping facilitate cuz I am restoring muscle
+
+863
+00:56:19,119 --> 00:56:22,870
+glycogen at a faster rate cuz my body is more receptive to that and a little
+
+864
+00:56:22,880 --> 00:56:25,750
+protein cuz I'm like hey why not facilitate a little recovery. So this is
+
+865
+00:56:25,760 --> 00:56:29,270
+an area where absolutely a buy a lot of the supplements will lead to that
+
+866
+00:56:29,280 --> 00:56:34,870
+episode but I'm also not as big having tried most of them just same thing like
+
+867
+00:56:34,880 --> 00:56:38,150
+appropriate nutrition. Yes, there's some great evidence for cognitive tasks with
+
+868
+00:56:38,160 --> 00:56:42,710
+creatine and muscle building, but that responds better to things like lifting
+
+869
+00:56:42,720 --> 00:56:46,549
+and things like that. Running, the evidence isn't quite as good. There's
+
+870
+00:56:46,559 --> 00:56:49,589
+some there, but if you really pay attention to who's sponsoring the study,
+
+871
+00:56:49,599 --> 00:56:53,270
+then you start to see a little bit more murkiness with that. Not saying
+
+872
+00:56:53,280 --> 00:56:56,870
+creatine's bad, not saying protein powders are bad. I think American diets
+
+873
+00:56:56,880 --> 00:57:02,069
+typically people get a lot of protein anyway. um maybe not in the best forms,
+
+874
+00:57:02,079 --> 00:57:06,390
+but you know, if you that's not where you need to really supplement. Having a
+
+875
+00:57:06,400 --> 00:57:09,910
+balance of everything you actually need is the most important. And I would agree
+
+876
+00:57:09,920 --> 00:57:14,789
+timing postrun is probably a real is a really important time. Do not wait 3 4
+
+877
+00:57:14,799 --> 00:57:19,750
+hours till the next meal. Get a little something, a snack, a a little bar, a
+
+878
+00:57:19,760 --> 00:57:24,470
+some a banana, something that you can get in there is really really helpful.
+
+879
+00:57:24,480 --> 00:57:28,230
+Um so yes, definitely a buy on that.
+
+880
+00:57:28,240 --> 00:57:31,910
+Then the buy or sell, is sleep the single most important factor in
+
+881
+00:57:31,920 --> 00:57:34,390
+recovery?
+
+882
+00:57:34,400 --> 00:57:37,670
+Well, if you were going to talk about the three that we mentioned, sleep, a
+
+883
+00:57:37,680 --> 00:57:41,670
+proper training regimen, and nutrition,
+
+884
+00:57:41,680 --> 00:57:46,870
+they're all pretty important. But even I would say if you have like a
+
+885
+00:57:46,880 --> 00:57:50,150
+well-written training plan, you're flexible with it, you have good
+
+886
+00:57:50,160 --> 00:57:53,670
+nutrition, but you're not sleeping, sleep will kill you.
+
+887
+00:57:53,680 --> 00:57:54,309
+Yep.
+
+888
+00:57:54,319 --> 00:57:59,349
+So, but so well if you're actually the problem is and this is a shout out to my
+
+889
+00:57:59,359 --> 00:58:02,870
+good friend and colleague uh Dr. Tess Swake here at George Fox who I co-e
+
+890
+00:58:02,880 --> 00:58:06,870
+ortho with. Um if you are not eating enough, you're not going to be able to
+
+891
+00:58:06,880 --> 00:58:11,030
+sleep. And so there's a lot of people who are overtraining that are that are
+
+892
+00:58:11,040 --> 00:58:13,910
+aren't eating enough going, "Oh, I get plenty of sleep. What's the sleep? I I
+
+893
+00:58:13,920 --> 00:58:17,430
+can't like it takes me like hours to fall asleep. I my sleep's interrupted."
+
+894
+00:58:17,440 --> 00:58:22,230
+If you are overtraining, you often won't sleep well. If you're not eating enough,
+
+895
+00:58:22,240 --> 00:58:26,549
+you won't sleep well. So it's not it's that you don't get to prioritize one.
+
+896
+00:58:26,559 --> 00:58:30,950
+They're all important. Sleep, nutrition, appropriate training. It's not the
+
+897
+00:58:30,960 --> 00:58:36,069
+single most because it will get affected by the other things. So yeah, I'd say
+
+898
+00:58:36,079 --> 00:58:41,190
+it's it is very important, but you don't get to prioritize. You have to do all
+
+899
+00:58:41,200 --> 00:58:44,630
+them if you want optimal stuff. If you're not doing it, and I say that as
+
+900
+00:58:44,640 --> 00:58:47,990
+someone with a three-year-old and a previous, you know, child, like you're
+
+901
+00:58:48,000 --> 00:58:49,030
+going to have to make concessions.
+
+902
+00:58:49,040 --> 00:58:52,069
+you're going to go, hey, I may not be able to do the same volume because I'm
+
+903
+00:58:52,079 --> 00:58:56,390
+just not sleeping enough. And that took me a long time to go, I'm okay doing
+
+904
+00:58:56,400 --> 00:59:00,870
+five or six miles in the morning instead of my 8 to 10 just cuz I haven't slept
+
+905
+00:59:00,880 --> 00:59:04,069
+and I need to make that concession if I want to stay healthy. And that's that's
+
+906
+00:59:04,079 --> 00:59:07,829
+how the ma all the really good master journers that I know are willing to have
+
+907
+00:59:07,839 --> 00:59:11,270
+that adaptability that Andrew mentioned going, "Hey, don't get stuck to the
+
+908
+00:59:11,280 --> 00:59:14,309
+training grant um plan. Be adaptable.
+
+909
+00:59:14,319 --> 00:59:19,109
+It's about getting better, not winning each day individually, right?
+
+910
+00:59:19,119 --> 00:59:21,510
+All right, last one.
+
+911
+00:59:21,520 --> 00:59:24,309
+Postrun stretching routines. And I I
+
+912
+00:59:24,319 --> 00:59:30,230
+asked this as someone who for years I had this very strict stretching routine.
+
+913
+00:59:30,240 --> 00:59:35,030
+And then actually when I left college, when I graduated from college, I just
+
+914
+00:59:35,040 --> 00:59:37,910
+stopped doing. I'm like, I don't have time for this. I'm in grad school. I'm
+
+915
+00:59:37,920 --> 00:59:41,510
+also trying to work. I'm just I'm still running 100 miles a week, which was
+
+916
+00:59:41,520 --> 00:59:44,549
+probably not the best idea. I'm going to let go of the postr run stretching
+
+917
+00:59:44,559 --> 00:59:47,109
+routine. Andrew, what do you think? Buy or sell?
+
+918
+00:59:47,119 --> 00:59:51,670
+All right. Um, I'm going to say sell. I found a great uh article. Let me pull it
+
+919
+00:59:51,680 --> 00:59:55,349
+up here. So, it is from it is a
+
+920
+00:59:55,359 --> 01:00:00,950
+systematic review and metaanalysis from 2025. We can drop it in the show notes,
+
+921
+01:00:00,960 --> 01:00:03,910
+but it looked at the effect of
+
+922
+01:00:03,920 --> 01:00:07,910
+stretching on running economy. and it
+
+923
+01:00:07,920 --> 01:00:11,109
+found that there is no evidence that
+
+924
+01:00:11,119 --> 01:00:13,990
+stretching influences running economy.
+
+925
+01:00:14,000 --> 01:00:19,990
+So there's so and of course anytime you study something that affects running
+
+926
+01:00:20,000 --> 01:00:25,990
+economy which basically it's multiffactorial right it's hard to tease
+
+927
+01:00:26,000 --> 01:00:30,870
+out how one thing affects a multiffactorial thing like growing
+
+928
+01:00:30,880 --> 01:00:34,789
+economy right because people aren't just stretching they're probably also
+
+929
+01:00:34,799 --> 01:00:39,030
+strength training nutrition influences sleep influences it their training plan
+
+930
+01:00:39,040 --> 01:00:43,670
+influences it and different people are going to respond differently to stretching
+
+931
+01:00:43,680 --> 01:00:47,190
+But I've got to say in my clinical practice the thing I hear most from
+
+932
+01:00:47,200 --> 01:00:53,109
+patients is I know I should stretch more but I don't. And it's like well you
+
+933
+01:00:53,119 --> 01:00:56,950
+maybe don't need to do static stretching. Like that maybe isn't like
+
+934
+01:00:56,960 --> 01:01:00,549
+the number one thing that will make your
+
+935
+01:01:00,559 --> 01:01:03,109
+running or cycling or whatever better.
+
+936
+01:01:03,119 --> 01:01:05,990
+Some people will respond better to
+
+937
+01:01:06,000 --> 01:01:09,750
+dynamic mobility pre or postworkout.
+
+938
+01:01:09,760 --> 01:01:14,230
+Some people do well with static stretching. I have kind of a combination
+
+939
+01:01:14,240 --> 01:01:18,309
+static and dynamic stretching routine that I've done before running and
+
+940
+01:01:18,319 --> 01:01:24,069
+cycling for 30 years. I've changed it a little bit over the years, but it works
+
+941
+01:01:24,079 --> 01:01:29,349
+for me. And when I stop doing it, I don't feel as well when I run or ride.
+
+942
+01:01:29,359 --> 01:01:33,030
+And so I've found what parameters work
+
+943
+01:01:33,040 --> 01:01:36,630
+well for me. But there is really no good
+
+944
+01:01:36,640 --> 01:01:40,069
+evidence to say one way or another every
+
+945
+01:01:40,079 --> 01:01:43,589
+runner must stretch postr running to be
+
+946
+01:01:43,599 --> 01:01:49,510
+healthy. That just doesn't exist. Now for an individual it may be very helpful
+
+947
+01:01:49,520 --> 01:01:58,870
+and I know for you
+
+948
+01:01:58,880 --> 01:02:03,510
+yeah I would very much agree with you on that. that again for every single person
+
+949
+01:02:03,520 --> 01:02:07,589
+no and I'm going to try not to put my bias in that yes as I have my Achilles
+
+950
+01:02:07,599 --> 01:02:11,510
+tendon which I keep using as an example I have insertional tenonopathy which
+
+951
+01:02:11,520 --> 01:02:15,910
+often can come from decreased dorsif flexion you can't stretch tenonopathies
+
+952
+01:02:15,920 --> 01:02:20,870
+early on it actually makes it worse so it's taken a while of consistent good
+
+953
+01:02:20,880 --> 01:02:25,190
+loading that now after almost a year I can actually do some stretching but if I
+
+954
+01:02:25,200 --> 01:02:29,510
+try to stretch it when it's cold it's awful so I've had a dynamic warm-up
+
+955
+01:02:29,520 --> 01:02:33,030
+routine that I use either pre preworkout or sometimes I've just used it as I'm
+
+956
+01:02:33,040 --> 01:02:37,910
+getting older just to kind of get some mobility in there but not static postrun
+
+957
+01:02:37,920 --> 01:02:41,430
+I've started to realize there's one or two things that I need as an individual
+
+958
+01:02:41,440 --> 01:02:45,109
+to work on that actually decreases pain and I've actually of course I have
+
+959
+01:02:45,119 --> 01:02:50,950
+tracked this both doing a uh pain scale and what's called the visa a uh it's the
+
+960
+01:02:50,960 --> 01:02:56,069
+Victorian Institute of U sports something uh for Achilles tendonopathy
+
+961
+01:02:56,079 --> 01:03:00,470
+uh and found that I have a lot less pain in my Achilles tendon later on if I do
+
+962
+01:03:00,480 --> 01:03:04,470
+just some basic calf static stretching, but it has to be done afterwards cuz
+
+963
+01:03:04,480 --> 01:03:07,270
+that's where there's more blood flow, things are less irritable. But I've just
+
+964
+01:03:07,280 --> 01:03:10,950
+started to realize, hey, this is something that I need to do cuz I got to
+
+965
+01:03:10,960 --> 01:03:14,150
+get that dorsif flexion back cuz you need adequate dorsif flexion to be able
+
+966
+01:03:14,160 --> 01:03:19,029
+to run. How much again? That's does everybody need to stretch? No. Right?
+
+967
+01:03:19,039 --> 01:03:22,390
+Other people, those that may be hyper mobile or those that have normal muscle
+
+968
+01:03:22,400 --> 01:03:27,109
+tone, no that may not you may not need that. So does everybody need it? No. Are
+
+969
+01:03:27,119 --> 01:03:29,750
+there certain people that may respond really really well and may have
+
+970
+01:03:29,760 --> 01:03:32,630
+decreased pain later? Yes. Is that
+
+971
+01:03:32,640 --> 01:03:38,150
+helping me recover faster? No. It's just it's not. And we know that from the
+
+972
+01:03:38,160 --> 01:03:43,109
+evidence of like stretching. Static stretching can reduce muscle soreness.
+
+973
+01:03:43,119 --> 01:03:46,789
+It can make you feel better. But it again, just like everything else outside
+
+974
+01:03:46,799 --> 01:03:50,230
+of sleep, nutrition, and appropriate training, it's not going to accelerate
+
+975
+01:03:50,240 --> 01:03:51,990
+that. It just may make you feel better.
+
+976
+01:03:52,000 --> 01:03:56,069
+I'm treating an injury going, "Hey, this is the only time when I can actually
+
+977
+01:03:56,079 --> 01:03:59,349
+stretch this well without symptoms and it's made a noticeable impact on
+
+978
+01:03:59,359 --> 01:04:04,150
+symptoms later and it's improving my function." For me as an individual, yes,
+
+979
+01:04:04,160 --> 01:04:07,029
+getting that, like I said, the dors flection getting back. Great. Right?
+
+980
+01:04:07,039 --> 01:04:10,150
+Other people may find that this is the perfect time to just get that. Don't you
+
+981
+01:04:10,160 --> 01:04:13,510
+don't need like a 40minut stretch routine, right? Unless you are that
+
+982
+01:04:13,520 --> 01:04:17,029
+stiff and then maybe you do but most people like hey f if there's one thing
+
+983
+01:04:17,039 --> 01:04:21,430
+that tends to get a little stiff you're already warm perfect time to do it right
+
+984
+01:04:21,440 --> 01:04:26,390
+where I'd be really cautious and where I am careful is if I did a super hard
+
+985
+01:04:26,400 --> 01:04:30,390
+speed workout where my calves and killilies tendon are already fried when
+
+986
+01:04:30,400 --> 01:04:35,109
+you stretch like static stretching to get range of motion you are causing
+
+987
+01:04:35,119 --> 01:04:38,870
+tissue damage. So, not saying stretching is bad, just know, hey, when is it
+
+988
+01:04:38,880 --> 01:04:41,750
+appropriate? When is it not? But overarching, does it help recovery for
+
+989
+01:04:41,760 --> 01:04:44,230
+every single runner out there? No.
+
+990
+01:04:44,240 --> 01:04:49,510
+There's certain people, yes. Other people, no. It's more complicated than just yes or no.
+
+991
+01:04:49,520 --> 01:04:51,589
+Except sleep, nutrition, and the other stuff.
+
+992
+01:04:51,599 --> 01:04:52,390
+That's right.
+
+993
+01:04:52,400 --> 01:04:54,150
+Yeah.
+
+994
+01:04:54,160 --> 01:04:55,589
+That's pretty simple.
+
+995
+01:04:55,599 --> 01:04:56,470
+It is. Yeah.
+
+996
+01:04:56,480 --> 01:04:57,990
+Except it's not.
+
+997
+01:04:58,000 --> 01:05:03,029
+It's also individual for how much each person needs sleepwise, how exact
+
+998
+01:05:03,039 --> 01:05:07,109
+how much calories each person needs, the balance and stuff like that, what kind
+
+999
+01:05:07,119 --> 01:05:08,470
+of training you need.
+
+1000
+01:05:08,480 --> 01:05:12,309
+Yeah. Since we are not see sleep physicians, nor are we dietitians and
+
+1001
+01:05:12,319 --> 01:05:14,950
+will not pretend to be. We'll be very careful on the go. It's really
+
+1002
+01:05:14,960 --> 01:05:18,069
+important, but there are people that know that stuff much better than us that
+
+1003
+01:05:18,079 --> 01:05:21,589
+are going to be able to educate you even better. But yeah, hope that was helpful.
+
+1004
+01:05:21,599 --> 01:05:24,150
+Andrew, any last thoughts?
+
+1005
+01:05:24,160 --> 01:05:29,109
+Um, I think we covered a lot. Um, basically what we hope you take away
+
+1006
+01:05:29,119 --> 01:05:34,710
+from this episode is there's all these things you can buy that might make you
+
+1007
+01:05:34,720 --> 01:05:39,029
+feel better, but they aren't actually helping you recover faster from your
+
+1008
+01:05:39,039 --> 01:05:43,109
+training. If you really are focused on improving your recovery from the
+
+1009
+01:05:43,119 --> 01:05:48,950
+training you're doing, sleep, nutrition, and a good training plan are the three
+
+1010
+01:05:48,960 --> 01:05:54,309
+most important things. All the rest is just the icing on top. But if you don't
+
+1011
+01:05:54,319 --> 01:05:58,630
+have that base of sleep, nutrition, and proper training,
+
+1012
+01:05:58,640 --> 01:06:02,390
+it doesn't matter if you foam rolled an hour a day,
+
+1013
+01:06:02,400 --> 01:06:05,910
+cold plunge, whatever. You've got to
+
+1014
+01:06:05,920 --> 01:06:10,950
+have the major components before you worry about those smaller components.
+
+1015
+01:06:10,960 --> 01:06:13,910
+Yeah. And I would definitely caution people that are trying to use the icing
+
+1016
+01:06:13,920 --> 01:06:16,230
+on the cake to try to replace the cake.
+
+1017
+01:06:16,240 --> 01:06:20,230
+That's you need to reflect on what you're actually doing and going, are you
+
+1018
+01:06:20,240 --> 01:06:23,589
+compensating for something? And that might explain why you keep getting
+
+1019
+01:06:23,599 --> 01:06:27,990
+injured, right? So your body can only handle so much and you have to respect that.
+
+1020
+01:06:28,000 --> 01:06:31,670
+We can't all be Olympians. That's just the way they go. And if you actually
+
+1021
+01:06:31,680 --> 01:06:34,710
+look at a lot of them, their actual health is not that good.
+
+1022
+01:06:34,720 --> 01:06:35,270
+That is correct.
+
+1023
+01:06:35,280 --> 01:06:36,630
+Fitness is great.
+
+1024
+01:06:36,640 --> 01:06:40,309
+Health and a lot of them not great. So maybe you don't want to be all power to
+
+1025
+01:06:40,319 --> 01:06:42,069
+them. It's amazing.
+
+1026
+01:06:42,079 --> 01:06:45,829
+At this point in my life, I don't think I'd ever want to do that now.
+
+1027
+01:06:45,839 --> 01:06:50,390
+I've I've worked with too many to be like, "Oh, that that's really hard. Uh,
+
+1028
+01:06:50,400 --> 01:06:53,829
+that's a lot. So, kudos to them. As always, you can find us on a variety of
+
+1029
+01:06:53,839 --> 01:06:57,270
+different places. You can find us on all the different podcast areas, Spotify,
+
+1030
+01:06:57,280 --> 01:07:00,789
+you name it. Every single week, we put out the YouTube channel this. So, if you
+
+1031
+01:07:00,799 --> 01:07:03,829
+want to also see us as we're doing this, you can watch us on YouTube. For those
+
+1032
+01:07:03,839 --> 01:07:06,950
+of you that are happy happy listening, we're very thankful for you and always
+
+1033
+01:07:06,960 --> 01:07:09,910
+appreciate any of the feedbacks, comments that you all give. Please,
+
+1034
+01:07:09,920 --> 01:07:13,270
+please, please let us know. We get a lot of emails. Please know that all of us
+
+1035
+01:07:13,280 --> 01:07:16,789
+are working at least one, if not multiple full-times jobs. So sometimes
+
+1036
+01:07:16,799 --> 01:07:19,750
+getting to those emails can be a little bit difficult and that's why we do a lot
+
+1037
+01:07:19,760 --> 01:07:23,109
+of the mailback episodes which we also help. But don't hesitate to reach out.
+
+1038
+01:07:23,119 --> 01:07:26,470
+We will do our best to respond and hope that we can help you and hope that this
+
+1039
+01:07:26,480 --> 01:07:29,589
+is all helping you. And again you can find us on lots of different areas as
+
+1040
+01:07:29,599 --> 01:07:32,950
+well. Our main place that we get lots of different content out comes out on our
+
+1041
+01:07:32,960 --> 01:07:36,309
+main website which again we are super excited for the thousandth time that we
+
+1042
+01:07:36,319 --> 01:07:41,270
+redid it. It looks so much better and on the back end it's also way easier to
+
+1043
+01:07:41,280 --> 01:07:44,390
+actually like modify and do everything we need to do. So go check that out. If
+
+1044
+01:07:44,400 --> 01:07:47,990
+you have any feedback, let us know. And then of course YouTube, Instagram, all
+
+1045
+01:07:48,000 --> 01:07:51,349
+the other different social, LinkedIn, which Boach does a great job of. Feel
+
+1046
+01:07:51,359 --> 01:07:54,470
+free to give us any feedback and let us know what you're thinking. and hope that
+
+1047
+01:07:54,480 --> 01:07:57,430
+wherever you are listening or watching this from, you're doing well and that
+
+1048
+01:07:57,440 --> 01:08:00,470
+this is helping because that's what we want to do is help support you as we
+
+1049
+01:08:00,480 --> 01:08:03,680
+also learn along with
