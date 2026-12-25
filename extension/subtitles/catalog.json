@@ -1,6 +1,16 @@
 {
-  "updatedAt": "2026-12-25T08:56:19.081709+00:00",
+  "updatedAt": "2026-12-25T13:45:57.611250+00:00",
   "videos": [
+    {
+      "id": "Bd7M8K-T1JU",
+      "title": "Adidas SL2 vs. Boston 12 | SL2 Full Review and Comparison",
+      "channel": "Doctors of Running",
+      "duration": 371,
+      "hasEn": true,
+      "cueCount": 99,
+      "addedAt": "2026-12-25T13:45:49.589224+00:00",
+      "titleZh": "adidas Adizero SL2 完整評測 vs. Boston 12 全面對決（該怎麼選？）｜Doctors of Running"
+    },
     {
       "id": "vuebiHc7F_Q",
       "title": "12 Minutes To Become A Glute Dominant Runner",
