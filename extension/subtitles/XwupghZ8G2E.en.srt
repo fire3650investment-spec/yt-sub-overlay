@@ -1,0 +1,1935 @@
+1
+00:00:00,180 --> 00:00:01,769
+How do you know when a stock is cheap?
+
+2
+00:00:01,779 --> 00:00:05,209
+Can you tell when the market is about to crash? How does Wall Street really work
+
+3
+00:00:05,219 --> 00:00:08,889
+behind closed doors where the big money moves? And what is it about businesses
+
+4
+00:00:08,899 --> 00:00:13,969
+like Google and Microsoft that allows them to keep winning year after year for decades?
+
+5
+00:00:13,979 --> 00:00:18,410
+These are the kinds of questions I get asked literally all the time. So today,
+
+6
+00:00:18,420 --> 00:00:22,690
+I want to sit down and answer all of them in great detail. I'm Steve Eisman.
+
+7
+00:00:22,700 --> 00:00:27,090
+In the years leading up to the 2008 financial crisis, I famously bet against
+
+8
+00:00:27,100 --> 00:00:31,649
+the US housing market, making my investors a lot of money. And you've
+
+9
+00:00:31,659 --> 00:00:36,210
+probably seen Steve Carell play me in the movie The Big Short. I've spent my
+
+10
+00:00:36,220 --> 00:00:39,929
+entire career on Wall Street working as a sell side analyst, a hedge fund
+
+11
+00:00:39,939 --> 00:00:44,670
+analyst, and eventually running money myself. And today, I want to take what
+
+12
+00:00:44,680 --> 00:00:49,230
+I've learned over the course of that career and break it down into seven key
+
+13
+00:00:49,240 --> 00:00:53,550
+lessons that I think every investor needs to know. So let's get started.
+
+14
+00:00:53,560 --> 00:00:58,469
+This is the Real Eisman Playbook. Part one. How to know when the market is
+
+15
+00:00:58,479 --> 00:01:02,510
+going to crash. I'm going to start by talking about market crashes because
+
+16
+00:01:02,520 --> 00:01:06,189
+it's what I'm most known for. And there's something you might not expect
+
+17
+00:01:06,199 --> 00:01:07,990
+me to say if you've seen the movie.
+
+18
+00:01:08,000 --> 00:01:12,829
+I don't know when the market is going to crash. Nobody does. And if someone tells
+
+19
+00:01:12,839 --> 00:01:16,869
+you they know, chances are they're trying to sell you something. People
+
+20
+00:01:16,879 --> 00:01:21,570
+think that in 2008, I knew the date the banking system would collapse.
+
+21
+00:01:21,580 --> 00:01:26,449
+And the truth is, it didn't. But I was convinced subprime was going to blow up
+
+22
+00:01:26,459 --> 00:01:30,850
+years before it did. But here's the thing. Being right about what and being
+
+23
+00:01:30,860 --> 00:01:35,890
+right about when are two separate things. For a long time, being right
+
+24
+00:01:35,900 --> 00:01:40,329
+looked exactly like being wrong. The movie portrays that point quite heavily
+
+25
+00:01:40,339 --> 00:01:44,769
+through Michael Burry's character, more so than mine, but it was just as true
+
+26
+00:01:44,779 --> 00:01:49,170
+for me, my team, and even Greg Lippman, Ryan Gosling's character. What I did
+
+27
+00:01:49,180 --> 00:01:51,809
+have though, was a set of warning signs.
+
+28
+00:01:51,819 --> 00:01:56,369
+Warning signs don't tell you when the market will fall. They tell you how much
+
+29
+00:01:56,379 --> 00:02:00,342
+risk you're carrying. Think of a weather forecast. It can't tell you the minute
+
+30
+00:02:00,352 --> 00:02:04,102
+it starts raining, but it can tell you whether to bring an umbrella. There are
+
+31
+00:02:04,112 --> 00:02:08,782
+three things I pay attention to. Warning sign number one.
+
+32
+00:02:08,792 --> 00:02:12,182
+The whole market depends on one big idea
+
+33
+00:02:12,192 --> 00:02:14,822
+being true. In 1999, it was the
+
+34
+00:02:14,832 --> 00:02:18,982
+internet. In 2006 and seven, it was the
+
+35
+00:02:18,992 --> 00:02:23,902
+idea that housing prices could never fall nationally. Everything in the
+
+36
+00:02:23,912 --> 00:02:29,342
+financial system back then was built on that one assumption. And when a market
+
+37
+00:02:29,352 --> 00:02:34,342
+depends on one thing being true, you don't need everything to go wrong. You
+
+38
+00:02:34,352 --> 00:02:39,902
+only need one thing to go wrong. Today, that one thing is AI. When I add up the
+
+39
+00:02:39,912 --> 00:02:43,302
+tech sector, the companies that are really tech but are classified somewhere
+
+40
+00:02:43,312 --> 00:02:47,302
+else, like Google, Meta, and Amazon, and then the power companies, industrials,
+
+41
+00:02:47,312 --> 00:02:51,342
+and suppliers whose growth depends on
+
+42
+00:02:51,352 --> 00:02:56,182
+the AI build out, and then add the finance companies like the banks,
+
+43
+00:02:56,192 --> 00:03:01,422
+alternative asset managers, and asset managers who finance the AI build out, I
+
+44
+00:03:01,432 --> 00:03:06,422
+get to at least 60% of the S&P 500 tied to AI in some way.
+
+45
+00:03:06,432 --> 00:03:10,622
+That doesn't mean AI is a fraud. The internet wasn't a fraud. The internet
+
+46
+00:03:10,632 --> 00:03:15,422
+took over the world, but the NASDAQ still fell nearly 80% when the bubble
+
+47
+00:03:15,432 --> 00:03:20,182
+burst. You can be right about the technology and still lose a lot of money
+
+48
+00:03:20,192 --> 00:03:24,422
+in the stocks. And right now, yes, warning sign number one is definitely
+
+49
+00:03:24,432 --> 00:03:26,502
+flashing. Warning sign number two.
+
+50
+00:03:26,512 --> 00:03:31,022
+Valuations are high everywhere, not just in a few stocks. There's always
+
+51
+00:03:31,032 --> 00:03:32,702
+something expensive in the market.
+
+52
+00:03:32,712 --> 00:03:37,062
+That's normal. What worries me is when everything is expensive relative to
+
+53
+00:03:37,072 --> 00:03:41,622
+earnings. The best broad measure of that is the Shiller PE, which is also called
+
+54
+00:03:41,632 --> 00:03:43,282
+a CAPE ratio.
+
+55
+00:03:43,292 --> 00:03:46,342
+A normal PE takes the price and divides
+
+56
+00:03:46,352 --> 00:03:49,422
+it by one year of earnings. The problem
+
+57
+00:03:49,432 --> 00:03:54,822
+is that one year can be a boom or a bust, so it can fool you. Robert
+
+58
+00:03:54,832 --> 00:03:58,982
+Shiller, the Yale economist, takes the average of the last 10 years of earnings
+
+59
+00:03:58,992 --> 00:04:03,524
+adjusted for inflation. That smoothes out the cycle and tells you how
+
+60
+00:04:03,534 --> 00:04:08,764
+expensive the market is against what it normally earns. Over the long run, the
+
+61
+00:04:08,774 --> 00:04:12,084
+Shiller PE has averaged somewhere in the mid to high teens.
+
+62
+00:04:12,094 --> 00:04:16,124
+Earlier this year, it went above 40. The only other time in history it stayed
+
+63
+00:04:16,134 --> 00:04:20,804
+that high was the dot com bubble. Even after this recent correction, it's still
+
+64
+00:04:20,814 --> 00:04:25,764
+in the mid to high 30s. So warning sign number two is flashing too. But I want
+
+65
+00:04:25,774 --> 00:04:28,604
+to be balanced here because this is where people get into trouble. The
+
+66
+00:04:28,614 --> 00:04:31,404
+Shiller PE is a terrible timing tool.
+
+67
+00:04:31,414 --> 00:04:35,444
+It's been above its long term average for most of the last decade. If you'd
+
+68
+00:04:35,454 --> 00:04:38,924
+sold every time it looked high, you'd have missed one of the greatest bull
+
+69
+00:04:38,934 --> 00:04:43,124
+markets in history. And go back to the dot com bubble. Internet stocks were
+
+70
+00:04:43,134 --> 00:04:48,364
+absurdly expensive for a long time, and the people who shorted them for being
+
+71
+00:04:48,374 --> 00:04:50,444
+expensive got carried out.
+
+72
+00:04:50,454 --> 00:04:55,484
+What finally killed those stocks wasn't valuation. It was a recession that hit
+
+73
+00:04:55,494 --> 00:05:00,964
+their earnings. A high valuation tells you how far a stock can fall.
+
+74
+00:05:00,974 --> 00:05:05,444
+It doesn't tell you when. What it does tell you is that your returns over the
+
+75
+00:05:05,454 --> 00:05:09,524
+next 10 years are probably going to be lower than they were over the last 10.
+
+76
+00:05:09,534 --> 00:05:14,744
+Then finally, warning sign three is leverage. This is the one I care about
+
+77
+00:05:14,754 --> 00:05:18,864
+probably the most because leverage is what turns a correction into a crisis.
+
+78
+00:05:18,874 --> 00:05:23,824
+2008 wasn't a catastrophe because housing prices fell. Prices fall all the
+
+79
+00:05:23,834 --> 00:05:27,464
+time. It was a catastrophe because the biggest financial institutions in the
+
+80
+00:05:27,474 --> 00:05:32,144
+world had borrowed enormous amounts against mortgages that turned out to be
+
+81
+00:05:32,154 --> 00:05:36,584
+worth far less than anyone thought. When those assets fell, the losses went
+
+82
+00:05:36,594 --> 00:05:38,904
+through the entire financial system.
+
+83
+00:05:38,914 --> 00:05:41,264
+Today, the banks don't look like that.
+
+84
+00:05:41,274 --> 00:05:46,064
+After Dodd-Frank, they were forced to massively delever and derisk. The US
+
+85
+00:05:46,074 --> 00:05:50,944
+banking system is, in my view, pretty safe. So a recession? Sure, that's
+
+86
+00:05:50,954 --> 00:05:55,424
+possible. Another great financial crisis coming out of the banks? That's far less
+
+87
+00:05:55,434 --> 00:05:59,004
+likely. But leverage doesn't only live in the banks, and there's only one place
+
+88
+00:05:59,014 --> 00:06:02,644
+in this market where I'm watching it very closely, but I'll come back to that
+
+89
+00:06:02,654 --> 00:06:07,325
+at at end. Part two, how the stock market actually works. To understand why
+
+90
+00:06:07,335 --> 00:06:11,485
+markets crash and why crashes are where the opportunities come from, you need to
+
+91
+00:06:11,495 --> 00:06:14,185
+understand what moves the stock price in the first place.
+
+92
+00:06:14,195 --> 00:06:18,165
+A stock price is just the last price at which a buyer and seller agree to trade.
+
+93
+00:06:18,175 --> 00:06:22,485
+If there are more people who want to buy than want to sell, the price goes up.
+
+94
+00:06:22,495 --> 00:06:26,965
+More sellers than buyers, the price goes down. Supply and demand. So who are the
+
+95
+00:06:26,975 --> 00:06:31,765
+buyers and sellers? Mostly, it's not people like you. The day-to-day market
+
+96
+00:06:31,775 --> 00:06:34,285
+is dominated by institutions, mutual
+
+97
+00:06:34,295 --> 00:06:39,685
+funds, pension funds, hedge funds, index funds. And here's what most people don't
+
+98
+00:06:39,695 --> 00:06:42,965
+understand. Institutions don't just buy and sell because they love or hate a
+
+99
+00:06:42,975 --> 00:06:46,805
+stock. A lot of the time they buy and sell because they have to. Let me give
+
+100
+00:06:46,815 --> 00:06:48,905
+you three examples from my career.
+
+101
+00:06:48,915 --> 00:06:53,265
+One, mandates. Most big funds have to put a certain amount of money into each
+
+102
+00:06:53,275 --> 00:06:58,385
+of the 11 sectors of the S&P 500, whether they want to or not. That's
+
+103
+00:06:58,395 --> 00:07:03,545
+their mandate. So think about Procter & Gamble. Its earnings grow at maybe 3% or
+
+104
+00:07:03,555 --> 00:07:08,985
+4% a year, but it trades at a multiple that looks like a growth stock, high
+
+105
+00:07:08,995 --> 00:07:14,905
+20s. Why? Because every growth-oriented manager who's required to own consumer
+
+106
+00:07:14,915 --> 00:07:19,665
+staples just buys the biggest, safest name. And that's Procter & Gamble. The
+
+107
+00:07:19,675 --> 00:07:24,145
+price has nothing to do with how fast it grows. It's about where the money is
+
+108
+00:07:24,155 --> 00:07:29,225
+forced to go. Two, risk limits. Think about this. Every fund has a risk
+
+109
+00:07:29,235 --> 00:07:32,665
+manager. If a position gets too big or
+
+110
+00:07:32,675 --> 00:07:38,545
+falls too far, the risk manager calls the portfolio manager and tells them,
+
+111
+00:07:38,555 --> 00:07:42,945
+actually orders them to cut it, even if the portfolio manager still
+
+112
+00:07:42,955 --> 00:07:47,745
+loves the stock. That's also why short squeezes get so violent. When a heavily
+
+113
+00:07:47,755 --> 00:07:51,665
+shorted stock rises, the shorts are forced to buy it back, which pushes it
+
+114
+00:07:51,675 --> 00:07:54,285
+up even more. Three, redemptions.
+
+115
+00:07:54,295 --> 00:07:59,185
+When the market falls, clients pull money out of funds. To pay them, the
+
+116
+00:07:59,195 --> 00:08:04,825
+fund has to sell something, and often it sells what it can sell, not what it
+
+117
+00:08:04,835 --> 00:08:09,487
+wants to sell. So good stocks go down along with bad ones. The lesson from all
+
+118
+00:08:09,497 --> 00:08:13,527
+this is in the short term, prices are driven by fear, greed, and forced
+
+119
+00:08:13,537 --> 00:08:18,567
+selling. But in the long term, they're driven by earnings and fundamentals.
+
+120
+00:08:18,577 --> 00:08:22,047
+Ben Graham, Warren Buffett's teacher, put it best. In the short run, the
+
+121
+00:08:22,057 --> 00:08:26,527
+market is a voting machine, and in the long run, it's a weighing machine.
+
+122
+00:08:26,537 --> 00:08:31,207
+Here's why that matters to you. As an individual, you don't have a mandate, a
+
+123
+00:08:31,217 --> 00:08:34,007
+risk manager, or clients redeeming.
+
+124
+00:08:34,017 --> 00:08:37,967
+You can wait. That's your edge. If you're picking stocks, the whole game is
+
+125
+00:08:37,977 --> 00:08:41,567
+this. Find good businesses, wait patiently for fear and institutional
+
+126
+00:08:41,577 --> 00:08:45,767
+selling to push them to a price that's temporarily wrong, and buy them.
+
+127
+00:08:45,777 --> 00:08:49,927
+Eventually, once the fear subsides, prices go back up to where they ought to
+
+128
+00:08:49,937 --> 00:08:54,247
+be, and that's where we make our money on that ride back up. We've seen
+
+129
+00:08:54,257 --> 00:08:57,727
+it over and over. In 2022, the S&P fell
+
+130
+00:08:57,737 --> 00:09:02,847
+18%. Nasdaq fell more because everyone was terrified of a recession as the Fed
+
+131
+00:09:02,857 --> 00:09:05,287
+raised rates. But there was no recession.
+
+132
+00:09:05,297 --> 00:09:08,207
+Around Liberation Day in April 2025, the
+
+133
+00:09:08,217 --> 00:09:11,727
+market fell 19% in seven weeks and then
+
+134
+00:09:11,737 --> 00:09:16,687
+rallied 20% in the next six. So the key word is temporary. The business has to
+
+135
+00:09:16,697 --> 00:09:21,567
+be fine and only the prices changed. In 2008, a lot of the banks were not fine.
+
+136
+00:09:21,577 --> 00:09:26,107
+Their businesses were broken. That's the difference between a sale and a fire.
+
+137
+00:09:26,117 --> 00:09:30,707
+Telling those two apart is what the rest of this video is about. Part three, ETFs
+
+138
+00:09:30,717 --> 00:09:34,347
+and passive investing. But before we get into picking stocks, let me say this
+
+139
+00:09:34,357 --> 00:09:38,147
+clearly. For most people, you don't need to pick stocks at all.
+
+140
+00:09:38,157 --> 00:09:43,187
+Most professional investors don't beat the averages over long periods of time.
+
+141
+00:09:43,197 --> 00:09:47,587
+So for most individuals, the best approach is to literally buy the average
+
+142
+00:09:47,597 --> 00:09:51,427
+return. And the best way you can do that is with an ETF.
+
+143
+00:09:51,437 --> 00:09:56,067
+An exchange traded fund is a basket of stocks you can buy and sell like a
+
+144
+00:09:56,077 --> 00:09:59,187
+single stock. An index ETF owns every
+
+145
+00:09:59,197 --> 00:10:03,827
+company in an index like the S&P 500. So with one purchase, you own a little
+
+146
+00:10:03,837 --> 00:10:08,347
+piece of 500 of the biggest companies in America. The fees are very low and you
+
+147
+00:10:08,357 --> 00:10:12,968
+don't have to research anything. what people mean by passive investing.
+
+148
+00:10:12,978 --> 00:10:17,928
+Instead of trying to beat the market, you just own it. Here's what I do. If
+
+149
+00:10:17,938 --> 00:10:22,488
+you have a lower risk tolerance, buy the S&P 500. If you have more, some
+
+150
+00:10:22,498 --> 00:10:27,288
+combination of the S&P and the Nasdaq, then don't try to time it. Every month
+
+151
+00:10:27,298 --> 00:10:31,208
+or every paycheck or whatever you're comfortable with, put in whatever you
+
+152
+00:10:31,218 --> 00:10:35,688
+can afford. That way, you never have to ask whether it's a good time to buy or a
+
+153
+00:10:35,698 --> 00:10:40,008
+bad time to buy. In a correction, you just buy more shares for the same money.
+
+154
+00:10:40,018 --> 00:10:42,288
+When the market is hot, you buy less.
+
+155
+00:10:42,298 --> 00:10:46,288
+That's just the way the math works. If you're not comfortable being 100% in
+
+156
+00:10:46,298 --> 00:10:49,968
+stocks, buy some bonds and use indexes
+
+157
+00:10:49,978 --> 00:10:55,808
+there too, or Treasuries or an index of high quality US corporate bonds.
+
+158
+00:10:55,818 --> 00:11:00,608
+I wouldn't buy overseas bonds. I really wouldn't. You're buying bonds for
+
+159
+00:11:00,618 --> 00:11:06,488
+safety. So why add currency risk or country risk? What do you need that aggravation for?
+
+160
+00:11:06,498 --> 00:11:10,488
+And with rates where they are today, short-term Treasuries actually pay you
+
+161
+00:11:10,498 --> 00:11:13,728
+something to wait. Now, the thing most people don't understand about passive
+
+162
+00:11:13,738 --> 00:11:19,168
+investing, the S&P 500 is actually weighted by market cap. That means the
+
+163
+00:11:19,178 --> 00:11:23,728
+bigger a company is, the more of your money goes into it. Every dollar you put
+
+164
+00:11:23,738 --> 00:11:29,128
+into an S&P 500 fund buys a lot of Nvidia, Microsoft, and Apple, and very
+
+165
+00:11:29,138 --> 00:11:31,808
+little of the smallest companies in the index.
+
+166
+00:11:31,818 --> 00:11:37,408
+In last year's master class, I said the Mag 7 were about 30% of the S&P and that
+
+167
+00:11:37,418 --> 00:11:42,248
+as far as I could tell, seven stocks had never been that big a share of the index.
+
+168
+00:11:42,258 --> 00:11:46,608
+Since then, it's actually gotten somewhat bigger, around 35% this year.
+
+169
+00:11:46,618 --> 00:11:51,848
+And as I said a minute ago, if you count everything tied to AI, it's a heck of a
+
+170
+00:11:51,858 --> 00:11:56,528
+lot more than that. So when you buy the market today, you're making one very big
+
+171
+00:11:56,538 --> 00:12:01,008
+bet on one theme, AI. And passive investing reinforces that. The more
+
+172
+00:12:01,018 --> 00:12:05,488
+money flows into index funds, the more it gets pushed into the biggest stocks,
+
+173
+00:12:05,498 --> 00:12:09,568
+which makes them bigger still. That works beautifully on the way up. Doesn't
+
+174
+00:12:09,578 --> 00:12:14,609
+work so well on the way down. Part four, different types of stocks. So that's
+
+175
+00:12:14,619 --> 00:12:18,249
+passive investing, and I genuinely believe that's where the buck should
+
+176
+00:12:18,259 --> 00:12:22,929
+stop for most people. But if you were compelled to pick stocks, the first
+
+177
+00:12:22,939 --> 00:12:26,689
+thing to understand is that not all stocks behave the same way.
+
+178
+00:12:26,699 --> 00:12:31,209
+The market sorts them into roughly three types, and each one reacts to the
+
+179
+00:12:31,219 --> 00:12:35,409
+economy differently. First, growth stocks. These are companies whose
+
+180
+00:12:35,419 --> 00:12:39,769
+earnings are growing fast, mostly in tech, but in some other areas as well.
+
+181
+00:12:39,779 --> 00:12:41,729
+Think Nvidia, Microsoft, Google.
+
+182
+00:12:41,739 --> 00:12:46,169
+Investors pay up for them because most of their value is in the future. That's
+
+183
+00:12:46,179 --> 00:12:50,278
+also why they get hit the hardest when rates go up, which I'll explain later
+
+184
+00:12:50,288 --> 00:12:53,469
+on. Then there are cyclical stocks. These are companies whose
+
+185
+00:12:53,479 --> 00:12:55,469
+earnings rise and fall with the economy.
+
+186
+00:12:55,479 --> 00:12:59,909
+Banks, industrials, homebuilders, energy, materials, and a lot of retail.
+
+187
+00:12:59,919 --> 00:13:01,749
+Here's the trap for beginners.
+
+188
+00:13:01,759 --> 00:13:06,389
+Cyclicals often look cheapest right at the top of the cycle because that's when
+
+189
+00:13:06,399 --> 00:13:10,909
+their earnings are biggest, and then the cycle turns and the earnings fall away.
+
+190
+00:13:10,919 --> 00:13:15,429
+A homebuilder can look very cheap on its PE for exactly those reasons.
+
+191
+00:13:15,439 --> 00:13:19,029
+Energy is the extreme case. Its earnings depend entirely [gasps]
+
+192
+00:13:19,039 --> 00:13:23,709
+on the price of oil, which nobody, believe me, nobody can predict with any
+
+193
+00:13:23,719 --> 00:13:27,614
+great certainty. Personally, I find long-term investing in oil stocks
+
+194
+00:13:27,624 --> 00:13:29,429
+very difficult for that reason.
+
+195
+00:13:29,439 --> 00:13:33,509
+Then lastly, there are the safety stocks. Consumer staples, healthcare,
+
+196
+00:13:33,519 --> 00:13:36,149
+utilities, some real estate.
+
+197
+00:13:36,159 --> 00:13:39,909
+People still buy toothpaste and medicine and pay their electric bills in a
+
+198
+00:13:39,919 --> 00:13:45,229
+recession. Their earnings are slow but steady. Now, that's an oversimplification.
+
+199
+00:13:45,239 --> 00:13:50,229
+Inside every sector, there are subsectors that behave differently. An
+
+200
+00:13:50,239 --> 00:13:54,509
+example. In financials, banks are cyclical.
+
+201
+00:13:54,519 --> 00:13:59,029
+Property and casualty insurers are more like safety, and payment companies like
+
+202
+00:13:59,039 --> 00:14:03,149
+Visa and Mastercard are growth. Those are the three main types of stocks out
+
+203
+00:14:03,159 --> 00:14:05,029
+there. Growth, cyclical, and safety.
+
+204
+00:14:05,039 --> 00:14:09,349
+Now, we got a real world test of this categorization
+
+205
+00:14:09,359 --> 00:14:11,509
+in the form of Liberation Day. From the
+
+206
+00:14:11,519 --> 00:14:16,411
+February 2025 peak to the April 2025
+
+207
+00:14:16,421 --> 00:14:21,291
+low, the S&P fell point to point by 19%.
+
+208
+00:14:21,301 --> 00:14:26,491
+Tech fell 26%, but consumer staples fell only 8%.
+
+209
+00:14:26,501 --> 00:14:31,851
+Then the market ripped back and the order flipped. Tech was up 31% and
+
+210
+00:14:31,861 --> 00:14:33,731
+staples were up 8%.
+
+211
+00:14:33,741 --> 00:14:39,091
+Two lessons. In bad times, safety often outperforms.
+
+212
+00:14:39,101 --> 00:14:43,451
+Second, and people forget this part, every single sector went down during
+
+213
+00:14:43,461 --> 00:14:48,251
+that period. So safety oftentimes doesn't stop the losses, it just makes
+
+214
+00:14:48,261 --> 00:14:52,891
+them smaller. But beyond the categorization, what should investors
+
+215
+00:14:52,901 --> 00:14:55,531
+actually look for in a company? And that
+
+216
+00:14:55,541 --> 00:15:00,811
+brings us to part five, moats. What makes a great business?
+
+217
+00:15:00,821 --> 00:15:03,971
+Warren Buffett used the word moat. Think
+
+218
+00:15:03,981 --> 00:15:09,611
+of a castle. The business is the castle, the profits are the treasures inside,
+
+219
+00:15:09,621 --> 00:15:13,531
+and the moat, it is whatever keeps competitors or the bad guys from
+
+220
+00:15:13,541 --> 00:15:17,651
+swimming across and taking it. In capitalism, high profits attract
+
+221
+00:15:17,661 --> 00:15:22,651
+competition. If you're making a lot of money, somebody is coming for it. A moat
+
+222
+00:15:22,661 --> 00:15:26,171
+is the reason they can't get it. Here are the main kinds.
+
+223
+00:15:26,181 --> 00:15:30,451
+Pricing power. Can the company raise prices without losing customers? This is
+
+224
+00:15:30,461 --> 00:15:33,811
+the single best test of a great business, and it matters most when
+
+225
+00:15:33,821 --> 00:15:38,331
+there's inflation like now. A company with pricing power passes its higher
+
+226
+00:15:38,341 --> 00:15:43,631
+costs on to customers. Company without it has to eat them. Next, switching
+
+227
+00:15:43,641 --> 00:15:48,871
+costs, aka, how painful is it for a customer to leave? Think about changing
+
+228
+00:15:48,881 --> 00:15:52,791
+your bank, your direct deposit, your bill payments, your mortgage, your
+
+229
+00:15:52,801 --> 00:15:55,151
+credit card. Most people never bother.
+
+230
+00:15:55,161 --> 00:15:59,191
+Or a big company running its whole operation on one software system.
+
+231
+00:15:59,201 --> 00:16:03,191
+Ripping it out is expensive and risky, so they stay and they keep paying more
+
+232
+00:16:03,201 --> 00:16:07,951
+every year. Another important moat, network effects. A network effect is
+
+233
+00:16:07,961 --> 00:16:13,151
+when the product gets more valuable the more people use it. Visa and MasterCard
+
+234
+00:16:13,161 --> 00:16:18,151
+are the classic examples. Merchants accept Visa because everyone carries it,
+
+235
+00:16:18,161 --> 00:16:21,912
+and everyone carries it because merchants accept it. Try breaking into
+
+236
+00:16:21,922 --> 00:16:25,632
+that. That's why payments companies trade at much higher multiples than
+
+237
+00:16:25,642 --> 00:16:29,872
+banks, even though they're all in the financial sector. Then lastly,
+
+238
+00:16:29,882 --> 00:16:34,512
+scale and regulation. Sometimes the moat is just being so big that nobody can
+
+239
+00:16:34,522 --> 00:16:38,872
+match your costs. Sometimes it's the government. A regulated utility is
+
+240
+00:16:38,882 --> 00:16:41,496
+basically a legal monopoly in its area.
+
+241
+00:16:41,506 --> 00:16:45,992
+That's why its profits are so easy to predict. How do you see a moat
+
+242
+00:16:46,002 --> 00:16:49,992
+in the numbers? The best single place to look is return on equity. How much
+
+243
+00:16:50,002 --> 00:16:54,152
+profit a company returns on the shareholder's money year after year. A
+
+244
+00:16:54,162 --> 00:16:59,072
+great business earns a high return and keeps earning it. Look at JPMorgan and
+
+245
+00:16:59,082 --> 00:17:04,772
+Citigroup and compare them. Same industry, same country, same regulators.
+
+246
+00:17:04,782 --> 00:17:08,932
+JPMorgan has a much better set of businesses, and its return on equity has
+
+247
+00:17:08,942 --> 00:17:11,452
+been around 20% for years.
+
+248
+00:17:11,462 --> 00:17:17,452
+Citi's has been below 10% for years and is only now slightly above 10%.
+
+249
+00:17:17,462 --> 00:17:22,131
+That gap is the moat, and the market prices it as we'll see in a
+
+250
+00:17:22,141 --> 00:17:25,092
+moment. But one thing to understand about moats is they unfortunately don't
+
+251
+00:17:25,102 --> 00:17:29,692
+last forever. The beauty industry used to have some of the most consistent
+
+252
+00:17:29,702 --> 00:17:34,332
+earnings anywhere, run by giant companies with famous brands. Then
+
+253
+00:17:34,342 --> 00:17:38,732
+celebrity makeup lines and influencers came along and upended it. Traditional
+
+254
+00:17:38,742 --> 00:17:43,172
+television had a great moat until streaming showed up. So always ask, what
+
+255
+00:17:43,182 --> 00:17:47,592
+could drain this moat? Right now, one of the biggest questions in the market is
+
+256
+00:17:47,602 --> 00:17:52,992
+whose moats AI makes deeper and whose it drains. A great business with a real
+
+257
+00:17:53,002 --> 00:17:57,432
+moat temporarily mispriced because the market is scared, that's what we're
+
+258
+00:17:57,442 --> 00:18:01,112
+waiting for. Which raises the question, how do you know when it's actually
+
+259
+00:18:01,122 --> 00:18:04,312
+cheap? And that brings us to part six.
+
+260
+00:18:04,322 --> 00:18:07,592
+First, a cheap stock isn't a stock with a low price.
+
+261
+00:18:07,602 --> 00:18:12,952
+A $10 stock isn't cheaper than a $500 stock. What matters is the price
+
+262
+00:18:12,962 --> 00:18:14,832
+compared to what the business earns.
+
+263
+00:18:14,842 --> 00:18:19,192
+There's one exception. After a crash, a great franchise can fall so far that
+
+264
+00:18:19,202 --> 00:18:23,573
+it's cheap on every measure, including the price on the screen. Citigroup after
+
+265
+00:18:23,583 --> 00:18:28,653
+2008 traded at 97 cents. It was priced like it was going out of business. It
+
+266
+00:18:28,663 --> 00:18:33,733
+almost did, but it didn't. That was dirt cheap. The basic tool is PE, price to
+
+267
+00:18:33,743 --> 00:18:37,653
+earning. It's the stock price divided by earnings per share. If a stock is $100
+
+268
+00:18:37,663 --> 00:18:41,393
+and the company earns $5 a share, the PE is 20.
+
+269
+00:18:41,403 --> 00:18:46,213
+You're paying $20 for every dollar of profit. Professionals almost always use
+
+270
+00:18:46,223 --> 00:18:51,573
+forward PE, meaning next year's or the year after's estimated earnings because
+
+271
+00:18:51,583 --> 00:18:56,293
+the market looks ahead. But a PE on its own doesn't tell you whether something
+
+272
+00:18:56,303 --> 00:19:00,693
+is cheap. You have to ask three questions. Question one, cheap compared
+
+273
+00:19:00,703 --> 00:19:05,053
+to what? Compare the PE to the company's own history, to its peers, and to its
+
+274
+00:19:05,063 --> 00:19:10,993
+growth. A company growing earnings 25% a year at 30 times earnings can be cheaper
+
+275
+00:19:11,003 --> 00:19:16,113
+than a company growing 3% a year at 20 times. Growth is the whole ball game and
+
+276
+00:19:16,123 --> 00:19:17,433
+growth is a story.
+
+277
+00:19:17,443 --> 00:19:21,193
+What's the story for the economy, for the industry, for this company? Stock
+
+278
+00:19:21,203 --> 00:19:26,393
+picking is about stories. There are two ways people read those stories. One is
+
+279
+00:19:26,403 --> 00:19:29,833
+charting, which means studying the pattern of the share price over time. To
+
+280
+00:19:29,843 --> 00:19:35,433
+me, that's reading tea leaves, but my wife swears by it. She pulls up a chart
+
+281
+00:19:35,443 --> 00:19:39,833
+before we even talk about any stock, and I have to admit she's often right. I do
+
+282
+00:19:39,843 --> 00:19:44,513
+it differently. I pull up earnings history next to price history. That's
+
+283
+00:19:44,523 --> 00:19:48,913
+the PE over time. If a stock is trading at the high end of its historical range,
+
+284
+00:19:48,923 --> 00:19:53,753
+the good news is usually already in the price or mostly in the price.
+
+285
+00:19:53,763 --> 00:19:55,913
+Question two, are the earnings about to
+
+286
+00:19:55,923 --> 00:20:01,073
+change? The E in PE is not fixed. Nvidia
+
+287
+00:20:01,083 --> 00:20:05,233
+once looked expensive. Then in 2023, in
+
+288
+00:20:05,243 --> 00:20:08,553
+the spring, AI took off and Nvidia's
+
+289
+00:20:08,563 --> 00:20:13,313
+earnings blew past every estimate, and it turned out that on the new numbers,
+
+290
+00:20:13,323 --> 00:20:15,353
+the stock had actually always been cheap.
+
+291
+00:20:15,363 --> 00:20:19,513
+It works the other way, too. Look at software. Software companies used to
+
+292
+00:20:19,523 --> 00:20:23,915
+sell their product on a disk in a shrink wrap box. You paid once and you were
+
+293
+00:20:23,925 --> 00:20:27,915
+done. They had a moat because the product was valuable and hard to copy,
+
+294
+00:20:27,925 --> 00:20:30,875
+but they were leaving money on the table. So they switched to
+
+295
+00:20:30,885 --> 00:20:35,795
+subscriptions. Same product, but now you paid every month forever.
+
+296
+00:20:35,805 --> 00:20:40,395
+That was a revolution. Revenue became predictable, investors could model
+
+297
+00:20:40,405 --> 00:20:45,275
+earnings years out, and the stocks were valued much higher because of that.
+
+298
+00:20:45,285 --> 00:20:50,955
+Adobe is a great example. It changed an entire industry. Photoshop became a
+
+299
+00:20:50,965 --> 00:20:55,795
+verb. People don't edit a photo, they photoshopped it. When your product name
+
+300
+00:20:55,805 --> 00:20:59,335
+becomes a verb, that's as bad as entrenched as it gets.
+
+301
+00:20:59,345 --> 00:21:04,415
+Then came AI. In April of this year, the market decided that AI and vibe coding
+
+302
+00:21:04,425 --> 00:21:08,855
+could replace most software, and software stocks crashed. People called
+
+303
+00:21:08,865 --> 00:21:10,795
+it the SaaS apocalypse.
+
+304
+00:21:10,805 --> 00:21:15,135
+But then, in this October, the fear was back. Here's the thing. The market had
+
+305
+00:21:15,145 --> 00:21:19,415
+the facts right and the reaction somewhat wrong. AI really does threaten
+
+306
+00:21:19,425 --> 00:21:23,495
+some software modes and some pricing power. Adobe's products can be copied
+
+307
+00:21:23,505 --> 00:21:28,095
+with AI and it's losing users and pricing flexibility. It's not going out
+
+308
+00:21:28,105 --> 00:21:32,735
+of business, but its dominance is eroding. But not every software company
+
+309
+00:21:32,745 --> 00:21:36,655
+is Adobe. You have to understand each business model and how exposed it really
+
+310
+00:21:36,665 --> 00:21:41,695
+is. The market doesn't do that. It sells the whole group. Stock investors trade
+
+311
+00:21:41,705 --> 00:21:47,515
+on stories. Stories are emotional and emotions move in herds. Herds overshoot
+
+312
+00:21:47,525 --> 00:21:50,955
+both ways. That's where the opportunities come from. But in software
+
+313
+00:21:50,965 --> 00:21:55,195
+right now, with moats under constant threat, very hard to know where earnings
+
+314
+00:21:55,205 --> 00:21:59,595
+settle. You could lose a lot of sleep trying to trade it. Remember the
+
+315
+00:21:59,605 --> 00:22:04,715
+inflection point where a company's earnings power changes is where people
+
+316
+00:22:04,725 --> 00:22:09,595
+lose the most. Question three is cheap for a reason. Adobe looks cheap today.
+
+317
+00:22:09,605 --> 00:22:12,915
+It's selling at seven times earnings.
+
+318
+00:22:12,925 --> 00:22:17,955
+Incredible. But it's cheap for a very good reason. Nvidia today looks pretty
+
+319
+00:22:17,965 --> 00:22:18,995
+cheap too.
+
+320
+00:22:19,005 --> 00:22:20,715
+But look at the list of reasons.
+
+321
+00:22:20,725 --> 00:22:24,955
+Political limits on selling chips to China, a slowdown in the data center
+
+322
+00:22:24,965 --> 00:22:30,536
+build out, demand from Open AI. Any of those could flip and then the stock will
+
+323
+00:22:30,546 --> 00:22:34,376
+turn out to have been cheap or they won't and it was a trap. That's a
+
+324
+00:22:34,386 --> 00:22:38,456
+judgment call right now. There's an old saying on Wall Street, there's never
+
+325
+00:22:38,466 --> 00:22:42,496
+just one cockroach. When a stock is going up and everyone's a cheerleader,
+
+326
+00:22:42,506 --> 00:22:47,856
+nobody wants to look for problems. Once the first one shows up, all of a sudden,
+
+327
+00:22:47,866 --> 00:22:49,496
+that's all anyone can see.
+
+328
+00:22:49,506 --> 00:22:51,536
+And I want to talk about thesis creep.
+
+329
+00:22:51,546 --> 00:22:56,576
+That's the mistake I see more than any other. You buy a stock for a reason. The
+
+330
+00:22:56,586 --> 00:23:01,576
+reason stops being true and you keep holding it anyway because now it's even
+
+331
+00:23:01,586 --> 00:23:04,996
+cheaper. Now, Nvidia is a good test of this. If you bought it because of the
+
+332
+00:23:05,006 --> 00:23:10,516
+success of Open AI and Anthropic and the leadership of Jensen Wong, and Open AI's
+
+333
+00:23:10,526 --> 00:23:15,796
+growth is slowing and Wong's leadership is in doubt, a disciplined investor
+
+334
+00:23:15,806 --> 00:23:17,556
+probably sells.
+
+335
+00:23:17,566 --> 00:23:22,036
+I sold for exactly those reasons. I'd had enough and I knew that if I kept
+
+336
+00:23:22,046 --> 00:23:26,436
+holding, I'd be breaking my own rule about thesis creep. So here's what to
+
+337
+00:23:26,446 --> 00:23:31,396
+do. When you buy anything, write down one sentence. I own this because and
+
+338
+00:23:31,406 --> 00:23:34,916
+write down the one or two data points that would prove you wrong. Watch that
+
+339
+00:23:34,926 --> 00:23:37,736
+number. If it goes the wrong way, sell.
+
+340
+00:23:37,746 --> 00:23:42,696
+Everybody gets thesis creep, and I mean everybody. The goal is to catch it
+
+341
+00:23:42,706 --> 00:23:46,736
+early. So when do you buy Nvidia? I don't think AI is a fraud. The
+
+342
+00:23:46,746 --> 00:23:50,976
+technology is real and it's here to stay and every business will eventually build
+
+343
+00:23:50,986 --> 00:23:53,336
+it into how they work.
+
+344
+00:23:53,346 --> 00:23:58,216
+But adoption takes time, just like it did with the internet. Cheaper open
+
+345
+00:23:58,226 --> 00:24:02,496
+weight models, a lot of them Chinese, are gaining share and the cost of money
+
+346
+00:24:02,506 --> 00:24:06,616
+is going up. The new Fed under Wars isn't in the business of propping up the
+
+347
+00:24:06,626 --> 00:24:09,816
+stock market. Since March 2009,
+
+348
+00:24:09,826 --> 00:24:13,056
+easy money has lifted almost everything.
+
+349
+00:24:13,066 --> 00:24:17,016
+But that era, I think, is over. Data centers are getting more expensive to
+
+350
+00:24:17,026 --> 00:24:21,856
+build just as demand growth slows. The easy money in AI has been made. The
+
+351
+00:24:21,866 --> 00:24:25,816
+first phase is over. We're in AI's adolescence and that's when you find out
+
+352
+00:24:25,826 --> 00:24:27,736
+who the real winners and losers are.
+
+353
+00:24:27,746 --> 00:24:30,017
+That's when stock picking matters again.
+
+354
+00:24:30,027 --> 00:24:33,177
+A few more tools quickly. EV to EBITDA.
+
+355
+00:24:33,187 --> 00:24:38,177
+EV means enterprise value is the market cap plus the company's debt. EBITDA is
+
+356
+00:24:38,187 --> 00:24:42,417
+earnings before interest, taxes, depreciation, and amortization. Analysts
+
+357
+00:24:42,427 --> 00:24:47,137
+often use it for companies that spend heavily to build. Charlie Munger
+
+358
+00:24:47,147 --> 00:24:50,977
+famously called it earnings because it leaves out what it actually
+
+359
+00:24:50,987 --> 00:24:54,457
+costs to build the business. Keep that in mind with AI, the most capital
+
+360
+00:24:54,467 --> 00:24:58,617
+intensive build out we've seen in a long time. And there's price to tangible book
+
+361
+00:24:58,627 --> 00:25:02,497
+value. That's how banks are valued. The equity on the balance sheet minus
+
+362
+00:25:02,507 --> 00:25:07,237
+goodwill and intangibles. And we learned in 2008 that what's really on a bank's
+
+363
+00:25:07,247 --> 00:25:11,397
+balance sheet is the whole game. It's the first thing I always look at. And
+
+364
+00:25:11,407 --> 00:25:16,557
+there's discounted cash flow. You forecast a company's cash flow years,
+
+365
+00:25:16,567 --> 00:25:21,557
+and I mean years into the future, and discount that amount of money back to
+
+366
+00:25:21,567 --> 00:25:24,917
+today using an interest rate. In theory,
+
+367
+00:25:24,927 --> 00:25:27,717
+it's the best method to value a company.
+
+368
+00:25:27,727 --> 00:25:32,037
+In practice, I've never liked it because nobody can forecast a company for
+
+369
+00:25:32,047 --> 00:25:37,077
+decades. I certainly can't. But it explains why interest rates matter so
+
+370
+00:25:37,087 --> 00:25:41,837
+much for growth stocks, which I'll get into in the next section. Now, here's
+
+371
+00:25:41,847 --> 00:25:46,217
+the part they don't teach you in business school or anywhere else as far as I can tell.
+
+372
+00:25:46,227 --> 00:25:49,137
+Every sector has what I call a mafia.
+
+373
+00:25:49,147 --> 00:25:53,017
+That's the analysts and portfolio managers who cover it and are the
+
+374
+00:25:53,027 --> 00:25:57,817
+experts in it. Over time, they settle on which yardstick to use.
+
+375
+00:25:57,827 --> 00:26:00,497
+PE for staples, tangible value for
+
+376
+00:26:00,507 --> 00:26:05,577
+banks, etc. Once that's settled, it doesn't matter whether you agree or
+
+377
+00:26:05,587 --> 00:26:09,497
+disagree. That's just how the market's going to value these stocks. I'll give
+
+378
+00:26:09,507 --> 00:26:13,217
+you an example. I spent my whole career in the financial services mafia. Before
+
+379
+00:26:13,227 --> 00:26:16,417
+2008, banks were valued on book value.
+
+380
+00:26:16,427 --> 00:26:22,177
+People like me argued for tangible book value. After the crisis, we won, but it
+
+381
+00:26:22,187 --> 00:26:23,297
+took a crisis.
+
+382
+00:26:23,307 --> 00:26:28,657
+Being stubborn doesn't pay. Use the yardstick the mafia uses. Bitcoin is
+
+383
+00:26:28,667 --> 00:26:32,579
+what happens when there's no mafia. In theory, a hedge against the dollar and
+
+384
+00:26:32,589 --> 00:26:37,459
+inflation. In practice, it trades with the NASDAQ. It has an identity crisis,
+
+385
+00:26:37,469 --> 00:26:39,819
+which is why I've never owned it.
+
+386
+00:26:39,829 --> 00:26:43,299
+Summing up, a good cheap stock means three things. It's cheap on the
+
+387
+00:26:43,309 --> 00:26:47,299
+yardstick the market actually uses for that sector. It's a business with a real
+
+388
+00:26:47,309 --> 00:26:50,899
+moat, and you have a good reason to think the earnings will hold up. If you
+
+389
+00:26:50,909 --> 00:26:53,099
+don't have all three, it isn't cheap.
+
+390
+00:26:53,109 --> 00:26:57,739
+It's a trap. Part seven. Interest rates, inflation, and the Federal Reserve.
+
+391
+00:26:57,749 --> 00:27:02,419
+Everything we've talked about so far sits on top of one thing, interest
+
+392
+00:27:02,429 --> 00:27:06,339
+rates. And right now, they're the biggest force in the market. Let's
+
+393
+00:27:06,349 --> 00:27:11,699
+actually start this explainer with inflation. Inflation is prices rising
+
+394
+00:27:11,709 --> 00:27:16,459
+across the economy. A little is normal, 2% per year. Too much eats away at
+
+395
+00:27:16,469 --> 00:27:20,979
+everyone's money too quickly, and it's the Fed's job to stop it. But what does
+
+396
+00:27:20,989 --> 00:27:25,499
+the Fed actually control? The Federal Reserve controls exactly one interest
+
+397
+00:27:25,509 --> 00:27:30,259
+rate, called the Fed funds rate. That's the overnight rate banks lend to one
+
+398
+00:27:30,269 --> 00:27:32,499
+another. I repeat, overnight.
+
+399
+00:27:32,509 --> 00:27:34,699
+That's as short term as you can get.
+
+400
+00:27:34,709 --> 00:27:38,979
+Every other rate, including the 10-year Treasury that mortgages and corporate
+
+401
+00:27:38,989 --> 00:27:43,619
+loans are priced off of, is set by the market, not the Fed. When the
+
+402
+00:27:43,629 --> 00:27:48,059
+Fed raises its rate, borrowed money gets more expensive for people and companies.
+
+403
+00:27:48,069 --> 00:27:51,819
+The economy slows and that brings inflation down. The risk is that it
+
+404
+00:27:51,829 --> 00:27:55,859
+slows the economy too much and causes a recession. And right now, as we all
+
+405
+00:27:55,869 --> 00:28:00,619
+know, the Fed is raising rates again because inflation has not gone away.
+
+406
+00:28:00,629 --> 00:28:04,059
+Rising rates aren't always bad. If long-term rates are rising because the
+
+407
+00:28:04,069 --> 00:28:09,139
+economy is strong and inflation is not a threat, stocks can do fine.
+
+408
+00:28:09,149 --> 00:28:13,019
+Rising rates are bad when the Fed is hiking to fight inflation. Then you get
+
+409
+00:28:13,029 --> 00:28:18,059
+two problems. The first is fear of recession because recessions crush
+
+410
+00:28:18,069 --> 00:28:20,379
+earnings. That's what happened in 2022.
+
+411
+00:28:20,389 --> 00:28:25,419
+The S&P fell 18% because the Fed was raising rates aggressively and everyone,
+
+412
+00:28:25,429 --> 00:28:30,499
+and I mean everyone, thought a recession was coming. By the way, everyone was wrong.
+
+413
+00:28:30,509 --> 00:28:34,940
+There was no recession, but the stocks still fell at first. The second goes
+
+414
+00:28:34,950 --> 00:28:40,060
+back to discounted cash flow, which I just discussed a minute ago. Say by some
+
+415
+00:28:40,070 --> 00:28:44,580
+absolute miracle, you've modeled a company perfectly, meaning you've
+
+416
+00:28:44,590 --> 00:28:48,420
+modeled the cash flows out for decades exactly right. But you still have to
+
+417
+00:28:48,430 --> 00:28:53,380
+pick an interest rate, a discount rate to bring all that future cash flow back
+
+418
+00:28:53,390 --> 00:28:56,180
+to today to create valuation. When rates
+
+419
+00:28:56,190 --> 00:28:59,580
+go up, the discount rate goes up and the
+
+420
+00:28:59,590 --> 00:29:04,940
+value today comes out lower and vice versa. It's just math. Now, think about
+
+421
+00:29:04,950 --> 00:29:09,500
+which companies have most of their value in the future. The growth stocks, the AI
+
+422
+00:29:09,510 --> 00:29:12,060
+stories, the healthy software companies.
+
+423
+00:29:12,070 --> 00:29:17,260
+When the big earnings are years away, a change in the discount rate moves the
+
+424
+00:29:17,270 --> 00:29:22,400
+valuation a lot. A staples company with steady earnings today doesn't move that
+
+425
+00:29:22,410 --> 00:29:25,560
+much. That's why growth gets hit hardest
+
+426
+00:29:25,570 --> 00:29:29,320
+when rates rise and staples holds up best.
+
+427
+00:29:29,330 --> 00:29:33,520
+But with AI, there's a third problem. A lot of the build out is financed with
+
+428
+00:29:33,530 --> 00:29:37,920
+debt. When rates go up, the money to build data centers gets more expensive.
+
+429
+00:29:37,930 --> 00:29:42,800
+So higher rates shrink what the future earnings are worth and make them more
+
+430
+00:29:42,810 --> 00:29:44,560
+expensive to produce.
+
+431
+00:29:44,570 --> 00:29:48,640
+And remember pricing power from the moat section? In inflation, the companies
+
+432
+00:29:48,650 --> 00:29:53,000
+that can pass on higher costs protect their margins. The ones that can't get
+
+433
+00:29:53,010 --> 00:29:57,520
+squeezed. One more signal to touch on here, the yield curve. Normally,
+
+434
+00:29:57,530 --> 00:30:00,640
+long-term rates are higher than short-term rates because lending for 10
+
+435
+00:30:00,650 --> 00:30:02,720
+years is riskier than lending overnight.
+
+436
+00:30:02,730 --> 00:30:07,320
+But when investors get scared, they pile into long-term bonds and
+
+437
+00:30:07,330 --> 00:30:12,680
+long-term rates fall and the curve can invert with short-term rates above
+
+438
+00:30:12,690 --> 00:30:14,160
+long-term rates.
+
+439
+00:30:14,170 --> 00:30:18,560
+People treat that inverted yield curve as a recession signal, but it
+
+440
+00:30:18,570 --> 00:30:22,920
+isn't a perfect predictor. Sometimes it's right, sometimes it's wrong. So
+
+441
+00:30:22,930 --> 00:30:28,200
+think of it as a gauge of how nervous the market is. Then when rates
+
+442
+00:30:28,210 --> 00:30:32,200
+come back down, just reverse everything I just said. Lower rates make borrowed
+
+443
+00:30:32,210 --> 00:30:35,920
+money cheaper. People and businesses have more money left in their pocket at
+
+444
+00:30:35,930 --> 00:30:39,741
+the end each week, spending is freer and the economy gets stimulated. One last
+
+445
+00:30:39,751 --> 00:30:43,981
+thing, the warning sign I'm watching. So to close, I want to go back to where we
+
+446
+00:30:43,991 --> 00:30:47,261
+started. Of the three warning signs I mentioned at the top of the video, the
+
+447
+00:30:47,271 --> 00:30:52,302
+one that matters maybe more than any other is leverage. A market built on one
+
+448
+00:30:52,312 --> 00:30:57,621
+idea can fall. An expensive market can fall, but it takes leverage to turn it
+
+449
+00:30:57,631 --> 00:30:59,202
+into a crisis.
+
+450
+00:30:59,212 --> 00:31:03,381
+That was the lesson of 2008 and it's the first thing I look for in any market. So
+
+451
+00:31:03,391 --> 00:31:07,381
+whenever you're worried about a crash, just ask one question, who has borrowed
+
+452
+00:31:07,391 --> 00:31:12,182
+heavily against something that might not be worth what everyone thinks? Find that
+
+453
+00:31:12,192 --> 00:31:14,462
+and you've found where the real risk is.
+
+454
+00:31:14,472 --> 00:31:18,101
+Right now for me, that's the debt behind the AI buildout. The hyperscalers,
+
+455
+00:31:18,111 --> 00:31:22,062
+Microsoft, Google, Amazon, and Meta are paying for most of this out of the
+
+456
+00:31:22,072 --> 00:31:25,901
+enormous cash flow of their existing businesses.
+
+457
+00:31:25,911 --> 00:31:30,021
+If AI spending slows, and I think it slows rather than stops, they'll be
+
+458
+00:31:30,031 --> 00:31:33,501
+fine. The canaries are OpenAI with a
+
+459
+00:31:33,511 --> 00:31:38,702
+reported plan to burn nearly 280 billion through 2030 and Oracle, which is
+
+460
+00:31:38,712 --> 00:31:43,342
+getting squeezed by rising borrowing costs and by relying on OpenAI as its
+
+461
+00:31:43,352 --> 00:31:45,302
+primary buyer of compute.
+
+462
+00:31:45,312 --> 00:31:49,981
+But a lot of the buildout is being done by companies that borrowed to do it, the
+
+463
+00:31:49,991 --> 00:31:52,381
+neo clouds. The companies that rent out
+
+464
+00:31:52,391 --> 00:31:58,062
+GPU capacity are funded solely with debt and the collateral behind that debt is
+
+465
+00:31:58,072 --> 00:32:00,121
+chips that lose value every year.
+
+466
+00:32:00,131 --> 00:32:03,842
+Private credit funds and bond investors have lent heavily into all of it. So the
+
+467
+00:32:03,852 --> 00:32:08,442
+question I'm asking is simple, who lent the money? What are they holding as
+
+468
+00:32:08,452 --> 00:32:12,961
+collateral? And what is that collateral worth if AI spending slows down? If
+
+469
+00:32:12,971 --> 00:32:16,241
+those loans start going bad, that's where a correction can turn into
+
+470
+00:32:16,251 --> 00:32:20,721
+something bigger. I'm not there yet, but that's where I'm looking. Finally, if
+
+471
+00:32:20,731 --> 00:32:24,802
+you want to go deeper on any of this, like how I'm thinking about specific AI
+
+472
+00:32:24,812 --> 00:32:30,401
+stocks, the neo clouds, or what the Fed does next, that's what we do every week
+
+473
+00:32:30,411 --> 00:32:32,501
+on the Real Eyeballing playbook premium.
+
+474
+00:32:32,511 --> 00:32:35,961
+The link is in the description and that's also the best way to support what
+
+475
+00:32:35,971 --> 00:32:40,643
+we do here on YouTube. And please let me know the topics you'd like me to cover
+
+476
+00:32:40,653 --> 00:32:45,123
+next down in the comments below. I genuinely read them and your suggestions
+
+477
+00:32:45,133 --> 00:32:48,563
+from last year are part of why this one exists.
+
+478
+00:32:48,573 --> 00:32:51,043
+With that said, thanks for watching
+
+479
+00:32:51,053 --> 00:32:56,363
+and I'll see you next time.
+
+480
+00:32:56,373 --> 00:33:00,283
+This podcast is for informational purposes only and does not constitute
+
+481
+00:33:00,293 --> 00:33:04,443
+investment advice. A host and guests may hold positions in stocks discussed.
+
+482
+00:33:04,453 --> 00:33:07,923
+Opinions expressed are their own and not recommendations. Please do your
+
+483
+00:33:07,933 --> 00:33:11,603
+own due diligence and consult a licensed financial advisor before making any
+
+484
+00:33:11,613 --> 00:33:14,552
+investment decisions.
