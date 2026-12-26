@@ -983,8 +983,8 @@
       <span class="lib-badge" id="video-count">載入中...</span>
     </div>
     <div class="tab-switcher">
-      <button class="tab-btn active" id="tab-videos">🎬 雙語影片</button>
-      <button class="tab-btn" id="tab-articles">📰 雙語文章</button>
+      <button class="tab-btn active" id="tab-videos">雙語影片</button>
+      <button class="tab-btn" id="tab-articles">雙語文章</button>
     </div>
     <input class="search-box" id="search-input" type="search" placeholder="搜尋標題、頻道或媒體..." />
     <div class="channel-bar" id="channel-bar"></div>
@@ -1006,7 +1006,7 @@
       <span class="ctrl-sep"></span>
       <button class="ctrl-btn" id="art-font-dec">A-</button>
       <button class="ctrl-btn" id="art-font-inc">A+</button>
-      <button class="ctrl-btn" id="art-toc-btn" style="display:none;">📑 目錄</button>
+      <button class="ctrl-btn" id="art-toc-btn" style="display:none;">目錄</button>
     </div>
     <div class="article-scroll" id="article-scroll"></div>
   </div>
@@ -1027,7 +1027,7 @@
         <button class="hud-btn" id="hud-back">← 清單</button>
         <button class="hud-btn" id="hud-mode">雙語</button>
         <button class="hud-btn" id="hud-rate">1.0x</button>
-        <button class="hud-btn" id="hud-chapters" style="display:none;">📑</button>
+        <button class="hud-btn" id="hud-chapters" style="display:none;">章節</button>
         <button class="hud-btn" id="hud-font-dec">A-</button>
         <button class="hud-btn" id="hud-font-inc">A+</button>
       </div>
@@ -1045,7 +1045,7 @@
       <button class="ctrl-btn" id="seek-back">-5s</button>
       <button class="ctrl-btn" id="seek-fwd">+5s</button>
       <button class="ctrl-btn" id="rate-btn">1.0x</button>
-      <button class="ctrl-btn" id="chapters-btn" style="display:none;">📑 章節</button>
+      <button class="ctrl-btn" id="chapters-btn" style="display:none;">章節</button>
       <span class="ctrl-sep"></span>
       <button class="ctrl-btn" id="font-dec">A-</button>
       <button class="ctrl-btn" id="font-inc">A+</button>
@@ -1059,8 +1059,8 @@
   <div class="anchor-backdrop" id="anchor-backdrop">
     <div class="anchor-sheet" role="dialog" aria-modal="true">
       <div class="anchor-sheet-header">
-        <div class="anchor-sheet-title" id="anchor-sheet-title">📑 章節錨點</div>
-        <button class="anchor-sheet-close" id="anchor-sheet-close" aria-label="關閉">✕</button>
+        <div class="anchor-sheet-title" id="anchor-sheet-title">章節錨點</div>
+        <button class="anchor-sheet-close" id="anchor-sheet-close" aria-label="關閉">&times;</button>
       </div>
       <div class="anchor-list" id="anchor-list"></div>
     </div>
@@ -1141,7 +1141,7 @@
         for (let i = 0; i < chs.length; i++) {
           if (curSec >= (chs[i].time || 0) - 0.5) activeChIdx = i;
         }
-        anchorSheetTitle.textContent = `📑 章節錨點（共 ${chs.length} 段）`;
+        anchorSheetTitle.textContent = `章節錨點（共 ${chs.length} 段）`;
         anchorListEl.innerHTML = "";
         chs.forEach((ch, idx) => {
           const btn = document.createElement("button");
@@ -1168,7 +1168,7 @@
       function openArticleTocSheet() {
         const headings = Array.from(articleScroll.querySelectorAll(".para-block[data-toc-title]"));
         if (!headings.length) return;
-        anchorSheetTitle.textContent = `📑 文章目錄（共 ${headings.length} 節）`;
+        anchorSheetTitle.textContent = `文章目錄（共 ${headings.length} 節）`;
         anchorListEl.innerHTML = "";
         headings.forEach((el, idx) => {
           const btn = document.createElement("button");
@@ -1382,12 +1382,11 @@
           };
           channelBarEl.appendChild(makeBtn("ALL", `全部 (${state.articles.length})`));
           for (const [cat, cnt] of categories) {
-            const icon = cat === "跑鞋測試" ? "👟 " : "";
-            channelBarEl.appendChild(makeBtn(cat, `${icon}${cat} (${cnt})`));
+            channelBarEl.appendChild(makeBtn(cat, `${cat} (${cnt})`));
           }
           const lockBtn = document.createElement("button");
           lockBtn.className = "channel-pill";
-          lockBtn.textContent = "🔒 上鎖";
+          lockBtn.textContent = "上鎖";
           lockBtn.addEventListener("click", lockArticles);
           channelBarEl.appendChild(lockBtn);
 
@@ -1449,17 +1448,22 @@
 
       function renderLibrary(filter = "") {
         const kw = filter.trim().toLowerCase();
-        tabVideosBtn.textContent = `🎬 雙語影片 (${state.catalog.length})`;
+        tabVideosBtn.textContent = `雙語影片 (${state.catalog.length})`;
         tabArticlesBtn.textContent = state.articlesUnlocked
-          ? `📰 雙語文章 (${state.articles.length})`
-          : `🔒 雙語文章`;
+          ? `雙語文章 (${state.articles.length})`
+          : `雙語文章（已鎖定）`;
 
         if (state.activeTab === "articles") {
           if (!state.articlesUnlocked) {
             videoCountEl.textContent = "已加密上鎖";
             videoListEl.innerHTML = `
               <div class="lock-card">
-                <div class="lock-icon">🔒</div>
+                <div class="lock-icon" aria-hidden="true">
+                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="color:#38bdf8;">
+                    <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+                  </svg>
+                </div>
                 <h2 class="lock-title">私人雙語文章庫</h2>
                 <p class="lock-desc">文章內容已透過 AES-256 加密保護，請輸入密碼以在本機解密閱讀。</p>
                 <input class="lock-input" id="vault-pass-input" type="password" inputmode="numeric" placeholder="輸入密碼" autocomplete="off" />
@@ -1527,7 +1531,7 @@
               <div class="article-card-zh"></div>
               <div class="article-card-en"></div>
               <div class="article-card-meta">
-                ${a.subcategory ? `<span class="subcat-tag">👟 ${a.subcategory}</span>` : ""}
+                ${a.subcategory ? `<span class="subcat-tag">${a.subcategory}</span>` : ""}
                 <span class="source-tag">${a.source || "Web"}</span>
                 <span>${a.publishedAt || ""}</span>
                 <span>· 約 ${a.readMinutes || 3} 分鐘</span>
@@ -1891,7 +1895,7 @@
 
         const metaRow = document.createElement("div");
         metaRow.className = "article-meta-row";
-        metaRow.innerHTML = `${art.subcategory ? `<span class="subcat-tag">👟 ${art.subcategory}</span>` : ""}<span class="source-tag">${art.source || "Web"}</span><span>${art.publishedAt || ""}</span>`;
+        metaRow.innerHTML = `${art.subcategory ? `<span class="subcat-tag">${art.subcategory}</span>` : ""}<span class="source-tag">${art.source || "Web"}</span><span>${art.publishedAt || ""}</span>`;
         articleScroll.appendChild(metaRow);
 
         if (art.titleZh) {
@@ -1916,7 +1920,7 @@
         if (Array.isArray(art.summary) && art.summary.length) {
           const card = document.createElement("div");
           card.className = "summary-card";
-          card.innerHTML = `<div class="summary-title">⚡ 30 秒重點摘要（TL;DR）</div><ul class="summary-list"></ul>`;
+          card.innerHTML = `<div class="summary-title">30 秒重點摘要（TL;DR）</div><ul class="summary-list"></ul>`;
           const ul = card.querySelector("ul");
           for (const pt of art.summary) {
             const li = document.createElement("li");
