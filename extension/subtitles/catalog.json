@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-26T02:11:28.946084+00:00",
+  "updatedAt": "2026-12-26T12:02:26.434557+00:00",
   "videos": [
+    {
+      "id": "6sPj5vcSfJ8",
+      "title": "Savagely Ranking The Best Selling Running Shoes of 2026!",
+      "channel": "Ben Parkes",
+      "duration": 987,
+      "hasEn": true,
+      "cueCount": 265,
+      "addedAt": "2026-12-26T12:02:18.305410+00:00",
+      "titleZh": "2026 最暢銷 30+ 雙跑鞋殘酷分級榜（S 到 D 級老實說！）｜Ben Parkes",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "開場與五級評分標準（S～D 級）"
+        },
+        {
+          "time": 37,
+          "title": "日常訓練鞋（Daily Trainers）評比"
+        },
+        {
+          "time": 332,
+          "title": "日常鞋 S 級超神鞋揭曉（Evo SL 2 & 361°）"
+        },
+        {
+          "time": 418,
+          "title": "長距離跑鞋（Long Run Shoes）評比"
+        },
+        {
+          "time": 576,
+          "title": "極致厚底緩震鞋（Max Stack）"
+        },
+        {
+          "time": 639,
+          "title": "比賽鞋終極分級（Race Shoes）"
+        },
+        {
+          "time": 941,
+          "title": "年度總結與 2027 展望"
+        }
+      ]
+    },
     {
       "id": "e9Gd8-UdhYc",
       "title": "Strength Training for Runners: A Practical Guide",
