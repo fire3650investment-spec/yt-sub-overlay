@@ -844,6 +844,135 @@
         backdrop-filter: blur(4px);
       }
     }
+
+    /* 逐字稿章節極簡分隔標籤（不干擾閱讀） */
+    .chapter-divider {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 10px;
+      margin-top: 6px;
+      border-radius: 8px;
+      background: rgba(56, 189, 248, 0.1);
+      border-left: 3px solid var(--accent);
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #7dd3fc;
+      cursor: pointer;
+    }
+
+    .chapter-divider .ch-time {
+      font-variant-numeric: tabular-nums;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    /* 底部滑出錨點抽屜（Bottom Sheet） */
+    .anchor-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 90;
+      background: rgba(2, 6, 23, 0.62);
+      backdrop-filter: blur(3px);
+      display: none;
+      align-items: flex-end;
+      justify-content: center;
+    }
+
+    .anchor-backdrop.open {
+      display: flex;
+    }
+
+    .anchor-sheet {
+      width: 100%;
+      max-width: 680px;
+      max-height: 70dvh;
+      background: #111827;
+      border-top: 1px solid rgba(148, 163, 184, 0.25);
+      border-radius: 18px 18px 0 0;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      padding-bottom: max(12px, var(--safe-bottom));
+      box-shadow: 0 -10px 30px rgba(0, 0, 0, 0.55);
+    }
+
+    .anchor-sheet-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 13px 16px;
+      border-bottom: 1px solid var(--border);
+      flex-shrink: 0;
+    }
+
+    .anchor-sheet-title {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: #f8fafc;
+    }
+
+    .anchor-sheet-close {
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: #e2e8f0;
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+
+    .anchor-list {
+      overflow-y: auto;
+      -webkit-overflow-scrolling: touch;
+      padding: 8px 12px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .anchor-item {
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      padding: 10px 12px;
+      border-radius: 10px;
+      background: rgba(30, 41, 59, 0.55);
+      border: 1px solid transparent;
+      color: #e2e8f0;
+      text-align: left;
+      cursor: pointer;
+      font-size: 14px;
+      line-height: 1.4;
+      width: 100%;
+    }
+
+    .anchor-item:active {
+      background: rgba(56, 189, 248, 0.2);
+    }
+
+    .anchor-item.active {
+      background: rgba(14, 165, 233, 0.18);
+      border-color: rgba(56, 189, 248, 0.6);
+      color: #ffffff;
+      font-weight: 600;
+    }
+
+    .anchor-time {
+      font-size: 12px;
+      font-weight: 600;
+      color: #38bdf8;
+      font-variant-numeric: tabular-nums;
+      min-width: 44px;
+      flex-shrink: 0;
+    }
+
+    .para-block.flash-highlight {
+      background: rgba(56, 189, 248, 0.14);
+      border-radius: 8px;
+      transition: background 0.8s ease;
+    }
   </style>
 </head>
 <body>
@@ -877,6 +1006,7 @@
       <span class="ctrl-sep"></span>
       <button class="ctrl-btn" id="art-font-dec">A-</button>
       <button class="ctrl-btn" id="art-font-inc">A+</button>
+      <button class="ctrl-btn" id="art-toc-btn" style="display:none;">📑 目錄</button>
     </div>
     <div class="article-scroll" id="article-scroll"></div>
   </div>
@@ -897,6 +1027,7 @@
         <button class="hud-btn" id="hud-back">← 清單</button>
         <button class="hud-btn" id="hud-mode">雙語</button>
         <button class="hud-btn" id="hud-rate">1.0x</button>
+        <button class="hud-btn" id="hud-chapters" style="display:none;">📑</button>
         <button class="hud-btn" id="hud-font-dec">A-</button>
         <button class="hud-btn" id="hud-font-inc">A+</button>
       </div>
@@ -914,6 +1045,7 @@
       <button class="ctrl-btn" id="seek-back">-5s</button>
       <button class="ctrl-btn" id="seek-fwd">+5s</button>
       <button class="ctrl-btn" id="rate-btn">1.0x</button>
+      <button class="ctrl-btn" id="chapters-btn" style="display:none;">📑 章節</button>
       <span class="ctrl-sep"></span>
       <button class="ctrl-btn" id="font-dec">A-</button>
       <button class="ctrl-btn" id="font-inc">A+</button>
@@ -921,6 +1053,17 @@
     </div>
 
     <div class="transcript-wrap" id="transcript-wrap"></div>
+  </div>
+
+  <!-- 共用底部滑出錨點抽屜（影片章節 / 文章目錄） -->
+  <div class="anchor-backdrop" id="anchor-backdrop">
+    <div class="anchor-sheet" role="dialog" aria-modal="true">
+      <div class="anchor-sheet-header">
+        <div class="anchor-sheet-title" id="anchor-sheet-title">📑 章節錨點</div>
+        <button class="anchor-sheet-close" id="anchor-sheet-close" aria-label="關閉">✕</button>
+      </div>
+      <div class="anchor-list" id="anchor-list"></div>
+    </div>
   </div>
 
   <script>
@@ -973,6 +1116,79 @@
       const transcriptWrap = document.getElementById("transcript-wrap");
       const followBtn = document.getElementById("follow-btn");
       const rateBtn = document.getElementById("rate-btn");
+      const chaptersBtn = document.getElementById("chapters-btn");
+      const hudChaptersBtn = document.getElementById("hud-chapters");
+      const artTocBtn = document.getElementById("art-toc-btn");
+      const anchorBackdrop = document.getElementById("anchor-backdrop");
+      const anchorSheetTitle = document.getElementById("anchor-sheet-title");
+      const anchorSheetClose = document.getElementById("anchor-sheet-close");
+      const anchorListEl = document.getElementById("anchor-list");
+
+      function closeAnchorSheet() {
+        anchorBackdrop.classList.remove("open");
+      }
+
+      anchorSheetClose.addEventListener("click", closeAnchorSheet);
+      anchorBackdrop.addEventListener("click", (e) => {
+        if (e.target === anchorBackdrop) closeAnchorSheet();
+      });
+
+      function openVideoChaptersSheet() {
+        const chs = state.currentVideo?.chapters || [];
+        if (!chs.length) return;
+        const curSec = state.player?.getCurrentTime?.() || 0;
+        let activeChIdx = 0;
+        for (let i = 0; i < chs.length; i++) {
+          if (curSec >= (chs[i].time || 0) - 0.5) activeChIdx = i;
+        }
+        anchorSheetTitle.textContent = `📑 章節錨點（共 ${chs.length} 段）`;
+        anchorListEl.innerHTML = "";
+        chs.forEach((ch, idx) => {
+          const btn = document.createElement("button");
+          btn.className = "anchor-item" + (idx === activeChIdx ? " active" : "");
+          btn.innerHTML = `<span class="anchor-time">${formatTime(ch.time || 0)}</span><span class="anchor-text"></span>`;
+          btn.querySelector(".anchor-text").textContent = ch.title || "";
+          btn.addEventListener("click", () => {
+            const targetSec = ch.time || 0;
+            state.player?.seekTo?.(targetSec, true);
+            state.player?.playVideo?.();
+            const cueIdx = findCueIndex(targetSec + 0.2);
+            if (cueIdx >= 0) setActiveCue(cueIdx, true);
+            closeAnchorSheet();
+          });
+          anchorListEl.appendChild(btn);
+        });
+        anchorBackdrop.classList.add("open");
+        const activeBtn = anchorListEl.querySelector(".anchor-item.active");
+        if (activeBtn) {
+          requestAnimationFrame(() => activeBtn.scrollIntoView({ block: "center" }));
+        }
+      }
+
+      function openArticleTocSheet() {
+        const headings = Array.from(articleScroll.querySelectorAll(".para-block[data-toc-title]"));
+        if (!headings.length) return;
+        anchorSheetTitle.textContent = `📑 文章目錄（共 ${headings.length} 節）`;
+        anchorListEl.innerHTML = "";
+        headings.forEach((el, idx) => {
+          const btn = document.createElement("button");
+          btn.className = "anchor-item";
+          btn.innerHTML = `<span class="anchor-time">#${idx + 1}</span><span class="anchor-text"></span>`;
+          btn.querySelector(".anchor-text").textContent = el.dataset.tocTitle || "";
+          btn.addEventListener("click", () => {
+            closeAnchorSheet();
+            el.scrollIntoView({ behavior: "smooth", block: "start" });
+            el.classList.add("flash-highlight");
+            setTimeout(() => el.classList.remove("flash-highlight"), 1200);
+          });
+          anchorListEl.appendChild(btn);
+        });
+        anchorBackdrop.classList.add("open");
+      }
+
+      chaptersBtn.addEventListener("click", openVideoChaptersSheet);
+      if (hudChaptersBtn) hudChaptersBtn.addEventListener("click", openVideoChaptersSheet);
+      artTocBtn.addEventListener("click", openArticleTocSheet);
 
       function formatTime(sec) {
         if (!sec || sec < 0) return "0:00";
@@ -1409,8 +1625,24 @@
         const showEn = state.mode === "bilingual" || state.mode === "en";
         transcriptWrap.innerHTML = "";
         const frag = document.createDocumentFragment();
+        const chs = state.currentVideo?.chapters || [];
+        let nextChIdx = 0;
 
         state.cues.forEach((cue, i) => {
+          while (nextChIdx < chs.length && cue.start >= (chs[nextChIdx].time || 0) - 0.5) {
+            const ch = chs[nextChIdx];
+            const div = document.createElement("div");
+            div.className = "chapter-divider";
+            div.innerHTML = `<span class="ch-time">${formatTime(ch.time || 0)}</span><span class="ch-label"></span>`;
+            div.querySelector(".ch-label").textContent = ch.title || "";
+            div.addEventListener("click", () => {
+              state.player?.seekTo?.(ch.time || 0, true);
+              state.player?.playVideo?.();
+            });
+            frag.appendChild(div);
+            nextChIdx++;
+          }
+
           const item = document.createElement("div");
           item.className = "cue-item" + (i === state.activeIdx ? " active" : "");
           item.dataset.idx = String(i);
@@ -1594,6 +1826,9 @@
         libraryView.style.display = "none";
         playerView.classList.add("active");
         playerTitleEl.textContent = video.titleZh || video.title;
+        const hasCh = Array.isArray(video.chapters) && video.chapters.length > 0;
+        chaptersBtn.style.display = hasCh ? "" : "none";
+        if (hudChaptersBtn) hudChaptersBtn.style.display = hasCh ? "" : "none";
         liveSubBox.innerHTML = `<div class="live-empty">正在載入雙語字幕…</div>`;
         transcriptWrap.innerHTML = "";
 
@@ -1691,9 +1926,15 @@
           articleScroll.appendChild(card);
         }
 
+        let tocCount = 0;
         for (const p of art.paragraphs || []) {
           const blk = document.createElement("div");
           blk.className = "para-block";
+          const rawTitle = (p.zh || p.en || "").trim();
+          if (rawTitle.startsWith("【") && rawTitle.includes("】")) {
+            blk.dataset.tocTitle = rawTitle.replace(/^【/, "").replace(/】.*$/, "").trim();
+            tocCount++;
+          }
           if (showZh && p.zh) {
             const dz = document.createElement("div");
             dz.className = "para-zh";
@@ -1708,6 +1949,7 @@
           }
           articleScroll.appendChild(blk);
         }
+        artTocBtn.style.display = tocCount >= 2 ? "" : "none";
       }
 
       function openArticle(art) {
