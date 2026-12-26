@@ -928,6 +928,8 @@
       "use strict";
 
       const RATES = [1.0, 1.25, 1.5, 1.75, 2.0, 0.75];
+      const savedRate = Number(localStorage.getItem("ag_m_rate"));
+      const initialRateIdx = RATES.includes(savedRate) ? RATES.indexOf(savedRate) : 0;
       const state = {
         activeTab: "videos", // "videos" | "articles"
         catalog: [],
@@ -945,7 +947,8 @@
         mode: localStorage.getItem("ag_m_mode") || "bilingual",
         fontSize: Number(localStorage.getItem("ag_m_size")) || 19,
         autoFollow: true,
-        rateIdx: 0,
+        rateIdx: initialRateIdx,
+        rateAppliedForVideo: false,
         ytReady: false,
         player: null,
         pollTimer: null,
@@ -1526,10 +1529,12 @@
 
         const attachApi = () => {
           if (!document.getElementById("yt-player")) return;
+          state.rateAppliedForVideo = false;
           state.player = new YT.Player("yt-player", {
             events: {
               onReady: (e) => {
-                e.target.setPlaybackRate?.(RATES[state.rateIdx]);
+                const targetRate = RATES[state.rateIdx];
+                e.target.setPlaybackRate?.(targetRate);
                 if (startSec > 2) {
                   const cur = e.target.getCurrentTime?.() || 0;
                   if (cur < 2) {
@@ -1538,8 +1543,26 @@
                 }
                 startPolling();
               },
-              onStateChange: () => {
+              onStateChange: (e) => {
+                // iOS/YouTube iframe 常在 onReady 忽略倍速，首次進入播放狀態時再補套一次
+                if (e.data === 1 && !state.rateAppliedForVideo) {
+                  state.rateAppliedForVideo = true;
+                  const targetRate = RATES[state.rateIdx];
+                  if (e.target.getPlaybackRate?.() !== targetRate) {
+                    e.target.setPlaybackRate?.(targetRate);
+                  }
+                }
                 saveCurrentProgressNow();
+              },
+              onPlaybackRateChange: (e) => {
+                // 若使用者從 YouTube 原生齒輪調整速度，也一併記住
+                if (!state.rateAppliedForVideo) return;
+                const r = Number(e.data);
+                if (RATES.includes(r)) {
+                  state.rateIdx = RATES.indexOf(r);
+                  localStorage.setItem("ag_m_rate", String(r));
+                  applyRateUI();
+                }
               },
               onError: (e) => {
                 liveSubBox.innerHTML = `<div class="live-empty">YouTube 播放器回傳錯誤（代碼 ${e.data}），請重新整理或改用 Safari 開啟</div>`;
@@ -1799,12 +1822,19 @@
       window.addEventListener("beforeunload", saveCurrentProgressNow);
 
       const hudRateBtn = document.getElementById("hud-rate");
-      function cyclePlaybackRate() {
-        state.rateIdx = (state.rateIdx + 1) % RATES.length;
+      function applyRateUI() {
         const rate = RATES[state.rateIdx];
         const label = `${rate}x`;
         rateBtn.textContent = label;
         if (hudRateBtn) hudRateBtn.textContent = label;
+      }
+
+      function cyclePlaybackRate() {
+        state.rateIdx = (state.rateIdx + 1) % RATES.length;
+        const rate = RATES[state.rateIdx];
+        localStorage.setItem("ag_m_rate", String(rate));
+        applyRateUI();
+        state.rateAppliedForVideo = true;
         state.player?.setPlaybackRate?.(rate);
       }
 
@@ -1832,6 +1862,7 @@
       async function init() {
         applyFontSize();
         applyModeUI();
+        applyRateUI();
         try {
           const [vidResp, vaultResp] = await Promise.all([
             fetch(`./subtitles/catalog.json?t=${Date.now()}`),
