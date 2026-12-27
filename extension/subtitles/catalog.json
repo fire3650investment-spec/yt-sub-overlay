@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-27T01:38:46.684145+00:00",
+  "updatedAt": "2026-12-27T04:52:01.021526+00:00",
   "videos": [
+    {
+      "id": "_fba-zwx93g",
+      "title": "ASICS SUPERBLAST 3 AFTER 200 MILES - 100% HONEST REVIEW",
+      "channel": "Ben Parkes - Road Running Reviews",
+      "duration": 525,
+      "hasEn": true,
+      "cueCount": 137,
+      "addedAt": "2026-12-27T04:51:54.779939+00:00",
+      "titleZh": "ASICS Superblast 3 實跑 200 英里後 100% 老實說：耐用度與腳感變化評測｜Ben Parkes",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "開場：實跑 200 英里長期評測"
+        },
+        {
+          "time": 42,
+          "title": "基本規格、定位與中底配置"
+        },
+        {
+          "time": 167,
+          "title": "200 英里後耐用度實測（鞋面、中底與大底）"
+        },
+        {
+          "time": 260,
+          "title": "四大優點：舒適度、輕量化與長距離腳感"
+        },
+        {
+          "time": 371,
+          "title": "三大缺點：磨損速度、路況限制與 200 英鎊高定價"
+        },
+        {
+          "time": 444,
+          "title": "總結評價與回購意願"
+        }
+      ]
+    },
     {
       "id": "LjofezD5nZc",
       "title": "The Science of Footstrikes: Busting Running Myths Sold by the Internet",
