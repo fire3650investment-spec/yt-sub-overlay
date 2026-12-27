@@ -973,6 +973,118 @@
       border-radius: 8px;
       transition: background 0.8s ease;
     }
+
+    /* 文章圖片卡片與全螢幕燈箱 */
+    .para-image-card {
+      margin: 14px 0 18px;
+      padding: 10px;
+      border-radius: 12px;
+      background: rgba(17, 24, 39, 0.78);
+      border: 1px solid var(--border);
+    }
+
+    .para-img-frame {
+      background: #f8fafc;
+      border-radius: 8px;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .para-img {
+      display: block;
+      max-width: 100%;
+      width: 100%;
+      height: auto;
+      max-height: 520px;
+      object-fit: contain;
+      cursor: zoom-in;
+    }
+
+    .para-img-caption-zh {
+      margin-top: 8px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: #cbd5e1;
+      text-align: center;
+    }
+
+    .para-img-caption-en {
+      margin-top: 3px;
+      font-size: 12px;
+      line-height: 1.4;
+      color: #94a3b8;
+      text-align: center;
+    }
+
+    .para-img-fallback {
+      display: none;
+      padding: 14px 12px;
+      text-align: center;
+      font-size: 13px;
+      color: #94a3b8;
+    }
+
+    .para-img-fallback a {
+      display: inline-block;
+      margin-top: 8px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid rgba(56, 189, 248, 0.45);
+      background: rgba(14, 165, 233, 0.16);
+      color: #7dd3fc;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .img-lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 120;
+      background: rgba(2, 6, 23, 0.94);
+      backdrop-filter: blur(4px);
+      display: none;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      padding: max(16px, var(--safe-top)) 14px max(18px, var(--safe-bottom));
+    }
+
+    .img-lightbox.open {
+      display: flex;
+    }
+
+    .img-lightbox-close {
+      position: absolute;
+      top: max(12px, var(--safe-top));
+      right: 14px;
+      border: 1px solid rgba(148, 163, 184, 0.35);
+      background: rgba(15, 23, 42, 0.85);
+      color: #f8fafc;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .img-lightbox-img {
+      max-width: 100%;
+      max-height: 78dvh;
+      object-fit: contain;
+      border-radius: 8px;
+      background: #ffffff;
+    }
+
+    .img-lightbox-cap {
+      margin-top: 12px;
+      max-width: 680px;
+      font-size: 13px;
+      line-height: 1.5;
+      color: #e2e8f0;
+      text-align: center;
+    }
   </style>
 </head>
 <body>
@@ -1066,6 +1178,13 @@
     </div>
   </div>
 
+  <!-- 圖片全螢幕燈箱 -->
+  <div class="img-lightbox" id="img-lightbox" role="dialog" aria-modal="true">
+    <button class="img-lightbox-close" id="img-lightbox-close" aria-label="關閉圖片">關閉</button>
+    <img class="img-lightbox-img" id="img-lightbox-img" src="" alt="" referrerpolicy="no-referrer" />
+    <div class="img-lightbox-cap" id="img-lightbox-cap"></div>
+  </div>
+
   <script>
     (() => {
       "use strict";
@@ -1123,6 +1242,28 @@
       const anchorSheetTitle = document.getElementById("anchor-sheet-title");
       const anchorSheetClose = document.getElementById("anchor-sheet-close");
       const anchorListEl = document.getElementById("anchor-list");
+      const imgLightbox = document.getElementById("img-lightbox");
+      const imgLightboxClose = document.getElementById("img-lightbox-close");
+      const imgLightboxImg = document.getElementById("img-lightbox-img");
+      const imgLightboxCap = document.getElementById("img-lightbox-cap");
+
+      function openImageLightbox(src, caption) {
+        imgLightboxImg.src = src;
+        imgLightboxImg.alt = caption || "";
+        imgLightboxCap.textContent = caption || "";
+        imgLightboxCap.style.display = caption ? "" : "none";
+        imgLightbox.classList.add("open");
+      }
+
+      function closeImageLightbox() {
+        imgLightbox.classList.remove("open");
+        imgLightboxImg.src = "";
+      }
+
+      imgLightboxClose.addEventListener("click", closeImageLightbox);
+      imgLightbox.addEventListener("click", (e) => {
+        if (e.target === imgLightbox) closeImageLightbox();
+      });
 
       function closeAnchorSheet() {
         anchorBackdrop.classList.remove("open");
@@ -1932,6 +2073,53 @@
 
         let tocCount = 0;
         for (const p of art.paragraphs || []) {
+          if (p && (p.type === "image" || p.src)) {
+            const card = document.createElement("figure");
+            card.className = "para-image-card";
+            const frame = document.createElement("div");
+            frame.className = "para-img-frame";
+            const img = document.createElement("img");
+            img.className = "para-img";
+            img.src = p.src;
+            img.alt = p.captionZh || p.captionEn || p.alt || "";
+            img.loading = "lazy";
+            img.decoding = "async";
+            img.referrerPolicy = "no-referrer";
+
+            const fallback = document.createElement("div");
+            fallback.className = "para-img-fallback";
+            fallback.innerHTML = `<div>圖片受原站限制無法直接載入</div><a href="#" target="_blank" rel="noopener noreferrer">開啟原圖</a>`;
+            fallback.querySelector("a").href = p.src;
+
+            img.addEventListener("error", () => {
+              frame.style.display = "none";
+              fallback.style.display = "block";
+            });
+            img.addEventListener("click", () => {
+              const capText = (showZh && p.captionZh) ? p.captionZh : (p.captionEn || p.alt || "");
+              openImageLightbox(p.src, capText);
+            });
+
+            frame.appendChild(img);
+            card.appendChild(frame);
+            card.appendChild(fallback);
+
+            if (showZh && p.captionZh) {
+              const cz = document.createElement("figcaption");
+              cz.className = "para-img-caption-zh";
+              cz.textContent = p.captionZh;
+              card.appendChild(cz);
+            }
+            if (showEn && p.captionEn) {
+              const ce = document.createElement("div");
+              ce.className = "para-img-caption-en";
+              ce.textContent = p.captionEn;
+              card.appendChild(ce);
+            }
+            articleScroll.appendChild(card);
+            continue;
+          }
+
           const blk = document.createElement("div");
           blk.className = "para-block";
           const rawTitle = (p.zh || p.en || "").trim();

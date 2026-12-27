@@ -25,12 +25,79 @@
     const NOISE_RE =
       /^(Sign up|Subscribe|Advertisement|Sponsored|Reporting by|Editing by|Our Standards:|Read more:|Follow us|Share this|Copyright|All rights reserved|Get the latest|The Reuters Daily Briefing|Purchase Licensing Rights)/i;
 
+    const IMG_SKIP_RE = /(favicon|sprite|pixel|spacer|blank\.gif|1x1|doubleclick|gravatar|avatar|emoji|icon[-_]?|logo[-_]?small)/i;
+
+    const pickFromSrcset = (srcset) => {
+      if (!srcset) return "";
+      let bestUrl = "";
+      let bestScore = -1;
+      for (const part of srcset.split(",")) {
+        const segs = part.trim().split(/\s+/);
+        const u = segs[0];
+        if (!u || u.startsWith("data:")) continue;
+        const desc = segs[1] || "";
+        const m = desc.match(/^(\d+(?:\.\d+)?)(w|x)$/i);
+        const score = m ? parseFloat(m[1]) * (m[2].toLowerCase() === "x" ? 1000 : 1) : 100;
+        if (score >= bestScore) {
+          bestScore = score;
+          bestUrl = u;
+        }
+      }
+      return bestUrl;
+    };
+
+    const resolveImgUrl = (img) => {
+      if (!img) return "";
+      const candidates = [
+        pickFromSrcset(img.getAttribute("data-srcset")),
+        pickFromSrcset(img.getAttribute("srcset")),
+        img.getAttribute("data-src"),
+        img.getAttribute("data-lazy-src"),
+        img.getAttribute("data-original"),
+        img.getAttribute("data-url"),
+        img.currentSrc,
+        img.getAttribute("src"),
+      ];
+      for (const raw of candidates) {
+        const s = String(raw || "").trim();
+        if (!s || s.startsWith("data:") || s.startsWith("blob:")) continue;
+        try {
+          const abs = new URL(s, location.href).href;
+          if (!/^https?:\/\//i.test(abs)) continue;
+          if (/\.svg(\?|$)/i.test(abs)) continue;
+          if (IMG_SKIP_RE.test(abs)) continue;
+          const wAttr = Number(img.getAttribute("width")) || img.naturalWidth || 0;
+          const hAttr = Number(img.getAttribute("height")) || img.naturalHeight || 0;
+          if ((wAttr > 0 && wAttr < 100) || (hAttr > 0 && hAttr < 80)) continue;
+          return abs;
+        } catch (_) {}
+      }
+      return "";
+    };
+
+    const formatImgMarker = (img, figCaptionText = "") => {
+      const url = resolveImgUrl(img);
+      if (!url) return "";
+      const cap = (figCaptionText || img.getAttribute("alt") || "").replace(/\s+/g, " ").replace(/\|/g, "/").trim();
+      const usefulCap = cap && cap.length >= 3 && !/\.(jpe?g|png|webp|gif)$/i.test(cap) ? cap : "";
+      return usefulCap ? `[IMG] ${url} | ${usefulCap}` : `[IMG] ${url}`;
+    };
+
     const cleanParagraphs = (list) => {
       const seen = new Set();
+      const seenImgs = new Set();
       const out = [];
       for (const raw of list) {
         const text = String(raw || "").replace(/\s+/g, " ").trim();
-        if (!text || text.length < 12) continue;
+        if (!text) continue;
+        if (text.startsWith("[IMG] ")) {
+          const urlKey = text.slice(6).split(" | ")[0].trim();
+          if (!urlKey || seenImgs.has(urlKey)) continue;
+          seenImgs.add(urlKey);
+          out.push(text);
+          continue;
+        }
+        if (text.length < 12) continue;
         if (NOISE_RE.test(text)) continue;
         if (seen.has(text)) continue;
         seen.add(text);
@@ -39,7 +106,7 @@
       return out;
     };
 
-    // 策略 A：Mozilla Readability（與瀏覽器閱讀模式相同核心演算法）
+    // 策略 A：Mozilla Readability（與瀏覽器閱讀模式相同核心演算法，保留正文圖片位置）
     let readabilityParas = [];
     let readTitle = "";
     let readSiteName = "";
@@ -52,11 +119,26 @@
           readSiteName = (parsed.siteName || "").trim();
           const tmp = document.createElement("div");
           tmp.innerHTML = parsed.content;
-          const blocks = tmp.querySelectorAll("p, h2, h3, h4, blockquote, li");
+          const blocks = tmp.querySelectorAll("p, h2, h3, h4, blockquote, li, figure, img");
           const rawList = [];
           for (const el of blocks) {
-            // 若父元素已在 blocks 內（如 blockquote 裡的 p），避免重複抓
             if (el.tagName === "BLOCKQUOTE" && el.querySelector("p")) continue;
+            if (el.tagName === "FIGURE") {
+              const figCap = (el.querySelector("figcaption")?.textContent || "").replace(/\s+/g, " ").trim();
+              const imgs = el.querySelectorAll("img");
+              for (const im of imgs) {
+                const marker = formatImgMarker(im, figCap);
+                if (marker) rawList.push(marker);
+              }
+              continue;
+            }
+            if (el.tagName === "IMG") {
+              if (el.closest("figure")) continue;
+              const marker = formatImgMarker(el);
+              if (marker) rawList.push(marker);
+              continue;
+            }
+            if (el.closest("figcaption")) continue;
             const t = (el.textContent || "").replace(/\s+/g, " ").trim();
             if (t) rawList.push(t);
           }
@@ -65,28 +147,45 @@
       }
     } catch (_) {}
 
-    // 策略 B：專門補捉現代新聞網站（如 Reuters 使用 div[data-testid^="paragraph-"]）
+    // 策略 B：專門補捉現代新聞與評測網站（保留正文圖片與段落順序）
     let testIdParas = [];
     try {
       const nodes = document.querySelectorAll(
-        '[data-testid^="paragraph-"], [data-testid="ArticleBody"] p, [data-testid="ArticleBody"] h2, [data-testid="ArticleBody"] h3, article [data-testid^="Heading"], article p, article h2, article h3'
+        '[data-testid^="paragraph-"], [data-testid="ArticleBody"] p, [data-testid="ArticleBody"] h2, [data-testid="ArticleBody"] h3, [data-testid="ArticleBody"] figure, [data-testid="ArticleBody"] img, article [data-testid^="Heading"], article p, article h2, article h3, article figure, article img'
       );
       const rawList = [];
       for (const node of nodes) {
         if (node.closest("nav, footer, aside, header, form, [role='navigation'], [aria-hidden='true']")) {
           continue;
         }
+        if (node.tagName === "FIGURE") {
+          const figCap = (node.querySelector("figcaption")?.textContent || "").replace(/\s+/g, " ").trim();
+          for (const im of node.querySelectorAll("img")) {
+            const marker = formatImgMarker(im, figCap);
+            if (marker) rawList.push(marker);
+          }
+          continue;
+        }
+        if (node.tagName === "IMG") {
+          if (node.closest("figure")) continue;
+          const marker = formatImgMarker(node);
+          if (marker) rawList.push(marker);
+          continue;
+        }
+        if (node.closest("figcaption")) continue;
         const t = (node.innerText || node.textContent || "").replace(/\s+/g, " ").trim();
         if (t.length >= 20) rawList.push(t);
       }
       testIdParas = cleanParagraphs(rawList);
     } catch (_) {}
 
-    // 比較兩種策略的總字數，取較完整的正文版本
-    const rLen = readabilityParas.join(" ").length;
-    const tLen = testIdParas.join(" ").length;
+    // 比較兩種策略的純文字總字數，取較完整的正文版本
+    const textOnlyLen = (arr) => arr.filter((x) => !x.startsWith("[IMG] ")).join(" ").length;
+    const rLen = textOnlyLen(readabilityParas);
+    const tLen = textOnlyLen(testIdParas);
     const bestParagraphs = rLen >= tLen ? readabilityParas : testIdParas;
     const methodUsed = rLen >= tLen ? "Readability 閱讀模式" : "DOM 結構正文";
+    const imageCount = bestParagraphs.filter((x) => x.startsWith("[IMG] ")).length;
 
     const title =
       readTitle ||
@@ -119,7 +218,11 @@
     const canonical =
       document.querySelector('link[rel="canonical"]')?.getAttribute("href") || location.href;
 
-    const wordCount = bestParagraphs.join(" ").split(/\s+/).filter(Boolean).length;
+    const wordCount = bestParagraphs
+      .filter((x) => !x.startsWith("[IMG] "))
+      .join(" ")
+      .split(/\s+/)
+      .filter(Boolean).length;
 
     return {
       title,
@@ -128,6 +231,7 @@
       url: canonical,
       paragraphs: bestParagraphs,
       wordCount,
+      imageCount,
       methodUsed,
     };
   }
@@ -187,8 +291,9 @@
       await navigator.clipboard.writeText(promptText);
 
       downloadBtn.style.display = "block";
+      const imgNote = art.imageCount ? `｜含 ${art.imageCount} 張圖片` : "";
       setStatus(
-        `✅ 已擷取並複製到剪貼簿！（${art.methodUsed}）\n來源：${art.source}｜${art.paragraphs.length} 段（約 ${art.wordCount} 字）\n請直接切回 Antigravity 按 Cmd+V 貼上送出即可。`,
+        `已擷取並複製到剪貼簿（${art.methodUsed}）\n來源：${art.source}｜${art.paragraphs.length} 段（約 ${art.wordCount} 字${imgNote}）\n請直接切回 Antigravity 按 Cmd+V 貼上送出即可。`,
         "ok"
       );
     } catch (err) {
