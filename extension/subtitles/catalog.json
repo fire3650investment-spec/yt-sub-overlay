@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-27T04:52:01.021526+00:00",
+  "updatedAt": "2026-12-27T05:59:43.880675+00:00",
   "videos": [
+    {
+      "id": "TuH56Fkuezc",
+      "title": "There's No Such Thing as a Recovery Run. A Nike Coach Explains the Science",
+      "channel": "The Running Effect Podcast",
+      "duration": 3248,
+      "hasEn": true,
+      "cueCount": 898,
+      "addedAt": "2026-12-27T05:59:08.967100+00:00",
+      "titleZh": "「沒有所謂的恢復跑」：Nike 教練用科學解析輕鬆跑、骨傷預防與恢復真相｜The Running Effect",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "開場精華與來賓 Alex Ostberg 介紹"
+        },
+        {
+          "time": 248,
+          "title": "跑者骨骼健康指南：為何會骨傷與骨骼重塑機制"
+        },
+        {
+          "time": 546,
+          "title": "骨傷兩大根源：訓練負荷（皮質骨）與生理赤字（骨小樑）"
+        },
+        {
+          "time": 731,
+          "title": "骨骼保健迷思：補鈣、換鞋與軟質路面真的有用嗎？"
+        },
+        {
+          "time": 1024,
+          "title": "強化骨骼實戰策略：單一變因漸進、增強式訓練與重訓"
+        },
+        {
+          "time": 1374,
+          "title": "延後專項化與多元運動：費德勒與老虎伍茲的對比"
+        },
+        {
+          "time": 1666,
+          "title": "為什麼根本不存在「恢復跑」？"
+        },
+        {
+          "time": 2125,
+          "title": "如何鼓起勇氣休息：克制勝負欲與教練的角色"
+        },
+        {
+          "time": 2403,
+          "title": "輕鬆跑要多慢才算夠慢？談倖存者偏差與強度紀律"
+        },
+        {
+          "time": 2716,
+          "title": "Strava 比較心態：別被捲進別人的節奏跑"
+        },
+        {
+          "time": 2862,
+          "title": "12 萬名馬拉松跑者數據解析：輕鬆跑三大判準與兩極化訓練"
+        }
+      ]
+    },
     {
       "id": "_fba-zwx93g",
       "title": "ASICS SUPERBLAST 3 AFTER 200 MILES - 100% HONEST REVIEW",

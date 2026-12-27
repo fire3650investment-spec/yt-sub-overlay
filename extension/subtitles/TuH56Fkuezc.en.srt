@@ -1,0 +1,3591 @@
+1
+00:00:00,000 --> 00:00:03,190
+you know, your body runs on a budget and the bones aren't getting paid. If you
+
+2
+00:00:03,200 --> 00:00:06,689
+just get one bone injury and especially if you get more than one, you are at
+
+3
+00:00:06,699 --> 00:00:10,389
+incredibly heightened risk for getting more in your career. So we can avoid the
+
+4
+00:00:10,399 --> 00:00:13,889
+first one, you're going to be in really good shape. Success is mostly the
+
+5
+00:00:13,899 --> 00:00:18,289
+failures you avoid and health is mostly the injuries you don't sustain. Most
+
+6
+00:00:18,299 --> 00:00:21,990
+people run a little bit too hard on their easy days and letting someone pass
+
+7
+00:00:22,000 --> 00:00:24,889
+you on an easy day, like most people just don't let that happen. The people
+
+8
+00:00:24,899 --> 00:00:27,590
+who are faster tend to spend more time running easy.
+
+9
+00:00:27,600 --> 00:00:29,789
+There's no such thing as a recovery run.
+
+10
+00:00:29,799 --> 00:00:33,589
+Just going to enrage some people. Why is there no such thing as a recovery run?
+
+11
+00:00:33,599 --> 00:00:37,789
+Okay. I mean
+
+12
+00:00:37,799 --> 00:00:42,589
+Alex Ostberg, somehow we are in December. So this is the I guess 11th
+
+13
+00:00:42,599 --> 00:00:46,589
+podcast of the year breaking down the rundown by the Running Effect written by
+
+14
+00:00:46,599 --> 00:00:51,390
+you, Alex Ostberg, professional running coach for Nike, graduate of Stanford,
+
+15
+00:00:51,400 --> 00:00:55,390
+also graduate of some sort of the University of North Carolina. You ran
+
+16
+00:00:55,400 --> 00:01:00,690
+for both Stanford and North Carolina and acquired quite the resume as a runner
+
+17
+00:01:00,700 --> 00:01:04,990
+and and also through your academic studies, sports physiology, all the all
+
+18
+00:01:05,000 --> 00:01:09,390
+the fun buttoned up terms that make you the man you are today. and studied under
+
+19
+00:01:09,400 --> 00:01:12,689
+some of the greats, Coach Chris Miltenberg, and now you're an assistant
+
+20
+00:01:12,699 --> 00:01:16,490
+under Jerry Schumacher, and you put all that brain power into this newsletter
+
+21
+00:01:16,500 --> 00:01:20,689
+that comes out every single Thursday for the people out there. So if you're new
+
+22
+00:01:20,699 --> 00:01:24,290
+here, make sure you subscribe to the newsletter, completely free. And we're
+
+23
+00:01:24,300 --> 00:01:29,390
+also dropping a premium edition, which Alex maybe you can share in 30 seconds or less.
+
+24
+00:01:29,400 --> 00:01:32,390
+We're about to launch you know, by the end of the month. So
+
+25
+00:01:32,400 --> 00:01:38,290
+could be a good Christmas gift for about the cost of one cup cup of coffee per month.
+
+26
+00:01:38,300 --> 00:01:42,589
+Yeah, totally. So obviously the newsletter has grown substantially.
+
+27
+00:01:42,599 --> 00:01:47,689
+We've more than doubled our audience since January 1st, 2026.
+
+28
+00:01:47,699 --> 00:01:51,189
+And some people have just very generously pledged to the Substack
+
+29
+00:01:51,199 --> 00:01:55,589
+before we even made it premium. So great amount of gratitude and
+
+30
+00:01:55,599 --> 00:01:58,890
+appreciation to the to the audience that we've built and how
+
+31
+00:01:58,900 --> 00:02:02,182
+engaged they've become and there's just been more and more demand for um for
+
+32
+00:02:02,192 --> 00:02:05,882
+more content, for detailed content, for how to apply these things. And so uh
+
+33
+00:02:05,892 --> 00:02:09,482
+we're going to release a premium edition that like um is going to dig a little
+
+34
+00:02:09,492 --> 00:02:12,482
+bit deeper into some of these topics and then have like the nuts and bolts of
+
+35
+00:02:12,492 --> 00:02:15,882
+training uh and like the progression of training actually mapped out in a
+
+36
+00:02:15,892 --> 00:02:18,082
+document within uh the premium edition.
+
+37
+00:02:18,092 --> 00:02:20,282
+Maybe not every single one, but we're going to try to do that for a lot of
+
+38
+00:02:20,292 --> 00:02:23,482
+them. So I'm thinking that the first premium edition is going to be a little
+
+39
+00:02:23,492 --> 00:02:27,782
+recap of a training block that I just did to run a sub 65 half marathon which
+
+40
+00:02:27,792 --> 00:02:31,982
+uh was which which was fun. Uh it's a way for me to still stay engaged in the
+
+41
+00:02:31,992 --> 00:02:34,782
+competitive side of the sport um but I also think there's some good lessons to
+
+42
+00:02:34,792 --> 00:02:38,482
+learn and I'll I'll be uh you know totally open and transparent about
+
+43
+00:02:38,492 --> 00:02:43,182
+exactly everything that I did to get there. So I think that could be a good way to start.
+
+44
+00:02:43,192 --> 00:02:47,782
+And then in regards to these podcasts and in the newsletter uh the the bulk of
+
+45
+00:02:47,792 --> 00:02:50,882
+the newsletter, the one that comes out every single Thursday will be free for
+
+46
+00:02:50,892 --> 00:02:54,882
+the rest of time. Um it's really cool what we do, no glaze, but just genuinely
+
+47
+00:02:54,892 --> 00:02:57,682
+we're we're trying to decentralize information from the top. It's like
+
+48
+00:02:57,692 --> 00:03:01,882
+Alex, you're a genius in the sport who you know was one of the top runners
+
+49
+00:03:01,892 --> 00:03:05,282
+in the country in high school and then in college and now you're you know
+
+50
+00:03:05,292 --> 00:03:09,282
+coaching the best runners in the world including people like Charles Hicks and
+
+51
+00:03:09,292 --> 00:03:14,882
+Kieran Tuntivate and um Claudia Kazimiersicz, if that's
+
+52
+00:03:14,892 --> 00:03:17,482
+Kazimiersic Kazimiersic, yeah.
+
+53
+00:03:17,492 --> 00:03:21,582
+Always hard with the Polish names. And so our desire every single month with
+
+54
+00:03:21,592 --> 00:03:24,982
+this podcast is um and I think people have loved it. It's why it has done
+
+55
+00:03:24,992 --> 00:03:27,982
+numbers is like we're going to sit down with you for 60 minutes. We're going to
+
+56
+00:03:27,992 --> 00:03:31,282
+break down the last four editions and with that you're going to walk away
+
+57
+00:03:31,292 --> 00:03:34,682
+with a ton of learnings that you can apply directly into your training and
+
+58
+00:03:34,692 --> 00:03:38,182
+racing. I think some of the marketing material we've come out with is like
+
+59
+00:03:38,192 --> 00:03:39,882
+it's a field field manual for runners.
+
+60
+00:03:39,892 --> 00:03:43,782
+So if you're listening and you're interested in becoming a better runner
+
+61
+00:03:43,792 --> 00:03:47,282
+um it's no fluff. It's just we dive in right into the substance of how to
+
+62
+00:03:47,292 --> 00:03:50,182
+become a better runner. Uh so I recommend you know getting out a
+
+63
+00:03:50,192 --> 00:03:54,682
+notebook or notes app on your phone or listening back once or twice um because
+
+64
+00:03:54,692 --> 00:03:58,682
+Alex Osberg drops ball knowledge every single month. So um it's been fun doing
+
+65
+00:03:58,692 --> 00:04:02,784
+this. We've loved it. It's been a great year. We're definitely going to build on it in
+
+66
+00:04:02,794 --> 00:04:05,784
+A lot of exciting things in the works, even separate from the premium
+
+67
+00:04:05,794 --> 00:04:08,984
+newsletter. Um, but all those notes aside, let's dive in. So, the first
+
+68
+00:04:08,994 --> 00:04:12,684
+edition was a Runner's Guide to Bone Health, the science of why bones break
+
+69
+00:04:12,694 --> 00:04:17,084
+and the clue most runners miss. Um, I'll just open this up for wherever you want
+
+70
+00:04:17,094 --> 00:04:21,184
+to start. I know throughout your years as a really serious runner, you had your
+
+71
+00:04:21,194 --> 00:04:25,984
+uh love affair with with bone injuries, and so this is coming from personal experience.
+
+72
+00:04:25,994 --> 00:04:28,484
+Yeah, it's an issue that's, that's definitely near and dear to my heart,
+
+73
+00:04:28,494 --> 00:04:32,384
+and it's probably the area of, like, you know, research and literature that I've
+
+74
+00:04:32,394 --> 00:04:35,784
+dug the most deeply into over the past few years because I really want to try
+
+75
+00:04:35,794 --> 00:04:38,984
+to understand the root cause and how to get, how to get, um, these problems
+
+76
+00:04:38,994 --> 00:04:42,584
+fixed, especially for, for high-level runners. Let me frame the issue by by
+
+77
+00:04:42,594 --> 00:04:45,684
+saying this. Most people listening today, hopefully I have hopefully you
+
+78
+00:04:45,694 --> 00:04:48,884
+have not sustained a bone injury. And if you have, most people aren't going to
+
+79
+00:04:48,894 --> 00:04:52,184
+really take this content seriously until you're in a boot and you're staring at
+
+80
+00:04:52,194 --> 00:04:57,084
+like a 6 to 8 recovery timeline after you got an MRI or an X-ray. Um, I would
+
+81
+00:04:57,094 --> 00:05:01,084
+argue that the downside is too high to not act earlier here, right? Like we put
+
+82
+00:05:01,094 --> 00:05:03,884
+fire extinguishers in kitchens that haven't burned yet. We buckle our seat
+
+83
+00:05:03,894 --> 00:05:07,684
+belts even if we've never been in a crash. Same logic applies here. I've
+
+84
+00:05:07,694 --> 00:05:10,984
+said this many times before on the podcast, but a lot of success is
+
+85
+00:05:10,994 --> 00:05:15,884
+defensive excellence. Success is mostly the failures you avoid, and health is
+
+86
+00:05:15,894 --> 00:05:17,884
+mostly the injuries you don't sustain.
+
+87
+00:05:17,894 --> 00:05:19,484
+And I learned those things the hard way.
+
+88
+00:05:19,494 --> 00:05:23,884
+I was never limited as an athlete in my ability to perform when I got to the starting line
+
+89
+00:05:23,894 --> 00:05:27,184
+because I typically was able to perform well there. What limited me was not
+
+90
+00:05:27,194 --> 00:05:30,084
+getting to the starting line in the first place. It's unfortunate if you
+
+91
+00:05:30,094 --> 00:05:33,384
+miss a shot when you're in the court in the arena, but it's even more
+
+92
+00:05:33,394 --> 00:05:36,384
+unfortunate if you can't even take the shot in the first place. And bone
+
+93
+00:05:36,394 --> 00:05:38,984
+injuries are a kind of injury where it's not like a sprained ankle or a tight
+
+94
+00:05:38,994 --> 00:05:40,184
+Achilles. It takes you out for a day.
+
+95
+00:05:40,194 --> 00:05:43,184
+These can take you out for months. They can put you at risk of things like
+
+96
+00:05:43,194 --> 00:05:47,884
+osteoporosis and osteopenia later in life. Uh, and there's a whole host of kind of
+
+97
+00:05:47,894 --> 00:05:52,284
+symptoms that cluster around bone injuries when it comes to red S and the
+
+98
+00:05:52,294 --> 00:05:55,784
+previously called female athlete triad that pose serious health consequences.
+
+99
+00:05:55,794 --> 00:05:58,384
+So I think this is an issue that a lot of runners should take seriously. And if
+
+100
+00:05:58,394 --> 00:06:02,184
+we could if this information could prevent a subset of the population
+
+101
+00:06:02,194 --> 00:06:05,685
+listening today to never get their first bone injury, you will have a and more
+
+102
+00:06:05,695 --> 00:06:11,085
+sustainable running career. I can almost guarantee that. So, with all that preamble aside,
+
+103
+00:06:11,095 --> 00:06:14,585
+um I think it's really important before we understand how to intervene on bone
+
+104
+00:06:14,595 --> 00:06:17,385
+to understand how bone itself works.
+
+105
+00:06:17,395 --> 00:06:22,485
+And the first thing that I always tell people is that bone tissue is alive. Um
+
+106
+00:06:22,495 --> 00:06:25,685
+there's something called Wolff's Law, which is the more you stress a bone, it
+
+107
+00:06:25,695 --> 00:06:28,085
+dynamically adapts. Not Parker Wolff.
+
+108
+00:06:28,095 --> 00:06:33,385
+This is a scientist from like the 19th century, I think. Um but uh but
+
+109
+00:06:33,395 --> 00:06:36,785
+according to Wolff's Law, if you stress a bone, it will become stronger and
+
+110
+00:06:36,795 --> 00:06:40,685
+thicker. Um and runners are loading their bones thousands of times per day,
+
+111
+00:06:40,695 --> 00:06:44,085
+right? So you you would expect us to have really tough skeletons, but that's
+
+112
+00:06:44,095 --> 00:06:47,585
+actually not the case. We have as endurance athletes some of the highest
+
+113
+00:06:47,595 --> 00:06:51,785
+rates of stress fractures of any athletes. So how do you square that fact, right?
+
+114
+00:06:51,795 --> 00:06:57,485
+Number one, the the process of bone remodeling is is never really finished. It's always
+
+115
+00:06:57,495 --> 00:07:00,485
+ongoing. It's always dynamic. Every single run is going to leave little
+
+116
+00:07:00,495 --> 00:07:03,885
+micro cracks in the bone, which is totally normal, and that's actually
+
+117
+00:07:03,895 --> 00:07:05,985
+where the bone learns to get stronger.
+
+118
+00:07:05,995 --> 00:07:09,385
+And once that happens, once that damage occurs within a run, there's a process
+
+119
+00:07:09,395 --> 00:07:13,685
+that immediately kicks into gear, which is a process of a demolition crew going
+
+120
+00:07:13,695 --> 00:07:17,785
+through and clearing out the damaged bone, and then a construction crew
+
+121
+00:07:17,795 --> 00:07:22,285
+coming in and laying down new healthy bone. These are called osteoclasts, the
+
+122
+00:07:22,295 --> 00:07:25,485
+one that break down the bone, and then osteoblasts, the construction crew that
+
+123
+00:07:25,495 --> 00:07:27,585
+actually layer in the healthy bone.
+
+124
+00:07:27,595 --> 00:07:31,685
+A bone stress injury is not always when a bone snaps in half. That's the extreme
+
+125
+00:07:31,695 --> 00:07:36,985
+version of this. Typically, it's when you have um you know the the dynamic
+
+126
+00:07:36,995 --> 00:07:41,585
+rate of breakdown outpacing the rate of buildup. It's when the when the
+
+127
+00:07:41,595 --> 00:07:45,685
+demolition crew is a little too active and the construction crew can't keep up.
+
+128
+00:07:45,695 --> 00:07:48,385
+And that's usually where things go wrong. There's also some quirky
+
+129
+00:07:48,395 --> 00:07:51,985
+behaviors of bone that we can get into that make runners even more predisposed
+
+130
+00:07:51,995 --> 00:07:54,285
+to it. But I think that's at a baseline understanding you have to understand
+
+131
+00:07:54,295 --> 00:07:58,385
+that bone is dynamic, bone is alive, uh and and bone injuries are not always a
+
+132
+00:07:58,395 --> 00:08:03,685
+crack like where the bone snaps in half, but rather there subtle changes in the
+
+133
+00:08:03,695 --> 00:08:06,785
+rate of buildup and breakout that causes these issues.
+
+134
+00:08:06,795 --> 00:08:09,987
+I want to ask you a pointed question. You referenced it in
+
+135
+00:08:09,997 --> 00:08:14,787
+the beginning, but um many people like myself have never had bone issues, and
+
+136
+00:08:14,797 --> 00:08:18,087
+so I think they could skip through this part of the podcast or simply zoom out
+
+137
+00:08:18,097 --> 00:08:20,987
+and be like, why are they talking about something that doesn't relate to me? Uh
+
+138
+00:08:20,997 --> 00:08:24,887
+would you agree that that demographic should almost pay just as much attention
+
+139
+00:08:24,897 --> 00:08:29,487
+because as you said, defensive excellence is one of the best things that you can do?
+
+140
+00:08:29,497 --> 00:08:33,787
+Yeah, completely. And if you look at the epidemiological evidence, if you have a
+
+141
+00:08:33,797 --> 00:08:37,287
+bone injury if you just get one bone injury, and especially if you get more
+
+142
+00:08:37,297 --> 00:08:40,787
+than one, you are at incredibly heightened risk for getting more on your
+
+143
+00:08:40,797 --> 00:08:44,787
+career. So we can avoid the first one, you're going to be in really good shape.
+
+144
+00:08:44,797 --> 00:08:48,887
+I mean, it's it's kind of like the way we screen for for really bad cancers is
+
+145
+00:08:48,897 --> 00:08:52,687
+we force people to get mammograms, right? And we force people to get
+
+146
+00:08:52,697 --> 00:08:56,287
+colonoscopies because we want to pick up on the first cancerous cell that appears
+
+147
+00:08:56,297 --> 00:08:59,687
+in the body. If we can pick up on the risk factors beforehand and have some
+
+148
+00:08:59,697 --> 00:09:03,687
+lead time to intervene, you're going to be much better off avoiding the problem
+
+149
+00:09:03,697 --> 00:09:06,887
+than being forced to solve it. So I completely agree.
+
+150
+00:09:06,897 --> 00:09:11,787
+What do you think is uh the most in your writing of this article or this piece?
+
+151
+00:09:11,797 --> 00:09:15,487
+Were you surprised by anything that you ended up writing, or was most of it
+
+152
+00:09:15,497 --> 00:09:17,787
+pretty straightforward things you had already known?
+
+153
+00:09:17,797 --> 00:09:21,887
+No, I that's a great question. Um and I think I probably got the most surprising
+
+154
+00:09:21,897 --> 00:09:25,387
+piece of evidence last year when I was digging into this research, which was a
+
+155
+00:09:25,397 --> 00:09:31,387
+study I found looking at um the reasons why bone bone injuries happen. And
+
+156
+00:09:31,397 --> 00:09:33,087
+they're not always the same root cause.
+
+157
+00:09:33,097 --> 00:09:36,687
+Most people just assume, oh, it was an overloading problem. It's not actually
+
+158
+00:09:36,697 --> 00:09:40,287
+quite that simple. There are some bone injuries that are caused primarily from
+
+159
+00:09:40,297 --> 00:09:43,287
+load, and then other bone injuries that are primarily caused from what I would
+
+160
+00:09:43,297 --> 00:09:47,787
+consider to be like biological debt, which a lot of times is under fueling,
+
+161
+00:09:47,797 --> 00:09:51,187
+under recovering, right? Things of that nature. So there was a study that looked
+
+162
+00:09:51,197 --> 00:09:55,087
+at the rates of um cortical bone injuries and trabecular bone injuries.
+
+163
+00:09:55,097 --> 00:09:56,587
+So let me just give a quick definition.
+
+164
+00:09:56,597 --> 00:10:01,587
+Your cortical bones are the dense hard bones like the shaft of your tibia, a lot of your
+
+165
+00:10:01,597 --> 00:10:04,687
+metatarsals, and the mid shaft of your femur. Those are those are cortical
+
+166
+00:10:04,697 --> 00:10:07,887
+parts of bone. Then you have trabecular parts of your bone that are a little
+
+167
+00:10:07,897 --> 00:10:11,588
+more spongy and they're they're almost like honeycomb-like in their structure.
+
+168
+00:10:11,598 --> 00:10:14,888
+And those are in like your sacrum, your pelvis, and your femoral neck.
+
+169
+00:10:14,898 --> 00:10:18,688
+So, when you actually look at the rates of these specific bone injuries over the
+
+170
+00:10:18,698 --> 00:10:22,188
+course of a year, a very interesting pattern emerges, which is that cortical
+
+171
+00:10:22,198 --> 00:10:27,088
+bone injuries are much more likely to happen when training load spikes. And it
+
+172
+00:10:27,098 --> 00:10:30,288
+there's this very neat graphic in in the newsletter here which shows that during
+
+173
+00:10:30,298 --> 00:10:33,888
+the cross country season in in September and October when almost everybody is at
+
+174
+00:10:33,898 --> 00:10:37,388
+peak workload, cortical bone injuries are at their highest. And then you see a
+
+175
+00:10:37,398 --> 00:10:41,388
+secondary wave in February and March when indoor track is at its peak. And
+
+176
+00:10:41,398 --> 00:10:45,688
+then a third wave happened in April and May. And then it subsides way like so in
+
+177
+00:10:45,698 --> 00:10:50,388
+June and July, the rates of bone injuries are way lower in this representative sample.
+
+178
+00:10:50,398 --> 00:10:53,888
+Okay, so that's for a cortical bone injury. For trabecular bone injuries,
+
+179
+00:10:53,898 --> 00:10:55,588
+it's pretty much flat all year round.
+
+180
+00:10:55,598 --> 00:10:58,888
+So, it's pretty much uncorrelated with training load, which I think is a really
+
+181
+00:10:58,898 --> 00:11:02,788
+interesting fact and it and it indicates that these cortical bone
+
+182
+00:11:02,798 --> 00:11:07,088
+injuries are very very closely related to spikes in load and the trabecular
+
+183
+00:11:07,098 --> 00:11:09,888
+injuries are much more sensitive to biological debt, which tends to be a
+
+184
+00:11:09,898 --> 00:11:12,688
+year round problem because you have underlying issues in your body that
+
+185
+00:11:12,698 --> 00:11:16,688
+aren't just result that aren't just happening like one month of the year.
+
+186
+00:11:16,698 --> 00:11:20,388
+So, if you I guess the takeaway here and the surprising piece of information is
+
+187
+00:11:20,398 --> 00:11:24,188
+if you have gotten a trabecular bone injury, so that would be femoral neck,
+
+188
+00:11:24,198 --> 00:11:27,888
+sacrum, pelvis, things of that nature, it probably deserves a much more
+
+189
+00:11:27,898 --> 00:11:31,888
+intensive work up because you probably have a lot of risk factors that are
+
+190
+00:11:31,898 --> 00:11:36,188
+pointing you in the direction of a bone injury. You might have
+
+191
+00:11:36,198 --> 00:11:38,488
+you might want to get blood work, you might want to get a DEXA scan, you might
+
+192
+00:11:38,498 --> 00:11:42,788
+want to consult with a sports nutritionist because in all likelihood
+
+193
+00:11:42,798 --> 00:11:46,288
+there's you know your body runs on a budget and the bones aren't getting paid
+
+194
+00:11:46,298 --> 00:11:49,388
+because that resource those resources and that that cash so to speak is being
+
+195
+00:11:49,398 --> 00:11:54,988
+siphoned elsewhere to to like the life sustaining to to the life sustaining organs.
+
+196
+00:11:54,998 --> 00:11:56,788
+So, yeah I think that's really surprising and I think that's something
+
+197
+00:11:56,798 --> 00:11:59,488
+that people should look at. Now, if you've gotten a a cortical bone injury,
+
+198
+00:11:59,498 --> 00:12:02,388
+you're not off the hook completely, but you ought to really look at your
+
+199
+00:12:02,398 --> 00:12:05,788
+training load and say, hey was there something that I did within the past
+
+200
+00:12:05,798 --> 00:12:09,188
+three to six weeks that may have triggered this? And in all likelihood
+
+201
+00:12:09,198 --> 00:12:11,388
+there there probably was.
+
+202
+00:12:11,398 --> 00:12:16,589
+The next edition is called how to bulletproof your bones if I'm remembering correctly.
+
+203
+00:12:16,599 --> 00:12:19,689
+Uh and so it kind of feeds into this piece. So for the sake of bouncing
+
+204
+00:12:19,699 --> 00:12:22,489
+between the two cuz there's some shared information.
+
+205
+00:12:22,499 --> 00:12:25,289
+Um I want to I want to hit you with that cuz my next question was going to be
+
+206
+00:12:25,299 --> 00:12:26,589
+like, oh, what's the practical takeaway?
+
+207
+00:12:26,599 --> 00:12:29,189
+And then I was like, well, kind of read a whole edition about the practical
+
+208
+00:12:29,199 --> 00:12:32,189
+takeaways the next week, uh which I like when you do. It's sort of like
+
+209
+00:12:32,199 --> 00:12:35,489
+informational piece and then sort of very practical in the weeds. What do you
+
+210
+00:12:35,499 --> 00:12:39,089
+do with this information? And I think that's really important to make
+
+211
+00:12:39,099 --> 00:12:42,489
+you know, I always tell your science brain with my like just like what's what
+
+212
+00:12:42,499 --> 00:12:47,389
+what's the cut through of all this brain? Uh like, hey, what do I do? So I
+
+213
+00:12:47,399 --> 00:12:48,789
+want to start out with a funny question.
+
+214
+00:12:48,799 --> 00:12:52,489
+I grew up in the era of kids where it was like drink a glass of milk a day and
+
+215
+00:12:52,499 --> 00:12:56,789
+you'll have you'll have strong bones. I don't think you wrote about that in this piece, but
+
+216
+00:12:56,799 --> 00:13:01,289
+uh what's sort of as time has gone on some of these fiction or myths that have
+
+217
+00:13:01,299 --> 00:13:05,589
+gone on about strong healthy bones from the infomercials back in the day?
+
+218
+00:13:05,599 --> 00:13:08,789
+Let me uh let me address that one first and then we can open up to a broader
+
+219
+00:13:08,799 --> 00:13:13,089
+conversation. Um yeah, there's a lot of uh I mean, a supplement is like the
+
+220
+00:13:13,099 --> 00:13:16,089
+easiest fix you can imagine. It requires no work. It just requires you to
+
+221
+00:13:16,099 --> 00:13:19,789
+remember taking a pill once a day. So like it's it's an easy solution to reach
+
+222
+00:13:19,799 --> 00:13:21,289
+for and it's not completely ineffective.
+
+223
+00:13:21,299 --> 00:13:24,889
+So the research on calcium and vitamin D, which are again kind of tied to that
+
+224
+00:13:24,899 --> 00:13:29,789
+milk conversation, um says that if you if if a blood test
+
+225
+00:13:29,799 --> 00:13:34,289
+suggests you are low on calcium or vitamin D, supplementation could help.
+
+226
+00:13:34,299 --> 00:13:40,189
+There have been studies done that show that people who have higher levels of calcium are
+
+227
+00:13:40,199 --> 00:13:43,289
+sustained fewer bone injuries than those who have lower lower levels of calcium.
+
+228
+00:13:43,299 --> 00:13:46,189
+However, here's a really really important point.
+
+229
+00:13:46,199 --> 00:13:49,789
+Calcium and vitamin D can correct a deficiency, but they're not going to take an
+
+230
+00:13:49,799 --> 00:13:53,689
+adequately nourished athlete and turn them into a super healer, right? Like
+
+231
+00:13:53,699 --> 00:13:57,289
+energy availability, hormonal health, and load are all things you have to
+
+232
+00:13:57,299 --> 00:14:01,089
+address. No amount of supplementation is going to make up for a skeleton that
+
+233
+00:14:01,099 --> 00:14:03,889
+lacks the resources to adapt or is challenged in ways that it can't
+
+234
+00:14:03,899 --> 00:14:08,389
+sustain. Um so that's number one. I I actually think to answer your question,
+
+235
+00:14:08,399 --> 00:14:11,589
+at the end of the first newsletter, A Runner's Guide to Bone Health, I had a
+
+236
+00:14:11,599 --> 00:14:14,489
+little section here in the conclusion which was what's overvalued and what's
+
+237
+00:14:14,499 --> 00:14:18,191
+undervalued. Uh in other words, what's more important than people appreciate,
+
+238
+00:14:18,201 --> 00:14:20,991
+and what's less important than what people appreciate. I think the most
+
+239
+00:14:21,001 --> 00:14:23,491
+important factors for bone injuries, especially if you're doing a
+
+240
+00:14:23,501 --> 00:14:27,091
+retrospective analysis on why you may have gotten one, you always have to look
+
+241
+00:14:27,101 --> 00:14:30,891
+at injury history. Again, one or two bone injuries makes you way more
+
+242
+00:14:30,901 --> 00:14:34,391
+susceptible for a third, a fourth, a fifth, and so forth. Like the the the
+
+243
+00:14:34,401 --> 00:14:38,491
+risk fact the the risk skyrockets after your first and second.
+
+244
+00:14:38,501 --> 00:14:42,391
+Caloric intake should always be looked at very very closely. I think that's
+
+245
+00:14:42,401 --> 00:14:45,091
+very undervalued and should be brought more into the front and center of this
+
+246
+00:14:45,101 --> 00:14:50,591
+conversation. Um, training load extremely important, especially for those cortical um
+
+247
+00:14:50,601 --> 00:14:53,591
+especially for those cortical bone injuries. I think appropriately valued
+
+248
+00:14:53,601 --> 00:14:56,391
+factors in my opinion are bone density.
+
+249
+00:14:56,401 --> 00:14:59,791
+Um, if you have really bad bone density, you're just way more likely to get a
+
+250
+00:14:59,801 --> 00:15:04,491
+bone injury. That's just a fact. Um, I think an appropriately valued uh element
+
+251
+00:15:04,501 --> 00:15:06,691
+is also your childhood sports history.
+
+252
+00:15:06,701 --> 00:15:09,391
+There's some very interesting evidence that running itself is not a very good
+
+253
+00:15:09,401 --> 00:15:14,991
+bone builder because the bones in runners find the motion of running very monotonous and
+
+254
+00:15:15,001 --> 00:15:20,191
+boring. Bones love novel stimuli. They love being loaded with high magnitude
+
+255
+00:15:20,201 --> 00:15:23,191
+impacts in different directions. Running doesn't give that to you. You're mostly
+
+256
+00:15:23,201 --> 00:15:26,691
+running in a straight line in a very repetitive motion. So, there's there's
+
+257
+00:15:26,701 --> 00:15:31,191
+super interesting um studies out there that show that children who have engaged
+
+258
+00:15:31,201 --> 00:15:36,591
+in ball sports or sports especially that emphasize multi multi-directional
+
+259
+00:15:36,601 --> 00:15:40,191
+movement are going to have better bone geometry and stronger bone health as
+
+260
+00:15:40,201 --> 00:15:43,991
+they go into adulthood. So, if you take a an athlete who's specialized in the
+
+261
+00:15:44,001 --> 00:15:48,391
+sport since age 10, they're all things considered equal are
+
+262
+00:15:48,401 --> 00:15:51,091
+going to be at much higher risk of a bone injury. And then biomechanics I
+
+263
+00:15:51,101 --> 00:15:53,691
+think are appropriately valued. Um, we can that's almost like a separate
+
+264
+00:15:53,701 --> 00:15:57,891
+conversation. I think the things that are uh not as important as people think
+
+265
+00:15:57,901 --> 00:16:00,991
+are footwear and running surface. And I've actually covered both of those in
+
+266
+00:16:01,001 --> 00:16:05,591
+two separate newsletters. Uh, one is the soft surface myth that came out sometime
+
+267
+00:16:05,601 --> 00:16:08,691
+uh within the past year. And then I also did another piece on footwear. There's
+
+268
+00:16:08,701 --> 00:16:12,791
+no convincing evidence that footwear can decrease the risk of injury um by
+
+269
+00:16:12,801 --> 00:16:16,291
+finding one that's optimally suited to your foot type. So, those are often
+
+270
+00:16:16,301 --> 00:16:19,492
+places where people will go first or like, ah shoot, I got this bone injury.
+
+271
+00:16:19,502 --> 00:16:24,792
+Let me switch my shoes and let me switch my running surface. You can do that, but I think the
+
+272
+00:16:24,802 --> 00:16:28,792
+explanatory factors that are way more potent and and and uh important in this
+
+273
+00:16:28,802 --> 00:16:32,492
+conversation are the injury history, the caloric intake, and the training load.
+
+274
+00:16:32,502 --> 00:16:36,292
+For someone that, and again, I say this every single podcast, but we can only
+
+275
+00:16:36,302 --> 00:16:40,092
+recap so much in these podcast episodes, so go subscribe to the newsletter, first
+
+276
+00:16:40,102 --> 00:16:42,892
+link in our description, or just look up on Google The Rundown by The Running
+
+277
+00:16:42,902 --> 00:16:46,492
+Effect, completely free. You can always unsubscribe. Uh but specifically pieces
+
+278
+00:16:46,502 --> 00:16:50,492
+like this, I find it's helpful to read the pieces in full cuz we can only
+
+279
+00:16:50,502 --> 00:16:53,992
+document or cover so much. But Alex, for someone that,
+
+280
+00:16:54,002 --> 00:16:58,392
+you know, went into this Thursday and didn't know anything about bone health
+
+281
+00:16:58,402 --> 00:17:00,992
+and then they read both of these editions, what do you want those
+
+282
+00:17:01,002 --> 00:17:04,092
+takeaways to be after reading both these editions?
+
+283
+00:17:04,102 --> 00:17:07,192
+Yeah, so there are things you can do to change your your your trajectory of bone
+
+284
+00:17:07,202 --> 00:17:11,392
+health. Bone is tissue that takes a while to heal and it takes a while to
+
+285
+00:17:11,402 --> 00:17:17,092
+build. We're talking typically months to a year for for the bone tissue to meaningfully
+
+286
+00:17:17,102 --> 00:17:20,792
+change, um which makes it tough because that's why bone injuries take a long to
+
+287
+00:17:20,802 --> 00:17:23,991
+heal. Um but it also gives you an open window of opportunity. If you take this
+
+288
+00:17:24,001 --> 00:17:26,392
+seriously now for the next several months, you can actually meaningfully
+
+289
+00:17:26,402 --> 00:17:30,892
+move the move the needle on on your bone health. Um in in the piece called How to
+
+290
+00:17:30,902 --> 00:17:34,692
+Bulletproof Your Bones, I did dedicate a half of that newsletter to like if
+
+291
+00:17:34,702 --> 00:17:37,592
+you're actively dealing with bone injury, here is what you should keep in
+
+292
+00:17:37,602 --> 00:17:42,592
+mind. I talk about things like how to um you know, uh
+
+293
+00:17:42,602 --> 00:17:46,292
+basically do a return to run program, how long you need to wait before you
+
+294
+00:17:46,302 --> 00:17:49,892
+start again. And then I have a little section called Live Like a Civilian. I
+
+295
+00:17:49,902 --> 00:17:52,692
+we can talk about that if you want, but there's I think a lot of mistakes people
+
+296
+00:17:52,702 --> 00:17:56,692
+make in the first two weeks of training after they are diagnosed with bone
+
+297
+00:17:56,702 --> 00:18:00,092
+injury that leads them astray. But I think speaking more to the general
+
+298
+00:18:00,102 --> 00:18:03,692
+population, um when we're talking about how do you prioritize good bone health
+
+299
+00:18:03,702 --> 00:18:06,692
+if you've never had a bone injury before, there's a few things you can do.
+
+300
+00:18:06,702 --> 00:18:11,092
+Number one, I've mentioned this in other newsletters, but change one
+
+301
+00:18:11,102 --> 00:18:14,492
+thing at a time in your training. A big risk factor for bone injuries is when
+
+302
+00:18:14,502 --> 00:18:18,092
+you ramp up your volume, your intensity, and your density all at the same time.
+
+303
+00:18:18,102 --> 00:18:21,793
+The body responds best to gradual changes. It also allows you to diagnose
+
+304
+00:18:21,803 --> 00:18:25,393
+a problem more accurately if something does go wrong. If your Achilles gets
+
+305
+00:18:25,403 --> 00:18:29,393
+sore or you do have shin splints and you just changed 10 things in your training
+
+306
+00:18:29,403 --> 00:18:32,493
+program over the prior three weeks, it's hard to know what variable to isolate
+
+307
+00:18:32,503 --> 00:18:35,393
+that really was the culprit there. So I think it serves two purposes. Number
+
+308
+00:18:35,403 --> 00:18:37,793
+one, it's better for your body. Number two, it helps you do a retrospective
+
+309
+00:18:37,803 --> 00:18:39,493
+analysis if something does go wrong.
+
+310
+00:18:39,503 --> 00:18:42,493
+Number two, plyometrics are really important. As I've mentioned before,
+
+311
+00:18:42,503 --> 00:18:45,893
+running is not the best way to build bone. It's kind of counterintuitive.
+
+312
+00:18:45,903 --> 00:18:49,093
+Bones find it monotonous and that unidirectional loading doesn't really
+
+313
+00:18:49,103 --> 00:18:52,493
+make them that much stronger. To build bone, you have to give it a
+
+314
+00:18:52,503 --> 00:18:56,293
+supra-physiological dose. Walking around isn't going to be enough. You need to
+
+315
+00:18:56,303 --> 00:18:58,893
+actually give it a load that exceeds what it's going to be exposed to on a
+
+316
+00:18:58,903 --> 00:19:03,593
+day-to-day basis and and like forceful jumping can do that. It doesn't take
+
+317
+00:19:03,603 --> 00:19:07,793
+much though. That's the key. Bone actually is receptive maximally
+
+318
+00:19:07,803 --> 00:19:12,393
+receptive to loading with only only within about 20 loading cycles.
+
+319
+00:19:12,403 --> 00:19:16,993
+So like if you do 20 to 50 jumps, that's going to give you the vast vast
+
+320
+00:19:17,003 --> 00:19:22,693
+majority, probably 99% of the adaptive signal you need to get to strengthen that bone. So
+
+321
+00:19:22,703 --> 00:19:26,493
+things like box jumps, depth jumps, pogo jumps,
+
+322
+00:19:26,503 --> 00:19:30,693
+skater jumps, so like lateral movements are all really really important and the
+
+323
+00:19:30,703 --> 00:19:34,393
+studies will support that if you do people who do do jump training
+
+324
+00:19:34,403 --> 00:19:38,893
+are going to get better bone density and you can probably logically extend that
+
+325
+00:19:38,903 --> 00:19:41,993
+to then better bone health. Lifting is another one that's important. It kind of
+
+326
+00:19:42,003 --> 00:19:45,593
+goes along with the plyometrics. Heavy lifting doesn't only load the skeleton
+
+327
+00:19:45,603 --> 00:19:50,493
+in a beneficial way that easy running and and and working out can't. It it
+
+328
+00:19:50,503 --> 00:19:54,993
+also is going to you know help you build muscle that is going to generate
+
+329
+00:19:55,003 --> 00:19:57,993
+and absorb force around bones, which is both protective
+
+330
+00:19:58,003 --> 00:20:01,693
+and therapeutic for the bone in terms of building more bone mass.
+
+331
+00:20:01,703 --> 00:20:04,593
+Another Okay, this one is also surprising. I want to I want to touch on
+
+332
+00:20:04,603 --> 00:20:08,193
+the surprising evidence that people don't typically think of.
+
+333
+00:20:08,203 --> 00:20:12,993
+Building in proper breaks is really important.
+
+334
+00:20:13,003 --> 00:20:18,393
+Wait, Alex, you're saying that after a peak season that I can't take a week off? I thought
+
+335
+00:20:18,403 --> 00:20:22,595
+I was going to lose all my fitness. You actually wrote had newsletter I I thought I sensed
+
+336
+00:20:22,605 --> 00:20:23,995
+your sarcasm there from the beginning.
+
+337
+00:20:24,005 --> 00:20:26,295
+Yeah, so um it's it's both.
+
+338
+00:20:26,305 --> 00:20:27,695
+You hear that though, right?
+
+339
+00:20:27,705 --> 00:20:27,995
+Totally.
+
+340
+00:20:28,005 --> 00:20:32,595
+Oh man, this four month training block's going to go to waste after I take off five days.
+
+341
+00:20:32,605 --> 00:20:35,895
+Yeah, not at all. Um and there's multiple reasons why you should do that.
+
+342
+00:20:35,905 --> 00:20:38,895
+Um I I wrote two newsletters over the summer that ended up being some of the
+
+343
+00:20:38,905 --> 00:20:42,095
+most popular pieces that I've ever that we've published about how quickly you
+
+344
+00:20:42,105 --> 00:20:44,895
+lose fitness and the case for actually why you should take a break and why
+
+345
+00:20:44,905 --> 00:20:47,595
+that's productive. So go and read those, but I'm going to isolate this
+
+346
+00:20:47,605 --> 00:20:51,195
+conversation specifically around why breaks are beneficial for bone health.
+
+347
+00:20:51,205 --> 00:20:55,895
+So I have mentioned before that bones are maximally receptive to load within
+
+348
+00:20:55,905 --> 00:20:58,895
+typically 20 impacts, somewhere between 20 and 50 impacts, which is not much at
+
+349
+00:20:58,905 --> 00:21:03,395
+all. Um they also are sensitive to load on a much longer time scale. So again,
+
+350
+00:21:03,405 --> 00:21:08,495
+they get bored over the course of a season and they kind of stop adapting after a few months.
+
+351
+00:21:08,505 --> 00:21:13,295
+So and that that kind of fits with that study I showed you where like bone injuries
+
+352
+00:21:13,305 --> 00:21:18,695
+in cortical bones peak typically in like at the end of a training cycle, not at the beginning.
+
+353
+00:21:18,705 --> 00:21:21,595
+So there's actually a really interesting study done in rats and I hate pulling in
+
+354
+00:21:21,605 --> 00:21:24,795
+rat research, but this one actually like I think has some transferability to
+
+355
+00:21:24,805 --> 00:21:27,995
+humans where they took rats and they put them in two groups where they
+
+356
+00:21:28,005 --> 00:21:32,795
+loaded the bones for 15 weeks. In one group, they loaded them for 15 weeks
+
+357
+00:21:32,805 --> 00:21:36,595
+straight and in the other intermittent loading group, they loaded them for five
+
+358
+00:21:36,605 --> 00:21:39,595
+weeks, took five weeks completely off and then loaded them for five weeks
+
+359
+00:21:39,605 --> 00:21:44,195
+again. And when they measured bone mass afterwards, the intermittent loading
+
+360
+00:21:44,205 --> 00:21:47,595
+group so the group that took five weeks off in the middle had significantly
+
+361
+00:21:47,605 --> 00:21:51,795
+better bone health than the group that just did 15 weeks straight. Which is a
+
+362
+00:21:51,805 --> 00:21:55,795
+very counterintuitive finding, but you kind of need to build in these skeletal
+
+363
+00:21:55,805 --> 00:21:59,095
+resets so that the subsequent loading that you do actually lands on more
+
+364
+00:21:59,105 --> 00:22:03,595
+receptive bone. So what experts would recommend is if you are at risk of bone
+
+365
+00:22:03,605 --> 00:22:06,695
+injuries or you had them in the past, take a rest day per week. That's like a
+
+366
+00:22:06,705 --> 00:22:11,195
+mini reset you can add in every seven days. Number two, it's probably good to
+
+367
+00:22:11,205 --> 00:22:16,095
+take a week of rest or so maybe every three months um and that would typically
+
+368
+00:22:16,105 --> 00:22:18,995
+maybe line up with the end of your training cycle. And then for very young
+
+369
+00:22:19,005 --> 00:22:22,295
+developmental athletes where you're you have those formative years to build your
+
+370
+00:22:22,305 --> 00:22:26,796
+bone mass, it's probably good to not be engaged in one sport for 12 months
+
+371
+00:22:26,806 --> 00:22:31,096
+straight. Like you probably want to be in sport participation mode for nine
+
+372
+00:22:31,106 --> 00:22:34,796
+months and then three months spread out over the course of a year. You probably
+
+373
+00:22:34,806 --> 00:22:37,796
+want to be doing something else or or not loading the bones in the way that
+
+374
+00:22:37,806 --> 00:22:41,096
+you would with with a runner. So um and if you don't want to do any of
+
+375
+00:22:41,106 --> 00:22:44,296
+those, at least take a down week every three to five weeks, you know, cuz that
+
+376
+00:22:44,306 --> 00:22:46,096
+gives you a little bit of a mini scout.
+
+377
+00:22:46,106 --> 00:22:48,996
+that you didn't listen to the king Alex Osberg.
+
+378
+00:22:49,006 --> 00:22:54,696
+Send us an email. Um Okay, so would you also say that this
+
+379
+00:22:54,706 --> 00:22:57,996
+conversation that the last point you made about ball sports and like not
+
+380
+00:22:58,006 --> 00:23:01,896
+being so singular lane focused and this is a larger discussion about sports and
+
+381
+00:23:01,906 --> 00:23:04,596
+progression and all that, maybe that would be an interesting newsletter at
+
+382
+00:23:04,606 --> 00:23:07,796
+one point, but like we think to some of the greats in the sport, right? They
+
+383
+00:23:07,806 --> 00:23:11,596
+started playing soccer, Grant Fisher being one example, or you know, they
+
+384
+00:23:11,606 --> 00:23:14,896
+played five sports in middle school before just doing track and cross
+
+385
+00:23:14,906 --> 00:23:18,796
+country in high school. Um do you think that sort of relates to this
+
+386
+00:23:18,806 --> 00:23:22,796
+conversation as well? You know, like college, right? There's going to be no
+
+387
+00:23:22,806 --> 00:23:26,496
+two D1 athletes or there's not going to be a D1 athlete doing two sports, but
+
+388
+00:23:26,506 --> 00:23:31,496
+like early on when your bones are forming, high school your body's still really forming
+
+389
+00:23:31,506 --> 00:23:35,596
+compared to college, do you think that's where this conversation should be really
+
+390
+00:23:35,606 --> 00:23:38,496
+prevalent uh in regards to like bone health?
+
+391
+00:23:38,506 --> 00:23:41,596
+Totally. And you know, if we're if we're trying to give information to people
+
+392
+00:23:41,606 --> 00:23:44,696
+that they can actually take and apply, sometimes it's hard for a coach that
+
+393
+00:23:44,706 --> 00:23:47,696
+received an athlete to do anything about this. So really if you want to go to the
+
+394
+00:23:47,706 --> 00:23:51,096
+root cause here and go as far upstream as possible, I think we're talking to
+
+395
+00:23:51,106 --> 00:23:52,496
+parents in this conversation, right?
+
+396
+00:23:52,506 --> 00:23:57,296
+Like if you have if you're parenting a child who runs, I would be mindful about
+
+397
+00:23:57,306 --> 00:24:00,096
+I I think it would be really beneficial to have a conversation about delaying
+
+398
+00:24:00,106 --> 00:24:04,096
+specialization. I actually wrote a newsletter about this last November or
+
+399
+00:24:04,106 --> 00:24:08,796
+December, which was called Delay Specialization Win Later. Um this this
+
+400
+00:24:08,806 --> 00:24:13,696
+was talked about a lot in a book called Range written by David Epstein um
+
+401
+00:24:13,706 --> 00:24:17,696
+where he talks about the Roger versus Tiger problem, right? Uh which is that
+
+402
+00:24:17,706 --> 00:24:20,596
+Roger Federer and Tiger Woods both got to the top of the sport, but they did it
+
+403
+00:24:20,606 --> 00:24:24,096
+in very different ways. Tiger was on national television at age two swinging
+
+404
+00:24:24,106 --> 00:24:28,497
+a golf club. You know, his father Earl was like having him do reps in in the in
+
+405
+00:24:28,507 --> 00:24:32,197
+the garage golf simulator for like hours upon hours when he was four or five
+
+406
+00:24:32,207 --> 00:24:35,597
+years old. That's one approach. And and people will say, well, Tiger got
+
+407
+00:24:35,607 --> 00:24:39,797
+really good. And I think I would challenge that by saying, yes, but how
+
+408
+00:24:39,807 --> 00:24:44,297
+many tigers are there that never made it because they got hurt or they got burned
+
+409
+00:24:44,307 --> 00:24:47,597
+out? And then you have the Roger Federer model, which is like he sampled in a ton
+
+410
+00:24:47,607 --> 00:24:50,597
+of different sports. He had a a very long and broad sampling period. He was
+
+411
+00:24:50,607 --> 00:24:54,497
+like a wrestler, a tennis player, um a rugby player. I'm I'm I'm forgetting
+
+412
+00:24:54,507 --> 00:24:58,297
+exactly what the details were. Uh and he had a very long and successful career as
+
+413
+00:24:58,307 --> 00:25:02,097
+well. And and I think in general we over index on the Tiger story and we assume
+
+414
+00:25:02,107 --> 00:25:05,497
+that's the model for development and specialization. But I I personally think
+
+415
+00:25:05,507 --> 00:25:09,397
+the the the the Roger Federer model, which is like broad specialization, or
+
+416
+00:25:09,407 --> 00:25:13,797
+sorry, broad broad sampling and delayed specialization will probably lead to
+
+417
+00:25:13,807 --> 00:25:17,597
+better athletes, um healthier athletes, athletes that are able to sustain
+
+418
+00:25:17,607 --> 00:25:19,697
+themselves much later into their career.
+
+419
+00:25:19,707 --> 00:25:24,097
+What's the name of the first part uh in psychology? Basically the the only
+
+420
+00:25:24,107 --> 00:25:28,597
+people who talk about making it are the ones who make it. It doesn't Oh like survivorship bias?
+
+421
+00:25:28,607 --> 00:25:29,197
+Yeah.
+
+422
+00:25:29,207 --> 00:25:31,197
+Yeah. You see this all the time.
+
+423
+00:25:31,207 --> 00:25:35,697
+about so much more. Yeah. It's a great 100% right? For for every Tiger Woods or
+
+424
+00:25:35,707 --> 00:25:38,197
+LeBron James there may have been a thousand people that tried it that
+
+425
+00:25:38,207 --> 00:25:42,697
+weren't successful, that weren't published, you know, in the newspapers.
+
+426
+00:25:42,707 --> 00:25:46,397
+I mean you talk about training, you talk about I mean I'm at fault sometimes
+
+427
+00:25:46,407 --> 00:25:49,097
+where I talk about my own success and it's like, oh, you know,
+
+428
+00:25:49,107 --> 00:25:50,897
+entrepreneurship will work for you.
+
+429
+00:25:50,907 --> 00:25:53,597
+It's like, oh, it's easy to say cuz it works for me.
+
+430
+00:25:53,607 --> 00:25:57,097
+And and everyone else who makes it on No one's going to get big on social media
+
+431
+00:25:57,107 --> 00:26:01,097
+saying, hey, I tried entrepreneurship and failed. Right? So I do love
+
+432
+00:26:01,107 --> 00:26:03,997
+survivorship bias. If someone's asked me what my favorite bias that might be the
+
+433
+00:26:04,007 --> 00:26:07,897
+one. Um okay, quick rapid fire before we move on. Uh this has been a great
+
+434
+00:26:07,907 --> 00:26:11,297
+discussion on on bone health and and what to do practically. Uh if
+
+435
+00:26:11,307 --> 00:26:14,697
+you saw me smirk uh 5 minutes ago, it's cuz I thought of this question out of
+
+436
+00:26:14,707 --> 00:26:16,597
+the blue. I was like, this is a good question.
+
+437
+00:26:16,607 --> 00:26:19,397
+Um okay, power rank, Alex.
+
+438
+00:26:19,407 --> 00:26:24,897
+Your three worst running injuries. If you're a runner, what are the three worst running
+
+439
+00:26:24,907 --> 00:26:29,997
+injuries you could have both from your experience as well as what you know?
+
+440
+00:26:30,007 --> 00:26:33,199
+Um okay. I mean of the head.
+
+441
+00:26:33,209 --> 00:26:37,899
+there's the less common ones, like there's the the Black Swan event, which
+
+442
+00:26:37,909 --> 00:26:43,199
+is like um you know, I I worked with Carissa Schweitzer in the past.
+
+443
+00:26:43,209 --> 00:26:46,699
+Yeah, Haglands is bad, but like like I was I was working with Carissa and she
+
+444
+00:26:46,709 --> 00:26:52,499
+had I mean, this is now public information. Um, she uh she tore her meniscus just like in the
+
+445
+00:26:52,509 --> 00:26:55,099
+middle of a random run. And I think Alisha Monson did the same thing. So
+
+446
+00:26:55,109 --> 00:26:58,999
+those are like very unfortunate like unforeseen circumstances that really
+
+447
+00:26:59,009 --> 00:27:04,199
+that require surgery. Those are really tough. But that's like a 0.01%
+
+448
+00:27:04,209 --> 00:27:07,799
+problem. I think the ones that typically people get that are bad are navicular
+
+449
+00:27:07,809 --> 00:27:12,499
+injuries. I had one of those. I have two screws in my foot. Um, sacral injuries,
+
+450
+00:27:12,509 --> 00:27:15,799
+um and femoral neck injuries, which if you are remembering from our earlier
+
+451
+00:27:15,809 --> 00:27:19,699
+conversation are all trabecular bone injuries, which means there's probably a
+
+452
+00:27:19,709 --> 00:27:23,399
+fueling component that you're ignoring or not thinking about. Um, and also
+
+453
+00:27:23,409 --> 00:27:25,299
+these bones take way way longer to heal.
+
+454
+00:27:25,309 --> 00:27:29,199
+If in in the second newsletter, How to Bulletproof Your Bones, I have a little
+
+455
+00:27:29,209 --> 00:27:33,699
+chart here which shows the estimated time to return to sport. Um, and the the
+
+456
+00:27:33,709 --> 00:27:38,499
+navicular, the femoral neck, um and um
+
+457
+00:27:38,509 --> 00:27:42,099
+uh what was Oh, sacral's actually not on the list, but those are all like
+
+458
+00:27:42,109 --> 00:27:44,799
+injuries that are going to take you out for way way longer. Um, so those are the
+
+459
+00:27:44,809 --> 00:27:46,699
+more devastating ones.
+
+460
+00:27:46,709 --> 00:27:50,799
+Moving on, I I love the title of this piece cuz it's so clickbaity, but it's
+
+461
+00:27:50,809 --> 00:27:56,099
+actually not when you read the substance of it. There's no such thing as a recovery run.
+
+462
+00:27:56,109 --> 00:27:56,399
+Yeah.
+
+463
+00:27:56,409 --> 00:27:58,399
+going to enrage some people.
+
+464
+00:27:58,409 --> 00:28:02,499
+It It make your case. Why is there no such thing as a recovery run?
+
+465
+00:28:02,509 --> 00:28:05,799
+Well, let me start with a story. Um, I had a recovery run So I'm coaching
+
+466
+00:28:05,809 --> 00:28:08,099
+myself right now and I was training for a half marathon, which I ran a couple
+
+467
+00:28:08,109 --> 00:28:13,099
+weeks ago. And about uh three weeks ago, I was in the midst of a a very hard
+
+468
+00:28:13,109 --> 00:28:15,799
+training week. I'd done a really hard workout the day before. It was like a
+
+469
+00:28:15,809 --> 00:28:18,199
+half marathon specific workout in the morning and then I came back and I did a
+
+470
+00:28:18,209 --> 00:28:20,699
+4-mile double. Woke up the next morning.
+
+471
+00:28:20,709 --> 00:28:26,099
+I was I was feeling flat. I was tired. I was sore. Um, and I got out to do my run
+
+472
+00:28:26,109 --> 00:28:29,999
+and I had planned to do like 45 to 60 minutes cuz I wanted to like hit my
+
+473
+00:28:30,009 --> 00:28:31,799
+mileage target for the week.
+
+474
+00:28:31,809 --> 00:28:35,100
+And I get 25 minutes into the run and I ask myself like, what's the point of
+
+475
+00:28:35,110 --> 00:28:37,500
+today? I didn't really need the volume.
+
+476
+00:28:37,510 --> 00:28:40,400
+What was way more important in that moment was recovering from yesterday's
+
+477
+00:28:40,410 --> 00:28:44,300
+workout and being ready to race in about 10 days. So I actually just called the
+
+478
+00:28:44,310 --> 00:28:46,500
+run at 25 minutes. I just stopped.
+
+479
+00:28:46,510 --> 00:28:49,400
+Uh I was like I'm not really gaining anything here.
+
+480
+00:28:49,410 --> 00:28:52,300
+Um which I think really will strike a nerve with a lot of runners because that
+
+481
+00:28:52,310 --> 00:28:56,500
+feels like something that is so sacrilegious in the sport, right? To
+
+482
+00:28:56,510 --> 00:29:01,300
+just like to defy your instincts and stop and and and give up. Um Stephen
+
+483
+00:29:01,310 --> 00:29:05,600
+Seiler, who you recently had on the podcast, has said that you know, and he
+
+484
+00:29:05,610 --> 00:29:08,700
+challenges convention here for sure by saying that there's no published data
+
+485
+00:29:08,710 --> 00:29:13,600
+showing that a quote recovery run is going to speed up recovery anymore than
+
+486
+00:29:13,610 --> 00:29:15,100
+sitting on the couch.
+
+487
+00:29:15,110 --> 00:29:18,900
+But runners are going to take like a rest day and they treat it as poison.
+
+488
+00:29:18,910 --> 00:29:22,300
+They keep it at arms length and they try to avoid it at all cost. Here's here's
+
+489
+00:29:22,310 --> 00:29:25,300
+my issue with the with the label of the recovery run.
+
+490
+00:29:25,310 --> 00:29:28,800
+A recovery recovery and training are not aiming for the same objective. They're
+
+491
+00:29:28,810 --> 00:29:32,400
+actually competing for the same resources. Recovery in my book is
+
+492
+00:29:32,410 --> 00:29:36,100
+actually defined as not adding a run in but subtracting things, right? It
+
+493
+00:29:36,110 --> 00:29:40,000
+requires time away from loading to give those tissues time to repair and
+
+494
+00:29:40,010 --> 00:29:42,900
+regenerate. It gives you time to replenish your fuel stores and restore
+
+495
+00:29:42,910 --> 00:29:47,900
+readiness. Running, right? Even at an easy pace is going to add stress to your
+
+496
+00:29:47,910 --> 00:29:53,100
+body. So you can still recover in a 24-hour segment, right? Where you run,
+
+497
+00:29:53,110 --> 00:29:58,100
+you can still recover from hour zero to hour 24. But the run itself is not
+
+498
+00:29:58,110 --> 00:30:00,300
+actually accelerating recovery, right?
+
+499
+00:30:00,310 --> 00:30:04,200
+That that is only delaying you a little bit. So it's kind of momentarily setting
+
+500
+00:30:04,210 --> 00:30:06,400
+you back. So I have a nice graphic that I think tries to explain like what
+
+501
+00:30:06,410 --> 00:30:10,200
+happens on a full rest day and what happens when you add an easy recovery run.
+
+502
+00:30:10,210 --> 00:30:14,500
+So there's always a tradeoff to consider because you know, I'm not encouraging the
+
+503
+00:30:14,510 --> 00:30:19,100
+audience here to take 48 hours off after every hard workout. You wouldn't have a
+
+504
+00:30:19,110 --> 00:30:22,500
+functional training plan if that was the case. Your mileage would tank and you
+
+505
+00:30:22,510 --> 00:30:27,000
+would have no easy aerobic volume that I think is actually very very valuable.
+
+506
+00:30:27,010 --> 00:30:30,900
+Um but you have to know the purpose of the day. An easy run's job is to build
+
+507
+00:30:30,910 --> 00:30:35,300
+aerobic fitness through the volume that you're doing and a recovery day's job is
+
+508
+00:30:35,310 --> 00:30:39,302
+to unload damaged tissues. You can't achieve the same objective by doing
+
+509
+00:30:39,312 --> 00:30:42,401
+you know, by running on a day where you should be resting.
+
+510
+00:30:42,411 --> 00:30:46,001
+And so I would say that, you know, mileage charts and mileage targets
+
+511
+00:30:46,011 --> 00:30:49,802
+should not always be treated as mandatory, but they often are. Now,
+
+512
+00:30:49,812 --> 00:30:52,702
+there's going to be push back on this and we can dive into that. I dedicated
+
+513
+00:30:52,712 --> 00:30:55,302
+an entire section of this newsletter to like the three most common counter
+
+514
+00:30:55,312 --> 00:30:58,401
+arguments because I knew this was going to cause an uproar within some of the
+
+515
+00:30:58,411 --> 00:31:00,702
+audience, so we can get to that.
+
+516
+00:31:00,712 --> 00:31:03,702
+I think one of the biggest points that you touch on, I think briefly, maybe
+
+517
+00:31:03,712 --> 00:31:07,601
+towards the end of the newsletter, if I'm remembering correctly, but I think
+
+518
+00:31:07,611 --> 00:31:11,501
+is worth exploring deeper is like what parts of the season does it make sense
+
+519
+00:31:11,511 --> 00:31:15,601
+to push through more versus maybe apply this? Because how I think about it just
+
+520
+00:31:15,611 --> 00:31:20,401
+rationally, rationalizing my point is early season, you know, if you're tired,
+
+521
+00:31:20,411 --> 00:31:24,001
+if you have heavy legs, like the point (have to be careful with my verbage here
+
+522
+00:31:24,011 --> 00:31:26,501
+because I don't mean to say like put yourself in a hole), but the point is to
+
+523
+00:31:26,511 --> 00:31:30,001
+kind of be tired and like push through it to an extent. And and that can be
+
+524
+00:31:30,011 --> 00:31:33,302
+productive to learn how to run on tired legs and all of that. But if we're
+
+525
+00:31:33,312 --> 00:31:38,202
+talking, you know, you're it's race week, yeah, that that's where I feel like this
+
+526
+00:31:38,212 --> 00:31:41,802
+applies a little bit more. So is there nuance in the take depending on what
+
+527
+00:31:41,812 --> 00:31:43,302
+time of the year it is?
+
+528
+00:31:43,312 --> 00:31:45,501
+Totally nuance, absolutely.
+
+529
+00:31:45,511 --> 00:31:50,001
+You know, I would say that I wrote a newsletter in the spring that talked about how to
+
+530
+00:31:50,011 --> 00:31:53,501
+modify workouts when things don't go well. And I wrote that whenever you're
+
+531
+00:31:53,511 --> 00:31:56,702
+approaching championship race season, or you have a race typically within 10 days
+
+532
+00:31:56,712 --> 00:32:01,001
+even if it's not a championship race typically my decision making shifts
+
+533
+00:32:01,011 --> 00:32:06,001
+towards conservatism, even more so because I think it's just important to be responsive and as
+
+534
+00:32:06,011 --> 00:32:09,202
+recovered as possible when you're actually towing the line. Like what's
+
+535
+00:32:09,212 --> 00:32:11,802
+the point of racing fatigue? Like you might have some people in this
+
+536
+00:32:11,812 --> 00:32:15,702
+audience that can quote train through some key races in the early season, but
+
+537
+00:32:15,712 --> 00:32:17,101
+that's a small portion of this audience.
+
+538
+00:32:17,111 --> 00:32:20,302
+Most people want to be ready and eager when they're on the line. They don't
+
+539
+00:32:20,312 --> 00:32:25,601
+want to be beat down and, you know, feeling exhausted. That's just not a very fun way to race.
+
+540
+00:32:25,611 --> 00:32:30,802
+So yeah, I I think you know, typically how I make this decision
+
+541
+00:32:30,812 --> 00:32:35,901
+is I ask the question when you're weighing do I run or do I rest or cross
+
+542
+00:32:35,911 --> 00:32:40,303
+train? I ask the question how unusual was yesterday's stress and how ready am
+
+543
+00:32:40,313 --> 00:32:44,303
+I to absorb more today? So, if you do a run that's considered a hard but
+
+544
+00:32:44,313 --> 00:32:47,903
+familiar stimulus, so let's say like every week your coach has you go out and
+
+545
+00:32:47,913 --> 00:32:52,603
+you do 20 minutes of threshold. If you go out the next week and you do another
+
+546
+00:32:52,613 --> 00:32:57,003
+threshold session and you do 22 minutes, that's like, you know, that's like a 10%
+
+547
+00:32:57,013 --> 00:32:59,903
+change. That's not something you typically need to account for the next
+
+548
+00:32:59,913 --> 00:33:05,003
+day, but if you go out and you race, you empty the tank, right? Like you you put
+
+549
+00:33:05,013 --> 00:33:08,703
+a lot of load on the body. That's an unusual spike in load compared compared
+
+550
+00:33:08,713 --> 00:33:12,303
+to what your body is habituated to. The next day is probably one where you
+
+551
+00:33:12,313 --> 00:33:17,803
+should consider unloading more often, right? So, again, if it's an if it's a
+
+552
+00:33:17,813 --> 00:33:21,703
+stimulus that's habitual to the body, just you can probably get in
+
+553
+00:33:21,713 --> 00:33:24,303
+the easy mileage the next day assuming that you're feeling good. The aerobic
+
+554
+00:33:24,313 --> 00:33:28,603
+benefit is probably worth the relatively small mechanical cost that you're going to incur.
+
+555
+00:33:28,613 --> 00:33:32,303
+I want to I want to butt in here real quick. Why do coaches, including ones
+
+556
+00:33:32,313 --> 00:33:36,303
+that you've worked for or not worked for, that you've been a part of, as well
+
+557
+00:33:36,313 --> 00:33:41,203
+as every program across the country, Saturday race, what do we do the next day?
+
+558
+00:33:41,213 --> 00:33:42,303
+Long run.
+
+559
+00:33:42,313 --> 00:33:45,003
+Well, okay. So, I'm going to give in regards to that principle.
+
+560
+00:33:45,013 --> 00:33:49,003
+I'm going to give Coach Milt his flowers, right? So, I think that's a a little bit of
+
+561
+00:33:49,013 --> 00:33:51,803
+an outdated perspective. I think there are definitely coaches that are going to
+
+562
+00:33:51,813 --> 00:33:56,503
+accommodate around that, but you're right. The general principle is you do a race and then
+
+563
+00:33:56,513 --> 00:33:59,403
+you're pretty much like a lot of people are doing a long long run the next day.
+
+564
+00:33:59,413 --> 00:34:03,403
+I think with in people who use a seven-day training cycle, you typically
+
+565
+00:34:03,413 --> 00:34:06,803
+have to try to fit in all these components within that block of time,
+
+566
+00:34:06,813 --> 00:34:10,503
+but seven days is arbitrary. It's like a byproduct of the Industrial Revolution.
+
+567
+00:34:10,513 --> 00:34:14,503
+That has nothing to say about your biology or like coaching decision making.
+
+568
+00:34:14,513 --> 00:34:17,202
+So, I'm glad you brought that up and I'm going to give Coach Milt his flowers for
+
+569
+00:34:17,212 --> 00:34:20,103
+a second because typically in college that's actually what I did when I came
+
+570
+00:34:20,113 --> 00:34:23,603
+in freshman and sophomore year. I would race on most of the time a Friday and
+
+571
+00:34:23,613 --> 00:34:24,803
+then the next day I would do a long run.
+
+572
+00:34:24,813 --> 00:34:28,003
+Now, we would justify it by saying it was going to be an easy long run, but an
+
+573
+00:34:28,013 --> 00:34:29,603
+easy long run is still stress, right?
+
+574
+00:34:29,613 --> 00:34:32,903
+Like even if you're doing it at a shuffle, that's still requiring damaged
+
+575
+00:34:32,913 --> 00:34:34,903
+tissue to absorb thousands more impacts.
+
+576
+00:34:34,913 --> 00:34:38,803
+So, if you have people who are durable and healthy and like they they just have
+
+577
+00:34:38,813 --> 00:34:42,503
+like, you know, bones of steel and like they've never had an injury history, you
+
+578
+00:34:42,513 --> 00:34:43,604
+could probably get away with it, right?
+
+579
+00:34:43,614 --> 00:34:46,804
+But if you have people who are a little more on the razor's edge or
+
+580
+00:34:46,814 --> 00:34:50,503
+people who are more injury prone, I typically see that window of time after
+
+581
+00:34:50,513 --> 00:34:54,104
+a race or a maximal effort as a window of vulnerability, and I think you need
+
+582
+00:34:54,114 --> 00:34:59,904
+to account for that. So what I did was we just made it a default rule that anytime I would do
+
+583
+00:34:59,914 --> 00:35:03,604
+the hardest type of workout, like a race-specific workout or a race, I get
+
+584
+00:35:03,614 --> 00:35:07,004
+in the pool next day and I just do a 30-minute aqua jog. I'd feel good, I'd
+
+585
+00:35:07,014 --> 00:35:10,504
+get the endorphins pumping, I would actually kind of get some temporary
+
+586
+00:35:10,514 --> 00:35:13,504
+reduction in the soreness just by getting some blood flow.
+
+587
+00:35:13,514 --> 00:35:16,304
+Um it's transient recovery and it's perceived recovery, but like that's
+
+588
+00:35:16,314 --> 00:35:19,404
+nice, it's a good feeling. Um and then I'd run again the next day. So I'd give
+
+589
+00:35:19,414 --> 00:35:24,204
+myself a protected basically 48 hours later, and I think that served me quite well.
+
+590
+00:35:24,214 --> 00:35:25,504
+Um so yeah.
+
+591
+00:35:25,514 --> 00:35:29,504
+Yeah, if it's funny cuz every podcast we do I'm realizing the rundown is really
+
+592
+00:35:29,514 --> 00:35:33,504
+this massive puzzle piece. Alex is the genius putting the pieces together cuz
+
+593
+00:35:33,514 --> 00:35:38,204
+the more we talk the more that I realize that pieces apply to each other cuz one
+
+594
+00:35:38,214 --> 00:35:41,804
+of my questions was going to be like how do you have the courage to rest, right?
+
+595
+00:35:41,814 --> 00:35:46,004
+The next day you race, or you race and then, let's say, it goes really well,
+
+596
+00:35:46,014 --> 00:35:48,604
+normally you're excited to keep training, get better. And if it doesn't
+
+597
+00:35:48,614 --> 00:35:51,904
+go well, oh gosh, we all know that feeling: like I'm going to go hammer my
+
+598
+00:35:51,914 --> 00:35:55,604
+ego out cuz I'm pissed at the world cuz I didn't race well. And I think you
+
+599
+00:35:55,614 --> 00:35:58,704
+wrote a piece about sort of like the courage to back off and the courage to
+
+600
+00:35:58,714 --> 00:36:03,904
+rest. So uh without recapping that piece too much, uh do you have any wisdom in
+
+601
+00:36:03,914 --> 00:36:08,204
+terms of like knowing when not to bury yourself in a hole?
+
+602
+00:36:08,214 --> 00:36:10,904
+I I'll first I'll acknowledge that it's one of the hardest decisions to make,
+
+603
+00:36:10,914 --> 00:36:15,004
+right? Uh and I've messed this up many times and I think runners are like
+
+604
+00:36:15,014 --> 00:36:19,504
+categorically biased towards doing a little bit more than than doing too
+
+605
+00:36:19,514 --> 00:36:22,604
+little. Um so you're going to probably make this this mistake and you're
+
+606
+00:36:22,614 --> 00:36:26,504
+probably going to overstep the line occasionally. I will just say that
+
+607
+00:36:26,514 --> 00:36:29,604
+amongst all the athletes that I've worked with, they typically approach
+
+608
+00:36:29,614 --> 00:36:32,504
+this these are like, and especially the ones that have had, have been highly
+
+609
+00:36:32,514 --> 00:36:37,904
+successful um are, are ones that are able to show restraint in key moments,
+
+610
+00:36:37,914 --> 00:36:41,906
+you know, and they make decisions not from a place of insecurity. Um I think a
+
+611
+00:36:41,916 --> 00:36:45,506
+of times we go wrong because like you just mentioned, the ego gets in the way,
+
+612
+00:36:45,516 --> 00:36:50,605
+and you know you're defying rational decision making and logic by hammering
+
+613
+00:36:50,615 --> 00:36:54,105
+the run the next day after a race that went poorly. Like your body is screaming
+
+614
+00:36:54,115 --> 00:36:57,306
+at you to just say like, hey, let's chill out, and you're going to violate
+
+615
+00:36:57,316 --> 00:37:00,105
+that and you and you I mean typically a lot of people will violate that message
+
+616
+00:37:00,115 --> 00:37:02,105
+and they'll go out and they'll absolutely like hammer themselves into
+
+617
+00:37:02,115 --> 00:37:05,406
+oblivion. It's like the opposite thing of what your body actually needs in that
+
+618
+00:37:05,416 --> 00:37:09,006
+moment. So I think the people who can actually be measured and show restraint
+
+619
+00:37:09,016 --> 00:37:12,105
+in those moments are a lot more successful. I'll also just say that this
+
+620
+00:37:12,115 --> 00:37:15,906
+is where coaches really come in because coaches are paid to make the hard
+
+621
+00:37:15,916 --> 00:37:21,206
+decisions, and and coaches typically are able to be the adult in the room to say,
+
+622
+00:37:21,216 --> 00:37:24,906
+hey, this is where I know you're going to default towards doing too much. I'm
+
+623
+00:37:24,916 --> 00:37:27,605
+going to I'm going to take ownership of this and you might be pissed at me, but
+
+624
+00:37:27,615 --> 00:37:31,006
+like we're going to take tomorrow off and that's the plan. Like I can get in
+
+625
+00:37:31,016 --> 00:37:35,706
+there. Very hard to do. Extremely hard to do. Yeah. 100% It's it's it's
+
+626
+00:37:35,716 --> 00:37:39,306
+typically why I I think it's why so much of this newsletter has been I mean this
+
+627
+00:37:39,316 --> 00:37:41,605
+newsletter, the big secret is like I'm just writing about problems that I'm
+
+628
+00:37:41,615 --> 00:37:44,906
+trying to solve in my own coaching a lot of times, right? And there's there's at
+
+629
+00:37:44,916 --> 00:37:48,206
+least five to 10 newsletters that talk about the importance of absorbing
+
+630
+00:37:48,216 --> 00:37:51,506
+training, the importance of rest and recovery, the the importance of properly
+
+631
+00:37:51,516 --> 00:37:55,406
+dosing training. And so like the reason why this keeps popping up time and time
+
+632
+00:37:55,416 --> 00:37:58,605
+again in the newsletter stack is that these are really really difficult
+
+633
+00:37:58,615 --> 00:38:01,406
+questions to solve and I'm trying to come up with the language to explain
+
+634
+00:38:01,416 --> 00:38:03,105
+this better to athletes.
+
+635
+00:38:03,115 --> 00:38:04,605
+Yeah, it's very well said.
+
+636
+00:38:04,615 --> 00:38:09,605
+Uh Milt Smith, almost every great coach I have on talks about mentors.
+
+637
+00:38:09,615 --> 00:38:13,605
+What role do those people play in these situations we're talking about
+
+638
+00:38:13,615 --> 00:38:15,706
+where like they're they're calling someone up and they're like, hey, I got
+
+639
+00:38:15,716 --> 00:38:19,506
+this athlete. I feel like I need to hold them back, but like hey, my ego's
+
+640
+00:38:19,516 --> 00:38:23,206
+getting in the way. I don't really know what to do. What would you do? Like how
+
+641
+00:38:23,216 --> 00:38:26,906
+often do you guys consult other coaches to sort of tell you what to do or maybe
+
+642
+00:38:26,916 --> 00:38:31,506
+even the two party system, right? Like Jerry has you, you have Jerry, and if
+
+643
+00:38:31,516 --> 00:38:34,306
+one of you is insensible, the other one might be.
+
+644
+00:38:34,316 --> 00:38:37,406
+Totally. I mean it's always a little bit of a tug of war, right? Like and and I
+
+645
+00:38:37,416 --> 00:38:41,206
+think whenever you have a a head coach and assistant coach, like it's easy to
+
+646
+00:38:41,216 --> 00:38:44,605
+fall into like a good cop, bad cop dynamic. So try to avoid that when
+
+647
+00:38:44,615 --> 00:38:48,707
+possible. Um I think a lot of it can come from the coaching. I also think
+
+648
+00:38:48,717 --> 00:38:53,607
+like the gold mine here is to have a good athlete that makes good decisions.
+
+649
+00:38:53,617 --> 00:38:57,007
+Like, okay, I'll I'll talk about a personal example. Grant Fisher is like
+
+650
+00:38:57,017 --> 00:39:02,807
+the epitome of someone who makes decisions from a place of logic and um
+
+651
+00:39:02,817 --> 00:39:07,807
+rationality and not like ego and emotion. Being around him was
+
+652
+00:39:07,817 --> 00:39:10,707
+way more powerful than probably anything that Coach Mil could have said cuz so
+
+653
+00:39:10,717 --> 00:39:14,407
+cuz I watched a guy who was like, you know, top 10 in NCAA cross three years
+
+654
+00:39:14,417 --> 00:39:18,207
+in a row that had absolutely no problem taking a day off if he needed it.
+
+655
+00:39:18,217 --> 00:39:20,307
+There's another guy on my team that no one's going to know his name probably
+
+656
+00:39:20,317 --> 00:39:23,307
+besides my close friends listening to this. Alec Parsons, great friend of
+
+657
+00:39:23,317 --> 00:39:27,607
+mine, amazing teammate, had absolutely no problem backing off, running a
+
+658
+00:39:27,617 --> 00:39:32,007
+workout a little bit slower if he needed it. So those examples stand out as like,
+
+659
+00:39:32,017 --> 00:39:37,707
+you know, beacons of light in my mind because they're really good athletes who
+
+660
+00:39:37,717 --> 00:39:40,907
+in my own little micro environment I could look to to be like, wait, this guy
+
+661
+00:39:40,917 --> 00:39:43,607
+was really successful and he did it the right way.
+
+662
+00:39:43,617 --> 00:39:46,707
+More often than not though, you know, people who are really good tend to be
+
+663
+00:39:46,717 --> 00:39:50,607
+paranoid and I've written about that before. They're they're probably going
+
+664
+00:39:50,617 --> 00:39:54,607
+to make decisions not always from a place of logic. Um, and so I would
+
+665
+00:39:54,617 --> 00:39:57,607
+elevate good examples on the team wherever you can see it. Um, but of
+
+666
+00:39:57,617 --> 00:40:00,007
+course sometimes the coach just has to step in as the backstop here and be
+
+667
+00:40:00,017 --> 00:40:03,207
+like, no, like this is the final decision. Let's move forward.
+
+668
+00:40:03,217 --> 00:40:06,307
+Uh, first two additions related to each other, the next two kind of relate to
+
+669
+00:40:06,317 --> 00:40:10,307
+each other. The next piece, how easy is easy? The science of running slow enough
+
+670
+00:40:10,317 --> 00:40:14,207
+to get faster. Let's break down that one line to start out. The science of
+
+671
+00:40:14,217 --> 00:40:17,307
+running slow enough to get faster insinuates that you have to run slow
+
+672
+00:40:17,317 --> 00:40:19,807
+enough to get faster in the first place.
+
+673
+00:40:19,817 --> 00:40:24,507
+You're telling me I don't I can't be Vinnie Moore and run 5:45 pace every single day?
+
+674
+00:40:24,517 --> 00:40:28,907
+You're jump you're jumping right to the edge case, which is making my job hard.
+
+675
+00:40:28,917 --> 00:40:34,307
+Um, so um let me start by saying I believe in writing newsletters that
+
+676
+00:40:34,317 --> 00:40:38,407
+point people towards strategies that have a high probability of succeeding.
+
+677
+00:40:38,417 --> 00:40:41,607
+Um, there are examples out there and I know I'm going to get push back on this.
+
+678
+00:40:41,617 --> 00:40:45,607
+I already have in the comments of the of the outliers.
+
+679
+00:40:45,617 --> 00:40:48,607
+Keep commenting. So real quick, I got to
+
+680
+00:40:48,617 --> 00:40:53,308
+turn off notifications on my email. So, the email that's linked to our Substack
+
+681
+00:40:53,318 --> 00:40:58,408
+is Dominic at the running fake.run and I get a notification every time someone
+
+682
+00:40:58,418 --> 00:41:00,808
+emails. So, over the years comments to me.
+
+683
+00:41:00,818 --> 00:41:04,008
+Yeah, comments. Sorry. Yeah, yeah, comments. Thanks for the correction. And
+
+684
+00:41:04,018 --> 00:41:08,108
+so over the years, I'm like very aware of like the the trends of And dude, the
+
+685
+00:41:08,118 --> 00:41:13,508
+past two weeks has been hell. I just keep getting pinged and like I'm like so
+
+686
+00:41:13,518 --> 00:41:17,608
+OCD that I can't have notifications on my phone. It needs to be clear. And so
+
+687
+00:41:17,618 --> 00:41:20,308
+yeah, I got to I got to go into my notifications and turn off because
+
+688
+00:41:20,318 --> 00:41:23,308
+people keep commenting. I don't even read them all the time, but I'm just
+
+689
+00:41:23,318 --> 00:41:25,808
+like man, people are people are talking.
+
+690
+00:41:25,818 --> 00:41:30,608
+So, again, we we read and clearly Alex replies cuz half the emails I get are
+
+691
+00:41:30,618 --> 00:41:31,908
+Alex replying to people.
+
+692
+00:41:31,918 --> 00:41:34,508
+Well, I was going to say it might it might be help for you, my friend, but
+
+693
+00:41:34,518 --> 00:41:38,408
+actually for me as someone who authored the content, I feel a responsibility and
+
+694
+00:41:38,418 --> 00:41:41,608
+I actually someone enjoy responding as long as it's a respectful and
+
+695
+00:41:41,618 --> 00:41:44,308
+well-thought-through comment, which 99% are.
+
+696
+00:41:44,318 --> 00:41:47,508
+So, yeah, in the comments and as you just said, the Vinnie Morries, the the
+
+697
+00:41:47,518 --> 00:41:50,908
+Grant Blanks of the world I made sure to address that specifically in the piece,
+
+698
+00:41:50,918 --> 00:41:55,508
+because there are people who believe in systems where you do a hell of a lot of
+
+699
+00:41:55,518 --> 00:41:59,708
+steady running that's not particularly easy, that have been successful. But
+
+700
+00:41:59,718 --> 00:42:04,208
+dude, it goes back to survivorship bias, right? Like of of you know, the Vinnie
+
+701
+00:42:04,218 --> 00:42:08,108
+Morries and Grant Blanks of the world, how many people have tried that strategy
+
+702
+00:42:08,118 --> 00:42:12,408
+and have not you know, run 206 in Chicago, have not won NCAA cross country
+
+703
+00:42:12,418 --> 00:42:16,908
+titles? I bet you the failures outnumber the successes maybe by an order of an
+
+704
+00:42:16,918 --> 00:42:19,508
+order of magnitude. I don't know. I'm just guessing.
+
+705
+00:42:19,518 --> 00:42:22,708
+This is something we you know, probably could be studied.
+
+706
+00:42:22,718 --> 00:42:28,208
+But I think one of the things we have to appreciate is gosh, a guy who speaks to this so well
+
+707
+00:42:28,218 --> 00:42:31,608
+is Stephen Seiler and I've referenced him already once in this podcast.
+
+708
+00:42:31,618 --> 00:42:35,308
+And he talked about this extensively in the podcast that you did together.
+
+709
+00:42:35,318 --> 00:42:39,708
+It's this idea of intensity discipline, which is another way of just saying know
+
+710
+00:42:39,718 --> 00:42:42,308
+the purpose of the session.
+
+711
+00:42:42,318 --> 00:42:46,308
+I think a lot of people know that when they get to their hard workout days,
+
+712
+00:42:46,318 --> 00:42:51,008
+they're ready to like empty the tank and like and really suffer. But those are
+
+713
+00:42:51,018 --> 00:42:55,510
+only 20% probably of the of 20% of your sessions are going to be dedicated to
+
+714
+00:42:55,520 --> 00:42:59,410
+those hard days, and 80% of your runs are going to be dedicated towards easier
+
+715
+00:42:59,420 --> 00:43:02,910
+moderate running. And I think a lot of times we neglect to ask the question
+
+716
+00:43:02,920 --> 00:43:07,210
+like what's the point of today. And what tends to happen, again, just talking
+
+717
+00:43:07,220 --> 00:43:09,510
+about behaviors where runners, you know,
+
+718
+00:43:09,520 --> 00:43:13,710
+tend to to to cluster is um most people
+
+719
+00:43:13,720 --> 00:43:16,910
+run a little bit too hard on their easy days because they think, hey, I'm
+
+720
+00:43:16,920 --> 00:43:21,510
+getting more stimulus. I'm getting more of an adaptive signal to gain fitness.
+
+721
+00:43:21,520 --> 00:43:27,510
+Um, and what tends to happen is they fall into this intensity, like kind of black hole
+
+722
+00:43:27,520 --> 00:43:31,810
+which is what I would call it what, what Steven Seiler calls it, where um,
+
+723
+00:43:31,820 --> 00:43:35,310
+there's a, there's, um, kind of a way I like to frame this
+
+724
+00:43:35,320 --> 00:43:40,010
+where, like, every run is not quite hard enough to give you proper stimulus to
+
+725
+00:43:40,020 --> 00:43:44,310
+adapt, but it's also not easy enough to absorb the stress. So you kind of end up
+
+726
+00:43:44,320 --> 00:43:48,010
+in this like monotonous middle zone or monotone middle zone where like all the
+
+727
+00:43:48,020 --> 00:43:50,210
+training starts to regress to a mean.
+
+728
+00:43:50,220 --> 00:43:54,010
+And you really I believe that you want to polarize it a little bit more. Now,
+
+729
+00:43:54,020 --> 00:43:57,510
+there's different approaches here. Some people think that training,
+
+730
+00:43:57,520 --> 00:44:00,510
+uh, intensity distribution should be a little bit more of a pure middle model
+
+731
+00:44:00,520 --> 00:44:06,510
+where you do, like, you know, 10% in zone three, 30% in zone two and and
+
+732
+00:44:06,520 --> 00:44:11,210
+which is typically around threshold, and um, whatever the leftover is there, 50%
+
+733
+00:44:11,220 --> 00:44:14,110
+in zone one. Some people think it should be 80 20. There's a lot of debates about
+
+734
+00:44:14,120 --> 00:44:17,310
+what exactly this should look like. Um but I think the mistake that more
+
+735
+00:44:17,320 --> 00:44:21,910
+runners make uh is that they run their easy runs too hard uh and therefore are
+
+736
+00:44:21,920 --> 00:44:25,710
+probably stealing a little bit of energy for what could otherwise be dedicated to
+
+737
+00:44:25,720 --> 00:44:29,310
+their hardest days. Um and and we can talk about like where I think that
+
+738
+00:44:29,320 --> 00:44:33,310
+dividing line is in physiology, but I think it's a common mistake to make.
+
+739
+00:44:33,320 --> 00:44:36,010
+I say this with love and and as a joke, but I could have saved you a whole
+
+740
+00:44:36,020 --> 00:44:41,010
+newsletter edition by quoting who who was the guy uh was it Jack Daniels? He
+
+741
+00:44:41,020 --> 00:44:44,310
+said run a lot of miles some do you remember that quote?
+
+742
+00:44:44,320 --> 00:44:47,610
+Oh, yeah, it's Mike Joyner. Yeah, it's his distance running haiku. Run a lot of
+
+743
+00:44:47,620 --> 00:44:52,510
+miles. Um it's something like most of them easy or or like some run a lot of
+
+744
+00:44:52,520 --> 00:44:56,311
+miles uh some harder than others, rest once in a while or something like that.
+
+745
+00:44:56,321 --> 00:44:58,711
+Mike Joyner, he's a he's an anesthesiologist at the Mayo Clinic who
+
+746
+00:44:58,721 --> 00:45:01,211
+does a lot of applied exercise physiology research. I believe that's
+
+747
+00:45:01,221 --> 00:45:03,811
+his distance running haiku. You might be able to find it
+
+748
+00:45:03,821 --> 00:45:08,111
+Yeah, training haiku, run out run a lot of miles, some fast rest once in a while.
+
+749
+00:45:08,121 --> 00:45:12,211
+Yeah, exactly. I mean, that's that's training theory 101 boiled down to a haiku. Yeah.
+
+750
+00:45:12,221 --> 00:45:12,811
+Yeah, yeah.
+
+751
+00:45:12,821 --> 00:45:16,111
+It's awesome. Before Claude or ChatGPT, so you know it's you know it's the real
+
+752
+00:45:16,121 --> 00:45:22,111
+deal. Um, yeah. Um, how much do you think like Strava affects this? So I
+
+753
+00:45:22,121 --> 00:45:25,911
+growing up would look at what other people were doing and I think that
+
+754
+00:45:25,921 --> 00:45:29,611
+incentivized me to think, oh, this person runs this fast on their easy days
+
+755
+00:45:29,621 --> 00:45:33,111
+without realizing their 5K PR was 5 minutes faster than my own. And I
+
+756
+00:45:33,121 --> 00:45:36,111
+thought that, you know, like may you know, the thought at least occurred, if
+
+757
+00:45:36,121 --> 00:45:40,211
+I run most of my mileage at the same pace that this person ran their mileage,
+
+758
+00:45:40,221 --> 00:45:44,211
+like maybe I'll get as good or as fast without realizing that I'm looking at
+
+759
+00:45:44,221 --> 00:45:48,511
+Connor Mantz's Strava when he's training for BYU national championships, not
+
+760
+00:45:48,521 --> 00:45:52,611
+Connor Mantz as a freshman in high school. Which certainly his easy pace
+
+761
+00:45:52,621 --> 00:45:55,411
+would have been different. Or the fact that there is nuance. There are Vinny
+
+762
+00:45:55,421 --> 00:46:00,411
+Mores. There are other examples. Running is a very individualistic sport. Um, can
+
+763
+00:46:00,421 --> 00:46:04,511
+you maybe speak to the comparative piece of how easy should be defined is
+
+764
+00:46:04,521 --> 00:46:06,511
+different depending on the athlete?
+
+765
+00:46:06,521 --> 00:46:10,111
+Yeah, absolutely. Um, I think you said Strava. I think it more broadly is
+
+766
+00:46:10,121 --> 00:46:14,111
+American sports culture, right? Which is this idea that, you know, no pain means
+
+767
+00:46:14,121 --> 00:46:18,611
+no gain. Um, and, you know, the story that Steven Seiler tells is when he got
+
+768
+00:46:18,621 --> 00:46:21,311
+to Norway, he's he's a Texan. You'll you'll be able to hear it if you listen
+
+769
+00:46:21,321 --> 00:46:26,011
+to the episode. Um, he's he's a guy from Texas who who grew up in the American
+
+770
+00:46:26,021 --> 00:46:28,111
+sports system and then went to Norway.
+
+771
+00:46:28,121 --> 00:46:33,011
+And, um, he was watching the sister of an Olympic athlete do an easy training
+
+772
+00:46:33,021 --> 00:46:36,911
+run around a lake and she got to a steep hill and started walking. And he was
+
+773
+00:46:36,921 --> 00:46:41,211
+like, what on earth am I looking at right here? This is someone who's way fitter than I am.
+
+774
+00:46:41,221 --> 00:46:44,711
+Um, who's walking up this hill. And he was like, I was ready to suffer up that
+
+775
+00:46:44,721 --> 00:46:48,111
+hill. And he's like, that's the distinction right there. In Scandinavian
+
+776
+00:46:48,121 --> 00:46:51,711
+sports culture, they practice intensity discipline, right? Like they're not and
+
+777
+00:46:51,721 --> 00:46:56,911
+but but here we we we tend not to. So the hard decision is not getting sucked
+
+778
+00:46:56,921 --> 00:46:59,712
+into someone else's tempo run, right?
+
+779
+00:46:59,722 --> 00:47:04,112
+Like it's it's um actually having the ability to let someone go, right?
+
+780
+00:47:04,122 --> 00:47:05,712
+Letting someone pass you on an easy day.
+
+781
+00:47:05,722 --> 00:47:09,912
+Like most people just don't let that happen, you know? Um so I I think the
+
+782
+00:47:09,922 --> 00:47:13,912
+metaphor really or or the story is so great because ultimately I think the
+
+783
+00:47:13,922 --> 00:47:17,712
+athletes who are successful and have good intensity discipline know when to
+
+784
+00:47:17,722 --> 00:47:20,612
+walk up that hill, you know? And And most people aren't willing to do it. And
+
+785
+00:47:20,622 --> 00:47:23,512
+so the comparison element absolutely comes into it. Again, it comes back to
+
+786
+00:47:23,522 --> 00:47:28,012
+ego, right? Like a lot of people are ashamed to publish a run uh at a pace
+
+787
+00:47:28,022 --> 00:47:30,912
+that's slower than it needs to be, but it really shouldn't matter at all. Like
+
+788
+00:47:30,922 --> 00:47:33,612
+at the end of the day, it's not about the perception. It's about what does
+
+789
+00:47:33,622 --> 00:47:37,712
+your physiology need right now and it's about balancing adaptive stress and
+
+790
+00:47:37,722 --> 00:47:41,712
+productive recovery over very long time periods. That's going to make you better.
+
+791
+00:47:41,722 --> 00:47:45,312
+Can you walk me through the graph uh in the section does it pay off?
+
+792
+00:47:45,322 --> 00:47:49,312
+Um you have a low intensity zone, moderate intensity zone, high intensity zone.
+
+793
+00:47:49,322 --> 00:47:52,712
+Yeah. Yeah, absolutely. So um I've been mentioning these zones a
+
+794
+00:47:52,722 --> 00:47:56,212
+little bit. Read the newsletter to get a a a description of what the zones
+
+795
+00:47:56,222 --> 00:47:59,212
+mean. Um they're basically like physiological break points defined by
+
+796
+00:47:59,222 --> 00:48:02,912
+either ventilatory thresholds or lactate thresholds. Um so it's basically a way
+
+797
+00:48:02,922 --> 00:48:06,412
+of like organizing training. Zone one being the easiest, zone three being the
+
+798
+00:48:06,422 --> 00:48:10,012
+hardest. So there was one study done. I believe it was on Boston Marathon
+
+799
+00:48:10,022 --> 00:48:14,312
+finishers over a period of time. They looked at 120,000 marathon finishers and
+
+800
+00:48:14,322 --> 00:48:17,712
+they looked at like what differentiates the fast people who are running between
+
+801
+00:48:17,722 --> 00:48:21,012
+2 hours and 2 hours and 30 minutes and the slower finishers who are like, you
+
+802
+00:48:21,022 --> 00:48:25,912
+know, 4 and 1/2 to 5 hours uh or or slower. Um and what they found is that
+
+803
+00:48:25,922 --> 00:48:29,712
+the marathoners who ran faster accumulated roughly three times the
+
+804
+00:48:29,722 --> 00:48:35,212
+training volume than the slower runners, but interestingly enough, they spent about
+
+805
+00:48:35,222 --> 00:48:39,612
+the same amount of time in zones two and three. Maybe not about the same, but
+
+806
+00:48:39,622 --> 00:48:44,512
+like proportionally similar amounts of time in zones two and three, the higher
+
+807
+00:48:44,522 --> 00:48:48,712
+intensity zones. But the key difference in the faster runners and the slower
+
+808
+00:48:48,722 --> 00:48:53,312
+runners is that the faster runners spent three times as much volume, dedicated
+
+809
+00:48:53,322 --> 00:48:57,812
+three times as much volume to zone one as the slower runners, which again is an
+
+810
+00:48:57,822 --> 00:49:01,614
+observational study, right? Like there are there are spirit like, you know,
+
+811
+00:49:01,624 --> 00:49:04,214
+there are correlations that don' mean causation out there when you're looking
+
+812
+00:49:04,224 --> 00:49:08,114
+at science. Um, but it but it's a very, very large data set that points to a
+
+813
+00:49:08,124 --> 00:49:11,814
+pretty definitive trend here to show that the people who are faster tend to
+
+814
+00:49:11,824 --> 00:49:15,314
+spend more time running easy. And that used Again, that's a high probability of
+
+815
+00:49:15,324 --> 00:49:18,114
+success strategy. There was a small study that was done that randomized
+
+816
+00:49:18,124 --> 00:49:22,814
+people to do more zone one easy training than zone two and three and, you know,
+
+817
+00:49:22,824 --> 00:49:25,914
+in in a sample of I think it was about 15 people. They showed that they did
+
+818
+00:49:25,924 --> 00:49:28,514
+improve more there too, but I don't put as much stock in, you know, those small
+
+819
+00:49:28,524 --> 00:49:32,714
+sports science studies. Um, I I I put a little bit more stock in a very large
+
+820
+00:49:32,724 --> 00:49:35,914
+observational study that picked up on a very interesting trend.
+
+821
+00:49:35,924 --> 00:49:38,914
+Maybe to wrap this up, can you speak from from personal experience? By that I
+
+822
+00:49:38,924 --> 00:49:42,314
+mean your athlete experience and then professional experience. One of the
+
+823
+00:49:42,324 --> 00:49:47,114
+observations I've had from the 800 plus conversations of the running effect is
+
+824
+00:49:47,124 --> 00:49:52,014
+uh each stage intensifies easy days easier and harder
+
+825
+00:49:52,024 --> 00:49:56,314
+days harder. I talk to a high schooler goes to college, they say, oh, we work
+
+826
+00:49:56,324 --> 00:49:59,914
+out harder. And then the college kid to pro, oh, we work out way harder. You
+
+827
+00:49:59,924 --> 00:50:04,314
+should see what Jerry's doing. Uh is normally a comment that I hear. Can
+
+828
+00:50:04,324 --> 00:50:09,914
+you sort of um stress that point of yeah, like the best of the best are
+
+829
+00:50:09,924 --> 00:50:14,914
+normally, you know, leaving the outsiders out of it, um normally going
+
+830
+00:50:14,924 --> 00:50:20,114
+so easy, like the classic Kenyan Eliud Kipchoge. Like some of these guys are
+
+831
+00:50:20,124 --> 00:50:24,714
+like jogging way slower than like Boston qualifiers. And then their hard days are
+
+832
+00:50:24,724 --> 00:50:27,914
+like very, very hard or can get very, very hard.
+
+833
+00:50:27,924 --> 00:50:32,114
+I think as you do more volume and as you do more work, your training has to
+
+834
+00:50:32,124 --> 00:50:35,214
+become a little bit more polarized almost by definition. When you're
+
+835
+00:50:35,224 --> 00:50:39,014
+running 20 miles a week, you have enough capacity in your body to hammer almost
+
+836
+00:50:39,024 --> 00:50:41,914
+all of those 20 miles if you're a fit enough person. When you're running 80 to
+
+837
+00:50:41,924 --> 00:50:44,814
+100 miles a week, like at some point in time you're going to reach your
+
+838
+00:50:44,824 --> 00:50:47,114
+bandwidth, you know? And like you have to be a little bit more intentional
+
+839
+00:50:47,124 --> 00:50:50,214
+about how you organize your training and how you distribute that intensity. So I
+
+840
+00:50:50,224 --> 00:50:53,714
+would absolutely agree with you. The trend that I've seen as well is that as
+
+841
+00:50:53,724 --> 00:50:57,614
+people go up in the sport, their their training tends to polarize a bit more
+
+842
+00:50:57,624 --> 00:51:00,214
+where they take their easy runs easier and they they truthfully don't care
+
+843
+00:51:00,224 --> 00:51:02,114
+because their hard workouts are so hard.
+
+844
+00:51:02,124 --> 00:51:05,315
+Like if you start with the hard workout being really really hard, you almost
+
+845
+00:51:05,325 --> 00:51:08,015
+force yourself the next day and the day after to run a little bit easier because
+
+846
+00:51:08,025 --> 00:51:11,315
+you don't have that much extra energy to expend. Whereas I think the people who
+
+847
+00:51:11,325 --> 00:51:14,815
+are at most risk of messing this up are like the weekend warriors who are
+
+848
+00:51:14,825 --> 00:51:18,515
+running, you know, 20 to 30 miles a week who just want to get out there and
+
+849
+00:51:18,525 --> 00:51:21,015
+hammer every single run. And I think that's usually not a very productive
+
+850
+00:51:21,025 --> 00:51:23,715
+training stimulus. And again, if you want to do a deeper dive into this,
+
+851
+00:51:23,725 --> 00:51:26,615
+Stephen Seiler has done a lot of great research. I wouldn't say it's the
+
+852
+00:51:26,625 --> 00:51:30,115
+definitive end all be all training strategy. It may not work for
+
+853
+00:51:30,125 --> 00:51:33,215
+everybody, but I think but I think it would work for a lot of people.
+
+854
+00:51:33,225 --> 00:51:36,515
+Any other notes from any of the four editions I may have missed? Obviously a
+
+855
+00:51:36,525 --> 00:51:41,515
+lot people should read the editions, but maybe big things Yeah, I'll just real quick. I think a
+
+856
+00:51:41,525 --> 00:51:43,915
+lot of people would say like great, you say run easy, but like what does that
+
+857
+00:51:43,925 --> 00:51:47,815
+actually mean? Um it's a little bit hard to define. A lot of people will use
+
+858
+00:51:47,825 --> 00:51:52,315
+heart rate zones, which I think are a good enough estimation most of the time.
+
+859
+00:51:52,325 --> 00:51:56,315
+I don't want to say out here that like it's 75% of heart rate max for everybody
+
+860
+00:51:56,325 --> 00:52:01,915
+or 70% of heart rate max for everybody cuz where your zones lie
+
+861
+00:52:01,925 --> 00:52:05,015
+depend a lot on your your level of training and fitness. There are some
+
+862
+00:52:05,025 --> 00:52:08,715
+people who might be in zone one up until, I don't know, 80% of heart rate
+
+863
+00:52:08,725 --> 00:52:11,615
+max. And there are some people that exceed the boundary of zone one and go
+
+864
+00:52:11,625 --> 00:52:15,115
+into zone two at six at at 70% of heart rate max. I'm making up numbers, but the
+
+865
+00:52:15,125 --> 00:52:18,315
+point is that there's there's a large distribution here in where these numbers
+
+866
+00:52:18,325 --> 00:52:21,015
+are for people. So this is an individualized calculation. If you don't
+
+867
+00:52:21,025 --> 00:52:25,715
+even want to worry about heart rate, rating of perceived exertion works pretty well.
+
+868
+00:52:25,725 --> 00:52:28,715
+Keep your on a scale of 1 to 10, keep your easy run somewhere in the 1 to 3
+
+869
+00:52:28,725 --> 00:52:32,915
+range. If you're doing a steady run, maybe get up to a 4 or a 5, but don't be
+
+870
+00:52:32,925 --> 00:52:36,415
+a at a 4 or a 5 every day, right? Like that's just doing too much work in the
+
+871
+00:52:36,425 --> 00:52:39,015
+middle. And then the last one is the talk test. This is the lowest tech of
+
+872
+00:52:39,025 --> 00:52:42,715
+them all, really. If you're able to hold a conversation, you're probably below
+
+873
+00:52:42,725 --> 00:52:46,215
+your first ventilatory threshold, which means by definition your body isn't
+
+874
+00:52:46,225 --> 00:52:49,815
+isn't in an easy zone. It's going to recover faster and it's not as taxing
+
+875
+00:52:49,825 --> 00:52:54,015
+on, you know, depleting your glycogen and causing as much, you know,
+
+876
+00:52:54,025 --> 00:52:57,715
+musculoskeletal damage in all likelihood. So if you can have a conversation, you're
+
+877
+00:52:57,725 --> 00:52:59,396
+probably running easy enough.
+
+878
+00:52:59,425 --> 00:53:03,215
+And that, ladies and gentlemen, is 54 minutes of free ball knowledge by Alex
+
+879
+00:53:03,225 --> 00:53:07,317
+Austberg. So to to gift us, please subscribe to the podcast so you don't
+
+880
+00:53:07,327 --> 00:53:09,117
+miss more conversations in the future.
+
+881
+00:53:09,127 --> 00:53:11,217
+Five star review feeling extra generous.
+
+882
+00:53:11,227 --> 00:53:14,717
+Subscribe to the newsletter linked below or the rundown by the Renée Effect on
+
+883
+00:53:14,727 --> 00:53:19,117
+Google. Completely free every single Thursday. The subscriber number, Alex,
+
+884
+00:53:19,127 --> 00:53:22,717
+only goes up every day and every week, so people are not unsubscribing. People
+
+885
+00:53:22,727 --> 00:53:26,617
+get a ton of value. So from me to you, thank you for continuing to put great
+
+886
+00:53:26,627 --> 00:53:30,117
+value out into the world. I think it was our passion when we started it from day
+
+887
+00:53:30,127 --> 00:53:33,717
+one of, hey, you've got a brain of genius and experiences. How do we put
+
+888
+00:53:33,727 --> 00:53:37,017
+this out into the world? And I think you've done a remarkable job of that
+
+889
+00:53:37,027 --> 00:53:41,417
+over the last 20-ish months, whatever we're at. So I really hope people
+
+890
+00:53:41,427 --> 00:53:45,217
+continue to enjoy these conversations, but if they're not already,
+
+891
+00:53:45,227 --> 00:53:48,117
+don't be dumb. If you've made it 53 minutes in, you're going to like the
+
+892
+00:53:48,127 --> 00:53:50,217
+newsletter. So just subscribe.
+
+893
+00:53:50,227 --> 00:53:53,817
+And if by some miracle of God you subscribe and you don't like it, but you
+
+894
+00:53:53,827 --> 00:53:58,317
+like the podcast, email me. I would love to psychologically break you down because
+
+895
+00:53:58,327 --> 00:54:02,517
+that quite wouldn't add up. So subscribe to the newsletter. We'll catch you next
+
+896
+00:54:02,527 --> 00:54:04,417
+time. And yeah, Alex, you're the man.
+
+897
+00:54:04,427 --> 00:54:06,717
+Appreciate it. Keep winning half marathons.
+
+898
+00:54:06,727 --> 00:54:09,127
+Thank you.
