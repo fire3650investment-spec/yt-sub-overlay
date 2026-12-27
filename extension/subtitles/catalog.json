@@ -1,6 +1,70 @@
 {
-  "updatedAt": "2026-12-27T01:35:54.043775+00:00",
+  "updatedAt": "2026-12-27T01:38:46.684145+00:00",
   "videos": [
+    {
+      "id": "LjofezD5nZc",
+      "title": "The Science of Footstrikes: Busting Running Myths Sold by the Internet",
+      "channel": "Doctors of Running",
+      "duration": 4168,
+      "hasEn": true,
+      "cueCount": 1116,
+      "addedAt": "2026-12-27T01:38:23.786372+00:00",
+      "titleZh": "落腳科學大解密：破解網路流傳的後跟／前掌著地跑姿迷思｜Doctors of Running",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "開場與本集簡介"
+        },
+        {
+          "time": 54,
+          "title": "Josh Kerr 打破一英里世界紀錄與備戰心態"
+        },
+        {
+          "time": 462,
+          "title": "滾動式超級釘鞋與穩定累積訓練哲學"
+        },
+        {
+          "time": 687,
+          "title": "近期實測開箱：SC Elite v6 與 Clifton Pro"
+        },
+        {
+          "time": 997,
+          "title": "David 實測點評：SC Elite v6 全馬腳感與 Aero Blaze 4"
+        },
+        {
+          "time": 1512,
+          "title": "進入主題：著地方式定義與四種分類法"
+        },
+        {
+          "time": 1805,
+          "title": "迷思一：後跟著地會受傷？前掌著地能防傷？"
+        },
+        {
+          "time": 2394,
+          "title": "迷思二：菁英跑者大多都用前掌著地？"
+        },
+        {
+          "time": 2533,
+          "title": "迷思三：著地模式決定跑步經濟性？"
+        },
+        {
+          "time": 2852,
+          "title": "迷思四與五：改著地能治痛？著地方式不會變？"
+        },
+        {
+          "time": 3338,
+          "title": "實戰選鞋：依著地方式與動作模式挑跑鞋"
+        },
+        {
+          "time": 3617,
+          "title": "壓力中心軌跡與跑鞋幾何挑選重點"
+        },
+        {
+          "time": 3985,
+          "title": "總結：預防受傷與進步的真正關鍵"
+        }
+      ]
+    },
     {
       "id": "iAjVZ522NyE",
       "title": "I spent £1730 to review every asics running shoe - these are the best!",
