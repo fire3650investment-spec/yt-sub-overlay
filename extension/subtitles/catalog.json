@@ -1,6 +1,62 @@
 {
-  "updatedAt": "2026-12-26T12:17:17.260630+00:00",
+  "updatedAt": "2026-12-27T01:35:54.043775+00:00",
   "videos": [
+    {
+      "id": "iAjVZ522NyE",
+      "title": "I spent £1730 to review every asics running shoe - these are the best!",
+      "channel": "Ben Parkes",
+      "duration": 1056,
+      "hasEn": true,
+      "cueCount": 285,
+      "addedAt": "2026-12-27T01:35:45.410671+00:00",
+      "titleZh": "自費 1,730 英鎊實測 ASICS 全系列跑鞋：哪幾雙最值得買？｜Ben Parkes",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "開場與 ASICS 全系列評測總覽"
+        },
+        {
+          "time": 52,
+          "title": "Novablast 6：全能型日常訓練鞋"
+        },
+        {
+          "time": 176,
+          "title": "Magic Speed 5：入門碳板速度訓練鞋"
+        },
+        {
+          "time": 289,
+          "title": "Sonicblast：超厚底 Pebax 板節奏訓練鞋"
+        },
+        {
+          "time": 426,
+          "title": "GEL-Kayano 33：旗艦級支撐穩定鞋"
+        },
+        {
+          "time": 557,
+          "title": "GEL-Nimbus 28：極致舒適的輕鬆跑鞋"
+        },
+        {
+          "time": 656,
+          "title": "Superblast 3：46.5mm 極厚底長距離訓練鞋"
+        },
+        {
+          "time": 784,
+          "title": "Megablast：最強無板競速訓練鞋"
+        },
+        {
+          "time": 899,
+          "title": "Metaspeed Edge / Sky Tokyo：頂級碳板比賽鞋"
+        },
+        {
+          "time": 1010,
+          "title": "Metaspeed Ray：菁英級全 FF Leap 競速鞋"
+        },
+        {
+          "time": 1036,
+          "title": "ASICS 2026 全系列總結"
+        }
+      ]
+    },
     {
       "id": "6sPj5vcSfJ8",
       "title": "Savagely Ranking The Best Selling Running Shoes of 2026!",
