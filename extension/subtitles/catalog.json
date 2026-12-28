@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-27T12:36:10.700936+00:00",
+  "updatedAt": "2026-12-28T00:52:56.418150+00:00",
   "videos": [
+    {
+      "id": "Sp5lMr3qJ98",
+      "title": "Best Running Shoe Brands of 2026: Power Ranking the Big 11",
+      "titleZh": "2026 最佳跑鞋品牌實力排行：11 大主力品牌全面評比",
+      "channel": "Marathon Handbook",
+      "duration": 7935,
+      "hasEn": true,
+      "cueCount": 1941,
+      "addedAt": "2026-12-28T00:52:38.842076+00:00",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "歡迎來到《跑鞋部門》"
+        },
+        {
+          "time": 70,
+          "title": "兩位主持人最近實穿的跑鞋"
+        },
+        {
+          "time": 630,
+          "title": "什麼才算「11 大跑鞋品牌」？"
+        },
+        {
+          "time": 1419,
+          "title": "Nike、adidas、ASICS：鞋款與中底泡棉解析"
+        },
+        {
+          "time": 1969,
+          "title": "New Balance、HOKA 與 Brooks 評析"
+        },
+        {
+          "time": 2715,
+          "title": "On、Saucony、PUMA、Mizuno 與 Salomon 評析"
+        },
+        {
+          "time": 3821,
+          "title": "實力排行：第 11 名 Salomon、第 10 名 New Balance"
+        },
+        {
+          "time": 4145,
+          "title": "實力排行：第 9 名 HOKA、第 8 名 Mizuno"
+        },
+        {
+          "time": 4448,
+          "title": "實力排行：第 7 名 Saucony、第 6 名 PUMA"
+        },
+        {
+          "time": 4857,
+          "title": "實力排行：第 5 名 On"
+        },
+        {
+          "time": 5434,
+          "title": "實力排行：第 4 名 Brooks"
+        },
+        {
+          "time": 5740,
+          "title": "實力排行：第 3 名（稱霸馬拉松頒獎台的品牌）"
+        },
+        {
+          "time": 6101,
+          "title": "實力排行：第 2 名（產品線最完整的品牌）"
+        },
+        {
+          "time": 6592,
+          "title": "實力排行：第 1 名（當今最強跑鞋品牌）"
+        },
+        {
+          "time": 7165,
+          "title": "綜合實力榜總結：這份排名合理嗎？"
+        }
+      ]
+    },
     {
       "id": "TuH56Fkuezc",
       "title": "There's No Such Thing as a Recovery Run. A Nike Coach Explains the Science",
