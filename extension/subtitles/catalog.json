@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-28T00:52:56.418150+00:00",
+  "updatedAt": "2026-12-28T09:58:19.593528+00:00",
   "videos": [
+    {
+      "id": "dGWUUSJ4v4U",
+      "title": "There’s one BIG problem with the Adidas Boston 13 (100% honest review)",
+      "titleZh": "Adidas Boston 13 有一個大問題（100% 誠實評測）",
+      "channel": "Ben Parkes",
+      "duration": 717,
+      "hasEn": true,
+      "cueCount": 186,
+      "addedAt": "2026-12-28T09:58:19.488954+00:00",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "開場與 Boston 系列回顧"
+        },
+        {
+          "time": 54,
+          "title": "Boston 13 有哪些改版重點？"
+        },
+        {
+          "time": 98,
+          "title": "規格數據與材質細節"
+        },
+        {
+          "time": 252,
+          "title": "我喜歡的優點"
+        },
+        {
+          "time": 405,
+          "title": "我不滿意的缺點"
+        },
+        {
+          "time": 487,
+          "title": "Boston 13 對決 Evo SL"
+        },
+        {
+          "time": 622,
+          "title": "最終總結與選購建議"
+        }
+      ]
+    },
     {
       "id": "Sp5lMr3qJ98",
       "title": "Best Running Shoe Brands of 2026: Power Ranking the Big 11",
