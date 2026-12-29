@@ -1,6 +1,50 @@
 {
-  "updatedAt": "2026-12-28T09:58:19.593528+00:00",
+  "updatedAt": "2026-12-29T02:53:31.880917+00:00",
   "videos": [
+    {
+      "id": "TN68iqP-3NQ",
+      "title": "Adidas Adizero SL2 vs Adidas Boston 12",
+      "titleZh": "Adidas Adizero SL2 對決 Boston 12：慢跑、加速與選購全實測",
+      "channel": "Yowana",
+      "duration": 2095,
+      "hasEn": true,
+      "cueCount": 440,
+      "addedAt": "2026-12-29T02:53:31.771363+00:00",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "開場與對決緣起"
+        },
+        {
+          "time": 57,
+          "title": "雙鞋規格與核心差異總覽"
+        },
+        {
+          "time": 859,
+          "title": "包覆感與腳感實測對比"
+        },
+        {
+          "time": 1156,
+          "title": "尺碼選擇建議"
+        },
+        {
+          "time": 1241,
+          "title": "Boston 12 vs. Adizero SL2 慢跑實測"
+        },
+        {
+          "time": 1524,
+          "title": "Adizero SL2 加速大步跑實測"
+        },
+        {
+          "time": 1725,
+          "title": "Boston 12 加速大步跑實測"
+        },
+        {
+          "time": 1813,
+          "title": "兩雙鞋各自最適合哪種跑者？"
+        }
+      ]
+    },
     {
       "id": "dGWUUSJ4v4U",
       "title": "There’s one BIG problem with the Adidas Boston 13 (100% honest review)",
