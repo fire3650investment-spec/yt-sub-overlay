@@ -1,6 +1,82 @@
 {
-  "updatedAt": "2026-12-30T01:30:10.940778+00:00",
+  "updatedAt": "2026-12-30T03:54:33.319531+00:00",
   "videos": [
+    {
+      "id": "WnGJeOyqWdg",
+      "title": "LeBron and Rondo Revisit their Epic Celtics vs. Heat Battles",
+      "titleZh": "LeBron 與 Rondo 重溫塞爾提克對決熱火史詩大戰：泡泡園區奪冠、籃球智商與執教藍圖",
+      "channel": "Mind the Game",
+      "duration": 2760,
+      "hasEn": true,
+      "cueCount": 814,
+      "addedAt": "2026-12-30T03:54:33.219656+00:00",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "開場：歡迎 Rajon Rondo 作客《Mind the Game》"
+        },
+        {
+          "time": 160,
+          "title": "季後賽史詩對決：Rondo vs. LeBron"
+        },
+        {
+          "time": 506,
+          "title": "控球後衛也能主宰籃板"
+        },
+        {
+          "time": 561,
+          "title": "美式足球經驗如何轉化到籃球場上"
+        },
+        {
+          "time": 860,
+          "title": "青少年培訓：苦練基本功 vs. 實戰打比賽"
+        },
+        {
+          "time": 972,
+          "title": "聯手湖人：Rondo 與 LeBron 早就篤定能奪冠"
+        },
+        {
+          "time": 1250,
+          "title": "「球員主導型球隊」的強大影響力"
+        },
+        {
+          "time": 1376,
+          "title": "Rondo 對西洋棋的熱愛與戰術思維"
+        },
+        {
+          "time": 1465,
+          "title": "兒子 Pierre Rondo 的成長之路"
+        },
+        {
+          "time": 1715,
+          "title": "當今青少年運動生態的現況與隱憂"
+        },
+        {
+          "time": 1823,
+          "title": "Rondo 與兒子的父子相處與引導"
+        },
+        {
+          "time": 1993,
+          "title": "把高籃球智商與創造力化為場上優勢"
+        },
+        {
+          "time": 2280,
+          "title": "GEICO 贊助單元：關鍵里程（Miles That Matter）"
+        },
+        {
+          "time": 2458,
+          "title": "回顧 2020 NBA 泡泡園區奪冠之旅"
+        },
+        {
+          "time": 2520,
+          "title": "如果 Rondo 在當今 NBA 打球會是什麼樣子？"
+        },
+        {
+          "time": 2668,
+          "title": "Rondo 談未來投身執教的藍圖"
+        }
+      ]
+    },
     {
       "id": "xe99_WKgEpQ",
       "title": "A Convo with Joseph Lin",
