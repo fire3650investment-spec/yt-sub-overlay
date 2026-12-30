@@ -1,6 +1,42 @@
 {
-  "updatedAt": "2026-12-29T12:30:13.788588+00:00",
+  "updatedAt": "2026-12-30T01:30:10.940778+00:00",
   "videos": [
+    {
+      "id": "xe99_WKgEpQ",
+      "title": "A Convo with Joseph Lin",
+      "titleZh": "與弟弟林書緯對談：林家聖誕傳統、旅遊趣事與 NBA 低潮回憶",
+      "channel": "Jeremy Lin 林書豪",
+      "duration": 814,
+      "hasEn": true,
+      "cueCount": 193,
+      "addedAt": "2026-12-30T01:30:10.842175+00:00",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "Podcast 節目命名大討論"
+        },
+        {
+          "time": 43,
+          "title": "林家的聖誕節家庭傳統"
+        },
+        {
+          "time": 182,
+          "title": "難忘的聖誕禮物回憶"
+        },
+        {
+          "time": 332,
+          "title": "打雪仗與家族旅遊趣事"
+        },
+        {
+          "time": 486,
+          "title": "林書豪回顧 NBA 低潮與「林來瘋」旅程"
+        },
+        {
+          "time": 752,
+          "title": "林書緯的 Podcast 宣傳與結尾"
+        }
+      ]
+    },
     {
       "id": "OQeh_Pg0Nz0",
       "title": "Jakob Ingebrigtsen's Advice to Run Faster, For Non-Elites | Extramilest Show",
