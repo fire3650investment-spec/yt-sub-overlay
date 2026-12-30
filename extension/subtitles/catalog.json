@@ -1,6 +1,58 @@
 {
-  "updatedAt": "2026-12-30T06:46:26.961319+00:00",
+  "updatedAt": "2026-12-30T10:31:09.028645+00:00",
   "videos": [
+    {
+      "id": "bYYf3pLHwzI",
+      "title": "100% HONEST THOUGHTS On NORWEGIAN SINGLE Training",
+      "titleZh": "對挪威單閾值訓練法（Norwegian Singles）的 100% 誠實心得：為何有效、為何停滯？",
+      "channel": "The FOD Runner",
+      "duration": 667,
+      "hasEn": true,
+      "cueCount": 183,
+      "addedAt": "2026-12-30T10:31:08.918673+00:00",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "開場：挪威單閾值訓練法熱潮"
+        },
+        {
+          "time": 60,
+          "title": "我的起點與過往訓練背景"
+        },
+        {
+          "time": 124,
+          "title": "嘗試雙閾值訓練（Double Threshold）的經驗"
+        },
+        {
+          "time": 181,
+          "title": "轉向單閾值訓練（Single Threshold）"
+        },
+        {
+          "time": 245,
+          "title": "我的兩階段週期化做法"
+        },
+        {
+          "time": 299,
+          "title": "未來還會調整課表嗎？"
+        },
+        {
+          "time": 341,
+          "title": "這套訓練法為什麼真的有效？"
+        },
+        {
+          "time": 459,
+          "title": "為什麼有些跑者練一練會停滯不前？"
+        },
+        {
+          "time": 528,
+          "title": "為什麼它現在這麼受歡迎？"
+        },
+        {
+          "time": 591,
+          "title": "我對挪威單閾值最誠實的總結想法"
+        }
+      ]
+    },
     {
       "id": "_yXEAt1CRLg",
       "title": "Adidas Boston 12 - Better But Not Boston Enough",
