@@ -1,6 +1,46 @@
 {
-  "updatedAt": "2026-12-30T05:54:06.662523+00:00",
+  "updatedAt": "2026-12-30T06:46:26.961319+00:00",
   "videos": [
+    {
+      "id": "_yXEAt1CRLg",
+      "title": "Adidas Boston 12 - Better But Not Boston Enough",
+      "titleZh": "Adidas Boston 12 深度評測：比前代更好，但還不夠「Boston」",
+      "channel": "kofuzi",
+      "duration": 729,
+      "hasEn": true,
+      "cueCount": 163,
+      "addedAt": "2026-12-30T06:46:26.861420+00:00",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "開場：Boston 系列與波士頓馬拉松的淵源"
+        },
+        {
+          "time": 77,
+          "title": "利益揭露聲明"
+        },
+        {
+          "time": 99,
+          "title": "規格數據與中底改版細節"
+        },
+        {
+          "time": 217,
+          "title": "實際上腳路跑感受"
+        },
+        {
+          "time": 287,
+          "title": "一雙「Boston」該具備什麼靈魂？"
+        },
+        {
+          "time": 382,
+          "title": "輪換配鞋方案（搭配 Adios Pro 3 / Takumi Sen）"
+        },
+        {
+          "time": 541,
+          "title": "主要競爭對手與選購建議"
+        }
+      ]
+    },
     {
       "id": "6ItF02tfjCY",
       "title": "REVIEW OF EVERY ADIDAS RUNNING SHOE of 2025 - SL2/EVO SL/Boston/Ultraboost/Takumi/Pro 4 Comparison",
