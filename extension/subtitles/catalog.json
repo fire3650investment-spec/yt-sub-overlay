@@ -1,6 +1,66 @@
 {
-  "updatedAt": "2026-12-30T03:54:33.319531+00:00",
+  "updatedAt": "2026-12-30T05:54:06.662523+00:00",
   "videos": [
+    {
+      "id": "6ItF02tfjCY",
+      "title": "REVIEW OF EVERY ADIDAS RUNNING SHOE of 2025 - SL2/EVO SL/Boston/Ultraboost/Takumi/Pro 4 Comparison",
+      "titleZh": "2025 Adidas 全系列跑鞋實測總評比：SL2、Adios 9、EVO SL、Boston 12、Takumi Sen 10 與 Adios Pro 4",
+      "channel": "Ben Parkes",
+      "duration": 1547,
+      "hasEn": true,
+      "cueCount": 380,
+      "addedAt": "2026-12-30T05:54:06.557056+00:00",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "開場與評測說明"
+        },
+        {
+          "time": 76,
+          "title": "Adizero SL2 實測評析"
+        },
+        {
+          "time": 242,
+          "title": "Adizero Adios 9 實測評析"
+        },
+        {
+          "time": 437,
+          "title": "Adizero EVO SL 實測評析"
+        },
+        {
+          "time": 609,
+          "title": "Adizero Boston 12 實測評析"
+        },
+        {
+          "time": 777,
+          "title": "Ultraboost 5X 實測評析"
+        },
+        {
+          "time": 921,
+          "title": "Adizero Takumi Sen 10 實測評析"
+        },
+        {
+          "time": 1106,
+          "title": "Adizero Adios Pro 4 實測評析"
+        },
+        {
+          "time": 1283,
+          "title": "Adizero Prime X 2.0 Strung 實測評析"
+        },
+        {
+          "time": 1473,
+          "title": "Adizero Adios Pro Evo 1 簡介"
+        },
+        {
+          "time": 1503,
+          "title": "穩定支撐鞋款選擇（Supernova 系列）"
+        },
+        {
+          "time": 1525,
+          "title": "結語"
+        }
+      ]
+    },
     {
       "id": "WnGJeOyqWdg",
       "title": "LeBron and Rondo Revisit their Epic Celtics vs. Heat Battles",
