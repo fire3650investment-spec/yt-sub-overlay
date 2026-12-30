@@ -1,6 +1,78 @@
 {
-  "updatedAt": "2026-12-30T10:31:09.028645+00:00",
+  "updatedAt": "2026-12-30T14:03:30.346447+00:00",
   "videos": [
+    {
+      "id": "TeSOhfKsEc4",
+      "title": "How Fast and Slow Twitch Runners Should Train Differently",
+      "titleZh": "快縮肌與慢縮肌跑者該如何差異化訓練？從 Ingebrigtsen 與 Wightman 看專屬課表設計",
+      "channel": "Steve Magness",
+      "duration": 1590,
+      "hasEn": true,
+      "cueCount": 368,
+      "addedAt": "2026-12-30T14:03:30.242983+00:00",
+      "chapters": [
+        {
+          "time": 0,
+          "title": "同樣的比賽項目，截然相反的訓練法"
+        },
+        {
+          "time": 23,
+          "title": "沒有所謂「單一標準」的項目課表"
+        },
+        {
+          "time": 65,
+          "title": "先從比賽項目本身的需求出發"
+        },
+        {
+          "time": 173,
+          "title": "案例對比：Jakob Ingebrigtsen vs. Jake Wightman"
+        },
+        {
+          "time": 365,
+          "title": "以比賽項目為基準判斷你是快縮肌還是慢縮肌"
+        },
+        {
+          "time": 574,
+          "title": "訓練差異一：輕鬆跑（Easy Runs）"
+        },
+        {
+          "time": 723,
+          "title": "訓練差異二：乳酸閾值訓練（Threshold）"
+        },
+        {
+          "time": 810,
+          "title": "訓練差異三：分段閾值（Split Threshold）"
+        },
+        {
+          "time": 877,
+          "title": "當速度與耐力的「蹺蹺板」失衡時"
+        },
+        {
+          "time": 953,
+          "title": "訓練差異四：間歇課表的單趟長度"
+        },
+        {
+          "time": 1009,
+          "title": "訓練差異五：組間休息（Alan Webb 的 400 公尺課表）"
+        },
+        {
+          "time": 1113,
+          "title": "賽前調整巔峰與減量期（Peaking & Taper）"
+        },
+        {
+          "time": 1180,
+          "title": "馬拉松跑者的長距離跑差異"
+        },
+        {
+          "time": 1246,
+          "title": "如何判斷自己落在光譜上的哪個位置"
+        },
+        {
+          "time": 1485,
+          "title": "結語：找到平衡蹺蹺板的專屬配方"
+        }
+      ]
+    },
     {
       "id": "bYYf3pLHwzI",
       "title": "100% HONEST THOUGHTS On NORWEGIAN SINGLE Training",

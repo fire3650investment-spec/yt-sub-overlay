@@ -1,0 +1,1471 @@
+1
+00:00:01,440 --> 00:00:06,310
+So they're tackling the same distance, 1500, but they come at it from different
+
+2
+00:00:06,320 --> 00:00:10,910
+angles or different sides. And if we took them and we said, okay, whatever,
+
+3
+00:00:10,920 --> 00:00:16,389
+you're both training for the 1500, you're both 329 to 326 guys in the 1500,
+
+4
+00:00:16,399 --> 00:00:19,490
+like, let's just make you train the other way.
+
+5
+00:00:19,500 --> 00:00:23,830
+It would backfire.
+
+6
+00:00:23,840 --> 00:00:27,910
+One of the biggest mistakes that people make in training is they don't
+
+7
+00:00:27,920 --> 00:00:32,030
+individualize it. We treat everyone like, hey, if you just follow the Jack
+
+8
+00:00:32,040 --> 00:00:36,390
+Daniels training program or Norwegian singles and follow this precisely,
+
+9
+00:00:36,400 --> 00:00:40,870
+you're going to get better. But as famed
+
+10
+00:00:40,880 --> 00:00:44,469
+coach Renato Canova said, there is no
+
+11
+00:00:44,479 --> 00:00:48,850
+training for an event, only for an individual.
+
+12
+00:00:48,860 --> 00:00:54,649
+Today, I'm going to outline how I look at individualized training using my fast
+
+13
+00:00:54,659 --> 00:01:00,170
+twitch versus slow twitch model. Tell you how to look at it, how to test and
+
+14
+00:01:00,180 --> 00:01:05,930
+figure out where you are, and then most importantly, how we adjust training based on that.
+
+15
+00:01:05,940 --> 00:01:11,170
+So to start off, here's how I like to look at every person who I start to
+
+16
+00:01:11,180 --> 00:01:16,710
+coach, is I first look at the event demands. What are we training for? This
+
+17
+00:01:16,720 --> 00:01:19,229
+is obvious, but most people stop here.
+
+18
+00:01:19,239 --> 00:01:25,150
+You say, oh, I'm running a marathon or a 5K or a 10K or 1500. That outlines your
+
+19
+00:01:25,160 --> 00:01:30,070
+challenge both from a physiological standpoint, meaning how aerobic and
+
+20
+00:01:30,080 --> 00:01:34,829
+anaerobic this is, how much endurance and speed you need, and also
+
+21
+00:01:34,839 --> 00:01:38,710
+biomechanical, fatigue, all these other things, right?
+
+22
+00:01:38,720 --> 00:01:42,309
+What are the sticking points? A marathon, obviously, you have to worry
+
+23
+00:01:42,319 --> 00:01:48,229
+about bonking and fuel utilization, not so much in a 1500, right? Which more
+
+24
+00:01:48,239 --> 00:01:51,350
+speed, anaerobic capacity plus aerobic ability.
+
+25
+00:01:51,360 --> 00:01:56,670
+So you're starting with the vent gives us the thing that doesn't change, which
+
+26
+00:01:56,680 --> 00:02:00,842
+is the demands, okay? And then we in the
+
+27
+00:02:00,852 --> 00:02:04,962
+individual characteristic. The event doesn't change, the distance doesn't,
+
+28
+00:02:04,972 --> 00:02:08,042
+but the individual influences
+
+29
+00:02:08,052 --> 00:02:13,082
+how they're going to attack or succeed at that distance.
+
+30
+00:02:13,092 --> 00:02:17,962
+Individual characteristics mean things like what are you bringing to the table
+
+31
+00:02:17,972 --> 00:02:22,482
+in terms of your speed and endurance balance? What is your physiology
+
+32
+00:02:22,492 --> 00:02:28,082
+bringing to the table? Do you have a really high VO2 max, big engine, but not
+
+33
+00:02:28,092 --> 00:02:33,242
+very good running economy? Do you have a high threshold, anaerobic ability, or
+
+34
+00:02:33,252 --> 00:02:37,202
+not? Do you have a lot of speed or power
+
+35
+00:02:37,212 --> 00:02:40,482
+or anaerobic capacity to come to the
+
+36
+00:02:40,492 --> 00:02:45,562
+table or not? And then we could look at biomechanics and resilience and all
+
+37
+00:02:45,572 --> 00:02:46,942
+these other things.
+
+38
+00:02:46,952 --> 00:02:50,902
+But basically that shifts how we
+
+39
+00:02:50,912 --> 00:02:56,502
+approach the the race. And here's how. I want to use examples here. Let's take
+
+40
+00:02:56,512 --> 00:03:00,942
+two people that have been world champion at the 1500, Jakob Ingebrigtsen and Jake
+
+41
+00:03:00,952 --> 00:03:05,462
+Wightman. Now, they faced each other one year, Wightman won. They faced each
+
+42
+00:03:05,472 --> 00:03:10,742
+other multiple years. Wightman won one, Ingebrigtsen won a couple, but or beat
+
+43
+00:03:10,752 --> 00:03:14,542
+Wightman in a couple. But you look at their PRs and Ingebrigtsen's a little
+
+44
+00:03:14,552 --> 00:03:17,462
+bit faster, but they're in the same ballpark. And when it came to
+
+45
+00:03:17,472 --> 00:03:19,942
+championship race, like they both won.
+
+46
+00:03:19,952 --> 00:03:24,942
+So they're tackling the same distance, 1500, but they come at it from different
+
+47
+00:03:24,952 --> 00:03:29,702
+angles or different sides. And we can see this. Ingebrigtsen, heavy threshold
+
+48
+00:03:29,712 --> 00:03:34,062
+training, high end aerobic stuff, doubles back in the 5K. That's his
+
+49
+00:03:34,072 --> 00:03:39,142
+secondary event, which probably is best primary event. Aerobic side, strength.
+
+50
+00:03:39,152 --> 00:03:41,502
+That's what brings them to the table.
+
+51
+00:03:41,512 --> 00:03:47,382
+Wightman has 143 800 speed. That's pretty dang good. Ingebrigtsen, I think
+
+52
+00:03:47,392 --> 00:03:52,462
+is 146 high or something like that. So big gap there. And if we ran them in the
+
+53
+00:03:52,472 --> 00:03:57,702
+400, you'd see an even bigger gap. So why Wightman traditionally, yes, he does
+
+54
+00:03:57,712 --> 00:04:03,444
+some good solid endurance stuff, but he's not doing a higher mileage like
+
+55
+00:04:03,454 --> 00:04:07,724
+and tons of double thresholds all the time, he's got more of a balanced
+
+56
+00:04:07,734 --> 00:04:13,004
+approach. And it gets them to roughly the same point in the same race, but
+
+57
+00:04:13,014 --> 00:04:16,763
+they get there utilizing different strengths, right? If we were to look at
+
+58
+00:04:16,773 --> 00:04:19,923
+it and we looked physiologically, it would be subtle, but Wightman would use
+
+59
+00:04:19,933 --> 00:04:25,564
+more anaerobic capacity or anaerobic energy to run that 1500 than
+
+60
+00:04:25,574 --> 00:04:29,564
+Ingebrigtsen. Why? He's got it. He's got the speed. He's got the power. He's got
+
+61
+00:04:29,574 --> 00:04:34,284
+probably higher lactate levels at the end of the race than Ingebrigtsen would
+
+62
+00:04:34,294 --> 00:04:38,804
+be the opposite, more aerobic side. So their characteristics
+
+63
+00:04:38,814 --> 00:04:42,164
+subtly shift how they get to that place.
+
+64
+00:04:42,174 --> 00:04:45,204
+And if we took them and we said, okay, whatever, you're both training for the
+
+65
+00:04:45,214 --> 00:04:48,844
+1500, you're both 3:29 to 3:26 guys in
+
+66
+00:04:48,854 --> 00:04:52,784
+the 1500, like let's just make you train the other way.
+
+67
+00:04:52,794 --> 00:04:56,204
+It would backfire. Like you don't have to be a rocket science to understand
+
+68
+00:04:56,214 --> 00:05:00,444
+this, but Wightman would do a lot of threshold stuff and all of a sudden his
+
+69
+00:05:00,454 --> 00:05:03,604
+speed, the thing that makes him really good would go away. He'd go from running
+
+70
+00:05:03,614 --> 00:05:09,204
+1:43 to probably 1:45, 1:46. And we can see this in lactate testing. I've done
+
+71
+00:05:09,214 --> 00:05:14,164
+this myself and on other athletes. You go too high on the threshold work for a
+
+72
+00:05:14,174 --> 00:05:18,244
+fast twitch orientated athlete and guess what? Their anaerobic ability, their top
+
+73
+00:05:18,254 --> 00:05:22,604
+end speed power, declines. You didn't balance it out because they have a
+
+74
+00:05:22,614 --> 00:05:26,604
+different seesaw to balance than someone else. If you took Ingebrigtsen and you
+
+75
+00:05:26,614 --> 00:05:29,864
+said, hey, go train like Jake Wightman, guess what?
+
+76
+00:05:29,874 --> 00:05:34,624
+His strength is no longer there. His threshold, his aerobic ability is really
+
+77
+00:05:34,634 --> 00:05:39,184
+freaking good. So he's riding the line of like, hey, I'm just fast enough to
+
+78
+00:05:39,194 --> 00:05:44,024
+hold this pace for a while and my aerobic ability is going to allow me to do that.
+
+79
+00:05:44,034 --> 00:05:45,784
+You change his training, he loses that.
+
+80
+00:05:45,794 --> 00:05:50,384
+You might get a little faster in terms of the 800 or 400, but that balance
+
+81
+00:05:50,394 --> 00:05:54,504
+isn't there. So this is why we have to include the individual. And it's not
+
+82
+00:05:54,514 --> 00:05:59,504
+just the 1500, it's the same for 5K, 10K, marathon, whatever distance. You
+
+83
+00:05:59,514 --> 00:06:03,824
+have to include the individual. Why?
+
+84
+00:06:03,834 --> 00:06:06,139
+Cuz it changes the demands.
+
+85
+00:06:06,149 --> 00:06:10,885
+This why I like to look at things is for the event, are you coming
+
+86
+00:06:10,895 --> 00:06:15,585
+at it from a fast twitch orientated side, meaning more speed,
+
+87
+00:06:15,595 --> 00:06:19,805
+power, more fast twitch muscle fibers or a slow twitch? Now, this is
+
+88
+00:06:19,815 --> 00:06:23,805
+important because it's for the event. So when I say, hey, that person's more fast
+
+89
+00:06:23,815 --> 00:06:26,885
+twitch, that means for the event, it doesn't mean they're going to be a
+
+90
+00:06:26,895 --> 00:06:30,845
+sprinter. You can come at the marathon and be like, hey, they have more fast
+
+91
+00:06:30,855 --> 00:06:34,805
+twitch fibers than someone else coming at it. Why? Because maybe they were a
+
+92
+00:06:34,815 --> 00:06:39,845
+great 5K runner and have moved up or a great 1500 runner and have moved up to
+
+93
+00:06:39,855 --> 00:06:43,445
+tackle the marathon versus someone who's naturally did the 10K cuz it was the
+
+94
+00:06:43,455 --> 00:06:47,485
+longest race on the track, but probably excelled a lot in cross country and
+
+95
+00:06:47,495 --> 00:06:52,365
+transitioned to roads really quickly and they've just got that slow twitch
+
+96
+00:06:52,375 --> 00:06:55,645
+orientation for the marathon. So it's
+
+97
+00:06:55,655 --> 00:07:01,365
+the individual and the event. What does it change? Well, think of it like this.
+
+98
+00:07:01,375 --> 00:07:06,125
+More fast twitch athletes, they have less slow twitch fibers, more fast
+
+99
+00:07:06,135 --> 00:07:10,805
+twitch fibers to pull in and do the work. Well, this is good and bad. What
+
+100
+00:07:10,815 --> 00:07:13,325
+it means is at every pace, you're going
+
+101
+00:07:13,335 --> 00:07:16,965
+to have to recruit some more, you know,
+
+102
+00:07:16,975 --> 00:07:22,205
+intermediate or fast twitch fibers as you gain in intensity. So if you're both
+
+103
+00:07:22,215 --> 00:07:26,685
+running, I don't know, five minute mile pace, then, you know, slow twitch
+
+104
+00:07:26,695 --> 00:07:31,685
+orientated athlete might have most of his slow twitch fibers recruited to run
+
+105
+00:07:31,695 --> 00:07:36,285
+that and a tiny portion of fast twitch, whereas a fast twitch athlete might have
+
+106
+00:07:36,295 --> 00:07:42,125
+30 to 40% of his fast twitch fibers. So you're utilizing fibers that aren't
+
+107
+00:07:42,135 --> 00:07:45,605
+quite as good aerobically, right? To at
+
+108
+00:07:45,615 --> 00:07:50,405
+every kind of pace. Now, the key here is why he can do that is because he's got a
+
+109
+00:07:50,415 --> 00:07:54,765
+bigger gap between his speed and the pace that they're running, so it doesn't
+
+110
+00:07:54,775 --> 00:07:56,805
+kill him as much, right?
+
+111
+00:07:56,815 --> 00:07:59,765
+And then the slow twitch athlete runs into the problem when they need some
+
+112
+00:07:59,775 --> 00:08:04,805
+speed to kick or the speed gap isn't there, etc. We can see it in fuel
+
+113
+00:08:04,815 --> 00:08:09,507
+utilization, right? Slow twitch athlete for an event, probably more or probably
+
+114
+00:08:09,517 --> 00:08:13,147
+better uh fuel economics. So, using
+
+115
+00:08:13,157 --> 00:08:18,707
+utilizing more fat at paces versus carbohydrate, more efficient fuel. Fast
+
+116
+00:08:18,717 --> 00:08:23,747
+twitch oriented, not so much. We can look at it at anaerobic versus aerobic
+
+117
+00:08:23,757 --> 00:08:26,707
+for the same same pace or same distance.
+
+118
+00:08:26,717 --> 00:08:31,427
+It'll shift that again, very slightly, but it'll shift the contribution as
+
+119
+00:08:31,437 --> 00:08:36,067
+well. We can look at it as recovery. If we look at fast twitch versus slow
+
+120
+00:08:36,077 --> 00:08:40,547
+twitch athletes, um the slow twitch athlete is going to recover better,
+
+121
+00:08:40,557 --> 00:08:44,507
+generally. Why? Their aerobic abilities are stronger. Their fast or their slow
+
+122
+00:08:44,517 --> 00:08:48,507
+twitch fiber more slow twitch fibers, aerobic abilities are stronger. So, this
+
+123
+00:08:48,517 --> 00:08:53,447
+is why they can handle shorter rest between, you know, reps. If you're doing
+
+124
+00:08:53,457 --> 00:08:57,887
+4x mile or 10x 400, they can get away with shorter recovery. We can look at
+
+125
+00:08:57,897 --> 00:09:02,927
+things of damage or resilience tolerance. So, a slow twitch oriented
+
+126
+00:09:02,937 --> 00:09:06,927
+athlete in a marathon is probably going to handle it a little bit better in
+
+127
+00:09:06,937 --> 00:09:11,247
+terms of damage because slow twitch muscle fibers generally handle that
+
+128
+00:09:11,257 --> 00:09:15,447
+stuff better. Why? Because they're not being recruited.
+
+129
+00:09:15,457 --> 00:09:20,687
+They're more trained to handle that that experience. Their velocity isn't as
+
+130
+00:09:20,697 --> 00:09:25,887
+quick, etc. So, they can handle that prolonged experience. So, damage over
+
+131
+00:09:25,897 --> 00:09:31,007
+time will probably be a little bit better. So, we see all of these
+
+132
+00:09:31,017 --> 00:09:35,767
+differences here for whether you're fast twitch or slow twitch for the event.
+
+133
+00:09:35,777 --> 00:09:40,367
+What does this actually mean in terms of training? Let's dive into it. So, easy
+
+134
+00:09:40,377 --> 00:09:44,087
+runs for a fast twitch athlete are
+
+135
+00:09:44,097 --> 00:09:48,087
+generally going to deplete more more glycogen, okay?
+
+136
+00:09:48,097 --> 00:09:53,287
+Cuz their fuel utilization isn't quite as efficient or good. So, for both
+
+137
+00:09:53,297 --> 00:09:57,727
+trotting around at 7 minute mile pace, fast twitch oriented athlete is going to
+
+138
+00:09:57,737 --> 00:09:59,887
+utilize a little bit more glycogen.
+
+139
+00:09:59,897 --> 00:10:03,527
+That means, what does that mean from a training standpoint? You have to be a
+
+140
+00:10:03,537 --> 00:10:07,087
+little bit more wary of stacking mileage
+
+141
+00:10:07,097 --> 00:10:11,728
+and long stuff over and over and over because they're going to stay in that
+
+142
+00:10:11,738 --> 00:10:16,368
+depleted state or likelihood of staying in that depleted state is a little
+
+143
+00:10:16,378 --> 00:10:19,648
+higher. This is why often you see more
+
+144
+00:10:19,658 --> 00:10:24,528
+fast twitch athletes who do things like split doubles if they need to increase
+
+145
+00:10:24,538 --> 00:10:27,048
+mileage. They're going to do more split
+
+146
+00:10:27,058 --> 00:10:32,888
+doubles where you're doing five and five or six and six to build mileage instead
+
+147
+00:10:32,898 --> 00:10:38,448
+of singles like 12 miles or 13 or whatever, 10 plus every day.
+
+148
+00:10:38,458 --> 00:10:43,088
+They're going to get their mileage increase because splitting it up means
+
+149
+00:10:43,098 --> 00:10:47,928
+not as much glycogen depletion, not as much damage. We're going to be okay.
+
+150
+00:10:47,938 --> 00:10:53,208
+That's why they often don't run as much total mileage or their long runs are a
+
+151
+00:10:53,218 --> 00:10:56,028
+little bit more controlled.
+
+152
+00:10:56,038 --> 00:11:01,108
+Okay? Slow twitch athletes, on the other hand, can press the bounds of their
+
+153
+00:11:01,118 --> 00:11:05,548
+pace a little bit. Why? Because of their fuel utilization efficiency. They
+
+154
+00:11:05,558 --> 00:11:10,428
+can go a little bit faster and still burn fats to get there and still recruit
+
+155
+00:11:10,438 --> 00:11:14,108
+slow twitch fibers, more slow twitch fibers to get there. So they generally
+
+156
+00:11:14,118 --> 00:11:16,588
+can handle it and bounce back quicker.
+
+157
+00:11:16,598 --> 00:11:20,668
+This is why often you see that marathon grinder who can say, hey, run six minute
+
+158
+00:11:20,678 --> 00:11:25,508
+pace every day versus you take someone who's more fast twitch style and that
+
+159
+00:11:25,518 --> 00:11:31,108
+would crush them. Right? It's not always this way, right? Sometimes the fast
+
+160
+00:11:31,118 --> 00:11:36,148
+twitch athlete who runs much lower mileage gets away with running faster
+
+161
+00:11:36,158 --> 00:11:40,528
+because it feels more natural and bouncy. This is the other nuance of all
+
+162
+00:11:40,538 --> 00:11:44,728
+this stuff is the the fast twitch athlete, the further you get into easier
+
+163
+00:11:44,738 --> 00:11:49,328
+recovery um paces, it feels more unnatural because they have more speed
+
+164
+00:11:49,338 --> 00:11:52,488
+and power and need that pop and reactivity off the ground.
+
+165
+00:11:52,498 --> 00:11:56,968
+So sometimes they go too slow or too long and slow and it makes them feel
+
+166
+00:11:56,978 --> 00:12:01,848
+flat. Well, that slow twitch athlete doesn't experience that. They can handle
+
+167
+00:12:01,858 --> 00:12:06,488
+those faster athletes. If we look at threshold or tempo or high end aerobic
+
+168
+00:12:06,498 --> 00:12:12,248
+training, generally fast twitch athletes can't ride the line as well as slow
+
+169
+00:12:12,258 --> 00:12:15,969
+twitch athletes. Why? Because they've got more fast twitch fibers which are
+
+170
+00:12:15,979 --> 00:12:20,209
+more prone to produce lactate, meaning once they start going over the edge,
+
+171
+00:12:20,219 --> 00:12:24,449
+often that lactate curve increases pretty rapidly. Slow twitch athlete
+
+172
+00:12:24,459 --> 00:12:29,849
+often has a more gradual increase of that curve even if they start going over
+
+173
+00:12:29,859 --> 00:12:34,049
+the threshold. So what it generally means is pressing that threshold is a
+
+174
+00:12:34,059 --> 00:12:39,089
+little bit more risky as a as a fast twitch athlete. And they're not often as
+
+175
+00:12:39,099 --> 00:12:44,849
+good at identifying where they are on like close to that
+
+176
+00:12:44,859 --> 00:12:50,229
+threshold as well. It's easier to tip over the edge. This is why when you're
+
+177
+00:12:50,239 --> 00:12:53,629
+looking at training differences, you often have fast twitch athletes do more
+
+178
+00:12:53,639 --> 00:12:58,509
+kind of split threshold work. So instead of the traditional Daniel's 20 minutes
+
+179
+00:12:58,519 --> 00:13:03,869
+or 30 minutes at threshold and just ride that line, often what you see is more
+
+180
+00:13:03,879 --> 00:13:05,069
+split work.
+
+181
+00:13:05,079 --> 00:13:09,469
+In addition to this, when we're looking at developing that threshold with fast
+
+182
+00:13:09,479 --> 00:13:14,189
+twitch or athletes, we often want to do more that develops them that recruits
+
+183
+00:13:14,199 --> 00:13:17,389
+those fast twitch fibers but in an aerobic way.
+
+184
+00:13:17,399 --> 00:13:20,509
+Now, without getting too complicated, essentially what we want to do is we're
+
+185
+00:13:20,519 --> 00:13:24,349
+going to have some lactate in the system and it's actually going to be over the
+
+186
+00:13:24,359 --> 00:13:29,309
+quote-unquote threshold, but it's in a controlled manner in a way that you can
+
+187
+00:13:29,319 --> 00:13:33,049
+train aerobically faster. This is you see this all the time in middle distance
+
+188
+00:13:33,059 --> 00:13:37,569
+runners where instead of saying go do your threshold run, your 25 minute
+
+189
+00:13:37,579 --> 00:13:41,289
+threshold at whatever, three to three and a half millimoles of lactate, we
+
+190
+00:13:41,299 --> 00:13:46,329
+might do something like 200s with very short recovery and sometimes get up into
+
+191
+00:13:46,339 --> 00:13:51,569
+three, four, five, maybe even six millimoles of lactate towards the end of it.
+
+192
+00:13:51,579 --> 00:13:57,169
+You're utilizing the shorter reps to be able it could be 200s, 400s, 600s by
+
+193
+00:13:57,179 --> 00:13:59,049
+minutes. It doesn't matter too much.
+
+194
+00:13:59,059 --> 00:14:03,849
+Depends on the athlete. But they're able to handle mentally and physically the
+
+195
+00:14:03,859 --> 00:14:06,289
+shorter reps a little bit better.
+
+196
+00:14:06,299 --> 00:14:10,689
+You just have to keep it controlled. And then because they're running a little
+
+197
+00:14:10,699 --> 00:14:15,569
+shorter reps, they can run a little bit faster above their half marathon pace or
+
+198
+00:14:15,579 --> 00:14:19,971
+their threshold pace and still make it primarily aerobic, but because you're
+
+199
+00:14:19,981 --> 00:14:23,171
+going a little bit faster, you're recruiting more fast twitch fibers,
+
+200
+00:14:23,181 --> 00:14:27,171
+which allows you to kind of train them aerobically a little bit more.
+
+201
+00:14:27,181 --> 00:14:31,411
+Slow twitch athletes don't need to do that as much. Okay? We can ride below
+
+202
+00:14:31,421 --> 00:14:35,811
+the just below the line or a couple beats below the line and do it for a
+
+203
+00:14:35,821 --> 00:14:37,991
+really long time and be okay.
+
+204
+00:14:38,001 --> 00:14:42,851
+The other part of this, especially threshold training, is fast twitch
+
+205
+00:14:42,861 --> 00:14:47,611
+athletes are more susceptible to the the imbalance of the seesaw of speed and
+
+206
+00:14:47,621 --> 00:14:50,271
+endurance. As I alluded to in the
+
+207
+00:14:50,281 --> 00:14:55,831
+Ingebrigtsen example, is if you do tons of threshold work for fast twitch
+
+208
+00:14:55,841 --> 00:14:59,551
+athletes, especially just below threshold, what happens is your body
+
+209
+00:14:59,561 --> 00:15:03,591
+says, okay, we're getting really good aerobically and our anaerobic capacity,
+
+210
+00:15:03,601 --> 00:15:07,871
+our ability to produce that lactate and throw a lot into the system and have a
+
+211
+00:15:07,881 --> 00:15:10,450
+lot of power behind us declines, okay?
+
+212
+00:15:10,460 --> 00:15:14,991
+[gasps] A lot. With slow twitch athletes, not quite as much because they're not as
+
+213
+00:15:15,001 --> 00:15:20,571
+reliant on that anaerobic or fast twitch fibers to to do the work. Okay?
+
+214
+00:15:20,581 --> 00:15:24,691
+So we get a big shift. So sometimes you see this often with middle distance
+
+215
+00:15:24,701 --> 00:15:28,851
+runners who are fast twitch athletes who switch to this threshold model, they
+
+216
+00:15:28,861 --> 00:15:33,811
+don't do enough sprint work or short to medium length very fast hills or
+
+217
+00:15:33,821 --> 00:15:38,331
+anaerobic capacity work and their threshold increases, but their ability
+
+218
+00:15:38,341 --> 00:15:44,251
+to, let's say, run all out 400 and produce a a crap ton of lactate decreases.
+
+219
+00:15:44,261 --> 00:15:49,211
+So their overall ability to tackle that race distance declines as well. So if
+
+220
+00:15:49,221 --> 00:15:53,091
+you're fast twitch, you got to be you got to watch out about riding that line
+
+221
+00:15:53,101 --> 00:15:57,051
+of threshold stuff. The other thing we see is when we look at the intensity or
+
+222
+00:15:57,061 --> 00:16:02,611
+the interval length stuff is again, fast twitch athletes tend to be able to get
+
+223
+00:16:02,621 --> 00:16:07,231
+away a little bit better with shorter stuff than the longer stuff. Why? For
+
+224
+00:16:07,241 --> 00:16:09,551
+both physical and psychological reasons.
+
+225
+00:16:09,561 --> 00:16:12,911
+It's they're not as good as grinding out on like, hey, we're going to do 2K
+
+226
+00:16:12,921 --> 00:16:17,732
+repeats or 3K repeats or even mile repeats, a long way to stay focused. And
+
+227
+00:16:17,742 --> 00:16:21,812
+also um, you know, betrays their their
+
+228
+00:16:21,822 --> 00:16:27,812
+strengths a little bit. So instead of doing, you know, six by mile, maybe you
+
+229
+00:16:27,822 --> 00:16:33,412
+do 800s or you do split 400s or something like that where you're still
+
+230
+00:16:33,422 --> 00:16:37,452
+doing relatively that same pace, but you do it really short rest, almost like
+
+231
+00:16:37,462 --> 00:16:41,572
+Iglo intervals or swimming training where they have like 30 seconds rest
+
+232
+00:16:41,582 --> 00:16:46,692
+between stuff. You're simulating the longer workout, but giving it in to them
+
+233
+00:16:46,702 --> 00:16:51,372
+in a bite-sized way there they can handle it, okay? We can also see this in
+
+234
+00:16:51,382 --> 00:16:54,512
+how you're recovering between intervals, okay?
+
+235
+00:16:54,522 --> 00:16:59,352
+To run any sort of pace, especially early on in intervals, those fast twitch
+
+236
+00:16:59,362 --> 00:17:03,592
+athletes are going to rely a little bit more on that anaerobic system. That's
+
+237
+00:17:03,602 --> 00:17:05,692
+just how it works, right?
+
+238
+00:17:05,702 --> 00:17:09,871
+So what happens is if you give them longer rest, that anaerobic system can
+
+239
+00:17:09,881 --> 00:17:13,111
+bounce back. If you give them shorter rest, guess what? They don't have that
+
+240
+00:17:13,121 --> 00:17:16,792
+and you're pressing their aerobic system, which isn't as strong.
+
+241
+00:17:16,802 --> 00:17:20,512
+So they're more likely to not bounce back, not recover, and sometimes if the
+
+242
+00:17:20,522 --> 00:17:23,952
+pace is too aggressive, not hang on to the pace. So you've got to play with
+
+243
+00:17:23,962 --> 00:17:28,812
+that recovery a little bit. Slow twitch athletes can handle shorter recovery.
+
+244
+00:17:28,822 --> 00:17:33,812
+They bounce back faster. Okay? Their breathing settles down quicker cuz their
+
+245
+00:17:33,822 --> 00:17:39,612
+system, their aerobic system is often much stronger. So with fast twitch
+
+246
+00:17:39,622 --> 00:17:43,732
+athletes, often if you want to do short recovery, you have to do short recovery
+
+247
+00:17:43,742 --> 00:17:49,652
+within a set and then give longer rest between sets. It's the classic Alan Webb
+
+248
+00:17:49,662 --> 00:17:54,012
+when I trained with Scott Rasco, who was obviously very good aerobically, but
+
+249
+00:17:54,022 --> 00:17:58,772
+could run 143 in the 800. Instead of 20 by 400s once, we did them in sets of
+
+250
+00:17:58,782 --> 00:18:02,292
+five with a little bit longer rest between sets.
+
+251
+00:18:02,302 --> 00:18:08,172
+And often Scott uh Rasco would lengthen the recovery within even the reps. So we
+
+252
+00:18:08,182 --> 00:18:12,852
+might start with one minute rep that first set of five and by the end, we've
+
+253
+00:18:12,862 --> 00:18:16,452
+got two and a half minutes rest or something or two minutes rest. Something
+
+254
+00:18:16,462 --> 00:18:21,533
+just a little bit longer every time, 15 seconds or so. Because often Webb, even
+
+255
+00:18:21,543 --> 00:18:25,813
+though he's strong aerobically, came from it from that speed power side of
+
+256
+00:18:25,823 --> 00:18:31,693
+things. So you the way you manipulate the workouts differs, okay?
+
+257
+00:18:31,703 --> 00:18:35,933
+And the last thing I'll say is one of the big differences is the peaking
+
+258
+00:18:35,943 --> 00:18:40,733
+ability. Fast twitch athletes tend to have kind of a shorter peak and need to
+
+259
+00:18:40,743 --> 00:18:46,413
+get need to have a bigger taper to get rid of fatigue. Fatigue impairs them
+
+260
+00:18:46,423 --> 00:18:49,013
+more because they need the fast twitch fibers, they need some of their
+
+261
+00:18:49,023 --> 00:18:52,573
+anaerobic ability to handle the or to
+
+262
+00:18:52,583 --> 00:18:55,893
+race appropriately. Slow twitch athletes
+
+263
+00:18:55,903 --> 00:19:01,773
+often have more of kind of like a mini or gradual peak.
+
+264
+00:19:01,783 --> 00:19:05,693
+So if we drop the mileage too much to say, hey, get rid of the fatigue, it
+
+265
+00:19:05,703 --> 00:19:09,253
+takes them out of their system, takes them out of their comfort zone. The
+
+266
+00:19:09,263 --> 00:19:13,013
+brain says, hey, we're going from 100 miles a week to 40 miles a week, it must
+
+267
+00:19:13,023 --> 00:19:17,133
+be rest time. And we kind of shut down a little bit. So slow twitch athletes
+
+268
+00:19:17,143 --> 00:19:20,733
+often will have like a very small taper.
+
+269
+00:19:20,743 --> 00:19:26,653
+Go from 100 to 90 to 80 to 70 or something to something similar to that
+
+270
+00:19:26,663 --> 00:19:31,333
+where it's like just very gradually just to take the load off just enough but
+
+271
+00:19:31,343 --> 00:19:32,793
+handle things.
+
+272
+00:19:32,803 --> 00:19:36,733
+It's a very broad overview. Obviously, I talked fast twitch and slow twitch. It
+
+273
+00:19:36,743 --> 00:19:40,733
+depends on the event, too. So for the 800, that's going to be different from
+
+274
+00:19:40,743 --> 00:19:45,413
+the marathon, but the same kind of principles apply. Is I want you to think
+
+275
+00:19:45,423 --> 00:19:49,293
+for a marathon, if you're coming at it from a fast twitch or slow twitch
+
+276
+00:19:49,303 --> 00:19:53,173
+standpoint, you still might need the long run. I mean, you still do,
+
+277
+00:19:53,183 --> 00:19:57,973
+obviously. But your ability to handle it and bounce back from it might differ.
+
+278
+00:19:57,983 --> 00:20:02,853
+For that fast twitch athlete, we might only have a couple times where we can go
+
+279
+00:20:02,863 --> 00:20:08,533
+super long or long and fast because they're going to dive into that glycogen
+
+280
+00:20:08,543 --> 00:20:14,453
+way more and not have the recoverability even mechanically to handle the load. So
+
+281
+00:20:14,463 --> 00:20:18,693
+instead of a long run every week, it might be every 10 days. Or instead of a
+
+282
+00:20:18,703 --> 00:20:23,255
+hard and fast long run every 10 days, we might do it every two weeks. So you've
+
+283
+00:20:23,265 --> 00:20:28,175
+got to consider the recoverability or the other component I didn't mention
+
+284
+00:20:28,185 --> 00:20:32,055
+here is that slow twitch athletes often have a higher density of work, so they
+
+285
+00:20:32,065 --> 00:20:36,855
+could handle two, maybe three key sessions, you know, or workouts in a
+
+286
+00:20:36,865 --> 00:20:40,735
+week. Fast twitch athletes often, not always, depending on the on the
+
+287
+00:20:40,745 --> 00:20:45,575
+training, but often can't handle as dense of a work. All right, so we've
+
+288
+00:20:45,585 --> 00:20:47,575
+gone through the training differential.
+
+289
+00:20:47,585 --> 00:20:51,095
+How do you How do you figure out if you're a fast twitch or slow twitch
+
+290
+00:20:51,105 --> 00:20:55,655
+athlete for an event? You start with the easy stuff. Compare your PRs. There's a
+
+291
+00:20:55,665 --> 00:21:00,735
+reason when I said Whiteman versus Angerbritson, I said, hey, look at their 800 and 5K.
+
+292
+00:21:00,745 --> 00:21:04,095
+You compare below and above. Like what
+
+293
+00:21:04,105 --> 00:21:09,935
+one is the better PR? Plug it into one of the many track calculators that tells
+
+294
+00:21:09,945 --> 00:21:14,975
+you the world athletic points or whatever it is that tells you like how
+
+295
+00:21:14,985 --> 00:21:16,395
+good is this PR.
+
+296
+00:21:16,405 --> 00:21:20,575
+And you generally should be able to kind of like kind of map it out. In fact, I'd
+
+297
+00:21:20,585 --> 00:21:24,935
+suggest mapping out all of your PRs. And what you're going to see is you're going
+
+298
+00:21:24,945 --> 00:21:29,895
+to see a decline, okay, in pace, obviously, as you increase distance. But
+
+299
+00:21:29,905 --> 00:21:35,455
+sometimes that decline is a little bit more drastic or it's like you don't fall
+
+300
+00:21:35,465 --> 00:21:39,775
+off that much compared to other people or even compared to yourself. And that
+
+301
+00:21:39,785 --> 00:21:44,015
+tells you, okay, you know what? I've got a little more strength or speed than I
+
+302
+00:21:44,025 --> 00:21:48,255
+thought. This is where I'm good at. As a coach, you can also ask them, what do
+
+303
+00:21:48,265 --> 00:21:52,855
+you like to race? What workouts do you enjoy? Sometimes that doesn't always
+
+304
+00:21:52,865 --> 00:21:56,215
+give it away, but it gives you a good indication because we generally enjoy
+
+305
+00:21:56,225 --> 00:21:58,215
+the things we're good at and that make
+
+306
+00:21:58,225 --> 00:22:03,135
+us feel good. So start with that. Okay?
+
+307
+00:22:03,145 --> 00:22:06,735
+Then we can look at things like mechanics, biomechanics. I kind of
+
+308
+00:22:06,745 --> 00:22:11,255
+hinted at this, but generally more fast twitch athletes, you're going to have
+
+309
+00:22:11,265 --> 00:22:16,135
+more of a speed or reactive kind of mechanics where you're putting some good
+
+310
+00:22:16,145 --> 00:22:19,735
+force into the ground, you're getting good reactivity off the ground. It's
+
+311
+00:22:19,745 --> 00:22:24,775
+just what it is. Slow twitch athletes generally, not always, but they'll have
+
+312
+00:22:24,785 --> 00:22:29,136
+more of that kind of like marathon grind or shuffle side. They're way more
+
+313
+00:22:29,146 --> 00:22:32,496
+efficient, but they don't put as much power into the ground because they don't
+
+314
+00:22:32,506 --> 00:22:35,336
+have as many fast twitch fibers to do so.
+
+315
+00:22:35,346 --> 00:22:41,256
+That will give you an indication of where you fall. You can look at workout
+
+316
+00:22:41,266 --> 00:22:45,696
+not just uh workouts that they liked, but their strengths and weaknesses. Are
+
+317
+00:22:45,706 --> 00:22:50,176
+they really good at tempos and longer stuff and long runs or are they great at
+
+318
+00:22:50,186 --> 00:22:55,496
+hill sprints or 400 meter repeats or 200 repeats? That will generally give you an
+
+319
+00:22:55,506 --> 00:23:00,256
+idea. And then lastly, we can do the fancy stuff. You could do a lactate
+
+320
+00:23:00,266 --> 00:23:03,416
+test. Generally what you'll see is if you're fast twitch or slow twitch
+
+321
+00:23:03,426 --> 00:23:06,576
+oriented is fast twitch tend to have
+
+322
+00:23:06,586 --> 00:23:11,076
+slightly higher lactate even at easier paces, okay?
+
+323
+00:23:11,086 --> 00:23:14,916
+Even when we're looking at the kind of easy to marathon pace, they generally
+
+324
+00:23:14,926 --> 00:23:19,756
+are a little bit higher. But what we're really looking for is that curve of
+
+325
+00:23:19,766 --> 00:23:22,716
+going from easy to above threshold, so
+
+326
+00:23:22,726 --> 00:23:28,196
+above 10k, 5k ish pace. When we get there, we're looking at that curve and
+
+327
+00:23:28,206 --> 00:23:30,916
+then if you can, if you can compare it
+
+328
+00:23:30,926 --> 00:23:36,756
+to like an all out test of 400 or 600 or you could stretch it to 800 and looking
+
+329
+00:23:36,766 --> 00:23:39,496
+at lactate after that as well.
+
+330
+00:23:39,506 --> 00:23:44,676
+And generally the fast twitch athletes will have higher lactate [gasps] levels
+
+331
+00:23:44,686 --> 00:23:49,956
+at the end of something that is all out or near all out and more anaerobic like
+
+332
+00:23:49,966 --> 00:23:51,656
+a 400, okay?
+
+333
+00:23:51,666 --> 00:23:57,456
+So and these are relatively drastic. Not always, but they give a good idea. Why
+
+334
+00:23:57,466 --> 00:24:01,336
+do they have higher lactate levels? For a number of reasons, but one of the
+
+335
+00:24:01,346 --> 00:24:05,216
+reasons is if you have a higher more fast twitch fibers, you're going to be
+
+336
+00:24:05,226 --> 00:24:07,696
+able to produce more lactate.
+
+337
+00:24:07,706 --> 00:24:12,976
+Okay? So this is why often for uh if we took a 5k runner who is more fast twitch
+
+338
+00:24:12,986 --> 00:24:17,256
+athlete who could still run a pretty good 800, they might see lactate levels
+
+339
+00:24:17,266 --> 00:24:21,136
+of like 16, 17, 18, 19, 20 plus after
+
+340
+00:24:21,146 --> 00:24:24,896
+all out 400 versus a slow twitch
+
+341
+00:24:24,906 --> 00:24:30,497
+oriented athlete who might max out at, you know, even something like 8, 10, 12,
+
+342
+00:24:30,507 --> 00:24:34,537
+something like that because they don't have the capacity and power between it.
+
+343
+00:24:34,547 --> 00:24:38,797
+You don't have to get fancy. You can just compare PRs or things like that.
+
+344
+00:24:38,807 --> 00:24:43,457
+That's why I always suggest throw some distance kids in the 4x4 in high school,
+
+345
+00:24:43,467 --> 00:24:46,937
+college or beyond and see what you're capable of. The last thing I'll say
+
+346
+00:24:46,947 --> 00:24:51,297
+before we end this individualization, I could talk about this all day. We could
+
+347
+00:24:51,307 --> 00:24:56,897
+go into specific events, which I promise we will in the future and how it
+
+348
+00:24:56,907 --> 00:25:00,097
+differs. But the last thing that I'll
+
+349
+00:25:00,107 --> 00:25:05,297
+say is all we're trying to do is balance strengths and weaknesses of the
+
+350
+00:25:05,307 --> 00:25:08,377
+individual given the event demands.
+
+351
+00:25:08,387 --> 00:25:12,097
+So to the Whiteman and Angerbritson, we don't want to take away the strength of
+
+352
+00:25:12,107 --> 00:25:16,497
+Whiteman or Angerbritson by going totally in the other way. Doesn't mean
+
+353
+00:25:16,507 --> 00:25:21,697
+we ignore the more fast twitch stuff, the speed or the endurance stuff.
+
+354
+00:25:21,707 --> 00:25:26,257
+It means we say, hey, this is where I'm coming from. I can't get rid of this
+
+355
+00:25:26,267 --> 00:25:31,577
+strength, but how do I shore up my weaknesses while still developing my strengths in that way?
+
+356
+00:25:31,587 --> 00:25:35,137
+This is why the model of looking at yourself and seeing where you're coming
+
+357
+00:25:35,147 --> 00:25:39,657
+from for the event is really important because it kind of sets that seesaw
+
+358
+00:25:39,667 --> 00:25:43,417
+balance for you to understand, hey, when am I going too far in the other
+
+359
+00:25:43,427 --> 00:25:48,137
+direction or when am I chasing a fad training style that everyone else is
+
+360
+00:25:48,147 --> 00:25:53,917
+doing without realizing that like, hey, I'm I'm Jake Whiteman or I'm Cole Hocker
+
+361
+00:25:53,927 --> 00:25:58,477
+and this is not what I need to do. So there you go. Hopefully you enjoyed
+
+362
+00:25:58,487 --> 00:26:04,317
+this. Share, like, comment. Tell me what you think I need to improve on. Tell me
+
+363
+00:26:04,327 --> 00:26:08,997
+what you want me to talk about. Tell me
+
+364
+00:26:09,007 --> 00:26:13,877
+if any of this is confusing and needs expounded on because my ideas for videos
+
+365
+00:26:13,887 --> 00:26:19,213
+come for you. Once again, we're all about substance here, not flash, as
+
+366
+00:26:19,223 --> 00:26:23,757
+you can tell. I hope you enjoy it. It's something different on YouTube
+
+367
+00:26:23,767 --> 00:26:28,277
+than the fancy videos. So keep coming back for more. Appreciate the support.
+
+368
+00:26:28,287 --> 00:26:30,727
+Till next time.
